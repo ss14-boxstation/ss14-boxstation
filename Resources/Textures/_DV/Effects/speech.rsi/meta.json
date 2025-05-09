@@ -104,7 +104,10 @@
             "name": "whisper1"
         },
         {
-            "name": "radio0",
+            "name": "radio0"
+        },
+        {
+            "name": "paper0",
             "delays": [
                 [
                     0.2,
