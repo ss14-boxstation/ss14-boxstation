@@ -26,7 +26,7 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<XenoArtifactComponent, ComponentStartup>(OnStartup);
-        SubscribeLocalEvent<XenoArtifactComponent, XAEArtifactSelfActivateEvent>(OnSelfActivate); // Box Change - #IMP: Renamed to "XAEArtifact..." from "Artifact..." - Duo XenoArch
+        SubscribeLocalEvent<XenoArtifactComponent, ArtifactSelfActivateEvent>(OnSelfActivate);
 
         InitializeNode();
         InitializeUnlock();
@@ -49,9 +49,16 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
         ent.Comp.NodeContainer = _container.EnsureContainer<Container>(ent, XenoArtifactComponent.NodeContainerId);
     }
 
-    private void OnSelfActivate(Entity<XenoArtifactComponent> ent, ref XAEArtifactSelfActivateEvent args) // Box Change - #IMP: Renamed to "XAEArtifact..." from "Artifact..." - Duo XenoArch
+    private void OnSelfActivate(Entity<XenoArtifactComponent> ent, ref ArtifactSelfActivateEvent args)
     {
-        args.Handled = TryActivateXenoArtifact(ent, ent, null, Transform(ent).Coordinates, false);
+        if (ent.Comp.Natural)
+        {
+            var unlocking = EnsureComp<XenoArtifactUnlockingComponent>(ent);
+            FinishUnlockingState((ent.Owner, unlocking, ent.Comp));
+            args.Handled = true;
+        }
+        else
+            args.Handled = TryActivateXenoArtifact(ent, ent, null, Transform(ent).Coordinates, false);
     }
 
     public void SetSuppressed(Entity<XenoArtifactComponent> ent, bool val)

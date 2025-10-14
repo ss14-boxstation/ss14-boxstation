@@ -1,10 +1,7 @@
 ﻿- type: entity
-  # Box Change Start - Imp Duo XenoArch
-  parent: [BaseStructureDynamic, BaseXAEXenoArtifact] # XenoArtifact > XAEXenoartifact
-  id: BaseXAEXenoArtifactStructure # XenoArtifact > XAEXenoartifact
-  name: reticulated artifact # adds "reticulated" to the name
-  suffix: Imp # Add Imp Suffix
-  # Box Change End
+  parent: [BaseStructureDynamic, BaseXenoArtifact]
+  id: BaseXenoArtifactStructure
+  name: artifact
   abstract: true
   noSpawn: true
   components:
@@ -51,8 +48,8 @@
   #Box Change End -  Imp - Adds ghostonly tag to prevent wizard TP
 
 - type: entity
-  parent: BaseXAEXenoArtifactStructure # Box Change - XenoArtifact > XAEXenoartifact - Imp Duo XenoArch
-  id: ComplexXAEXenoArtifact # Box Change - XenoArtifact > XAEXenoartifact - Imp Duo XenoArch
+  parent: BaseXenoArtifactStructure
+  id: ComplexXenoArtifact
   components:
   - type: XenoArtifact
     nodeCount:
