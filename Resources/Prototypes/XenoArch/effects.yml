@@ -477,13 +477,13 @@
         depths: [ 0, 1, 2 ]
     # Dusk Change Start - Comment out
     # - id: XenoArtifactMagicBook
-    #   weight: 10.0 # imp edit
+    #   weight: 3.0 # imp edit
     #   conditions:
     #   - !type:XenoArchDepthCondition # imp addition
     #     depths: [ 2, 3, 4 ]
     # Dusk Change End
     - id: XenoArtifactGridKnockdown
-      weight: 10.0 # imp edit
+      weight: 5.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 2, 3, 4 ]
@@ -493,6 +493,13 @@
     #   conditions:
     #   - !type:XenoArchDepthCondition # imp addition
     #     depths: [ 4, 5 ]
+    # Dusk Change End
+    # Dusk Change Start - Comment Out
+    # - id: XenoArtifactScrambleDNA
+    # weight: 1 # imp edit
+    # conditions:
+    # - !type:XenoArchDepthCondition # imp addition
+    #   depths: [ 2, 3, 4 ]
     # Dusk Change End
     - id: XenoArtifactInjectCryptobiolin
       weight: 10.0 # imp edit
