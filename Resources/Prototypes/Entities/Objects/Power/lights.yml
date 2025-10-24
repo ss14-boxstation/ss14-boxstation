@@ -114,6 +114,7 @@
   # Start Dusk Change: Tags for imp floor light construction
   - type: Tag # imp
     tags:
+    - Trash
     - LightTube
   # End Dusk Change
 
@@ -262,6 +263,7 @@
   - type: Tag #imp
     tags:
       - LightNormal
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -281,6 +283,7 @@
   - type: Tag #imp
     tags:
       - LightOld
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -318,6 +321,7 @@
   - type: Tag #imp
     tags:
       - LightLed
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -338,6 +342,7 @@
   - type: Tag #imp
     tags:
       - LightExterior
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -358,6 +363,7 @@
   - type: Tag #imp
     tags:
       - LightSodium
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -393,6 +399,7 @@
   - type: Tag #imp
     tags:
       - LightCyan
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -414,6 +421,7 @@
   - type: Tag #imp
     tags:
       - LightBlue
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -435,6 +443,7 @@
   - type: Tag #imp
     tags:
       - LightYellow
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -456,6 +465,7 @@
   - type: Tag #imp
     tags:
       - LightPink
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -477,6 +487,7 @@
   - type: Tag #imp
     tags:
       - LightOrange
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -501,6 +512,7 @@
   - type: Tag #imp
     tags:
       - LightBlack
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -522,6 +534,7 @@
   - type: Tag #imp
     tags:
       - LightRed
+      - Trash
       - LightTube
   # End Dusk Change
 
@@ -543,6 +556,7 @@
   - type: Tag #imp
     tags:
       - LightGreen
+      - Trash
       - LightTube
   # End Dusk Change
 
