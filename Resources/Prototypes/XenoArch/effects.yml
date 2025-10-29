@@ -20,7 +20,7 @@
         depths: [1, 2, 3]
       # Dusk Change End
     - id: XenoArtifactWandering
-      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      weight: 5.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 5.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
@@ -34,7 +34,7 @@
         depths: [0, 1, 2, 3]
       # Dusk Change End
     - id: XenoArtifactGhost
-      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      weight: 5.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 5.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
@@ -560,6 +560,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 0
+    maxNodeUnlocks: 1 #IMP
   - type: NameIdentifier
     group: XenoArtifactNode
 
@@ -1031,6 +1032,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 4 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1051,6 +1053,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 5 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1069,6 +1072,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
+  - type: XenoArtifactNode #IMP
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 1 #IMP
+    effectActiveOnlyWhileNodeIsCurrent: true #IMP natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1100,6 +1110,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Create small gravity well
   components:
+  - type: XenoArtifactNode #IMP
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 1 #IMP
+    effectActiveOnlyWhileNodeIsCurrent: true #IMP natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1114,6 +1131,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Create small gravity well
   components:
+  - type: XenoArtifactNode #IMP
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 1 #IMP
+    effectActiveOnlyWhileNodeIsCurrent: true #IMP natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1128,6 +1152,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Create light interference
   components:
+  - type: XenoArtifactNode #IMP
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 1 #IMP
+    effectActiveOnlyWhileNodeIsCurrent: true #IMP natural artifact only
   - type: XAEApplyComponents
     components:
     - type: Stealth
@@ -1176,6 +1207,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 4 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1199,6 +1231,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 4 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1222,6 +1255,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 4 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1245,6 +1279,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 4 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1268,6 +1303,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 5 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1291,6 +1327,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 3
+    maxNodeUnlocks: 6 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1365,6 +1402,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 5 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1576,6 +1614,8 @@
   parent: BaseXenoArtifactEffect
   description: Create glass
   components:
+  - type: XenoArtifactNode #IMP
+    maxNodeUnlocks: 5 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1591,6 +1631,8 @@
   parent: BaseXenoArtifactEffect
   description: Create steel
   components:
+  - type: XenoArtifactNode #IMP
+    maxNodeUnlocks: 5 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1606,6 +1648,8 @@
   parent: BaseXenoArtifactEffect
   description: Create plastic
   components:
+  - type: XenoArtifactNode #IMP
+    maxNodeUnlocks: 5 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1633,6 +1677,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 1 #IMP
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
