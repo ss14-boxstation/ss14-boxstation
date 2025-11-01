@@ -239,10 +239,10 @@
 - type: entity
   id: XenoArtifactFoamVeryDangerous
   parent: BaseXenoArtifactEffect
-  description: Creates wave of foam
+  description: Biochemical disruption
   components:
   - type: XAEFoam
-    replaceDescription: true
+    replaceDescription: false
     reagents:
     - SpaceDrugs
     # Dusk Change Start - Parity with pre-unification - We don't have these
@@ -266,10 +266,10 @@
 # - type: entity
 #   id: XenoArtifactFoamRomerol
 #   parent: BaseXenoArtifactEffect
-#   description: Creates wave of foam
+#   description: Biochemical disruption
 #   components:
 #   - type: XAEFoam
-#     replaceDescription: true
+#     replaceDescription: false
 #     reagents:
 #     - Romerol
 #     - Pilk
