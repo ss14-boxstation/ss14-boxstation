@@ -68,7 +68,7 @@ public sealed partial class XenoArtifactNodeComponent : Component
 
     // Dusk Change Start - Imp - Xenoarch Unification
     /// <summary>
-    /// #IMP Max number of times this node can be unlocked (used for natural artifacts)
+    /// #IMP Max number of times this node can be unlocked (used for natural artifacts). Ignored if 0
     /// </summary>
     [DataField, AutoNetworkedField]
     public int MaxNodeUnlocks = 0;

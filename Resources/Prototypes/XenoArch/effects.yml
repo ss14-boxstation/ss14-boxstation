@@ -633,6 +633,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Starts to move sporadically
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     components:
     - type: RandomWalk
@@ -1077,7 +1084,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 0
-    maxNodeUnlocks: 1 # Dusk Change - Imp - Xenoarch Unification
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
     effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1115,7 +1122,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 0
-    maxNodeUnlocks: 1 # Dusk Change - Imp - Xenoarch Unification
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
     effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1136,7 +1143,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 0
-    maxNodeUnlocks: 1 # Dusk Change - Imp - Xenoarch Unification
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
     effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1157,7 +1164,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 0
-    maxNodeUnlocks: 1 # Dusk Change - Imp - Xenoarch Unification
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
     effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     components:
@@ -1601,6 +1608,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
