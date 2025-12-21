@@ -502,15 +502,22 @@
     #   depths: [ 2, 3, 4 ]
     # Dusk Change End
     - id: XenoArtifactInjectCryptobiolin
-      weight: 10.0 # imp edit
+      weight: 4.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [ 0, 1, 2 ]
+        depths: [ 2, 3]
     - id: XenoArtifactInjectDrunkHigh
-      weight: 10.0 # imp edit
+      weight: 3.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [ 0, 1, 2 ]
+        depths: [ 3, 4 ]
+    # Dusk Change Start - Comment out - We don't have this I Think??
+    # - id: XenoArtifactMindlessClone
+    #   weight: 6.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 3, 4, 5 ]
+    # Dusk Change End
 # Dusk Change End
 
 - type: entityTable
@@ -1709,7 +1716,7 @@
   components:
   - type: XAEShuffle
   - type: XAETelepathic
-    range: 7.5
+    range: 14 #IMP 7.5 -> 14, actually make this DO something...
     messages:
     - shuffle-artifact-popup
 
