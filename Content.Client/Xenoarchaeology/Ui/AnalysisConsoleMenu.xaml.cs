@@ -75,17 +75,17 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
         // Dusk Change Start - Imp - Xenoarch Unification
         UpBiasButton.OnPressed += _ =>
         {
-            OnUpBiasButtonPressed?.Invoke();
-            _owner.Comp.BiasDirection = BiasDirection.Up;
             UpBiasButton.Pressed = true;
             DownBiasButton.Pressed = false;
+            OnUpBiasButtonPressed?.Invoke();
+            _owner.Comp.BiasDirection = BiasDirection.Up;
         };
         DownBiasButton.OnPressed += _ =>
         {
-            OnDownBiasButtonPressed?.Invoke();
-            _owner.Comp.BiasDirection = BiasDirection.Down;
             UpBiasButton.Pressed = false;
             DownBiasButton.Pressed = true;
+            OnDownBiasButtonPressed?.Invoke();
+            _owner.Comp.BiasDirection = BiasDirection.Down;
         };
         // Dusk Change End
     }
@@ -187,9 +187,15 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
         if (arti is { Comp.Natural: true })
         {
             if (ent.Comp.BiasDirection == BiasDirection.Down)
+            {
                 DownBiasButton.Pressed = true;
+                UpBiasButton.Pressed = false;
+            }
             else if (ent.Comp.BiasDirection == BiasDirection.Up)
+            {
                 UpBiasButton.Pressed = true;
+                DownBiasButton.Pressed = false;
+            }
         }
         // Dusk Change End
 
