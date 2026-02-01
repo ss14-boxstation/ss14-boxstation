@@ -1769,7 +1769,7 @@
 - type: entity
   id: XenoArtifactSingularity # Dusk Change - Imp - XenoArtifactTesla > XenoArtifactSingularity - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
-  description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  description: Stationwide destruction # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1784,7 +1784,7 @@
 - type: entity
   id: XenoArtifactTesla # Dusk Change - Imp - XenoArtifactSingularity > XenoArtifactTesla - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
-  description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  description: Stationwide destruction # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
