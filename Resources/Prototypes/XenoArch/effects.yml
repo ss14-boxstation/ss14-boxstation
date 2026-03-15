@@ -378,14 +378,14 @@
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [4, 5]
+        depths: [3, 4, 5]
       # Dusk Change End
     - id: XenoArtifactBoom
-      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 5.0 > 10.0
+      weight: 7.0 # Dusk Change - Imp - Xenoarch Unification - 5.0 > 7.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [3, 4, 5]
+        depths: [4, 5]
       # Dusk Change End
     - id: XenoArtifactEffectCreationGasPlasma
       weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
@@ -742,6 +742,7 @@
       soundHit:
         path: /Audio/Weapons/bladeslice.ogg
     - type: Sharp
+    - type: CombatMode # imp: let the artifacts bite you
 
 - type: entity
   id: XenoArtifactGenerateEnergy
