@@ -85,6 +85,7 @@
   - APECircuitboard
   - ArtifactAnalyzerMachineCircuitboard
   - ArtifactCrusherMachineCircuitboard
+  - AdvancedNodeScannerMachineCircuitboard # imp
 
 - type: latheRecipePack
   id: CameraBoards
