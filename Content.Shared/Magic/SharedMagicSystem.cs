@@ -314,8 +314,15 @@ public abstract class SharedMagicSystem : EntitySystem
             return;
 
         var transform = Transform(args.Performer);
-        if (transform.MapID != _transform.GetMapId(args.Target) || !_interaction.InRangeUnobstructed(args.Performer, args.Target, range: 1000F, collisionMask: CollisionGroup.Opaque, popup: true))
+        // Start Box Change: Buff to allow passage through windows, like ninja blink.
+        //if (transform.MapID != _transform.GetMapId(args.Target) || !_interaction.InRangeUnobstructed(args.Performer, args.Target, range: 1000F, collisionMask: CollisionGroup.Opaque, popup: true))
+        //    return;
+        if (transform.MapID != _transform.GetMapId(args.Target) || !_examine.InRangeUnOccluded(args.Performer, args.Target, SharedInteractionSystem.MaxRaycastRange))
+        {
+            _popup.PopupClient(Loc.GetString("dash-ability-cant-see"), args.Performer, args.Performer);
             return;
+        }
+        // End Box Change
 
         _transform.SetCoordinates(args.Performer, args.Target);
         _transform.AttachToGridOrMap(args.Performer, transform);
