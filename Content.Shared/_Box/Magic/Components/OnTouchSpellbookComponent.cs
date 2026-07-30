@@ -10,7 +10,7 @@ namespace Content.Shared._Box.Magic.Components;
 /// </summary>
 [RegisterComponent, NetworkedComponent, Access(typeof(BoxSpellbookSystem))]
 [AutoGenerateComponentState]
-public sealed partial class OnClickTouchSpellbookComponent : Component
+public sealed partial class OnTouchSpellbookComponent : Component
 {
 
     [DataField(required: true), NonSerialized]

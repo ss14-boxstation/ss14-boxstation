@@ -27,7 +27,7 @@ public sealed class BoxSpellbookSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<OnClickSpellbookComponent, AfterInteractEvent>(OnAfterInteract);
-        SubscribeLocalEvent<OnClickTouchSpellbookComponent, AfterInteractEvent>(OnAfterInteractTouch);
+        SubscribeLocalEvent<OnTouchSpellbookComponent, AfterInteractEvent>(OnAfterInteractTouch);
         SubscribeLocalEvent<OnUseSpellbookComponent, UseInHandEvent>(OnUse);
     }
     private void OnAfterInteract(Entity<OnClickSpellbookComponent> ent, ref AfterInteractEvent args)
@@ -97,7 +97,7 @@ public sealed class BoxSpellbookSystem : EntitySystem
 
         args.Handled = true;
     }
-    private void OnAfterInteractTouch(Entity<OnClickTouchSpellbookComponent> ent, ref AfterInteractEvent args)
+    private void OnAfterInteractTouch(Entity<OnTouchSpellbookComponent> ent, ref AfterInteractEvent args)
     {
         if (args.Handled)
             return;

@@ -129,9 +129,9 @@
 
 - type: entity
   parent: BaseLibrarianSpellbook
-  id: OnClickSmiteSpellbook
+  id: OnTouchSmiteSpellbook
   name: smite spellbook
-  suffix: On Click, Box
+  suffix: On Touch, Box
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -147,7 +147,7 @@
       - state: detail_bookmark
         color: red
       - state: overlay_blood
-    - type: OnClickTouchSpellbook
+    - type: OnTouchSpellbook
       event: !type:SmiteSpellEvent
       sentence: action-speech-spell-smite
       canTargetSelf: false
@@ -162,11 +162,11 @@
 
 - type: entity
   parent: BaseLibrarianSpellbook
-  id: OnClickCluwneSpellbook
+  id: OnTouchCluwneSpellbook
   name: cluwne curse spellbook
-  suffix: On Click, Box
+  suffix: On Touch, Box
   components:
-    - type: OnClickTouchSpellbook
+    - type: OnTouchSpellbook
       event: !type:ChangeComponentsSpellEvent
         toAdd:
         - type: Cluwne
@@ -181,11 +181,11 @@
         
 - type: entity
   parent: BaseLibrarianSpellbook
-  id: OnClickRGBSpellbook
+  id: OnTouchRGBSpellbook
   name: rgb spellbook
-  suffix: On Click, Box
+  suffix: On Touch, Box
   components:
-    - type: OnClickTouchSpellbook
+    - type: OnTouchSpellbook
       event: !type:ChangeComponentsSpellEvent
         toAdd:
         - type: RgbLightController
