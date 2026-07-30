@@ -4,9 +4,9 @@ using Robust.Shared.Audio;
 namespace Content.Shared._Box.Magic.Components;
 
 /// <summary>
-/// Spellbooks that cast immediately upon being use or upon clicking.
+/// Spellbooks that cast immediately upon clicking with them in hand. For spells that target coordinates.
 /// </summary>
-[RegisterComponent, Access(typeof(OnClickSpellbookSystem))]
+[RegisterComponent, Access(typeof(BoxSpellbookSystem))]
 public sealed partial class OnClickSpellbookComponent : Component
 {
 

@@ -126,3 +126,80 @@
           amount: 3
         offset: 0, 1
       sentence: action-speech-spell-summon-magicarp
+
+- type: entity
+  parent: BaseLibrarianSpellbook
+  id: OnClickSmiteSpellbook
+  name: smite spellbook
+  suffix: On Click, Box
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_old
+        color: "#c42b40"
+      - state: decor_wingette_circle
+        color: gold
+      - state: icon_magic
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: red
+      - state: overlay_blood
+    - type: OnClickTouchSpellbook
+      event: !type:SmiteSpellEvent
+      sentence: action-speech-spell-smite
+      canTargetSelf: false
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Magic/disintegrate.ogg
+      range: 1
+      whitelist:
+        components:
+        - MobState
+    - type: LimitedCharges
+      maxCharges: 1
+
+- type: entity
+  parent: BaseLibrarianSpellbook
+  id: OnClickCluwneSpellbook
+  name: cluwne curse spellbook
+  suffix: On Click, Box
+  components:
+    - type: OnClickTouchSpellbook
+      event: !type:ChangeComponentsSpellEvent
+        toAdd:
+        - type: Cluwne
+      sentence: action-speech-spell-cluwne
+      canTargetSelf: false
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Items/brokenbikehorn.ogg
+      range: 10
+      whitelist:
+        components:
+        - MobState
+        
+- type: entity
+  parent: BaseLibrarianSpellbook
+  id: OnClickRGBSpellbook
+  name: rgb spellbook
+  suffix: On Click, Box
+  components:
+    - type: OnClickTouchSpellbook
+      event: !type:ChangeComponentsSpellEvent
+        toAdd:
+        - type: RgbLightController
+      canTargetSelf: false
+      range: 10
+      whitelist:
+        components:
+        - PointLight
+      blacklist:
+        components:
+        - RgbLightController
+    - type: LimitedCharges
+      maxCharges: 25
+    - type: AutoRecharge
+      rechargeDuration: 30
+    - type: UseDelay
+      delay: 1

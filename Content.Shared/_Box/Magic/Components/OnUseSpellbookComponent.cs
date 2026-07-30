@@ -6,7 +6,7 @@ namespace Content.Shared._Box.Magic.Components;
 /// <summary>
 /// Spellbooks that cast immediately upon being use.
 /// </summary>
-[RegisterComponent, Access(typeof(OnUseSpellbookSystem))]
+[RegisterComponent, Access(typeof(BoxSpellbookSystem))]
 public sealed partial class OnUseSpellbookComponent : Component
 {
 
