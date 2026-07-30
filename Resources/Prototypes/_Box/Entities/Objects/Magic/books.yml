@@ -38,8 +38,8 @@
         color: gold
       - state: detail_bookmark
         color: "#98c495"
-    - type: BoxSpellbook
-      spell: Knock
+    - type: OnUseSpellbook
+      event: !type:KnockSpellEvent
       sound: !type:SoundPathSpecifier
         path: /Audio/Magic/knock.ogg
       sentence: action-speech-spell-knock
@@ -68,8 +68,8 @@
       - state: icon_magic
       - state: detail_rivets
         color: gold
-    - type: BoxSpellbook
-      spell: Blink
+    - type: OnClickSpellbook
+      event: !type:TeleportSpellEvent
       sound: !type:SoundPathSpecifier
         path: /Audio/Magic/blink.ogg
     - type: LimitedCharges
@@ -100,8 +100,9 @@
       - state: overlay_blood
       - state: icon_magic_fireball
         shader: unshaded
-    - type: BoxSpellbook
-      spell: Fireball
+    - type: OnClickSpellbook
+      event: !type:ProjectileSpellEvent
+        prototype: ProjectileFireball
       sound: !type:SoundPathSpecifier
         path: /Audio/Magic/fireball.ogg
       sentence: action-speech-spell-fireball
@@ -111,3 +112,17 @@
       rechargeDuration: 60
     - type: UseDelay
       delay: 10
+      
+- type: entity
+  parent: BaseLibrarianSpellbook
+  id: OnClickSpawnSpellbook
+  name: spawn spellbook
+  suffix: On Click, Box
+  components:
+    - type: OnClickSpellbook
+      event: !type:WorldSpawnSpellEvent      
+        prototypes:
+        - id: MobCarpMagic
+          amount: 3
+        offset: 0, 1
+      sentence: action-speech-spell-summon-magicarp

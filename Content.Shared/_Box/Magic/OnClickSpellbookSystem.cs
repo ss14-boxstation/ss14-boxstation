@@ -3,8 +3,6 @@ using Content.Shared.Charges.Components;
 using Content.Shared.Charges.Systems;
 using Content.Shared.Chat;
 using Content.Shared.Interaction;
-using Content.Shared.Interaction.Events;
-using Content.Shared.Magic.Events;
 using Content.Shared.Popups;
 using Content.Shared.Speech;
 using Content.Shared.Speech.Muting;
@@ -22,31 +20,10 @@ public sealed class OnClickSpellbookSystem : EntitySystem
     [Dependency] private readonly UseDelaySystem _useDelay = default!;
     public override void Initialize()
     {
-        //SubscribeLocalEvent<SpellbookComponent, MapInitEvent>(OnInit, before: [typeof(SharedMagicSystem)]);
-        SubscribeLocalEvent<BoxSpellbookComponent, AfterInteractEvent>(OnAfterInteract);
+        SubscribeLocalEvent<OnClickSpellbookComponent, AfterInteractEvent>(OnAfterInteract);
+        //SubscribeLocalEvent<OnClickSpellbookComponent, UseInHandEvent>(OnUse);
     }
-
-    //private void OnInit(Entity<SpellbookComponent> ent, ref MapInitEvent args)
-    //{
-    //    foreach (var (id, charges) in ent.Comp.SpellActions)
-    //    {
-    //        var action = _actionContainer.AddAction(ent, id);
-    //        if (action is not { } spell)
-    //            continue;
-
-    //        // Null means infinite charges.
-    //        if (charges is { } count)
-    //        {
-    //            EnsureComp<LimitedChargesComponent>(spell, out var chargeComp);
-    //            _sharedCharges.SetMaxCharges((spell, chargeComp), count);
-    //            _sharedCharges.SetCharges((spell, chargeComp), count);
-    //        }
-
-    //        ent.Comp.Spells.Add(spell);
-    //    }
-    //}
-
-    private void OnAfterInteract(Entity<BoxSpellbookComponent> ent, ref AfterInteractEvent args)
+    private void OnAfterInteract(Entity<OnClickSpellbookComponent> ent, ref AfterInteractEvent args)
     {
         if (args.Handled)
             return;
@@ -63,36 +40,24 @@ public sealed class OnClickSpellbookSystem : EntitySystem
         if (_useDelay.IsDelayed(ent.Owner))
             return;
 
-        var spellHandled = false;
-        switch (ent.Comp.Spell)
-        {
-            case "Blink":
-                var blinkEv = new TeleportSpellEvent
-                {
-                    Performer = args.User,
-                    Target = args.ClickLocation
-                };
-                RaiseLocalEvent(blinkEv);
-                spellHandled = blinkEv.Handled;
-                break;
-            case "Fireball":
-                var fireballEv = new ProjectileSpellEvent
-                {
-                    Performer = args.User,
-                    Target = args.ClickLocation,
-                    Prototype = "ProjectileFireball"
-                };
-                RaiseLocalEvent(fireballEv);
-                spellHandled = fireballEv.Handled;
-                break;
-            default:
-                return;
-        }
+        // This code is adapted from SharedActionSystem.
+        var compEvent = ent.Comp.Event;
 
-        if (!spellHandled)
-        {
+        if (compEvent is not {} ev)
             return;
-        }
+
+        ev.Performer = args.User;
+
+        // This here is required because of client-side prediction (RaisePredictiveEvent results in event re-use).
+        ev.Handled = false;
+        ev.Target = args.ClickLocation;
+        ev.Performer = args.User;
+
+        RaiseLocalEvent((object)ev);
+        // It scares me.
+
+        if (!ev.Handled)
+            return;
 
         _useDelay.TryResetDelay(ent);
 

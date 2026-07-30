@@ -21,7 +21,7 @@ public sealed class OnUseSpellbookSystem : EntitySystem
     public override void Initialize()
     {
         //SubscribeLocalEvent<SpellbookComponent, MapInitEvent>(OnInit, before: [typeof(SharedMagicSystem)]);
-        SubscribeLocalEvent<BoxSpellbookComponent, UseInHandEvent>(OnUse);
+        SubscribeLocalEvent<OnUseSpellbookComponent, UseInHandEvent>(OnUse);
     }
 
     //private void OnInit(Entity<SpellbookComponent> ent, ref MapInitEvent args)
@@ -44,7 +44,7 @@ public sealed class OnUseSpellbookSystem : EntitySystem
     //    }
     //}
 
-    private void OnUse(Entity<BoxSpellbookComponent> ent, ref UseInHandEvent args)
+    private void OnUse(Entity<OnUseSpellbookComponent> ent, ref UseInHandEvent args)
     {
         if (args.Handled)
             return;
@@ -60,24 +60,23 @@ public sealed class OnUseSpellbookSystem : EntitySystem
             return;
         }
 
-        var spellHandled = false;
-        switch (ent.Comp.Spell)
-        {
-            case "Knock":
-                var ev = new KnockSpellEvent
-                {
-                    Performer = args.User,
-                    Range = ent.Comp.Range ?? 10
-                };
-                RaiseLocalEvent(ev);
-                spellHandled = ev.Handled;
-                break;
-            default:
-                if (HasComp<UseDelayComponent>(ent))
-                    args.ApplyDelay = false;
-                args.Handled = true;
-                return;
-        }
+        // This code is adapted from SharedActionSystem.
+        var compEvent = ent.Comp.Event;
+
+        if (compEvent is not { } ev)
+            return;
+
+        ev.Performer = args.User;
+
+        // This here is required because of client-side prediction (RaisePredictiveEvent results in event re-use).
+        ev.Handled = false;
+        ev.Performer = args.User;
+
+        RaiseLocalEvent((object)ev);
+        // It scares me.
+
+        if (!ev.Handled)
+            return;
 
         _sharedCharges.TryUseCharge(chargesEnt);
 
