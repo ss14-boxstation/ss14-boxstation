@@ -185,9 +185,9 @@ public sealed class BoxSpellbookSystem : EntitySystem
     /// <summary>
     /// Generic post-cast actions: Consumes item charge, speaks incantation, plays sound effect.
     /// </summary>
-    private void AfterCasting(EntityUid caster, EntityUid item, LocId? sentence, SoundSpecifier? sound)
+    private void AfterCasting(EntityUid caster, Entity<BoxSpellbookComponent> item, LocId? sentence, SoundSpecifier? sound)
     {
-        _sharedCharges.TryUseCharge(item);
+        _sharedCharges.TryUseCharge(item.Owner);
         if (!string.IsNullOrWhiteSpace(sentence))
         {
             if (HasComp<SpeechComponent>(caster) && !HasComp<MutedComponent>(caster))
@@ -195,7 +195,7 @@ public sealed class BoxSpellbookSystem : EntitySystem
                 _chat.TrySendInGameICMessage(caster, Loc.GetString(sentence), InGameICChatType.Speak, false);
             }
         }
-
-        _audio.PlayPredicted(sound, caster, caster);
+        var x = _audio.PlayPredicted(sound, caster, null);
+        Log.Info(x.ToString() ?? "null");
     }
 }

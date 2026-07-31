@@ -67,6 +67,42 @@
       rechargeDuration: 2
     - type: UseDelay
       delay: 2
+      
+- type: entity
+  parent: BaseLibrarianSpellbook
+  id: MundaneMissileSpellbook
+  name: mundane missile spellbook
+  suffix: Admeme, Box
+  description: The most powerful spell of all. Are you ready to meet god?
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_old
+        color: "#ba5a14"
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: "#e89b3c"
+      - state: overlay_blood
+      - state: icon_magic_fireball
+        shader: unshaded
+    - type: BoxSpellbook
+      clickSpell:
+        event: !type:ProjectileSpellEvent
+          prototype: BulletRocket
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Weapons/Guns/Gunshots/rpgfire.ogg
+        #sentence: action-speech-spell-fireball
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: AutoRecharge
+      rechargeDuration: 60
+    - type: UseDelay
+      delay: 10
             
 - type: entity
   parent: BaseLibrarianSpellbook
