@@ -1282,3 +1282,25 @@
   id: 150
   time: '2026-07-29T22:24:42.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/226
+- author: BlueMoon059
+  changes:
+  - message: Adds new bomber jackets for the basic jobs in each department + passengers,
+      from Impstation.
+    type: Add
+  id: 151
+  time: '2026-07-30T15:38:06.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/228
+- author: BlueMoon059
+  changes:
+  - message: Adds missing bomberjackets to the entries.
+    type: Fix
+  id: 152
+  time: '2026-07-30T23:33:52.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/229
+- author: Dizzy-Eevee
+  changes:
+  - message: Desk bells no longer throw an error and fail to make noise when used.
+    type: Fix
+  id: 153
+  time: '2026-07-31T13:11:03.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/231
