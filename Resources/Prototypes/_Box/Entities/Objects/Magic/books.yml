@@ -18,7 +18,56 @@
     - type: Tag
       tags:
       - Spellbook
-      
+
+- type: entity
+  parent: BaseLibrarianSpellbook
+  id: DebugSpellbookForTesting
+  name: debug spellbook
+  suffix: DEBUG
+  description: A debug spellbook for testing. Using in hand will cast Knock. Clicking empty space will Blink to the location. Clicking a mob will attempt to cast Smite if they are in range, and do nothing if not.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_old
+        color: "#657e9c"
+      - state: icon_text3
+      - state: decor_wingette_circle
+        color: gold
+      - state: icon_magic
+      - state: detail_rivets
+        color: gold
+    - type: BoxSpellbook
+      useSpell: # Spell to be cast when the book is used in hand
+        event: !type:KnockSpellEvent
+        sentence: action-speech-spell-knock
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/knock.ogg
+        range: 10
+      clickSpell: # Spell to be cast when clicking with the book in hand
+        event: !type:TeleportSpellEvent
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/blink.ogg
+        prioritizeTouch: true # If an entity is clicked and it's a valid target for the Touch spell, 
+                              # don't attempt to cast this spell even if the entity is out of range.
+      touchSpell: # Spell to be cast when clicking *on an entity* with the book in hand
+        event: !type:SmiteSpellEvent
+        sentence: action-speech-spell-smite
+        canTargetSelf: false
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/disintegrate.ogg
+        range: 1
+        whitelist:
+          components:
+          - MobState
+    - type: LimitedCharges
+      maxCharges: 3
+    - type: AutoRecharge
+      rechargeDuration: 2
+    - type: UseDelay
+      delay: 2
+            
 - type: entity
   parent: BaseLibrarianSpellbook
   id: OnUseKnockSpellbook
@@ -38,11 +87,12 @@
         color: gold
       - state: detail_bookmark
         color: "#98c495"
-    - type: OnUseSpellbook
-      event: !type:KnockSpellEvent
-      sound: !type:SoundPathSpecifier
-        path: /Audio/Magic/knock.ogg
-      sentence: action-speech-spell-knock
+    - type: BoxSpellbook
+      useSpell:
+        event: !type:KnockSpellEvent
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/knock.ogg
+        sentence: action-speech-spell-knock
     - type: UseDelay
       delay: 10
     - type: LimitedCharges
@@ -68,10 +118,11 @@
       - state: icon_magic
       - state: detail_rivets
         color: gold
-    - type: OnClickSpellbook
-      event: !type:TeleportSpellEvent
-      sound: !type:SoundPathSpecifier
-        path: /Audio/Magic/blink.ogg
+    - type: BoxSpellbook
+      clickSpell:
+        event: !type:TeleportSpellEvent
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/blink.ogg
     - type: LimitedCharges
       maxCharges: 2
     - type: AutoRecharge
@@ -100,12 +151,13 @@
       - state: overlay_blood
       - state: icon_magic_fireball
         shader: unshaded
-    - type: OnClickSpellbook
-      event: !type:ProjectileSpellEvent
-        prototype: ProjectileFireball
-      sound: !type:SoundPathSpecifier
-        path: /Audio/Magic/fireball.ogg
-      sentence: action-speech-spell-fireball
+    - type: BoxSpellbook
+      clickSpell:
+        event: !type:ProjectileSpellEvent
+          prototype: ProjectileFireball
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/fireball.ogg
+        sentence: action-speech-spell-fireball
     - type: LimitedCharges
       maxCharges: 2
     - type: AutoRecharge
@@ -119,13 +171,14 @@
   name: spawn spellbook
   suffix: On Click, Box
   components:
-    - type: OnClickSpellbook
-      event: !type:WorldSpawnSpellEvent      
-        prototypes:
-        - id: MobCarpMagic
-          amount: 3
-        offset: 0, 1
-      sentence: action-speech-spell-summon-magicarp
+    - type: BoxSpellbook
+      clickSpell:
+        event: !type:WorldSpawnSpellEvent      
+          prototypes:
+          - id: MobCarpMagic
+            amount: 3
+          offset: 0, 1
+        sentence: action-speech-spell-summon-magicarp
 
 - type: entity
   parent: BaseLibrarianSpellbook
@@ -147,16 +200,17 @@
       - state: detail_bookmark
         color: red
       - state: overlay_blood
-    - type: OnTouchSpellbook
-      event: !type:SmiteSpellEvent
-      sentence: action-speech-spell-smite
-      canTargetSelf: false
-      sound: !type:SoundPathSpecifier
-        path: /Audio/Magic/disintegrate.ogg
-      range: 1
-      whitelist:
-        components:
-        - MobState
+    - type: BoxSpellbook
+      touchSpell:
+        event: !type:SmiteSpellEvent
+        sentence: action-speech-spell-smite
+        canTargetSelf: false
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/disintegrate.ogg
+        range: 1
+        whitelist:
+          components:
+          - MobState
     - type: LimitedCharges
       maxCharges: 1
 
@@ -166,18 +220,22 @@
   name: cluwne curse spellbook
   suffix: On Touch, Box
   components:
-    - type: OnTouchSpellbook
-      event: !type:ChangeComponentsSpellEvent
-        toAdd:
-        - type: Cluwne
-      sentence: action-speech-spell-cluwne
-      canTargetSelf: false
-      sound: !type:SoundPathSpecifier
-        path: /Audio/Items/brokenbikehorn.ogg
-      range: 10
-      whitelist:
-        components:
-        - MobState
+    - type: BoxSpellbook
+      touchSpell:
+        event: !type:ChangeComponentsSpellEvent
+          toAdd:
+          - type: Cluwne
+        sentence: action-speech-spell-cluwne
+        canTargetSelf: false
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Items/brokenbikehorn.ogg
+        range: 10
+        whitelist:
+          components:
+          - MobState
+        blacklist:
+          components:
+          - Cluwne
         
 - type: entity
   parent: BaseLibrarianSpellbook
@@ -185,18 +243,19 @@
   name: rgb spellbook
   suffix: On Touch, Box
   components:
-    - type: OnTouchSpellbook
-      event: !type:ChangeComponentsSpellEvent
-        toAdd:
-        - type: RgbLightController
-      canTargetSelf: false
-      range: 10
-      whitelist:
-        components:
-        - PointLight
-      blacklist:
-        components:
-        - RgbLightController
+    - type: BoxSpellbook
+      touchSpell:
+        event: !type:ChangeComponentsSpellEvent
+          toAdd:
+          - type: RgbLightController
+        canTargetSelf: false
+        range: 10
+        whitelist:
+          components:
+          - PointLight
+        blacklist:
+          components:
+          - RgbLightController
     - type: LimitedCharges
       maxCharges: 25
     - type: AutoRecharge

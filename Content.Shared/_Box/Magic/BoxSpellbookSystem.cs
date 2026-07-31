@@ -26,13 +26,15 @@ public sealed class BoxSpellbookSystem : EntitySystem
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     public override void Initialize()
     {
-        SubscribeLocalEvent<OnClickSpellbookComponent, AfterInteractEvent>(OnAfterInteract);
-        SubscribeLocalEvent<OnTouchSpellbookComponent, AfterInteractEvent>(OnAfterInteractTouch);
-        SubscribeLocalEvent<OnUseSpellbookComponent, UseInHandEvent>(OnUse);
+        SubscribeLocalEvent<BoxSpellbookComponent, AfterInteractEvent>(OnAfterInteract);
+        SubscribeLocalEvent<BoxSpellbookComponent, UseInHandEvent>(OnUse);
     }
-    private void OnAfterInteract(Entity<OnClickSpellbookComponent> ent, ref AfterInteractEvent args)
+    private void OnUse(Entity<BoxSpellbookComponent> ent, ref UseInHandEvent args)
     {
         if (args.Handled)
+            return;
+
+        if (ent.Comp.UseSpell == null)
             return;
 
         var user = args.User;
@@ -41,42 +43,7 @@ public sealed class BoxSpellbookSystem : EntitySystem
             return;
 
         // This code is adapted from SharedActionSystem.
-        var compEvent = ent.Comp.Event;
-
-        if (compEvent is not {} ev)
-            return;
-
-        ev.Performer = args.User;
-
-        // This here is required because of client-side prediction (RaisePredictiveEvent results in event re-use).
-        ev.Handled = false;
-        ev.Target = args.ClickLocation;
-        ev.Performer = args.User;
-
-        RaiseLocalEvent((object)ev);
-        // It scares me.
-
-        if (!ev.Handled)
-            return;
-
-        _useDelay.TryResetDelay(ent);
-
-        AfterCasting(args.User, ent, ent.Comp.Sentence, ent.Comp.Sound);
-
-        args.Handled = true;
-    }
-    private void OnUse(Entity<OnUseSpellbookComponent> ent, ref UseInHandEvent args)
-    {
-        if (args.Handled)
-            return;
-
-        var user = args.User;
-
-        if (!BeforeCasting(user, ent))
-            return;
-
-        // This code is adapted from SharedActionSystem.
-        var compEvent = ent.Comp.Event;
+        var compEvent = ent.Comp.UseSpell.Event;
 
         if (compEvent is not { } ev)
             return;
@@ -93,45 +60,57 @@ public sealed class BoxSpellbookSystem : EntitySystem
         if (!ev.Handled)
             return;
 
-        AfterCasting(args.User, ent, ent.Comp.Sentence, ent.Comp.Sound);
+        AfterCasting(args.User, ent, ent.Comp.UseSpell.Sentence, ent.Comp.UseSpell.Sound);
 
         args.Handled = true;
     }
-    private void OnAfterInteractTouch(Entity<OnTouchSpellbookComponent> ent, ref AfterInteractEvent args)
+
+    private void OnAfterInteract(Entity<BoxSpellbookComponent> ent, ref AfterInteractEvent args)
     {
         if (args.Handled)
             return;
 
-        var user = args.User;
-
-        if (!BeforeCasting(user, ent))
+        if (!BeforeCasting(args.User, ent))
             return;
+
+        if (!TryCastTouchSpell(ent, ref args))
+        {
+            TryCastClickSpell(ent, ref args);
+        }
+    }
+
+    private bool TryCastTouchSpell(Entity<BoxSpellbookComponent> ent, ref AfterInteractEvent args)
+    {
+        if (ent.Comp.TouchSpell == null)
+            return false;
 
         if (args.Target == null)
-            return;
+        {
+            return false;
+        }
 
-        if (args.Target.Equals(args.User) && !ent.Comp.CanTargetSelf)
-            return;
+        if (args.Target.Equals(args.User) && !ent.Comp.TouchSpell.CanTargetSelf)
+            return false;
 
         EntityUid target = (EntityUid)args.Target;
 
-        if (_whitelist.IsWhitelistFail(ent.Comp.Whitelist, target))
-            return;
+        if (_whitelist.IsWhitelistFail(ent.Comp.TouchSpell.Whitelist, target))
+            return false;
 
-        if (_whitelist.IsWhitelistPass(ent.Comp.Blacklist, target))
-            return;
+        if (_whitelist.IsWhitelistPass(ent.Comp.TouchSpell.Blacklist, target))
+            return false;
 
         if (!target.IsValid() || Deleted(target))
-            return;
+            return false;
 
-        if (!_interaction.InRangeUnobstructed(user, target, ent.Comp.Range ?? 10))
-            return;
+        if (!_interaction.InRangeUnobstructed(args.User, target, ent.Comp.TouchSpell.Range ?? 10))
+            return ent.Comp.ClickSpell?.PrioritizeTouch ?? false; // If this variable is true, the Click spell will only be cast when targeting an empty space. If an entity is clicked while out of range, nothing will happen.
 
         // This code is adapted from SharedActionSystem.
-        var compEvent = ent.Comp.Event;
+        var compEvent = ent.Comp.TouchSpell.Event;
 
         if (compEvent is not { } ev)
-            return;
+            return false;
 
         ev.Performer = args.User;
 
@@ -145,14 +124,47 @@ public sealed class BoxSpellbookSystem : EntitySystem
         // It scares me.
 
         if (!ev.Handled)
-            return;
+            return false;
 
         _useDelay.TryResetDelay(ent);
 
-        AfterCasting(args.User, ent, ent.Comp.Sentence, ent.Comp.Sound);
+        AfterCasting(args.User, ent, ent.Comp.TouchSpell.Sentence, ent.Comp.TouchSpell.Sound);
 
         args.Handled = true;
+
+        return true;
     }
+
+    private bool TryCastClickSpell(Entity<BoxSpellbookComponent> ent, ref AfterInteractEvent args)
+    {
+        if (ent.Comp.ClickSpell == null)
+            return false;
+
+        // This code is adapted from SharedActionSystem.
+        var compEvent = ent.Comp.ClickSpell.Event;
+
+        if (compEvent is not { } ev)
+            return false;
+
+        ev.Performer = args.User;
+
+        // This here is required because of client-side prediction (RaisePredictiveEvent results in event re-use).
+        ev.Handled = false;
+        ev.Target = args.ClickLocation;
+        ev.Performer = args.User;
+
+        RaiseLocalEvent((object)ev);
+        // It scares me.
+
+        if (!ev.Handled)
+            return false;
+
+        _useDelay.TryResetDelay(ent);
+
+        AfterCasting(args.User, ent, ent.Comp.ClickSpell.Sentence, ent.Comp.ClickSpell.Sound);
+        return false;
+    }
+
     /// <summary>
     /// Generic pre-cast actions, returns true if able to cast, false if not.
     /// </summary>
