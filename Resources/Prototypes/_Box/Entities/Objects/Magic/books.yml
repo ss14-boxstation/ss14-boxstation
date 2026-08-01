@@ -338,24 +338,9 @@
       maxCharges: 2
     - type: UseDelay
       delay: 1
-      
-- type: polymorph
-  id: WizardWallDoorMetal
-  configuration:
-    entity: MetalDoor
-    forced: true
-    inventory: None
-    transferName: false
-    transferDamage: false
-    revertOnCrit: false
-    revertOnDeath: false
-    polymorphSound: !type:SoundPathSpecifier
-      path: /Audio/Magic/forcewall.ogg
-    exitPolymorphSound: !type:SoundPathSpecifier
-      path: /Audio/Magic/forcewall.ogg
-      
+
 - type: entity
-  parent: BaseSpellbook
+  parent: BoxBaseSpellbook
   id: BoxForceWallSpellbook
   name: force wall spellbook
   suffix: On Use, Box

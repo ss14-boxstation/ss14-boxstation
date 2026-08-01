@@ -1,0 +1,38 @@
+- type: entity
+  parent: BoxBaseSpellbook
+  id: BoxMagicMissileSpellbook
+  name: magic missile spellbook
+  suffix: Box
+  description: The bread and butter of offensive spellcasting.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_strong
+        color: "#366ed6"
+      #- state: decor_vertical_middle
+      #  color: "#95ffff"
+      - state: decor_wingette_circle
+        color: "#ffffff"
+      - state: icon_aurora
+        color: cyan
+        shader: unshaded
+      - state: detail_rivets
+        color: gold
+    - type: AmmoCounter
+    - type: Gun
+      fireRate: 6 # Same as Viper
+      selectedMode: FullAuto
+      availableModes:
+        - FullAuto
+      soundGunshot:
+        path: /Audio/Weapons/Guns/Gunshots/taser2.ogg
+    - type: PredictedBattery
+      maxCharge: 1500 # 15 rounds at 
+      startingCharge: 1500
+    - type: PredictedBatterySelfRecharger
+      autoRechargeRate: 25 # 1 shot every 4 seconds, 1 min to full recharge
+    - type: BatteryAmmoProvider
+      proto: ProjectileMagicMissile
+      fireCost: 100

@@ -1,0 +1,16 @@
+# For the Librarian's entrance spellbook, to make cleaning up the evidence harder
+- type: polymorph
+  id: WizardWallDoorMetal
+  configuration:
+    entity: MetalDoor # TODO: Replace this with a new door type with unique sprites and multiple steps to deconstruct
+    forced: true
+    inventory: None
+    transferName: false
+    transferDamage: false
+    revertOnCrit: false
+    revertOnDeath: false
+    polymorphSound: !type:SoundPathSpecifier
+      path: /Audio/Magic/forcewall.ogg
+    exitPolymorphSound: !type:SoundPathSpecifier
+      path: /Audio/Magic/forcewall.ogg
+      

@@ -1,0 +1,13 @@
+- type: entity
+  id: ProjectileMagicMissile
+  parent: BaseBullet
+  name: magic missile
+  description: MAGIC MISSILE! MAGIC MISSILE! MAGIC MISSILE!
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: Structures/Specific/Anomalies/ice_anom.rsi
+  - type: Projectile
+    damage:
+      types: 
+        Piercing: 16 # Same as .35 auto
