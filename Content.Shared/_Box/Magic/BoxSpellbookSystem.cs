@@ -195,7 +195,6 @@ public sealed class BoxSpellbookSystem : EntitySystem
                 _chat.TrySendInGameICMessage(caster, Loc.GetString(sentence), InGameICChatType.Speak, false);
             }
         }
-        var x = _audio.PlayPredicted(sound, caster, null);
-        Log.Info(x.ToString() ?? "null");
+        _audio.PlayPredicted(sound, caster, caster); //TODO: Cherry-pick #43535 so that projectile spells play their audio for the client.
     }
 }

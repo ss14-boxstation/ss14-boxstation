@@ -1,8 +1,9 @@
 - type: entity
   abstract: true
   parent: [ BaseItem, BaseMagicalContraband ]
-  id: BaseLibrarianSpellbook
+  id: BoxBaseSpellbook
   name: spellbook
+  suffix: Box
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -20,11 +21,11 @@
       - Spellbook
 
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: DebugSpellbookForTesting
-  name: debug spellbook
+  parent: BoxBaseSpellbook
+  id: BoxExampleSpellbook
+  name: example spellbook
   suffix: DEBUG
-  description: A debug spellbook for testing. Using in hand will cast Knock. Clicking empty space will Blink to the location. Clicking a mob will attempt to cast Smite if they are in range, and do nothing if not.
+  description: An example spellbook. Using in hand will cast Knock. Clicking a gibbable mob will attempt to cast Smite, clicking anything else within line of sight will cast Blink.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -69,11 +70,11 @@
       delay: 2
       
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: MundaneMissileSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxMundaneMissileSpellbook
   name: mundane missile spellbook
   suffix: Admeme, Box
-  description: The most powerful spell of all. Are you ready to meet god?
+  description: The most powerful spell of all.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -105,8 +106,8 @@
       delay: 10
             
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: OnUseKnockSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxKnockSpellbook
   name: knock spellbook
   suffix: On Use, Box
   components:
@@ -137,8 +138,8 @@
       rechargeDuration: 90
       
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: OnClickBlinkSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxBlinkSpellbook
   name: blink spellbook
   suffix: On Click, Box
   components:
@@ -167,8 +168,8 @@
       delay: 2
       
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: OnClickFireballSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxFireballSpellbook
   name: fireball spellbook
   suffix: On Click, Box
   components:
@@ -202,8 +203,8 @@
       delay: 10
       
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: OnClickSpawnSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxSpawnSpellbook
   name: spawn spellbook
   suffix: On Click, Box
   components:
@@ -217,8 +218,8 @@
         sentence: action-speech-spell-summon-magicarp
 
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: OnTouchSmiteSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxSmiteSpellbook
   name: smite spellbook
   suffix: On Touch, Box
   components:
@@ -251,8 +252,8 @@
       maxCharges: 1
 
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: OnTouchCluwneSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxCluwneSpellbook
   name: cluwne curse spellbook
   suffix: On Touch, Box
   components:
@@ -274,8 +275,8 @@
           - Cluwne
         
 - type: entity
-  parent: BaseLibrarianSpellbook
-  id: OnTouchRGBSpellbook
+  parent: BoxBaseSpellbook
+  id: BoxRGBSpellbook
   name: rgb spellbook
   suffix: On Touch, Box
   components:
@@ -284,8 +285,10 @@
         event: !type:ChangeComponentsSpellEvent
           toAdd:
           - type: RgbLightController
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Effects/stealthoff.ogg
         canTargetSelf: false
-        range: 10
+        range: 2
         whitelist:
           components:
           - PointLight
@@ -297,4 +300,94 @@
     - type: AutoRecharge
       rechargeDuration: 30
     - type: UseDelay
+      delay: 1    
+      
+- type: entity
+  parent: BoxBaseSpellbook
+  id: BoxEntranceSpellbook
+  name: entrance spellbook
+  suffix: Box
+  description: Transforms the targeted wall or airlock into a wooden door. Very short range.
+  components:   
+    - type: BoxSpellbook
+      touchSpell:
+        event: !type:ChangeComponentsSpellEvent
+          toAdd:
+          # Fucked up and evil yaml spaghetti
+          - type: PolymorphOnTrigger
+            polymorph: WizardWallDoorMetal
+          - type: RepeatingTrigger
+            delay: 0
+            nextTrigger: 999
+          - type: RemoveComponentsOnTrigger
+            components:
+            - type: RepeatingTrigger 
+        canTargetSelf: false
+        range: 2
+        whitelist:
+          components:
+          - Airlock
+          - Firelock
+          tags:
+          - Wall
+    - type: TriggerOnInteractUsing
+      targetUsed: false
+    - type: PolymorphOnTrigger
+      polymorph: WizardWallDoor
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: UseDelay
       delay: 1
+      
+- type: polymorph
+  id: WizardWallDoorMetal
+  configuration:
+    entity: MetalDoor
+    forced: true
+    inventory: None
+    transferName: false
+    transferDamage: false
+    revertOnCrit: false
+    revertOnDeath: false
+    polymorphSound: !type:SoundPathSpecifier
+      path: /Audio/Magic/forcewall.ogg
+    exitPolymorphSound: !type:SoundPathSpecifier
+      path: /Audio/Magic/forcewall.ogg
+      
+- type: entity
+  parent: BaseSpellbook
+  id: BoxForceWallSpellbook
+  name: force wall spellbook
+  suffix: On Use, Box
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_strong
+        color: "#366ed6"
+      - state: decor_vertical_middle
+        color: "#95ffff"
+      - state: decor_wingette_circle
+        color: "#95ffff"
+      - state: icon_magic_forcewall
+        shader: unshaded
+      - state: detail_rivets
+        color: gold
+    - type: Spellbook
+      spellActions:
+        ActionForceWall: null
+    - type: BoxSpellbook
+      useSpell:
+        event: !type:InstantSpawnSpellEvent
+          prototype: WallForce
+          posData: !type:TargetInFront
+        sound: !type:SoundPathSpecifier
+          path: /Audio/Magic/forcewall.ogg
+        sentence: action-speech-spell-forcewall
+    - type: UseDelay
+      delay: 10
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: AutoRecharge
+      rechargeDuration: 90
