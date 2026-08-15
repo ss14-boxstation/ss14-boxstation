@@ -9,9 +9,9 @@ namespace Content.Shared._Box.Magic.Components;
 /// <summary>
 /// Spellbooks that cast immediately upon using or clicking with them in hand.
 /// </summary>
-[RegisterComponent, NetworkedComponent, Access(typeof(BoxSpellbookSystem))]
+[RegisterComponent, NetworkedComponent, Access(typeof(SpellToolSystem))]
 [AutoGenerateComponentState]
-public sealed partial class BoxSpellbookComponent : Component
+public sealed partial class SpellToolComponent : Component
 {
     [DataField, NonSerialized, AutoNetworkedField]
     public OnUseSpellSpecifier? UseSpell;
@@ -34,6 +34,9 @@ public abstract partial class SpellSpecifier
 
     [DataField]
     public int? Range;
+
+    [DataField]
+    public float? DoAfter;
 }
 
 [Serializable, NetSerializable]
