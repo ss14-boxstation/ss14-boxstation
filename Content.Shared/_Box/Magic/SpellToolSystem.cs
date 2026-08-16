@@ -152,7 +152,7 @@ public sealed class SpellToolSystem : EntitySystem
 
         if (ent.Comp.ClickSpell.DoAfter > 0)
         {
-            var doAfterArgs = new DoAfterArgs(EntityManager, args.User, TimeSpan.FromSeconds((double)ent.Comp.ClickSpell.DoAfter), new ClickSpellDoAfterEvent() { Target = args.ClickLocation.Position }, args.User, ent, ent)
+            var doAfterArgs = new DoAfterArgs(EntityManager, args.User, TimeSpan.FromSeconds((double)ent.Comp.ClickSpell.DoAfter), new ClickSpellDoAfterEvent() { Target = args.ClickLocation.Position }, ent, null, ent)
             {
                 BreakOnDamage = true,
                 BreakOnDropItem = true,
