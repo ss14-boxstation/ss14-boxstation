@@ -37,7 +37,6 @@ public sealed class SpellToolSystem : EntitySystem
         _spellToolQuery = GetEntityQuery<SpellToolComponent>();
         SubscribeLocalEvent<SpellToolComponent, AfterInteractEvent>(OnAfterInteract);
         SubscribeLocalEvent<SpellToolComponent, UseInHandEvent>(OnUse);
-        SubscribeLocalEvent<SpellToolComponent, ClickSpellDoAfterEvent>(OnClickSpellDoAfter);
     }
     private void OnUse(Entity<SpellToolComponent> ent, ref UseInHandEvent args)
     {
@@ -91,6 +90,9 @@ public sealed class SpellToolSystem : EntitySystem
 
     private bool TryCastTouchSpell(Entity<SpellToolComponent> ent, ref AfterInteractEvent args)
     {
+        if (args.Handled)
+            return false;
+
         if (ent.Comp.TouchSpell == null)
             return false;
 
@@ -147,22 +149,11 @@ public sealed class SpellToolSystem : EntitySystem
 
     private bool TryCastClickSpell(Entity<SpellToolComponent> ent, ref AfterInteractEvent args)
     {
-        if (ent.Comp.ClickSpell == null)
+        if (args.Handled)
             return false;
 
-        if (ent.Comp.ClickSpell.DoAfter > 0)
-        {
-            var doAfterArgs = new DoAfterArgs(EntityManager, args.User, TimeSpan.FromSeconds((double)ent.Comp.ClickSpell.DoAfter), new ClickSpellDoAfterEvent() { Target = args.ClickLocation.Position }, ent, null, ent)
-            {
-                BreakOnDamage = true,
-                BreakOnDropItem = true,
-                BreakOnMove = true,
-                BreakOnWeightlessMove = true,
-                NeedHand = true
-            };
-            _doAfterSystem.TryStartDoAfter(doAfterArgs, out var _);
-            return true;
-        }
+        if (ent.Comp.ClickSpell == null)
+            return false;
 
         // This code is adapted from SharedActionSystem.
         var compEvent = ent.Comp.ClickSpell.Event;
@@ -186,44 +177,10 @@ public sealed class SpellToolSystem : EntitySystem
         _useDelay.TryResetDelay(ent);
 
         AfterCasting(args.User, ent, ent.Comp.ClickSpell.Sentence, ent.Comp.ClickSpell.Sound);
+
+        args.Handled = true;
+
         return true;
-    }
-
-    private void OnClickSpellDoAfter(EntityUid ent, SpellToolComponent comp, ClickSpellDoAfterEvent args)
-    {
-        Log.Warning("doafter succeeded");
-        // This code is adapted from SharedActionSystem.
-        var compEvent = comp.ClickSpell!.Event;
-
-        if (compEvent is not { } ev)
-        {
-            Log.Warning("spell is null");
-            return;
-        }
-
-        ev.Performer = args.User;
-
-        // This here is required because of client-side prediction (RaisePredictiveEvent results in event re-use).
-        ev.Handled = false;
-        ev.Target = new EntityCoordinates(EntityUid.Invalid, args.Target);
-        ev.Performer = args.User;
-
-        RaiseLocalEvent((object)ev);
-        // It scares me.
-
-        if (!ev.Handled)
-        {
-            Log.Warning("spell not handled");
-            return;
-        }
-
-        _useDelay.TryResetDelay(ent);
-
-        if (args.Used != null)
-        {
-            AfterCasting(args.User, _spellToolQuery.Get((EntityUid)args.Used), comp.ClickSpell.Sentence, comp.ClickSpell.Sound);
-        }
-        return;
     }
 
     /// <summary>
@@ -259,18 +216,3 @@ public sealed class SpellToolSystem : EntitySystem
         _audio.PlayPredicted(sound, caster, caster); //TODO: Cherry-pick #43535 so that projectile spells play their audio for the client.
     }
 }
-
-
-[Serializable, NetSerializable]
-public sealed partial class ClickSpellDoAfterEvent : DoAfterEvent
-{
-    public new Vector2 Target;
-    public override DoAfterEvent Clone() => this;
-
-}
-
-[Serializable, NetSerializable]
-public sealed partial class UseSpellDoAfterEvent : SimpleDoAfterEvent;
-
-[Serializable, NetSerializable]
-public sealed partial class TouchSpellDoAfterEvent : SimpleDoAfterEvent;

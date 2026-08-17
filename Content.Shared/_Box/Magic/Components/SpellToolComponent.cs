@@ -34,9 +34,6 @@ public abstract partial class SpellSpecifier
 
     [DataField]
     public int? Range;
-
-    [DataField]
-    public float? DoAfter;
 }
 
 [Serializable, NetSerializable]
