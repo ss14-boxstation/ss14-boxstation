@@ -1,6 +1,6 @@
 # For the Librarian's entrance spellbook, to make cleaning up the evidence harder
 - type: polymorph
-  id: WizardWallDoorMetal
+  id: LibrarianWallDoorMetal
   configuration:
     entity: MetalDoor # TODO: Replace this with a new door type with unique sprites and multiple steps to deconstruct
     forced: true
@@ -13,4 +13,84 @@
       path: /Audio/Magic/forcewall.ogg
     exitPolymorphSound: !type:SoundPathSpecifier
       path: /Audio/Magic/forcewall.ogg
-      
+
+- type: polymorph
+  id: LibrarianCat
+  configuration:
+    entity: MobCatCalicoLibrarian
+    transferName: true
+    inventory: None
+    revertOnDeath: true
+    revertOnCrit: true
+    
+- type: entity
+  parent: MobCatCalico
+  id: MobCatCalicoLibrarian
+  description: This cat looks a little magical
+  suffix: Librarian
+  components:
+  - type: Accentless
+    removes:
+    - type: ReplacementAccent
+      accent: cat
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+
+- type: polymorph
+  id: LibrarianMouseCancer
+  configuration:
+    entity: MobMouseCancerLibrarian
+    transferName: true
+    inventory: None
+    revertOnDeath: true
+    revertOnCrit: true
+    
+- type: entity
+  parent: MobMouseCancer
+  id: MobMouseCancerLibrarian
+  description: This mouse looks a little toxic
+  suffix: Librarian
+  components:
+  - type: Accentless
+    removes:
+    - type: ReplacementAccent
+      accent: mouse
+  - type: SolutionContainerManager
+    solutions:
+      mousejuice:
+        reagents:
+        - ReagentId: Radium
+          Quantity: 100
+  - type: SolutionRegeneration
+    solution: mousejuice
+    generated:
+      reagents:
+      - ReagentId: Radium
+        Quantity: 100
+  - type: FootprintOwner
+    footprint: humanFootprint
+    solution: mousejuice
+
+- type: polymorph
+  id: LibrarianShark
+  configuration:
+    entity: MobSharkLibrarian
+    transferName: true
+    inventory: None
+    revertOnDeath: true
+    revertOnCrit: true
+    
+- type: entity
+  parent: MobShark
+  id: MobSharkLibrarian
+  description: This shark looks a little magical
+  suffix: Librarian
+  components:
+  - type: Accentless
+    removes:
+    - type: ReplacementAccent
+      accent: carp
+  - type: Tag
+    tags:
+    - DoorBumpOpener

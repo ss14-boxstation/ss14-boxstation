@@ -63,7 +63,7 @@ public sealed class SpellToolSystem : EntitySystem
         ev.Handled = false;
         ev.Performer = args.User;
 
-        RaiseLocalEvent((object)ev);
+        RaiseLocalEvent(args.User, (object)ev, broadcast: true);
         // It scares me.
 
         if (!ev.Handled)

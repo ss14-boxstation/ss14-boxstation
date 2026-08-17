@@ -320,7 +320,7 @@
           toAdd:
           # Fucked up and evil yaml spaghetti
           - type: PolymorphOnTrigger
-            polymorph: WizardWallDoorMetal
+            polymorph: LibrarianWallDoorMetal
           - type: RepeatingTrigger
             delay: 0
             nextTrigger: 999
@@ -337,8 +337,6 @@
           - Wall
     - type: TriggerOnInteractUsing
       targetUsed: false
-    - type: PolymorphOnTrigger
-      polymorph: WizardWallDoor
     - type: LimitedCharges
       maxCharges: 2
     - type: UseDelay
@@ -364,9 +362,6 @@
         shader: unshaded
       - state: detail_rivets
         color: gold
-    - type: Spellbook
-      spellActions:
-        ActionForceWall: null
     - type: SpellTool
       useSpell:
         event: !type:InstantSpawnSpellEvent
@@ -381,3 +376,39 @@
       maxCharges: 2
     - type: AutoRecharge
       rechargeDuration: 90
+      
+- type: entity
+  parent: BoxBaseSpellbook
+  id: BoxCatPolymorphSpellbook
+  name: cat polymorph spellbook
+  suffix: Box
+  description: Transforms you into a cat.
+  components:   
+    - type: SpellTool
+      useSpell:
+        event: !type:PolymorphActionEvent
+          protoId: LibrarianCat
+
+- type: entity
+  parent: BoxBaseSpellbook
+  id: BoxCancerMousePolymorphSpellbook
+  name: cancer mouse polymorph spellbook
+  suffix: Box
+  description: Transforms you into a cancerous mouse.
+  components:   
+    - type: SpellTool
+      useSpell:
+        event: !type:PolymorphActionEvent
+          protoId: LibrarianMouseCancer
+
+- type: entity
+  parent: BoxBaseSpellbook
+  id: BoxSharkminnowPolymorphSpellbook
+  name: sharkminnow polymorph spellbook
+  suffix: Box
+  description: Transforms you into a sharkminnow.
+  components:   
+    - type: SpellTool
+      useSpell:
+        event: !type:PolymorphActionEvent
+          protoId: LibrarianShark
