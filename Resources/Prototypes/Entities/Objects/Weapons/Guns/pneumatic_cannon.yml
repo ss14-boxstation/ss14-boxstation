@@ -198,7 +198,16 @@
     maxItemSize: Ginormous
     grid:
     - 0,0,19,10
+    # Start Box Change: Allow cannon to gather items from the ground
+    quickInsert: true 
+    areaInsert: true
+    # End Box Change
     whitelist:
+      # Start Box Change: Fix admeme cannon storage
+      requiresAll: false
+      components:
+      - Item
+      # End Box Change
       tags: [] #dodging a test fail like the IRS
   - type: PneumaticCannon
     gasUsage: 0
