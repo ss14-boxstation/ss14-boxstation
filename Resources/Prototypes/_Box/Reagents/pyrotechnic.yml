@@ -6,7 +6,6 @@
   desc: reagent-desc-firefighters-foam
   group: Pyrotechnic
   physicalDesc: reagent-physical-desc-foamy
-  flavor: odorless
   color: "#CACBCF"
   flammability: -30
   reactiveEffects:
@@ -52,7 +51,6 @@
   desc: reagent-desc-monoammonium-phosphate
   group: Pyrotechnic
   physicalDesc: reagent-physical-desc-powdery
-  flavor: odorless
   color: "#CACBCF"
   flammability: -40
   reactiveEffects:
