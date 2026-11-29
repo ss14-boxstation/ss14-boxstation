@@ -135,6 +135,14 @@
   # Start Box Change: Forky clothing stains
   - type: StainBlocker
     slots: [INNERCLOTHING]
+  - type: Stainable
+    clothingVisuals:
+      outerClothing:
+      - sprite: _Funkystation/Effects/blood.rsi
+        state: armorblood
+    iconVisuals:
+    - sprite: _Funkystation/Effects/blood.rsi
+      state: armorbloodicon
   # End Box Change
 
 - type: entity
