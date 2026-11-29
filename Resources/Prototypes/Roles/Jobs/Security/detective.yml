@@ -23,10 +23,13 @@
   - Detective
   - Cryogenics
   - External
+  special:
   # Box Change Start - Mindshield Tweaks
-  # special:
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Det should not be valid for BB
   # Box Change End
 
 - type: startingGear

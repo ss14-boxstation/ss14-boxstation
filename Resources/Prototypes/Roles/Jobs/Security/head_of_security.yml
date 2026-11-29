@@ -43,6 +43,9 @@
   # Box Change Start - Mindshield Tweaks
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # HoS should not be valid for BB
   # Box Change End
   - !type:AddComponentSpecial
     components:
