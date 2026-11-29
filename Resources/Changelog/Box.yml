@@ -2739,3 +2739,11 @@
   id: 289
   time: '2026-11-29T04:01:49.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/429
+- author: Dizzy-Eevee
+  changes:
+  - message: Firebots have been equipped with firefighter's foam and trained to seek
+      out chemical fires.
+    type: Tweak
+  id: 290
+  time: '2026-11-29T19:36:55.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/431
