@@ -636,7 +636,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
     /// <summary>
     /// Tries to get the relevant puddle entity for a tile.
     /// </summary>
-    public bool TryGetPuddle(TileRef tile, out EntityUid puddleUid)
+    public bool TryGetPuddle(TileRef tile, out EntityUid puddleUid, bool ignoreFootprints = true) // Box Change: Bool for ignoring footprints; allows fire extinguishers to affect footprints
     {
         puddleUid = EntityUid.Invalid;
 
@@ -653,7 +653,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
                 continue;
 
             // Start Box Change: starcup footprints
-            if (footprintQuery.HasComponent(ent.Value))
+            if (footprintQuery.HasComponent(ent.Value) && ignoreFootprints)
                 continue;
             // End Box Change
 

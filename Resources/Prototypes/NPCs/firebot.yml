@@ -4,6 +4,11 @@
     - tasks:
         - !type:HTNCompoundTask
           task: DouseFireTargetCompound
+    # Start Box Change: Firebots extinguish reagent fires
+    - tasks:
+        - !type:HTNCompoundTask
+          task: DouseReagentFireTargetCompound
+    # End Box Change
     - tasks:
         - !type:HTNCompoundTask
           task: IdleCompound

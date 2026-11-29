@@ -130,13 +130,13 @@
       spray:
         maxVol: 10
         reagents:
-        - ReagentId: Water
+        - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam
           Quantity: 10
   - type: SolutionRegeneration
     solution: spray
     generated:
       reagents:
-        - ReagentId: Water
+        - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam
           Quantity: 10
   - type: Spray
     transferAmount: 10

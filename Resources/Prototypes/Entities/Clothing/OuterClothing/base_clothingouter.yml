@@ -56,7 +56,7 @@
       state: suitbloodicon
   - type: StainBlocker
     slots: [INNERCLOTHING, FEET, GLOVES]
-  # End Box Change: Forky clothing stains
+  # End Box Change
 
 - type: entity
   abstract: true

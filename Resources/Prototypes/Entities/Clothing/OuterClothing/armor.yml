@@ -132,6 +132,10 @@
     sprintModifier: 1.0
   - type: HeldSpeedModifier
   - type: GroupExamine
+  # Start Box Change: Forky clothing stains
+  - type: StainBlocker
+    slots: [INNERCLOTHING]
+  # End Box Change
 
 - type: entity
   parent: [ClothingOuterArmorBaseCarapace, BaseCommandContraband]
