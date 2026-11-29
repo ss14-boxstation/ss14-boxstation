@@ -1,4 +1,5 @@
 using System.Diagnostics.CodeAnalysis;
+using Content.Server._Box.Antag.Components; // Box Change - Mindshield Rework
 using Content.Server._Harmony.GameTicking.Rules.Components;
 using Content.Server._Harmony.Objectives.Components;
 using Content.Server.Actions;
@@ -304,7 +305,7 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
             return false;
         }
 
-        if (HasComp<MindShieldComponent>(target))
+        if (HasComp<MindShieldComponent>(target) || HasComp<NoAntagConversionComponent>(target))
         {
             errorMessage = "blood-brother-convert-failed-shielded";
             return false;
