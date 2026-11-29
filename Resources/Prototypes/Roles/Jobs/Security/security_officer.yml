@@ -17,9 +17,11 @@
   - Maintenance
   - External
   - Cryogenics
-  special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Box Change Start - Mindshield Tweaks
+  # special:
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  # Box Change End
 
 - type: startingGear
   id: SecurityOfficerGear
