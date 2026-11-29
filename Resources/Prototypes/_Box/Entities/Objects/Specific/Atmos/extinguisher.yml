@@ -13,5 +13,5 @@
       spray:
         maxVol: 300
         reagents:
-        - ReagentId: ABCFoam
+        - ReagentId: ABCPowder
           Quantity: 100

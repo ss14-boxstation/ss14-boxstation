@@ -101,7 +101,7 @@
     CarbonDioxideFoam: 3
 
 - type: reaction
-  id: ABCFoam
+  id: ABCPowder
   minTemp: 500
   reactants:
     Cryoxadone:
@@ -115,4 +115,4 @@
     CarbonDioxideFoam:
       amount: 1
   products:
-    ABCFoam: 4
+    ABCPowder: 4

@@ -1,9 +1,9 @@
 # Technically, these are anti-pyrotechnic...
 
 - type: reagent
-  id: CarbonDioxideFoam # TODO: Name
-  name: reagent-name-t2-foam 
-  desc: reagent-desc-t2-foam
+  id: CarbonDioxideFoam
+  name: reagent-name-firefighters-foam 
+  desc: reagent-desc-firefighters-foam
   group: Pyrotechnic
   physicalDesc: reagent-physical-desc-foamy
   flavor: odorless
@@ -47,9 +47,9 @@
         factor: -24
 
 - type: reagent
-  id: ABCFoam # TODO: Name
-  name: reagent-name-t3-foam 
-  desc: reagent-desc-t3-foam
+  id: ABCPowder
+  name: reagent-name-monoammonium-phosphate
+  desc: reagent-desc-monoammonium-phosphate
   group: Pyrotechnic
   physicalDesc: reagent-physical-desc-powdery
   flavor: odorless
