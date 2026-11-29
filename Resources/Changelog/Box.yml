@@ -2714,3 +2714,28 @@
   id: 288
   time: '2026-11-29T03:31:04.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/430
+- author: AraiMaia, Dizzy-Eevee, CollectionOfBones128
+  changes:
+  - message: Puddles of flammable reagents can now be lit on fire.
+    type: Add
+  - message: Walls can now be stained from reagent spills. You can intentionally stain
+      walls by using a reagent container on them. Walls stained with flammable reagents
+      can catch fire. Stained walls can be cleaned with soap.
+    type: Add
+  - message: Added firefighter's foam a reagent designed to counteract chemical fires.
+    type: Add
+  - message: Added monoammonium cryonate, a reagent designed to counteract both chemical
+      and gas fires.
+    type: Add
+  - message: Red fire extinguishers now contain firefighter's foam instead of water.
+    type: Tweak
+  - message: Added high-capacity atmos fire extinguishers, which spawn in atmos tech's
+      lockers and are filled with monoammonium cryonate.
+    type: Add
+  - message: Gorlex matchboxes can now be purchased from the uplink for 1TC.
+    type: Add
+  - message: Water is no longer capable of extinguishing gas fires.
+    type: Remove
+  id: 289
+  time: '2026-11-29T04:01:49.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/429
