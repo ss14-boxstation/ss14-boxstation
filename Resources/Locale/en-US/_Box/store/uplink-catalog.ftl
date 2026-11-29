@@ -9,3 +9,6 @@ uplink-interdyne-notebook-desc = A spiral-bound notebook, specially designed to 
 
 uplink-tea-powder-name = Waffle Co. Coffee Delight blend
 uplink-tea-powder-desc = A powder for brewing a highly caffeinated synthetic beverage. For when you need a pick-me-up before you put them down.
+
+uplink-gorlex-matchbox-name = Gorlex Matchbox
+uplink-gorlex-matchbox-desc = A bulk box of long-lasting matches. Perfect for burning the station down.
