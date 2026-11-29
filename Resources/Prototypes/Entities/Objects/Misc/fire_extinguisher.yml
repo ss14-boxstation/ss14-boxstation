@@ -20,7 +20,7 @@
       spray:
         maxVol: 100
         reagents:
-        - ReagentId: CarbonDioxideFoam # Box Change: Water -> CarbonDioxideFoam, tiered fire extinguisher reagents
+        - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam, tiered fire extinguisher reagents
           Quantity: 100
   - type: RefillableSolution
     solution: spray
@@ -157,5 +157,5 @@
     solution: spray
     generated:
       reagents:
-      - ReagentId: CarbonDioxideFoam # Box Change: Water -> CarbonDioxideFoam, tiered fire extinguisher reagents
+      - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam, tiered fire extinguisher reagents
         Quantity: 1

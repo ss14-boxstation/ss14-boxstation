@@ -928,7 +928,7 @@ namespace Content.Shared.Chemistry.Components
             return GetColorWithout(protoMan);
         }
 
-        // Box Change: Forky reagent fires
+        // Start Box Change: Forky reagent fires
         public int GetSolutionFlammability(IPrototypeManager? protoMan)
         {
             if (Volume <= 0)

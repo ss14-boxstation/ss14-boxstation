@@ -1,7 +1,7 @@
 # Technically, these are anti-pyrotechnic...
 
 - type: reagent
-  id: CarbonDioxideFoam
+  id: FirefightersFoam
   name: reagent-name-firefighters-foam 
   desc: reagent-desc-firefighters-foam
   group: Pyrotechnic
@@ -46,9 +46,9 @@
         factor: -24
 
 - type: reagent
-  id: ABCPowder
-  name: reagent-name-monoammonium-phosphate
-  desc: reagent-desc-monoammonium-phosphate
+  id: MonoammoniumCryonate
+  name: reagent-name-monoammonium-cryonate
+  desc: reagent-desc-monoammonium-cryonate
   group: Pyrotechnic
   physicalDesc: reagent-physical-desc-powdery
   color: "#CACBCF"

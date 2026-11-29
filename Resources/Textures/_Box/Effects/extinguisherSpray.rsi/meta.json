@@ -5,7 +5,7 @@
         "y": 32
     },
     "license": "CC-BY-SA-3.0",
-    "copyright": "Taken from https://github.com/tgstation/tgstation/commit/662c08272acd7be79531550919f56f846726eabb (first tgstation github commit, further history unknown).",
+    "copyright": "Taken from Goonstation, archived at https://github.com/nullbear/Goonstation_SS13_r4407/commit/a1ce10847a63db96ed06fe338b5811ff90d403f2.",
     "states": [
         {
             "name": "extinguish",

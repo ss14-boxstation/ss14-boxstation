@@ -528,6 +528,7 @@ public abstract class SharedBloodstreamSystem : EntitySystem
                 if (tempSolution.Volume <= 0)
                     break;
             }
+            // End Box Change
 
             _puddle.TrySpillAt(ent.Owner, tempSolution, out _, sound: false);
 
@@ -604,7 +605,6 @@ public abstract class SharedBloodstreamSystem : EntitySystem
                 break;
         }
 
-        // Start Box Change: Funky Wall Stains
         var splashEv = new SplashOnWallEvent(xform.Coordinates, tempSol.Clone());
         RaiseLocalEvent(ref splashEv);
         // End Box Change

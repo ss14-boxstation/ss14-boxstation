@@ -13,5 +13,5 @@
       spray:
         maxVol: 300
         reagents:
-        - ReagentId: ABCPowder
-          Quantity: 100
+        - ReagentId: MonoammoniumCryonate
+          Quantity: 300

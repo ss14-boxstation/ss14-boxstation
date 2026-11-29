@@ -89,7 +89,7 @@
 
 # Fire extinguisher foams
 - type: reaction
-  id: CarbonDioxideFoam
+  id: FirefightersFoam
   reactants:
     CarbonDioxide:
       amount: 1
@@ -98,10 +98,10 @@
     Water:
       amount: 1
   products:
-    CarbonDioxideFoam: 3
+    FirefightersFoam: 3
 
 - type: reaction
-  id: ABCPowder
+  id: MonoammoniumCryonate
   minTemp: 500
   reactants:
     Cryoxadone:
@@ -112,7 +112,7 @@
       amount: 1
     Silicon:
       amount: 1
-    CarbonDioxideFoam:
+    FirefightersFoam:
       amount: 1
   products:
-    ABCPowder: 4
+    MonoammoniumCryonate: 4

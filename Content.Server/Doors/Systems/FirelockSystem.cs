@@ -139,14 +139,17 @@ namespace Content.Server.Doors.Systems
         }
 
         public (bool Pressure, bool Fire) CheckPressureAndFire(
-            EntityUid uid,
-            FirelockComponent firelock,
-            TransformComponent xform,
-            AirtightComponent airtight,
-            EntityQuery<AirtightComponent> airtightQuery,
-            bool checkEvenIfOpen = false) // Funky change
-        {
-            if (!checkEvenIfOpen && !airtight.AirBlocked) // Funky change
+        EntityUid uid,
+        FirelockComponent firelock,
+        TransformComponent xform,
+        AirtightComponent airtight,
+        EntityQuery<AirtightComponent> airtightQuery,
+        bool checkEvenIfOpen = false) // Box Change: Forky reagent fires
+        { 
+            // Start Box Change: Forky reagent fires
+            //if (!airtight.AirBlocked)
+            if (!checkEvenIfOpen && !airtight.AirBlocked)
+            // End Box Change
                 return (false, false);
 
             if (TryComp(uid, out DockingComponent? dock) && dock.Docked)
@@ -155,13 +158,16 @@ namespace Content.Server.Doors.Systems
                 return (false, false);
             }
 
-            // Funky change
+            // Start Box Change: Forky reagent fires
+            //if (!HasComp<GridAtmosphereComponent>(xform.ParentUid))
+            //    return (false, false);
             if (!HasComp<GridAtmosphereComponent>(xform.ParentUid) ||
                 !HasComp<MapGridComponent>(xform.ParentUid) ||
                 !HasComp<MapAtmosphereComponent>(xform.MapUid))
             {
                 return (false, false);
             }
+            // End Box Change
 
             var grid = Comp<MapGridComponent>(xform.ParentUid);
             var pos = _mapping.CoordinatesToTile(xform.ParentUid, grid, xform.Coordinates);
