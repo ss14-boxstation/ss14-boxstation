@@ -1,0 +1,93 @@
+# Technically, these are anti-pyrotechnic...
+
+- type: reagent
+  id: FirefightersFoam
+  name: reagent-name-firefighters-foam 
+  desc: reagent-desc-firefighters-foam
+  group: Pyrotechnic
+  physicalDesc: reagent-physical-desc-foamy
+  color: "#CACBCF"
+  flammability: -30
+  reactiveEffects:
+    Extinguish:
+      methods: [ Touch ]
+      effects:
+      - !type:Extinguish
+  tileReactions:
+  - !type:SpillIfPuddlePresentTileReaction { }
+  # Copied from CO2
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Plant ]
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Plant, Vox ]
+          inverted: true
+        ignoreResistances: true
+        damage:
+          types:
+            Poison:
+              0.4
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Plant, Harpy ]
+          inverted: true
+        factor: -4
+      - !type:Oxygenate 
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Harpy ]
+        factor: -24
+
+- type: reagent
+  id: MonoammoniumCryonate
+  name: reagent-name-monoammonium-cryonate
+  desc: reagent-desc-monoammonium-cryonate
+  group: Pyrotechnic
+  physicalDesc: reagent-physical-desc-powdery
+  color: "#CACBCF"
+  flammability: -40
+  reactiveEffects:
+    Extinguish:
+      methods: [ Touch ]
+      effects:
+      - !type:Extinguish
+  tileReactions:
+  - !type:ExtinguishTileReaction
+    coolingTemperature: 10
+  - !type:SpillIfPuddlePresentTileReaction { }
+  # Copied from CO2
+  metabolisms:
+    Bloodstream:
+      effects:
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Plant ]
+      - !type:HealthChange
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Plant, Vox ]
+          inverted: true
+        ignoreResistances: true
+        damage:
+          types:
+            Poison:
+              0.4
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Plant, Harpy ]
+          inverted: true
+        factor: -4
+      - !type:Oxygenate 
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Harpy ]
+        factor: -24
