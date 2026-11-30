@@ -2758,3 +2758,16 @@
   id: 292
   time: '2026-11-30T02:26:10.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/434
+- author: CollectionOfBones128
+  changes:
+  - message: Crew no longer has access to mindshields. Command and Security do not
+      spawn with Mindshields
+    type: Remove
+  - message: Mindshields have been renamed to CentComm IFF Implants
+    type: Tweak
+  - message: Initial Bloodbound can convert Command with a long do-after. The Captain,
+      members of the Security department, and Learner Roles can never be converted.
+    type: Tweak
+  id: 293
+  time: '2026-11-30T17:24:06.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/436
