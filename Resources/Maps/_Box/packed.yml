@@ -4,8 +4,8 @@ meta:
   engineVersion: 276.0.6
   forkId: ""
   forkVersion: ""
-  time: 11/29/2026 22:26:33
-  entityCount: 15937
+  time: 11/30/2026 00:13:33
+  entityCount: 15938
 maps:
 - 126
 grids:
@@ -8651,7 +8651,7 @@ entities:
       pos: 31.5,-33.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -1092.5687
+      secondsUntilStateChange: -1104.7904
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -43279,7 +43279,7 @@ entities:
       pos: 59.5,39.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -25326.94
+      secondsUntilStateChange: -25339.162
       state: Closing
 - proto: CurtainsWhiteOpen
   entities:
@@ -43603,6 +43603,13 @@ entities:
     components:
     - type: Transform
       pos: 35.5,-9.5
+      parent: 2
+- proto: DefaultStationBeaconLaundromat
+  entities:
+  - uid: 10109
+    components:
+    - type: Transform
+      pos: -2.5,-4.5
       parent: 2
 - proto: DefaultStationBeaconLawOffice
   entities:
@@ -49126,7 +49133,7 @@ entities:
       pos: 26.5,37.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -72620.73
+      secondsUntilStateChange: -72632.945
       state: Closing
   - uid: 9362
     components:
@@ -71894,7 +71901,7 @@ entities:
       pos: 12.5,12.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -10792.675
+      secondsUntilStateChange: -10804.896
       state: Closing
   - uid: 5750
     components:

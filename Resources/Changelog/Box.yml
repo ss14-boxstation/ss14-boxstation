@@ -2676,9 +2676,6 @@
   - message: Added washing machines, which can clean up to 5 pieces of clothing at
       once, faster than cleaning a single piece by hand.
     type: Add
-  - message: Washing machine flatpacks have been temporarily added to the ClothesMate
-      and MediDrobe, until they are mapped.
-    type: Add
   id: 284
   time: '2026-11-27T21:52:24.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/423
