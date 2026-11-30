@@ -48,6 +48,7 @@
         id: BoxVial
 
 - type: entity
+  abstract: true # Box Change - Kill Mindshields
   parent: CrateMedical
   id: CrateMindShieldImplants
   name: MindShield implant crate
