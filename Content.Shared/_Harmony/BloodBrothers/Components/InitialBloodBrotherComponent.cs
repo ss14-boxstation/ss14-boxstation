@@ -47,6 +47,13 @@ public sealed partial class InitialBloodBrotherComponent : Component
     [DataField]
     public LocId ConvertPopupText = "blood-brother-conversion-popup";
 
+    // Box Change Start - Command Conversion
+    /// <summary>
+    /// Shows to the target of conversion in big scary text if the conversion takes a doafter
+    /// </summary>
+    [DataField]
+    public LocId ConversionAttemptText = "blood-bound-conversion-attempt-popup";
+
     /// <summary>
     /// The time for which the converted will be stunned after being converted.
     /// If null, the converted will not be stunned

@@ -123,7 +123,7 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
 
     // Box Change Start - BB Command Conversion
         var doAfterLength = HasComp<CommandStaffComponent>(args.Target)
-            ? 10f // Deimplanting takes 25 seconds. 10 is the same as Dragon Devour on Structures
+            ? 16f // Deimplanting takes 25 seconds. A Dragon devouring a Structure takes 10 seconds.
             : 0f;
 
         var doAfterTime = TimeSpan.FromSeconds(doAfterLength);
@@ -132,6 +132,15 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
         {
             BreakOnMove = true,
         });
+
+        if (doAfterLength != 0) // Only show it if there's a doafter that can be cancelled
+        {
+            _popupSystem.PopupEntity(
+                Loc.GetString(entity.Comp.ConversionAttemptText, ("converter", Identity.Entity(entity, _entityManager))),
+                args.Target,
+                args.Target,
+                PopupType.LargeCaution);
+        }
     }
 
     private void OnBloodBoundConversionDoafter(Entity<InitialBloodBrotherComponent> entity, ref BloodBoundConversionDoafterEvent args)
