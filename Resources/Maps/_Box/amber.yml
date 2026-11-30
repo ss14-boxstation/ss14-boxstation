@@ -4,8 +4,8 @@ meta:
   engineVersion: 276.0.6
   forkId: ""
   forkVersion: ""
-  time: 11/29/2026 20:57:35
-  entityCount: 24978
+  time: 11/30/2026 00:09:21
+  entityCount: 24979
 maps:
 - 1
 grids:
@@ -71834,6 +71834,13 @@ entities:
     components:
     - type: Transform
       pos: -5.5,-33.5
+      parent: 2
+- proto: DefaultStationBeaconLaundry
+  entities:
+  - uid: 4820
+    components:
+    - type: Transform
+      pos: 15.5,1.5
       parent: 2
 - proto: DefaultStationBeaconLawOffice
   entities:

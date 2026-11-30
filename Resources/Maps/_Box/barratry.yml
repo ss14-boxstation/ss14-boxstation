@@ -4,8 +4,8 @@ meta:
   engineVersion: 276.0.6
   forkId: ""
   forkVersion: ""
-  time: 11/29/2026 21:18:58
-  entityCount: 23229
+  time: 11/30/2026 00:11:34
+  entityCount: 23231
 maps:
 - 1
 grids:
@@ -22879,7 +22879,7 @@ entities:
       pos: -80.5,5.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -142136.27
+      secondsUntilStateChange: -142183.36
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -68198,6 +68198,13 @@ entities:
     components:
     - type: Transform
       pos: -34.5,47.5
+      parent: 2
+- proto: DefaultStationBeaconLaundry
+  entities:
+  - uid: 16427
+    components:
+    - type: Transform
+      pos: -54.5,-6.5
       parent: 2
 - proto: DefaultStationBeaconLawOffice
   entities:
@@ -125187,6 +125194,12 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -37.5,69.5
       parent: 2
+  - uid: 17437
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: -51.5,-6.5
+      parent: 2
 - proto: Poweredlight
   entities:
   - uid: 16781
@@ -160031,7 +160044,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -8.290535
+      secondsUntilStateChange: -55.388905
       state: Opening
     - type: Airlock
       autoClose: False

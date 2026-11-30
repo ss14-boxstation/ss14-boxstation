@@ -4,8 +4,8 @@ meta:
   engineVersion: 276.0.6
   forkId: ""
   forkVersion: ""
-  time: 11/29/2026 22:32:00
-  entityCount: 29524
+  time: 11/30/2026 00:14:50
+  entityCount: 29525
 maps:
 - 1
 grids:
@@ -69634,6 +69634,13 @@ entities:
     components:
     - type: Transform
       pos: -10.5,-2.5
+      parent: 2
+- proto: DefaultStationBeaconLaundry
+  entities:
+  - uid: 22984
+    components:
+    - type: Transform
+      pos: -6.5,-28.5
       parent: 2
 - proto: DefaultStationBeaconLawOffice
   entities:
@@ -141737,6 +141744,12 @@ entities:
       rot: 3.141592653589793 rad
       pos: 53.5,37.5
       parent: 2
+  - uid: 21443
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: -6.5,-29.5
+      parent: 2
 - proto: PoweredSmallLightEmpty
   entities:
   - uid: 21441
@@ -141755,12 +141768,6 @@ entities:
       parent: 2
 - proto: PoweredWarmSmallLight
   entities:
-  - uid: 21443
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -6.5,-29.5
-      parent: 2
   - uid: 21444
     components:
     - type: Transform
