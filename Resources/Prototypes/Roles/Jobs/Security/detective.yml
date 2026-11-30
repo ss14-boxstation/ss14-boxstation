@@ -24,8 +24,13 @@
   - Cryogenics
   - External
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Box Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Det should not be valid for BB
+  # Box Change End
 
 - type: startingGear
   id: DetectiveGear

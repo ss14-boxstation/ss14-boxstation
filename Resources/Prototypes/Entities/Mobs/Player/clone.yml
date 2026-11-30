@@ -86,6 +86,7 @@
   - SpaceNinja
   - Thieving
   - NoAntagTarget # Box Change - Learner Roles
+  - NoAntagConversion # Box Change - BB
 
 # antag roles
 - type: cloningSettings

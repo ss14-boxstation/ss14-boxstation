@@ -38,8 +38,13 @@
   accessGroups:
   - AllAccess
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Box Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Cap should not be valid for BB
+  # Box Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
