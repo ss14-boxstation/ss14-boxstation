@@ -53,6 +53,7 @@ public sealed partial class InitialBloodBrotherComponent : Component
     /// </summary>
     [DataField]
     public LocId ConversionAttemptText = "blood-bound-conversion-attempt-popup";
+    // Box Change End
 
     /// <summary>
     /// The time for which the converted will be stunned after being converted.

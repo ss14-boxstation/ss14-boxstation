@@ -346,7 +346,7 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
             return false;
         }
 
-        if (HasComp<MindShieldComponent>(target) || HasComp<NoAntagConversionComponent>(target))
+        if (HasComp<MindShieldComponent>(target) || HasComp<NoAntagConversionComponent>(target)) // Box Change - Add "|| HasComp<NoAntagConversionComponent>(target)" - Mindshield Changes
         {
             errorMessage = "blood-brother-convert-failed-shielded";
             return false;
