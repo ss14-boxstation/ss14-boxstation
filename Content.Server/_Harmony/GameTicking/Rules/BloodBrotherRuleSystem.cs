@@ -123,8 +123,8 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
 
     // Box Change Start - BB Command Conversion
         var doAfterLength = HasComp<CommandStaffComponent>(args.Target)
-            ? 6
-            : 0;
+            ? 10f // Deimplanting takes 25 seconds. 10 is the same as Dragon Devour on Structures
+            : 0f;
 
         var doAfterTime = TimeSpan.FromSeconds(doAfterLength);
 
