@@ -2,7 +2,10 @@
   name: fire extinguisher
   parent: BaseItem
   id: FireExtinguisher
-  description: It extinguishes fires.
+  # Start Box Change: Description rewrite
+  #description: It extinguishes fires.
+  description: A standard red fire extinguisher. Typically comes loaded with a CO2-based foam, rated for use on solid and chemical fires.
+  # End Box Change
   components:
   - type: Sprite
     sprite: Objects/Misc/fire_extinguisher.rsi
@@ -17,7 +20,7 @@
       spray:
         maxVol: 100
         reagents:
-        - ReagentId: Water
+        - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam, tiered fire extinguisher reagents
           Quantity: 100
   - type: RefillableSolution
     solution: spray
@@ -96,7 +99,7 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
-    sprite: Effects/extinguisherSpray.rsi
+    sprite: _Box/Effects/extinguisherSpray.rsi # Box Change: Desaturate for better color representation
     layers:
       - state: extinguish
         map: [ "enum.VaporVisualLayers.Base" ]
@@ -111,7 +114,10 @@
   name: pocket fire extinguisher
   parent: FireExtinguisher
   id: FireExtinguisherMini
-  description: A light and compact fibreglass-framed model fire extinguisher. It holds less water than its bigger brother.
+  # Start Box Change: Description rewrite
+  #description: A light and compact fibreglass-framed model fire extinguisher. It holds less water than its bigger brother.
+  description: A light and compact fibreglass-framed model fire extinguisher. Holds a small amount of water; not suited for chemical fires.
+  # End Box Change
   components:
   - type: Sprite
     sprite: Objects/Misc/fire_extinguisher_mini.rsi
@@ -151,5 +157,5 @@
     solution: spray
     generated:
       reagents:
-      - ReagentId: Water
+      - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam, tiered fire extinguisher reagents
         Quantity: 1
