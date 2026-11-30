@@ -40864,7 +40864,7 @@ entities:
     - type: Transform
       pos: 4.5,-1.5
       parent: 2
-- proto: DefaultStationBeaconLaundry
+- proto: DefaultStationBeaconLaundromat
   entities:
   - uid: 13644
     components:

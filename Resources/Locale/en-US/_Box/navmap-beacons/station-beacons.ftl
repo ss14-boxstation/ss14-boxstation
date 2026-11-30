@@ -1,1 +1,1 @@
-station-beacon-laundry = Laundry
+station-beacon-laundromat = Laundromat
