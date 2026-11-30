@@ -387,8 +387,8 @@
 - type: entity
   parent: BaseAction
   id: FakeMindShieldToggleAction
-  name: '[color=green]Toggle Fake Mindshield[/color]'
-  description: Turn the Fake Mindshield implant's transmission on/off
+  name: '[color=green]Toggle Fake CentComm IFF[/color]' # Box Change - Mindshield > CentComm IFF
+  description: Turn the Fake CentComm IFF implant's transmission on/off # Box Change - Mindshield > CentComm IFF
   components:
   - type: Action
     icon: { sprite: Interface/Actions/actions_fakemindshield.rsi, state: icon }
