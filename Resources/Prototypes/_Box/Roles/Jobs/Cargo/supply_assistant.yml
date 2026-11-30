@@ -24,6 +24,9 @@
   - !type:AddComponentSpecial
     components:
       - type: NoAntagTarget
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Learner Roles should not be valid for BB
 
 - type: startingGear
   id: SupplyAssistantGear
