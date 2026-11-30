@@ -53,6 +53,20 @@ public sealed partial class InitialBloodBrotherComponent : Component
     /// </summary>
     [DataField]
     public LocId ConversionAttemptText = "blood-bound-conversion-attempt-popup";
+
+    /// <summary>
+    /// How long of a DoAfter for a standard conversion.
+    /// Set it to 0 for no DoAfter.
+    /// </summary>
+    [DataField]
+    public float ConversionTime = 0f;
+
+    /// <summary>
+    /// How long of a DoAfter for Command Conversion.
+    /// Deimplanting takes 25 seconds. A Dragon devouring a Structure takes 10 seconds.
+    /// </summary>
+    [DataField]
+    public float CommandConversionTime = 16f;
     // Box Change End
 
     /// <summary>
