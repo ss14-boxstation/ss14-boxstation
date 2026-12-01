@@ -47,7 +47,14 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Thaven, Harpy ] #Box Change - Add Thaven and Harpy Metab
+          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Thaven ] #Box Change - Add Thaven Metab
+      # Start Box Change: Harpy metabolism
+      - !type:Oxygenate #
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Harpy ]
+        factor: 0.5 # Harpies breathe twice as fast, so oxygen has a lessened effect to compensate.
+      # End Box Change
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:
