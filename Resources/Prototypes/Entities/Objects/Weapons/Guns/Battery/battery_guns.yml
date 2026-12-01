@@ -872,7 +872,7 @@
     - proto: BulletLaserSpreadNarrow
       fireCost: 80
     - proto: BulletDisablerSmgSpread
-      fireCost: 48
+      fireCost: 40 # Box - Cost lowered old value 48
       pacifismAllowedMode: true
   - type: Item
     size: Large
@@ -924,7 +924,7 @@
     - proto: BulletLaserWindowPiercingMagnum
       fireCost: 150
     - proto: BulletDisabler
-      fireCost: 62.5
+      fireCost: 66 # Box Change - Cost increase old value 62.5
       pacifismAllowedMode: true
   - type: BatterySelfRecharger
     autoRechargeRate: 48
