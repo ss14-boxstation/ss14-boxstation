@@ -18,7 +18,7 @@ namespace Content.Server.Research.Disk
         [Dependency] private readonly ResearchSystem _research = default!;
         [Dependency] private readonly SharedAudioSystem _audio = default!; // Box - imp - Research disks into R&D console
 
-        private static readonly SoundPathSpecifier ApproveSound = new("/Audio/Effects/Cargo/ping.ogg"); // imp
+        private static readonly SoundPathSpecifier ApproveSound = new("/Audio/Effects/Cargo/ping.ogg"); // Box - imp - Research disks into R&D console
         public override void Initialize()
         {
             base.Initialize();
