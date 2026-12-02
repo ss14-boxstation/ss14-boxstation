@@ -11,12 +11,13 @@ using Content.Shared.Charges.Components;
 namespace Content.Shared._Box.Magic.Components;
 
 /// <summary>
-/// Base component for spell tools (i.e. spellbooks). Contains data shared between the different types.
+/// Base component for spell tools (i.e. spellbooks). Contains data shared between the different types. Not to be used.
 /// Cooldowns are handled by <see cref="UseDelayComponent"/>.
 /// Charge limitations are handled by <see cref="LimitedChargesComponent"/>.
 /// </summary>
 [NetworkedComponent]
-public abstract partial class SpellToolComponent : Component
+[AutoGenerateComponentState]
+public partial class SpellToolComponent : Component
 {
     /// <summary>
     /// Sound to play when the spell is successfully cast.
