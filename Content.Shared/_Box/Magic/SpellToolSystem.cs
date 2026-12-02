@@ -65,7 +65,7 @@ public sealed class SpellToolSystem : EntitySystem
 
         if (ent.Comp.CastTime > 0 && success)
         {
-            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User);
+            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User, ent.Comp.StartCastPopupType);
         }
 
         args.Handled = true;
@@ -138,10 +138,10 @@ public sealed class SpellToolSystem : EntitySystem
 
         if (ent.Comp.CastTime > 0 && success)
         {
-            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User);
-            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupTarget, ("caster", args.User)), Loc.GetString(ent.Comp.StartCastPopupTargetOthers, ("target", target)), target, target, PopupType.LargeCaution);
+            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User, ent.Comp.StartCastPopupType);
+            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupTarget, ("caster", args.User)), Loc.GetString(ent.Comp.StartCastPopupTargetOthers, ("target", target)), target, target, ent.Comp.StartCastPopupTargetType);
             // Show popup to target. PopupPredicted doesn't like showing recipientMessage to if the target is not the user.
-            _popup.PopupEntity(Loc.GetString(ent.Comp.StartCastPopupTarget, ("caster", args.User)), target, Filter.Empty().FromEntities(target), false, PopupType.LargeCaution);
+            _popup.PopupEntity(Loc.GetString(ent.Comp.StartCastPopupTarget, ("caster", args.User)), target, Filter.Empty().FromEntities(target), false, ent.Comp.StartCastPopupTargetType);
         }
         args.Handled = true;
     }
@@ -206,7 +206,7 @@ public sealed class SpellToolSystem : EntitySystem
 
         if (ent.Comp.CastTime > 0 && success)
         {
-            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User);
+            _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User, ent.Comp.StartCastPopupType);
         }
 
         args.Handled = true;

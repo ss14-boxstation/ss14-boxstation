@@ -30,10 +30,16 @@ public abstract partial class SpellToolComponent : Component
     public LocId StartCastPopupOthers = "spell-popup-start-others";
 
     [DataField]
+    public PopupType StartCastPopupType = PopupType.Small;
+
+    [DataField]
     public LocId? CastPopupSelf;
 
     [DataField]
     public LocId? CastPopupOthers;
+
+    [DataField]
+    public PopupType CastPopupType = PopupType.Small;
 }
 
 [RegisterComponent, NetworkedComponent]
@@ -77,4 +83,6 @@ public sealed partial class SpellOnTouchComponent : SpellToolComponent
     [DataField]
     public LocId StartCastPopupTargetOthers = "spell-popup-start-target-others";
 
+    [DataField]
+    public PopupType StartCastPopupTargetType = PopupType.LargeCaution;
 }
