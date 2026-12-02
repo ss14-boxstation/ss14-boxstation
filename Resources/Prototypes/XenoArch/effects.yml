@@ -306,11 +306,6 @@
       - !type:XenoArchDepthCondition # imp addition
         depths: [1, 2, 3]
     # imp edit start
-    - id: XenoArtifactPolyFinfin
-      weight: 10.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 2, 3, 4 ]
     - id: XenoArtifactPolyBee
       weight: 10.0 # imp edit
       conditions:
@@ -318,11 +313,6 @@
         depths: [ 2, 3, 4 ]
     - id: XenoArtifactPolyClownSpider
       weight: 10.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 2, 3, 4 ]
-    - id: XenoArtifactPolyRod
-      weight: 2.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 2, 3, 4 ]
@@ -351,46 +341,35 @@
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 2, 3, 4 ]
-    - id: XenoArtifactFoamRomerol
-      weight: 3.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 3, 4, 5 ]
     - id: XenoArtifactShatterStructure
       weight: 10.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 1, 2, 3 ]
-    - id: XenoArtifactPresent
-      weight: 10.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 3, 4, 5 ]
     - id: XenoArtifactMundaneBook
       weight: 10.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 0, 1, 2 ]
-    - id: XenoArtifactMagicBook
-      weight: 10.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 2, 3, 4 ]
+    # Box Change Start - Comment out
+    # - id: XenoArtifactMagicBook
+    #   weight: 10.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 2, 3, 4 ]
+    # Box Change End
     - id: XenoArtifactGridKnockdown
       weight: 10.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 2, 3, 4 ]
-    - id: XenoArtifactSupermatter
-      weight: 1.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 4, 5 ]
-    - id: XenoArtifactScrambleDNA
-      weight: 10.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 2, 3, 4 ]
+    # Box Change Start - Comment Out
+    # - id: XenoArtifactSupermatter
+    #   weight: 1.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 4, 5 ]
+    # Box Change End
     - id: XenoArtifactInjectCryptobiolin
       weight: 10.0 # imp edit
       conditions:

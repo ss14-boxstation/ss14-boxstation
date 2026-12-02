@@ -13,8 +13,8 @@
 
   ## Artifacts
   <Box>
-    <GuideEntityEmbed Entity="ComplexXAEXenoArtifact" Caption=""/> <!--Box Change - ComplexXeno > ComplexXAEXeno - Duo XenoArch -->
-    <GuideEntityEmbed Entity="ComplexXAEXenoArtifactItem" Caption=""/> <!--Box Change - ComplexXeno > ComplexXAEXeno - Duo XenoArch -->
+    <GuideEntityEmbed Entity="ComplexXenoArtifact" Caption=""/>
+    <GuideEntityEmbed Entity="ComplexXenoArtifactItem" Caption=""/>
   </Box>
 
   Artifacts contain [bold]nodes[/bold] arranged in [bold]layers[/bold].
