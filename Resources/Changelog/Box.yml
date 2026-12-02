@@ -2785,3 +2785,11 @@
   id: 295
   time: '2026-12-01T01:37:25.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/438
+- author: BlueMoon059
+  changes:
+  - message: Research disks can now be inserted into the R&D console to obtain their
+      points.
+    type: Add
+  id: 296
+  time: '2026-12-02T02:41:06.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/441
