@@ -1,8 +1,10 @@
+using Content.Shared._Box.BloodBound;
 using Content.Shared._Box.Magic.Components;
 using Content.Shared.Charges.Components;
 using Content.Shared.Charges.Systems;
 using Content.Shared.Chat;
 using Content.Shared.DoAfter;
+using Content.Shared.IdentityManagement;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
 using Content.Shared.Physics;
@@ -31,16 +33,41 @@ public sealed class SpellToolSystem : EntitySystem
     [Dependency] private readonly SharedInteractionSystem _interaction = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
+    [Dependency] private readonly SharedTransformSystem _transform = default!;
     private EntityQuery<SpellToolComponent> _spellToolQuery;
     public override void Initialize()
     {
         _spellToolQuery = GetEntityQuery<SpellToolComponent>();
         SubscribeLocalEvent<SpellToolComponent, AfterInteractEvent>(OnAfterInteract);
+        SubscribeLocalEvent<SpellToolComponent, SpellToolClickDoAfterEvent>(OnAfterInteractDoAfter);
         SubscribeLocalEvent<SpellToolComponent, UseInHandEvent>(OnUse);
+        SubscribeLocalEvent<SpellToolComponent, SpellToolUseDoAfterEvent>(OnUseDoAfter);
     }
     private void OnUse(Entity<SpellToolComponent> ent, ref UseInHandEvent args)
     {
+        if (ent.Comp.UseSpell == null)
+            return;
+
+        if (!BeforeCasting(args.User, ent))
+            return;
+
+        var doAfterTime = ent.Comp.CastTime;
+
+        _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolUseDoAfterEvent(), ent.Owner, target: args.User, used: ent.Owner)
+        {
+            BreakOnMove = true,
+            BreakOnDamage = true,
+            BreakOnDropItem = true,
+            BreakOnHandChange = true,
+            BreakOnWeightlessMove = true
+        });
+    }
+    private void OnUseDoAfter(Entity<SpellToolComponent> ent, ref SpellToolUseDoAfterEvent args)
+    {
         if (args.Handled)
+            return;
+
+        if (ent.Comp.CastTime != TimeSpan.Zero && !args.DoAfter.Completed)
             return;
 
         if (ent.Comp.UseSpell == null)
@@ -76,10 +103,30 @@ public sealed class SpellToolSystem : EntitySystem
 
     private void OnAfterInteract(Entity<SpellToolComponent> ent, ref AfterInteractEvent args)
     {
-        if (args.Handled)
+        if (ent.Comp.ClickSpell == null && ent.Comp.TouchSpell == null)
             return;
 
         if (!BeforeCasting(args.User, ent))
+            return;
+
+        var doAfterTime = ent.Comp.CastTime;
+
+        _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolClickDoAfterEvent() { ClickLocation = _transform.ToMapCoordinates(args.ClickLocation) }, ent.Owner, target: args.Target, used: ent.Owner)
+        {
+            BreakOnMove = true,
+            BreakOnDamage = true,
+            BreakOnDropItem = true,
+            BreakOnHandChange = true,
+            BreakOnWeightlessMove = true
+        });
+    }
+
+    private void OnAfterInteractDoAfter(Entity<SpellToolComponent> ent, ref SpellToolClickDoAfterEvent args)
+    {
+        if (args.Handled)
+            return;
+
+        if (ent.Comp.CastTime != TimeSpan.Zero && !args.DoAfter.Completed)
             return;
 
         if (!TryCastTouchSpell(ent, ref args))
@@ -88,7 +135,7 @@ public sealed class SpellToolSystem : EntitySystem
         }
     }
 
-    private bool TryCastTouchSpell(Entity<SpellToolComponent> ent, ref AfterInteractEvent args)
+    private bool TryCastTouchSpell(Entity<SpellToolComponent> ent, ref SpellToolClickDoAfterEvent args)
     {
         if (args.Handled)
             return false;
@@ -133,7 +180,6 @@ public sealed class SpellToolSystem : EntitySystem
         ev.Performer = args.User;
 
         RaiseLocalEvent((object)ev);
-        // It scares me.
 
         if (!ev.Handled)
             return false;
@@ -147,7 +193,7 @@ public sealed class SpellToolSystem : EntitySystem
         return true;
     }
 
-    private bool TryCastClickSpell(Entity<SpellToolComponent> ent, ref AfterInteractEvent args)
+    private bool TryCastClickSpell(Entity<SpellToolComponent> ent, ref SpellToolClickDoAfterEvent args)
     {
         if (args.Handled)
             return false;
@@ -165,11 +211,10 @@ public sealed class SpellToolSystem : EntitySystem
 
         // This here is required because of client-side prediction (RaisePredictiveEvent results in event re-use).
         ev.Handled = false;
-        ev.Target = args.ClickLocation;
+        ev.Target = _transform.ToCoordinates(args.ClickLocation);
         ev.Performer = args.User;
 
         RaiseLocalEvent((object)ev);
-        // It scares me.
 
         if (!ev.Handled)
             return false;
@@ -216,3 +261,14 @@ public sealed class SpellToolSystem : EntitySystem
         _audio.PlayPredicted(sound, caster, caster); //TODO: Cherry-pick #43535 so that projectile spells play their audio for the client.
     }
 }
+
+[Serializable, NetSerializable]
+public sealed partial class SpellToolUseDoAfterEvent : SimpleDoAfterEvent;
+
+[Serializable, NetSerializable]
+public sealed partial class SpellToolClickDoAfterEvent : DoAfterEvent
+{
+    public MapCoordinates ClickLocation;
+    public override SpellToolClickDoAfterEvent Clone() => this;
+}
+

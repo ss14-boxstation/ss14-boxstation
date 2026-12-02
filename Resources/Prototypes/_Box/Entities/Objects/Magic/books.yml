@@ -46,6 +46,7 @@
         sound: !type:SoundPathSpecifier
           path: /Audio/Magic/knock.ogg
         range: 10
+      castTime: 1
       clickSpell: # Spell to be cast when clicking with the book in hand
         doAfter: 2
         event: !type:TeleportSpellEvent

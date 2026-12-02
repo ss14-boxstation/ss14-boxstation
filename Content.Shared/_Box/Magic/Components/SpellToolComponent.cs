@@ -13,6 +13,7 @@ namespace Content.Shared._Box.Magic.Components;
 [AutoGenerateComponentState]
 public sealed partial class SpellToolComponent : Component
 {
+    // Spell specifiers
     [DataField, NonSerialized, AutoNetworkedField]
     public OnUseSpellSpecifier? UseSpell;
 
@@ -21,65 +22,69 @@ public sealed partial class SpellToolComponent : Component
 
     [DataField, NonSerialized, AutoNetworkedField]
     public OnTouchSpellSpecifier? TouchSpell;
-}
 
-[ImplicitDataDefinitionForInheritors, Serializable, NetSerializable]
-public abstract partial class SpellSpecifier
-{
-    [DataField]
-    public SoundSpecifier? Sound;
+    // Cast times
+    [DataField, AutoNetworkedField]
+    public TimeSpan CastTime = TimeSpan.Zero;
 
-    [DataField]
-    public LocId? Sentence;
+    [ImplicitDataDefinitionForInheritors, Serializable, NetSerializable]
+    public abstract partial class SpellSpecifier
+    {
+        [DataField]
+        public SoundSpecifier? Sound;
 
-    [DataField]
-    public int? Range;
-}
+        [DataField]
+        public LocId? Sentence;
 
-[Serializable, NetSerializable]
-public sealed partial class OnUseSpellSpecifier : SpellSpecifier
-{
-    [DataField, NonSerialized]
-    public InstantActionEvent? Event;
-}
+        [DataField]
+        public int? Range;
+    }
 
-[Serializable, NetSerializable]
-public sealed partial class OnClickSpellSpecifier : SpellSpecifier
-{
-    [DataField, NonSerialized]
-    public WorldTargetActionEvent? Event;
+    [Serializable, NetSerializable]
+    public sealed partial class OnUseSpellSpecifier : SpellSpecifier
+    {
+        [DataField, NonSerialized]
+        public InstantActionEvent? Event;
+    }
 
-    [DataField]
-    public bool CanTargetSelf = true;
+    [Serializable, NetSerializable]
+    public sealed partial class OnClickSpellSpecifier : SpellSpecifier
+    {
+        [DataField, NonSerialized]
+        public WorldTargetActionEvent? Event;
 
-    [DataField]
-    public EntityWhitelist? Whitelist;
+        [DataField]
+        public bool CanTargetSelf = true;
 
-    [DataField]
-    public EntityWhitelist? Blacklist;
-    /// <summary>
-    /// If true, the Click spell will never attempt to activate if a valid entity is targeted.
-    /// </summary>
-    /// <remarks>
-    /// Using the debug spellbook as an example, it will only attempt to cast Blink if an empty space or non-smitable mob is targeted.
-    /// If a smitable mob is targeted but is not within Smite range, clicking will do nothing.
-    /// </remarks>
-    [DataField]
-    public bool PrioritizeTouch = false;
-}
+        [DataField]
+        public EntityWhitelist? Whitelist;
 
-[Serializable, NetSerializable]
-public sealed partial class OnTouchSpellSpecifier : SpellSpecifier
-{
-    [DataField, NonSerialized]
-    public EntityTargetActionEvent? Event;
+        [DataField]
+        public EntityWhitelist? Blacklist;
+        /// <summary>
+        /// If true, the Click spell will never attempt to activate if a valid entity is targeted.
+        /// </summary>
+        /// <remarks>
+        /// Using the debug spellbook as an example, it will only attempt to cast Blink if an empty space or non-smitable mob is targeted.
+        /// If a smitable mob is targeted but is not within Smite range, clicking will do nothing.
+        /// </remarks>
+        [DataField]
+        public bool PrioritizeTouch = false;
+    }
 
-    [DataField]
-    public bool CanTargetSelf = true;
+    [Serializable, NetSerializable]
+    public sealed partial class OnTouchSpellSpecifier : SpellSpecifier
+    {
+        [DataField, NonSerialized]
+        public EntityTargetActionEvent? Event;
 
-    [DataField]
-    public EntityWhitelist? Whitelist;
+        [DataField]
+        public bool CanTargetSelf = true;
 
-    [DataField]
-    public EntityWhitelist? Blacklist;
+        [DataField]
+        public EntityWhitelist? Whitelist;
+
+        [DataField]
+        public EntityWhitelist? Blacklist;
+    }
 }
