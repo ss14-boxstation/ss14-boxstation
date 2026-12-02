@@ -15,8 +15,9 @@ namespace Content.Shared._Box.Magic.Components;
 /// Cooldowns are handled by <see cref="UseDelayComponent"/>.
 /// Charge limitations are handled by <see cref="LimitedChargesComponent"/>.
 /// </summary>
-[NetworkedComponent]
+[RegisterComponent, NetworkedComponent]
 [AutoGenerateComponentState]
+[Virtual]
 public partial class SpellToolComponent : Component
 {
     /// <summary>
