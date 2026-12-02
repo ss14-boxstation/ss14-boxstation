@@ -5,6 +5,7 @@ using Content.Shared.Chat.Prototypes;
 using Content.Shared.DoAfter;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
+using Content.Shared.Magic;
 using Content.Shared.Popups;
 using Content.Shared.Speech;
 using Content.Shared.Speech.Muting;
@@ -19,6 +20,10 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._Box.Magic;
 
+/// <summary>
+/// System for handling spell usage by <see cref="SpellOnUseComponent"/>, <see cref="SpellOnClickComponent"/>, and <see cref="SpellOnTouchComponent"/>.
+/// The spells themselves are handled in <see cref="SharedMagicSystem"/>, not here.
+/// </summary>
 public sealed class SpellToolSystem : EntitySystem
 {
     [Dependency] private readonly SharedChatSystem _chat = default!;
@@ -41,6 +46,7 @@ public sealed class SpellToolSystem : EntitySystem
         SubscribeLocalEvent<SpellOnClickComponent, AfterInteractEvent>(OnClickAfterInteract);
         SubscribeLocalEvent<SpellOnClickComponent, SpellToolClickDoAfterEvent>(CastClickSpell);
     }
+    #region On-use Spells
     private void OnUse(Entity<SpellOnUseComponent> ent, ref UseInHandEvent args)
     {
         if (args.Handled)
@@ -63,7 +69,7 @@ public sealed class SpellToolSystem : EntitySystem
             BreakOnWeightlessMove = true
         });
 
-        if (ent.Comp.CastTime > 0 && success)
+        if (ent.Comp.CastTime > 0 && success) //Only show the start-casting popup if the doAfter is visible
         {
             _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User, ent.Comp.StartCastPopupType);
         }
@@ -75,7 +81,7 @@ public sealed class SpellToolSystem : EntitySystem
         if (args.Handled || args.Cancelled)
             return;
 
-        // This code is adapted from SharedActionSystem.
+        // Start: This code is adapted from SharedActionSystem.
         var compEvent = ent.Comp.Event;
 
         if (compEvent is not { } ev)
@@ -87,6 +93,7 @@ public sealed class SpellToolSystem : EntitySystem
         ev.Performer = args.User;
 
         RaiseLocalEvent(args.User, (object)ev, broadcast: true);
+        // End
 
         if (!ev.Handled)
             return;
@@ -95,7 +102,9 @@ public sealed class SpellToolSystem : EntitySystem
 
         args.Handled = true;
     }
+    #endregion
 
+    #region Touch spells
     private void OnTouchAfterInteract(Entity<SpellOnTouchComponent> ent, ref AfterInteractEvent args)
     {
         if (args.Handled)
@@ -136,7 +145,7 @@ public sealed class SpellToolSystem : EntitySystem
             DistanceThreshold = ent.Comp.Range
         });
 
-        if (ent.Comp.CastTime > 0 && success)
+        if (ent.Comp.CastTime > 0 && success) //Only show the start-casting popups if the doAfter is visible
         {
             _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User, ent.Comp.StartCastPopupType);
             _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupTarget, ("caster", args.User)), Loc.GetString(ent.Comp.StartCastPopupTargetOthers, ("target", target)), target, target, ent.Comp.StartCastPopupTargetType);
@@ -159,7 +168,7 @@ public sealed class SpellToolSystem : EntitySystem
         if (!target.IsValid() || Deleted(target))
             return;
 
-        // This code is adapted from SharedActionSystem.
+        // Start: This code is adapted from SharedActionSystem.
         var compEvent = ent.Comp.Event;
 
         if (compEvent is not { } ev)
@@ -174,6 +183,7 @@ public sealed class SpellToolSystem : EntitySystem
         ev.Performer = args.User;
 
         RaiseLocalEvent((object)ev);
+        // End
 
         if (!ev.Handled)
             return;
@@ -182,6 +192,9 @@ public sealed class SpellToolSystem : EntitySystem
 
         args.Handled = true;
     }
+    #endregion
+
+    #region On-click spells
     private void OnClickAfterInteract(Entity<SpellOnClickComponent> ent, ref AfterInteractEvent args)
     {
         if (args.Handled)
@@ -204,7 +217,7 @@ public sealed class SpellToolSystem : EntitySystem
             DuplicateCondition = DuplicateConditions.SameEvent,
         });
 
-        if (ent.Comp.CastTime > 0 && success)
+        if (ent.Comp.CastTime > 0 && success) //Only show the start-casting popup if the doAfter is visible
         {
             _popup.PopupPredicted(Loc.GetString(ent.Comp.StartCastPopupSelf), Loc.GetString(ent.Comp.StartCastPopupOthers, ("caster", args.User)), args.User, args.User, ent.Comp.StartCastPopupType);
         }
@@ -217,7 +230,7 @@ public sealed class SpellToolSystem : EntitySystem
         if (args.Handled || args.Cancelled)
             return;
 
-        // This code is adapted from SharedActionSystem.
+        // Start: This code is adapted from SharedActionSystem.
         var compEvent = ent.Comp.Event;
 
         if (compEvent is not { } ev)
@@ -231,6 +244,7 @@ public sealed class SpellToolSystem : EntitySystem
         ev.Performer = args.User;
 
         RaiseLocalEvent((object)ev);
+        //End
 
         if (!ev.Handled)
             return;
@@ -239,9 +253,10 @@ public sealed class SpellToolSystem : EntitySystem
 
         args.Handled = true;
     }
+    #endregion
 
     /// <summary>
-    /// Generic pre-cast actions, returns true if able to cast, false if not.
+    /// Generic pre-cast actions, checking for delay/charges. Returns true if able to cast, false if not.
     /// </summary>
     private bool BeforeCasting(EntityUid caster, EntityUid item)
     {
@@ -273,10 +288,21 @@ public sealed class SpellToolSystem : EntitySystem
         }
         if (emote != null)
             _chat.TryEmoteWithChat(caster, emote);
-        _audio.PlayPredicted(sound, caster, caster); //TODO: Cherry-pick #43535 so that projectile spells play their audio for the client.
+        _audio.PlayPredicted(sound, caster, caster); //TODO: #43535 fixes projectile spells not playing their audio for the client.
     }
 }
 
+/// <summary>
+/// DoAfter for on-use spell casting.
+/// </summary>
+[Serializable, NetSerializable]
+public sealed partial class SpellToolUseDoAfterEvent : SimpleDoAfterEvent
+{
+}
+
+/// <summary>
+/// DoAfter for click/touch spell casting. These two components should not be combined, so they share the same DoAfter event.
+/// </summary>
 [Serializable, NetSerializable]
 public sealed partial class SpellToolClickDoAfterEvent : DoAfterEvent
 {
@@ -284,7 +310,3 @@ public sealed partial class SpellToolClickDoAfterEvent : DoAfterEvent
     public override SpellToolClickDoAfterEvent Clone() => this;
 }
 
-[Serializable, NetSerializable]
-public sealed partial class SpellToolUseDoAfterEvent : SimpleDoAfterEvent
-{
-}
