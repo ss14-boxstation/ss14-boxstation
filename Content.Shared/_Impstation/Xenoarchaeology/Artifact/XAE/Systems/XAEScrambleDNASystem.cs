@@ -1,4 +1,6 @@
-﻿using Content.Shared._Impstation.Xenoarchaeology.Artifact.XAE.Components;
+﻿// Box Change Start - Comments out - Might need other Imp PRs, not parity with pre-unification. Also, seems to have broken with NuBody.
+/*
+using Content.Shared._Impstation.Xenoarchaeology.Artifact.XAE.Components;
 using Content.Shared.Forensics;
 using Content.Shared.Forensics.Components;
 using Content.Shared.Forensics.Systems;
@@ -62,3 +64,5 @@ public sealed class XAEScrambleDNASystem : BaseXAESystem<XAEScrambleDNAComponent
         }
     }
 }
+*/
+// Box Change End

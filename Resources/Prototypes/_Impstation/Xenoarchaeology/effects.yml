@@ -70,20 +70,24 @@
     - chemical: Ethylredoxrazine
       amount: 30
 
-- type: entity
-  id: XenoArtifactScrambleDNA
-  parent: BaseXenoArtifactEffect
-  description: Permanently reshape flesh
-  components:
-  - type: XAEScrambleDNA
+# Box Change Start - Comments out - Might need other Imp PRs, not parity with pre-unification. Also, seems to have broken with NuBody.
+# - type: entity
+#   id: XenoArtifactScrambleDNA
+#   parent: BaseXenoArtifactEffect
+#   description: Permanently reshape flesh
+#   components:
+#   - type: XAEScrambleDNA
+# Box Change End
 
-- type: entity
-  id: XenoArtifactPolyFinfin
-  parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh
-  components:
-  - type: XAEPolymorph
-    polymorphPrototypeName: ArtifactFinfin
+# Box Change Start - Parity with pre-unification - no FinFin
+# - type: entity
+#   id: XenoArtifactPolyFinfin
+#   parent: BaseXenoArtifactEffect
+#   description: Temporarily reshape flesh
+#   components:
+#   - type: XAEPolymorph
+#     polymorphPrototypeName: ArtifactFinfin
+# Box Change End
 
 - type: entity
   id: XenoArtifactPolyClownSpider
@@ -93,13 +97,15 @@
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactClownSpider
 
-- type: entity
-  id: XenoArtifactPolyRod
-  parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh
-  components:
-  - type: XAEPolymorph
-    polymorphPrototypeName: ArtifactRod
+# Box Change Start - Parity with pre-unification - No Artifact Rod Polymorp
+# - type: entity
+#   id: XenoArtifactPolyRod
+#   parent: BaseXenoArtifactEffect
+#   description: Temporarily reshape flesh
+#   components:
+#   - type: XAEPolymorph
+#     polymorphPrototypeName: ArtifactRod
+# Box Change End
 
 - type: entity
   id: XenoArtifactPolyBee
@@ -219,7 +225,7 @@
         - id: MobGrenadePenguin
           amount: !type:RangeNumberSelector
             range: 1, 2
-        - id: DuckDuckGooseSpawner
+        # - id: DuckDuckGooseSpawner # Box Change - Parity with pre-unification - We don't have this
         - id: MobPurpleSnake
         - id: MobSpiderSpace
         - id: MobTick
@@ -238,8 +244,10 @@
     replaceDescription: true
     reagents:
     - SpaceDrugs
-    - BrosochloricBros
-    - JuiceThatMakesYouUngh
+    # Box Change Start - Parity with pre-unification - We don't have these
+    # - BrosochloricBros
+    # - JuiceThatMakesYouUngh
+    # Box Change End
     - Nocturine
     - MuteToxin
     - Phlogiston
@@ -248,19 +256,23 @@
     - BuzzochloricBees
     - JuiceThatMakesYouWeh
     - Lead
-    - ForeverWeed
-    - UAP
+    # Box Change Start - Parity with pre-unification - We don't have these
+    # - ForeverWeed
+    # - UAP
+    # Box Change End
 
-- type: entity
-  id: XenoArtifactFoamRomerol
-  parent: BaseXenoArtifactEffect
-  description: Creates wave of foam
-  components:
-  - type: XAEFoam
-    replaceDescription: true
-    reagents:
-    - Romerol
-    - Pilk
+# Box Change Start - Parity with pre-unification - We don't really do Zeds here.
+# - type: entity
+#   id: XenoArtifactFoamRomerol
+#   parent: BaseXenoArtifactEffect
+#   description: Creates wave of foam
+#   components:
+#   - type: XAEFoam
+#     replaceDescription: true
+#     reagents:
+#     - Romerol
+#     - Pilk
+# Box Change End
 
 - type: entity
   id: XenoArtifactShatterStructure
@@ -277,25 +289,27 @@
       types:
         Structural: 50
 
-- type: entity
-  id: XenoArtifactPresent
-  parent: BaseXenoArtifactEffect
-  description: Matter creation
-  components:
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: PresentRandom
-          prob: 0.7
-        - id: PresentRandomUnsafe
-          prob: 0.2
-        - id: PresentRandomInsane
-          prob: 0.1
+# Box Change Start - Parity with pre-unification - Presents are. Dangerous.
+# - type: entity
+#   id: XenoArtifactPresent
+#   parent: BaseXenoArtifactEffect
+#   description: Matter creation
+#   components:
+#   - type: XAEApplyComponents
+#     applyIfAlreadyHave: true
+#     refreshOnReactivate: true
+#     components:
+#     - type: EntityTableSpawner
+#       deleteSpawnerAfterSpawn: false
+#       table: !type:GroupSelector
+#         children:
+#         - id: PresentRandom
+#           prob: 0.7
+#         - id: PresentRandomUnsafe
+#           prob: 0.2
+#         - id: PresentRandomInsane
+#           prob: 0.1
+# Box Change End
 
 - type: entity
   id: XenoArtifactMundaneBook
@@ -312,14 +326,16 @@
         children:
         - id: BookRandomStory
         - id: BookRandomStory
-        - id: BookKeelBayWorn
-        - id: BookKeelBay
-        - id: BookCosmicCult
-        - id: BookTenebraeConspiracy
-        - id: BookGatsby
-        - id: BookTEGtorial
-        - id: BookClownLaw
-        - id: BookAgony
+        # Box Change Start - We don't have these prototypes
+        # - id: BookKeelBayWorn
+        # - id: BookKeelBay
+        # - id: BookCosmicCult
+        # - id: BookTenebraeConspiracy
+        # - id: BookGatsby
+        # - id: BookTEGtorial
+        # - id: BookClownLaw
+        # - id: BookAgony
+        # Box Change End
         - id: BookJanitorTale
         - id: BookInspiration
         - id: BookJourney
@@ -352,28 +368,30 @@
         - id: BookTruth
         - id: BookNarsieLegend
 
-- type: entity
-  id: XenoArtifactMagicBook
-  parent: BaseXenoArtifactEffect
-  description: Matter creation
-  components:
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:GroupSelector
-        children:
-        - id: WizardsGrimoire
-        - id: SpawnSpellbook
-        - id: ForceWallSpellbook
-        - id: BlinkBook
-        - id: SmiteBook
-        - id: KnockSpellbook
-        - id: FireballSpellbook
-        - id: SpawnSpaceGreaseSpellbook
-        - id: ScrollRunes
+# Box Change Start - Parity with pre-unification - Don't want these in circulation outside admins. - Reinvestigate after potential Librarian changes?
+# - type: entity
+#   id: XenoArtifactMagicBook
+#   parent: BaseXenoArtifactEffect
+#   description: Matter creation
+#   components:
+#   - type: XAEApplyComponents
+#     applyIfAlreadyHave: true
+#     refreshOnReactivate: true
+#     components:
+#     - type: EntityTableSpawner
+#       deleteSpawnerAfterSpawn: false
+#       table: !type:GroupSelector
+#         children:
+#         - id: WizardsGrimoire
+#         - id: SpawnSpellbook
+#         - id: ForceWallSpellbook
+#         - id: BlinkBook
+#         - id: SmiteBook
+#         - id: KnockSpellbook
+#         - id: FireballSpellbook
+#         - id: SpawnSpaceGreaseSpellbook
+#         - id: ScrollRunes
+# Box Change End
 
 - type: entity
   id: InstantEffectGridKnockdown
@@ -408,22 +426,24 @@
         children:
         - id: DelayedEffectGridKnockdown
 
-- type: entity
-  id: XenoArtifactSupermatter
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Imminent doom
-  components:
-  - type: XAEApplyComponents
-    applyIfAlreadyHave: true
-    refreshOnReactivate: true
-    components:
-    - type: EntityTableSpawner
-      deleteSpawnerAfterSpawn: false
-      table: !type:AllSelector
-        children:
-        - id: PortalSupermatter
-        - id: SupermatterNoAnnouncementSpawner
-        - id: ArtifactWeakInstantEffectGravityWell
+# Box Change Start - We don't have Supermatter yet :(
+# - type: entity
+#   id: XenoArtifactSupermatter
+#   parent: BaseOneTimeXenoArtifactEffect
+#   description: Imminent doom
+#   components:
+#   - type: XAEApplyComponents
+#     applyIfAlreadyHave: true
+#     refreshOnReactivate: true
+#     components:
+#     - type: EntityTableSpawner
+#       deleteSpawnerAfterSpawn: false
+#       table: !type:AllSelector
+#         children:
+#         - id: PortalSupermatter
+#         - id: SupermatterNoAnnouncementSpawner
+#         - id: ArtifactWeakInstantEffectGravityWell
+# Box Change End
 
 - type: entity
   id: XenoArtifactAltar
