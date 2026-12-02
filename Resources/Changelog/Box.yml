@@ -1698,3 +1698,1098 @@
   id: 184
   time: '2026-08-16T21:40:43.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/283
+- author: CollectionOfBones128
+  changes:
+  - message: Players without Round Remove Consent will now always get Savior Clones
+      if a Paradox Clone rolls for them
+    type: Tweak
+  id: 185
+  time: '2026-08-19T00:43:28.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/288
+- author: Dinoguy12349
+  changes:
+  - message: IPCs can eat cloth and trash again
+    type: Fix
+  id: 186
+  time: '2026-08-19T00:43:06.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/284
+- author: Dizzy-Eevee
+  changes:
+  - message: The German accent has been readded (it got lost).
+    type: Fix
+  id: 187
+  time: '2026-08-19T00:40:54.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/290
+- author: Dizzy-Eevee
+  changes:
+  - message: Fixed IPCs having their wounds cauterized by heat damage, including the
+      overheating damage taken from bloodloss.
+    type: Fix
+  id: 188
+  time: '2026-08-19T00:41:15.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/289
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies will no longer stop singing when manually going prone.
+    type: Tweak
+  id: 189
+  time: '2026-08-20T03:13:46.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/269
+- author: Dizzy-Eevee
+  changes:
+  - message: Added buildable benches and sofas which span multiple tiles.
+    type: Add
+  id: 190
+  time: '2026-08-20T03:11:33.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/282
+- author: Dizzy-Eevee
+  changes:
+  - message: Ethyloxyephedrine and diphenylmethylamine will now metabolize in the
+      digestion stage with the same effects as in the bloodstream. In other words,
+      narcolepsy medicine will work properly when taken orally.
+    type: Tweak
+  id: 191
+  time: '2026-08-20T03:09:51.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/281
+- author: Dizzy-Eevee
+  changes:
+  - message: Updated Harpies' sound collection with more sounds from Vox, Scurrets,
+      IPCs, Avali, and Allulalo.
+    type: Add
+  - message: Removed a few human sounds from Harpies' sound collection to create more
+      variety, so you're no longer rolling for 10 human scream sounds against the
+      other species' one each.
+    type: Remove
+  id: 192
+  time: '2026-08-20T04:22:11.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/287
+- author: BlueMoon059
+  changes:
+  - message: In deathmatch, instead of going into a critical state you will now instantly
+      die.
+    type: Tweak
+  - message: In deathmatch, points are now tallied on death and not on entering crit.
+    type: Tweak
+  id: 193
+  time: '2026-08-20T15:52:27.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/285
+- author: CollectionOfBones128
+  changes:
+  - message: '[WizDen] Vox can eat trash again.'
+    type: Fix
+  id: 194
+  time: '2026-08-21T04:32:32.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/291
+- author: CollectionOfBones128
+  changes:
+  - message: Health Analyzers (including MedTeks and Cryopods) now display organ information
+    type: Add
+  id: 195
+  time: '2026-08-24T04:25:04.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/296
+- author: CollectionOfBones128
+  changes:
+  - message: Vox organs are now "Vox, Bionic"
+    type: Tweak
+  - message: IPC organs are now "IPC, Robotic"
+    type: Tweak
+  - message: the Synthetic metabolizer type has been removed
+    type: Remove
+  - message: The "Robotic" and "Bionic" metabolizer types have been added
+    type: Add
+  - message: certain artificial-capable reagents have had their metabolizer type conditions
+      adjusted
+    type: Tweak
+  id: 196
+  time: '2026-08-25T04:31:32.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/300
+- author: Dizzy-Eevee
+  changes:
+  - message: Added whitescale variants of every harpy marking that did not previously
+      have one.
+    type: Add
+  id: 197
+  time: '2026-08-25T04:34:47.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/271
+- author: CollectionOfBones128
+  changes:
+  - message: Hitman was renamed into Contract Killer
+    type: Tweak
+  id: 198
+  time: '2026-08-25T08:01:13.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/301
+- author: CollectionOfBones128
+  changes:
+  - message: Added the Synthetic trait, turning any organic into a biomechanical construct.
+    type: Add
+  - message: Added the Ion Sensitive trait available to IPCs, Vox, and Thaven
+    type: Add
+  id: 199
+  time: '2026-08-29T01:34:44.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/294
+- author: CollectionOfBones128
+  changes:
+  - message: Nukies can no longer roll without admin intervention as they are still
+      in balance testing
+    type: Remove
+  - message: Fixed secret nukies not checking for minimum players
+    type: Fix
+  - message: Survival should feel more balance for our round lengths
+    type: Tweak
+  id: 200
+  time: '2026-08-29T01:34:58.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/302
+- author: Dizzy-Eevee
+  changes:
+  - message: The "job trinket" loadout category is no longer restricted to one item.
+    type: Tweak
+  - message: The lizard plushie job trinkets have had their unlock timers removed.
+    type: Tweak
+  - message: The job-and-department-themed towel trinkets have had their unlock timers
+      reduced to 10 hours.
+    type: Tweak
+  - message: The silver and gold towel trinkets have had their unlock timers reduced
+      to 50 hours and 100 hours respectively.
+    type: Tweak
+  - message: The unobtainable prisoner towel trinket has been removed.
+    type: Remove
+  id: 201
+  time: '2026-09-26T19:11:36.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/303
+- author: CollectionOfBones128
+  changes:
+  - message: 'Added three new salvage weapons: The Proto-Kinetic Sidearm, the Experimental
+      Kinetic Shotgun, and the Experimental Kinetic Rifle!'
+    type: Add
+  - message: the luxury kinetic revolver has been resprited
+    type: Tweak
+  id: 202
+  time: '2026-10-01T16:18:35.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/317
+- author: Dizzy-Eevee
+  changes:
+  - message: Switching between characters will no longer cause certain traits to become
+      deselected.
+    type: Fix
+  id: 203
+  time: '2026-10-02T01:27:57.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/306
+- author: Dizzy-Eevee
+  changes:
+  - message: Added wallpapers, banners, and glow-in-the-dark star decorations. Go
+      decorate those walls!
+    type: Add
+  id: 204
+  time: '2026-10-02T01:32:46.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/309
+- author: Dizzy-Eevee
+  changes:
+  - message: Added Jet Injectors, an hypodermic alternative to Syringes!
+    type: Add
+  - message: Jet Injectors now spawn in Medical Doctor Lockers, as well as being stocked
+      in the NanoMed Plus!
+    type: Add
+  - message: Added Advanced Jet Injectors, with a bigger storage and faster injection
+      times than the base one!
+    type: Add
+  - message: Medical Cyborg Hyposprays now finally have a fillsprite!
+    type: Add
+  - message: Hyposprays and Hypopens now start in their dynamic mode. It functions
+      exactly as the previous Inject/Draw mode.
+    type: Tweak
+  - message: Injectors now inject twice as quick into targets that are lying down
+      for any reason, most notably being buckled on a medical bed or being critical.
+      Before, only critical patients had this luxury.
+    type: Tweak
+  - message: Clumsy now affects syringes when you're self-injecting.
+    type: Tweak
+  - message: Bluespace syringes are now slightly faster when injecting large amounts,
+      usually twice as fast as normal syringes.
+    type: Tweak
+  - message: You can now spill the contents out of hyposprays and jet injectors
+    type: Tweak
+  - message: Fixed Gorlex Hyposprays not showing their fill sprites!
+    type: Fix
+  id: 205
+  time: '2026-10-02T01:31:42.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/263
+- author: Dizzy-Eevee
+  changes:
+  - message: Added a colorful variety of wooden floors, in several new patterns.
+    type: Add
+  id: 206
+  time: '2026-10-02T01:41:03.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/312
+- author: Dizzy-Eevee
+  changes:
+  - message: Added a colour picker and colour palette selector to the Spraypainter's
+      decal menu.
+    type: Add
+  - message: Made a few other tweaks to the Spraypainter's UI as well.
+    type: Tweak
+  id: 207
+  time: '2026-10-02T01:37:48.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/322
+- author: Dizzy-Eevee
+  changes:
+  - message: Added uranium glass tables.
+    type: Add
+  id: 208
+  time: '2026-10-02T16:38:44.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/316
+- author: Dizzy-Eevee
+  changes:
+  - message: "Added tabletop computers\u2014Computers that fit on tables. These can\
+      \ be built from the construction menu, and support all standard console boards."
+    type: Add
+  id: 209
+  time: '2026-10-02T16:37:58.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/308
+- author: Dizzy-Eevee
+  changes:
+  - message: Atmos pipes now have their own construction menu category
+    type: Tweak
+  - message: More atmos devices can now be built directly on alt layers
+    type: Tweak
+  id: 210
+  time: '2026-10-02T16:44:12.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/314
+- author: Dizzy-Eevee
+  changes:
+  - message: Added the guidebookshelf, a bookshelf full of guidebooks (from impstation).
+      For future use in mapping.
+    type: Add
+  id: 211
+  time: '2026-10-02T17:15:52.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/313
+- author: Dizzy-Eevee
+  changes:
+  - message: Added teddy bears, soft and fluffy friends from The Den.
+    type: Add
+  id: 212
+  time: '2026-10-06T01:35:56.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/310
+- author: Dizzy-Eevee
+  changes:
+  - message: When editing loadout item text, you can now choose to copy the text changes
+      (or the entire item) to other roles. Hover over the checkboxes to learn more!
+    type: Add
+  id: 213
+  time: '2026-10-06T01:32:38.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/241
+- author: Dizzy-Eevee
+  changes:
+  - message: Caramexinin now processes in the bloodstream, rather than during digestion,
+      which should make it much more effective at preventing theobromine poisoning.
+    type: Tweak
+  - message: Caramexinin now bypasses the normal 50% volume loss when chemicals transfer
+      from the stomach to the bloodstream.
+    type: Tweak
+  id: 214
+  time: '2026-10-06T01:33:49.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/305
+- author: CollectionOfBones128
+  changes:
+  - message: The Infiltrator jetpack locker now correctly has stealth jetpacks
+    type: Fix
+  - message: WarOps TC bonus has been lowered to 10 TC per Nukie
+    type: Tweak
+  - message: The Nukie Planet Chem Vendor now comes with 10u of Activated Silicon
+    type: Add
+  - message: The Infiltrator now has a Syndicate Communications Console
+    type: Add
+  id: 215
+  time: '2026-10-10T01:32:05.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/326
+- author: DrWhoFan13
+  changes:
+  - message: Opening the slime inventory no longer bugs your inventory
+    type: Fix
+  id: 216
+  time: '2026-10-11T17:01:42.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/329
+- author: SomegnihT
+  changes:
+  - message: IPCs once again have a unique unrevivable text when scanned with a medical
+      scanner.
+    type: Fix
+  id: 217
+  time: '2026-10-15T02:05:01.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/333
+- author: CollectionOfBones128
+  changes:
+  - message: Ninja spawn conditions have been tweaked to be more appropriate and balanced
+    type: Tweak
+  id: 218
+  time: '2026-10-15T02:04:20.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/330
+- author: fossa1212
+  changes:
+  - message: The Quartermaster now spawns with a cargo utility belt instead of a clipboard
+      in their belt slot.
+    type: Tweak
+  id: 219
+  time: '2026-10-16T22:09:31.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/334
+- author: Dizzy-Eevee
+  changes:
+  - message: Added floor-mounted lights, which have unique sprites for each light
+      tube variant.
+    type: Add
+  - message: Added violently purple ultraviolet light tubes.
+    type: Add
+  id: 220
+  time: '2026-10-22T12:45:46.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/311
+- author: Dizzy-Eevee
+  changes:
+  - message: Added napkins, and a container to hold them. These can be printed from
+      an autolathe.
+    type: Add
+  id: 221
+  time: '2026-10-22T12:47:43.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/318
+- author: Dizzy-Eevee
+  changes:
+  - message: Narcoleptic characters will no longer find their messages being lost
+      to the Great Abyss when falling asleep mid-sentence.
+    type: Fix
+  id: 222
+  time: '2026-10-22T12:48:46.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/258
+- author: Dizzy-Eevee
+  changes:
+  - message: Replaced all xeno sprites with RMC's.
+    type: Tweak
+  id: 223
+  time: '2026-10-18T06:54:00.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/335
+- author: CollectionOfBones128
+  changes:
+  - message: The "Raised By" and "Voice Of" traits now set the appropriate typing
+      indicator
+    type: Tweak
+  - message: Added missing "Raised By" and "Voice Of" traits for Allulalo, Avali,
+      Harpies, Rodentia, Thaven, and Vulpkanin
+    type: Add
+  id: 224
+  time: '2026-10-23T02:53:48.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/337
+- author: Dizzy-Eevee
+  changes:
+  - message: Avali have had their natural body temperature reduced, and temperature
+      tolerances adjusted slightly. This should have little to no bearing on normal
+      gameplay.
+    type: Tweak
+  id: 225
+  time: '2026-10-23T02:49:08.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/320
+- author: Dizzy-Eevee
+  changes:
+  - message: Thaven can view their moods again.
+    type: Fix
+  id: 226
+  time: '2026-10-23T10:03:10.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/340
+- author: CollectionOfBones128
+  changes:
+  - message: Arcryox has been removed.
+    type: Remove
+  - message: Cryoxadone has been tweaked, it no longer primarily functions as a discount
+      omnizine
+    type: Tweak
+  - message: Aloxadone has been tweaked, it now functions similarly to how Arcryox
+      did
+    type: Tweak
+  - message: Two new cryo chems, Traumoxadone and Stelloxadone, have been added to
+      replace Arcryox.
+    type: Add
+  id: 227
+  time: '2026-10-23T11:17:51.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/331
+- author: Dizzy-Eevee
+  changes:
+  - message: Added honey, a few foods cooked with it, and the ability to cultivate
+      beehives in hydroponics trays.
+    type: Add
+  id: 228
+  time: '2026-10-23T11:19:44.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/315
+- author: Dizzy-Eevee
+  changes:
+  - message: Avali now have their own blood reagent, rather than reusing Vox blood.
+    type: Add
+  - message: Most Avali organs now have unique sprites.
+    type: Add
+  id: 229
+  time: '2026-10-24T05:28:59.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/319
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies now breathe twice as fast as humans, as originally intended.
+    type: Fix
+  - message: Harpies have had their air quality sensitivity tweaked. They should now
+      suffocate from poor air quality at significantly lower thresholds than other
+      species, without creating a situation where they are constantly taking and immediately
+      healing 1 asphyxiation damage from breathing in their own CO2.
+    type: Tweak
+  id: 230
+  time: '2026-10-24T05:30:28.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/343
+- author: CollectionOfBones128
+  changes:
+  - message: Added the "Artificial Voicebox" trait, giving you the pAI typing indicator
+    type: Add
+  - message: Added the "Damaged Silicon Accent" trait, which corrupts speech based
+      on damage taken
+    type: Add
+  id: 231
+  time: '2026-10-24T05:31:09.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/341
+- author: Dizzy-Eevee
+  changes:
+  - message: Packed now has a Pride-O-Mat.
+    type: Tweak
+  - message: The Spacebucks on Elkridge now has a spacepresso machine instead of a
+      soda dispenser.
+    type: Tweak
+  id: 232
+  time: '2026-10-24T05:40:08.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/345
+- author: CollectionOfBones128
+  changes:
+  - message: Fixed Thaven's breathing metabolism. Thaven should now safely be able
+      to breathe Plasma again.
+    type: Fix
+  id: 233
+  time: '2026-10-25T13:39:11.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/348
+- author: Dizzy-Eevee
+  changes:
+  - message: Added several new varieties of tea, courtesy of Monolith. Bartenders
+      can find a variety pack in their locker (along with teaware in the Booze-O-Mat),
+      and a tea party kit can be ordered from cargo.
+    type: Add
+  id: 234
+  time: '2026-10-25T14:45:02.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/346
+- author: Dizzy-Eevee
+  changes:
+  - message: Melee animations have been overhauled.
+    type: Tweak
+  id: 235
+  time: '2026-10-26T04:40:45.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/338
+- author: CollectionOfBones128
+  changes:
+  - message: Walls and windows now connect more seamlessly
+    type: Tweak
+  id: 236
+  time: '2026-10-27T17:01:28.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/353
+- author: CollectionOfBones128, FancyPlanks
+  changes:
+  - message: Walls and Windows have been resprited, ported from ImpStation
+    type: Tweak
+  id: 237
+  time: '2026-10-26T04:39:51.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/332
+- author: Dizzy-Eevee
+  changes:
+  - message: Anomalies which convert nearby tiles will now also convert nearby walls.
+    type: Add
+  id: 238
+  time: '2026-10-28T06:30:56.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/355
+- author: Dizzy-Eevee
+  changes:
+  - message: Xenonid blood is now its own reagent, which destroys floor tiles it interacts
+      with and causes spacing.
+    type: Add
+  - message: Xenonids now have a chance to splash nearby mobs with acid when damaged,
+      dealing caustic damage.
+    type: Add
+  id: 239
+  time: '2026-10-28T06:51:06.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/351
+- author: Dizzy-Eevee
+  changes:
+  - message: Grappling hooks have been reworked. They are now physics-driven, meaning
+      that they use actual physical forces to retract.
+    type: Tweak
+  - message: The majority of known exploits of grappling hooks have been fixed as
+      a result. You can no longer clip into walls via grappling hook, and you can
+      no longer teleport your friends across the station by having them hook onto
+      an object and stay still.
+    type: Fix
+  id: 240
+  time: '2026-10-28T10:40:45.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/359
+- author: CollectionOfBones128
+  changes:
+  - message: The rules have been updated! Please take the time to read through them.
+    type: Add
+  id: 241
+  time: '2026-10-28T10:50:57.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/360
+- author: Dizzy-Eevee
+  changes:
+  - message: Avali damage visuals now match their blood color. No, we do not know
+      why they were green before.
+    type: Tweak
+  id: 242
+  time: '2026-10-29T08:02:15.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/362
+- author: Dizzy-Eevee
+  changes:
+  - message: Most Harmony-specific branding has been removed.
+    type: Remove
+  id: 243
+  time: '2026-10-29T09:20:15.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/363
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies no longer have human feet.
+    type: Tweak
+  id: 244
+  time: '2026-10-31T19:55:50.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/366
+- author: Dizzy-Eevee
+  changes:
+  - message: The minimum player counts for many events has been lowered to better
+      accommodate Box's typical round size.
+    type: Tweak
+  id: 245
+  time: '2026-11-01T11:20:59.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/364
+- author: Dizzy-Eevee
+  changes:
+  - message: The "random color" teddy bear trinket has been replaced with a handful
+      of preset color options.
+    type: Tweak
+  id: 246
+  time: '2026-11-03T11:51:30.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/367
+- author: Dizzy-Eevee
+  changes:
+  - message: Added lesser drones.
+    type: Add
+  - message: Groups of lesser drones can now spawn from vents.
+    type: Add
+  id: 247
+  time: '2026-11-03T11:51:42.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/361
+- author: Dizzy-Eevee
+  changes:
+  - message: Mobs will now rotate towards the object they're pulling. Mobs that do
+      not use their hands to pull things (like lizards and scurrets) will rotate away,
+      instead.
+    type: Tweak
+  id: 248
+  time: '2026-11-03T11:52:25.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/365
+- author: Dizzy-Eevee
+  changes:
+  - message: Burning entities, bonfires, fireplaces, and fireballs will now emit fancy
+      fire and smoke particle effects.
+    type: Add
+  id: 249
+  time: '2026-11-04T23:10:25.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/368
+- author: Dizzy-Eevee
+  changes:
+  - message: Bonfires will no longer stop emitting particles after going off-screen
+      once.
+    type: Fix
+  id: 250
+  time: '2026-11-06T18:04:28.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/373
+- author: Dizzy-Eevee
+  changes:
+  - message: Candles will no longer give off ill-fitting fire particles when lit.
+    type: Fix
+  id: 251
+  time: '2026-11-08T12:31:28.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/376
+- author: Dizzy-Eevee
+  changes:
+  - message: When pulling, you will no longer be forced to face towards/away from
+      the pulled object while standing still.
+    type: Tweak
+  - message: When pulling mop buckets and the janitorial trolley, you will now face
+      away and pull them behind you.
+    type: Tweak
+  id: 252
+  time: '2026-11-08T17:54:29.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/375
+- author: Dizzy-Eevee
+  changes:
+  - message: The obsolete DAGD and RR consent preferences have been removed. These
+      have been handled via traits for a while now, and were only left in as a precaution.
+    type: Remove
+  id: 253
+  time: '2026-11-09T15:35:52.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/377
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies will no longer make an infernal soul-shattering noise while trying
+      to gamble for the moth chitter sound.
+    type: Remove
+  id: 254
+  time: '2026-11-09T20:35:12.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/381
+- author: fossa1212
+  changes:
+  - message: When pulling most wheeled objects, you will now face away and pull them
+      behind you.
+    type: Tweak
+  id: 255
+  time: '2026-11-10T14:13:00.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/382
+- author: Dizzy-Eevee
+  changes:
+  - message: Powernet consumers like lathes, computers, blenders, centrifuges, electrolyzers,
+      grinders, holopads, microwaves, etc. now have simple dynamic power consumption
+      behavior. When not in use, they will consume either little or no power, and
+      while in use, they will consume a sane amount of power.
+    type: Add
+  id: 256
+  time: '2026-11-11T02:23:04.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/389
+- author: CollectionOfBones128
+  changes:
+  - message: '[Harmony] Bingles can now safely walk over broken glass! Bongle!'
+    type: Tweak
+  - message: '[Harmony] Gives Bingles levels of insulation based on upgrades.'
+    type: Tweak
+  - message: '[Harmony] Bingle pits now always work while weightless.'
+    type: Tweak
+  - message: '[Harmony] Bingle pits can no longer be attacked from the inside.'
+    type: Fix
+  id: 257
+  time: '2026-11-11T18:14:36.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/384
+- author: SomegnihT
+  changes:
+  - message: Poppy the Safety Possum, a new pet for Engineering
+    type: Add
+  id: 258
+  time: '2026-11-11T19:09:58.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/386
+- author: Dizzy-Eevee
+  changes:
+  - message: Xeno queens now have loud, heavy footsteps.
+    type: Add
+  - message: Xenos now deal structural damage (lesser drones do not deal enough to
+      damage reinforced windows)
+    type: Tweak
+  - message: Xenos will no longer be affected when stepping on things like glass shards
+      or banana peels.
+    type: Tweak
+  - message: Xeno queens are no longer too big to fit through doors.
+    type: Tweak
+  id: 259
+  time: '2026-11-12T22:39:51.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/395
+- author: SomegnihT
+  changes:
+  - message: The main room in Packed Atmos now requires Atmos Technicians to make
+      their own distro, waste, and burn mix pipes.
+    type: Tweak
+  - message: The TEG burn chamber is no longer directly connected to the station and
+      now by default has a way to flush gas from the burn chamber.
+    type: Tweak
+  - message: Atmos now has 2 stacks of steel that can be used.
+    type: Add
+  id: 260
+  time: '2026-11-13T01:08:32.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/393
+- author: Dizzy-Eevee
+  changes:
+  - message: Wizden content has been merged up to end of January 2026. New content
+      includes handheld reagent grinder equivalents, a paper centrifuge, a map of
+      the target station for nukies, an overhaul of camera UI, and a bonfire with
+      a stake to buckle mobs to. Please do not burn Pun-Pun.
+    type: Add
+  - message: 'Upstream divergence: Tritium energy production remains unchanged'
+    type: Tweak
+  - message: 'Upstream divergence: Towel and job lizard plushie trinkets have not
+      been removeed'
+    type: Tweak
+  - message: 'Upstream divergence: Roundstart medical equipment has not been changed.'
+    type: Tweak
+  - message: 'Upstream divergence: The uplink remains largely unchanged, pending a
+      potential Box-specific overhaul. Weapon bundles retain their ammo, the Python
+      has not been removed, etc.'
+    type: Tweak
+  - message: 'Upstream divergence: The medical cyborg''s modules remain mostly unchanged,
+      beyond the addition of an advanced jet injector to the chemical module, and
+      replacing its vials with beakers.'
+    type: Tweak
+  - message: 'Upstream divergence: The chameleon projectors purchasable from the uplink
+      or from thief satchels are not battery-powered.'
+    type: Tweak
+  - message: 'Upstream divergence: LOOC chat is still called LOOC.'
+    type: Tweak
+  - message: 'Upstream divergence: Mimes still have the NanoTask and Notekeeper apps
+      on their PDAs.'
+    type: Tweak
+  - message: 'Upstream divergence: Visitor shuttles have not been removed.'
+    type: Tweak
+  - message: The borg chemical module now has a health analyzer.
+    type: Add
+  id: 261
+  time: '2026-11-17T17:32:30.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/397
+- author: Dizzy-Eevee
+  changes:
+  - message: Added string lights, which take light bulbs and can be built on walls.
+    type: Add
+  id: 262
+  time: '2026-11-17T23:38:10.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/399
+- author: Dizzy-Eevee
+  changes:
+  - message: Added the lyrebird implanter, which allows harpies to use DAW sounds.
+      It can be crafted using a DAW circuit board and the instruments that would be
+      required to build one.
+    type: Add
+  - message: Added an implanter that allows harpies to use the weh-pet instrument.
+      It can be found as extremely rare maintenance loot.
+    type: Add
+  id: 263
+  time: '2026-11-18T00:21:23.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/350
+- author: Dizzy-Eevee
+  changes:
+  - message: Gibbed mobs will now spray a shower of blood particles.
+    type: Add
+  id: 264
+  time: '2026-11-18T00:21:36.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/398
+- author: Dizzy-Eevee
+  changes:
+  - message: Lesser drones now have less health, and will spawn in slightly smaller
+      packs.
+    type: Tweak
+  id: 265
+  time: '2026-11-18T01:08:38.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/400
+- author: Dizzy-Eevee
+  changes:
+  - message: Spiders and slimes will now spawn from vents in slightly larger packs.
+    type: Tweak
+  id: 266
+  time: '2026-11-18T21:20:22.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/401
+- author: CollectionOfBones128
+  changes:
+  - message: Learner Roles can no longer be the target of antag objectives (Technical
+      Assistant, Supply Assistant, Research Assistant, Medical Intern, and Security
+      Cadet)
+    type: Tweak
+  id: 267
+  time: '2026-11-21T02:45:07.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/405
+- author: Dizzy-Eevee
+  changes:
+  - message: Xeno acid sprays now have a visual effect.
+    type: Tweak
+  id: 268
+  time: '2026-11-21T04:28:23.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/404
+- author: CollectionOfBones128
+  changes:
+  - message: Added the "Lethal Intent" trait, an opt-in for rolling Round Removal
+      objectives as an Antagonist
+    type: Add
+  id: 269
+  time: '2026-11-21T04:41:24.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/406
+- author: Dizzy-Eevee
+  changes:
+  - message: Emergency flares will no longer flicker violently when fading out, because
+      eye strain is bad.
+    type: Tweak
+  id: 270
+  time: '2026-11-23T21:19:30.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/407
+- author: Dizzy-Eevee
+  changes:
+  - message: The giant yellow wreck with no enemies and minimal worthwhile loot will
+      no longer spawn.
+    type: Remove
+  id: 271
+  time: '2026-11-25T01:49:14.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/411
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies now have the ability to fly, at the cost of stamina and the inability
+      to use their hands.
+    type: Add
+  id: 272
+  time: '2026-11-25T01:51:16.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/356
+- author: Dizzy-Eevee
+  changes:
+  - message: Vulpkanin will no longer randomly spill their drinks.
+    type: Remove
+  - message: Added the "Messy Drinker" trait, available for all species.
+    type: Add
+  id: 273
+  time: '2026-11-25T01:50:08.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/413
+- author: Dizzy-Eevee
+  changes:
+  - message: The "steal LAMPs" thief objective will no longer roll.
+    type: Remove
+  - message: The "steal the prime cut corgi meat" syndicate agent/blood bound objective
+      will no longer roll.
+    type: Remove
+  id: 274
+  time: '2026-11-25T02:17:39.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/412
+- author: Dizzy-Eevee
+  changes:
+  - message: The cargo bounty for 5 instruments will no longer allow you to sell live
+      harpies at the ATS.
+    type: Tweak
+  id: 275
+  time: '2026-11-25T23:10:52.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/420
+- author: SomegnihT
+  changes:
+  - message: IPCs now say they melt into scrap when reaching 2000 heat damage.
+    type: Add
+  id: 276
+  time: '2026-11-25T23:10:16.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/416
+- author: Dizzy-Eevee
+  changes:
+  - message: Removed the cargo bounties for lungs, a brain, and a clown costume.
+    type: Remove
+  - message: The cargo bounty for organs has been rebalanced to account for organs
+      now dropping when animals are butchered, instead of just when they are gibbed.
+      The chef will probably be relieved to hand them over.
+    type: Tweak
+  - message: Many cargo bounty descriptions have been rewritten for tone, or because
+      they were simply terrible.
+    type: Tweak
+  id: 277
+  time: '2026-11-26T22:43:14.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/419
+- author: CollectionOfBones128
+  changes:
+  - message: Certain items now explicitly say if they are for the CO or if they are
+      exclusive for the Captain
+    type: Tweak
+  - message: The CO and the XO now have stamps, which can be found in the Captain's
+      Locker
+    type: Add
+  - message: The ID Console now has a preset for the CO
+    type: Add
+  - message: The Captain's Locker will no longer spawn a skull at 15 pop
+    type: Remove
+  id: 278
+  time: '2026-11-26T23:11:17.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/421
+- author: CollectionOfBones128, fossa1212
+  changes:
+  - message: Added a new PKA, The Xeno Shard Accelerator. It has a unique ammo mechanic
+      and can be found on wrecks and the Red Rock Asteroid.
+    type: Add
+  id: 279
+  time: '2026-11-27T00:23:45.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/336
+- author: CollectionOfBones128
+  changes:
+  - message: Non-crew antagonists (Nukies, Ninja, Wizard, LoneOp, etc.) are now automatically
+      excluded from target pools
+    type: Tweak
+  - message: Paradox Clones cannot generate for Learner Roles, Non-crew antagonists,
+      or anyone with the Untouchable trait
+    type: Tweak
+  - message: Added the Untouchable trait, a Passenger-only trait that excludes someone
+      from target pools
+    type: Add
+  id: 280
+  time: '2026-11-27T00:24:17.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/408
+- author: Dizzy-Eevee
+  changes:
+  - message: The lipid extractor has been removed.
+    type: Remove
+  - message: The variety cube box has been removed from the ChefVend and chef's locker.
+    type: Remove
+  - message: A box has been added to the ChefVend and chef's locker containing a mix
+      of cow, goat, pig, duck, and chicken cubes.
+    type: Add
+  - message: The biogenerator can now print meat directly.
+    type: Add
+  - message: The biocube fabricator can now print pig, duck, and chicken cubes.
+    type: Add
+  - message: The costs of meat-yielding animal cubes from the biocube fabricator have
+      been rebalanced. Generally, the biocube fabricator costs 16 biomass per piece
+      of meat, offering more variety at a ~20% discount vs printing meat directly
+      from the biofabricator.
+    type: Tweak
+  - message: The price of ordering meat-yielding animals from cargo has been drastically
+      reduced across the board.
+    type: Tweak
+  - message: Monkeys, kobolds, and scurrets now give unique meat when butchered that
+      cannot be used in most recipes, just like humans do.
+    type: Tweak
+  - message: Scurret corpses are no longer edible
+    type: Tweak
+  - message: You can no longer "launder" human meat by slicing it into perfectly edible
+      meat cutlets.
+    type: Tweak
+  id: 281
+  time: '2026-11-27T00:24:45.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/417
+- author: CollectionOfBones128
+  changes:
+  - message: All pills will now be capable of OD again.
+    type: Tweak
+  id: 282
+  time: '2026-11-27T18:52:33.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/425
+- author: Dizzy-Eevee
+  changes:
+  - message: Harmony's C4 nerf has been reverted. C4 is now slightly more powerful
+      than a seismic charge, fully destroying two  layers of reinforced walls and
+      breaking the third down to girders (where seismic charges leave the third intact).
+    type: Tweak
+  - message: Removed the X4 bundle.
+    type: Remove
+  id: 283
+  time: '2026-11-27T21:17:15.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/426
+- author: Dizzy-Eevee
+  changes:
+  - message: Clothing can now be stained with reagents from a variety of sources including
+      slipping in puddles, vomiting, and bleeding. You can remove the stains from
+      your clothes by holding them in hand and clicking the "wring out" verb. Certain
+      clothing (such as jackets and hardsuits) will block stains from affecting layers
+      of clothing beneath them.
+    type: Add
+  - message: Added washing machines, which can clean up to 5 pieces of clothing at
+      once, faster than cleaning a single piece by hand.
+    type: Add
+  id: 284
+  time: '2026-11-27T21:52:24.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/423
+- author: Dizzy-Eevee
+  changes:
+  - message: Harpies can now chirp, chime, ping, buzz, and buzz twice.
+    type: Add
+  - message: Added xenoborg and syndicate borg sounds to harpy emotes.
+    type: Tweak
+  id: 285
+  time: '2026-11-27T22:48:49.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/427
+- author: BlueMoon059
+  changes:
+  - message: Xenotech Voicebox trait added - a trait which replaces an IPC's voice
+      and emotes with a xenoborgs.
+    type: Add
+  id: 286
+  time: '2026-11-28T00:01:50.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/409
+- author: CollectionOfBones128
+  changes:
+  - message: Foaming Agent now needs Fluorosurfactant as another ingredient
+    type: Tweak
+  id: 287
+  time: '2026-11-28T03:08:10.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/428
+- author: dragydevi
+  changes:
+  - message: (Harmony) Removed Blood Bound's ability to convert Traitors, Nukies and
+      other solo and team antagonists
+    type: Remove
+  id: 288
+  time: '2026-11-29T03:31:04.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/430
+- author: AraiMaia, Dizzy-Eevee, CollectionOfBones128
+  changes:
+  - message: Puddles of flammable reagents can now be lit on fire.
+    type: Add
+  - message: Walls can now be stained from reagent spills. You can intentionally stain
+      walls by using a reagent container on them. Walls stained with flammable reagents
+      can catch fire. Stained walls can be cleaned with soap.
+    type: Add
+  - message: Added firefighter's foam a reagent designed to counteract chemical fires.
+    type: Add
+  - message: Added monoammonium cryonate, a reagent designed to counteract both chemical
+      and gas fires.
+    type: Add
+  - message: Red fire extinguishers now contain firefighter's foam instead of water.
+    type: Tweak
+  - message: Added high-capacity atmos fire extinguishers, which spawn in atmos tech's
+      lockers and are filled with monoammonium cryonate.
+    type: Add
+  - message: Gorlex matchboxes can now be purchased from the uplink for 1TC.
+    type: Add
+  - message: Water is no longer capable of extinguishing gas fires.
+    type: Remove
+  id: 289
+  time: '2026-11-29T04:01:49.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/429
+- author: Dizzy-Eevee
+  changes:
+  - message: Firebots have been equipped with firefighter's foam and trained to seek
+      out chemical fires.
+    type: Tweak
+  id: 290
+  time: '2026-11-29T19:36:55.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/431
+- author: BlueMoon059
+  changes:
+  - message: All maps have been updated to include a laundromat.
+    type: Add
+  id: 291
+  time: '2026-11-30T00:00:31.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/433
+- author: BlueMoon059
+  changes:
+  - message: Adjusts audio for the hostile vent critters event.
+    type: Tweak
+  id: 292
+  time: '2026-11-30T02:26:10.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/434
+- author: CollectionOfBones128
+  changes:
+  - message: Crew no longer has access to mindshields. Command and Security do not
+      spawn with Mindshields
+    type: Remove
+  - message: Mindshields have been renamed to CentComm IFF Implants
+    type: Tweak
+  - message: Initial Bloodbound can convert Command with a long do-after. The Captain,
+      members of the Security department, and Learner Roles can never be converted.
+    type: Tweak
+  id: 293
+  time: '2026-11-30T17:24:06.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/436
+- author: Dizzy-Eevee
+  changes:
+  - message: Santa anomaly is back!
+    type: Add
+  id: 294
+  time: '2026-11-30T23:06:04.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/414
+- author: BlueMoon059
+  changes:
+  - message: Removes dropship.ogg from the lobby playlist.
+    type: Remove
+  id: 295
+  time: '2026-12-01T01:37:25.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/438
+- author: BlueMoon059
+  changes:
+  - message: Research disks can now be inserted into the R&D console to obtain their
+      points.
+    type: Add
+  id: 296
+  time: '2026-12-02T02:41:06.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/441

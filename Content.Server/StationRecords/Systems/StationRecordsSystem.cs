@@ -12,6 +12,7 @@ using Content.Shared.StationRecords;
 using Robust.Shared.Enums;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
+using Content.Shared._Box.Traits; // Box Change - Misfit - Add synthetic to search
 
 namespace Content.Server.StationRecords.Systems;
 
@@ -96,8 +97,9 @@ public sealed class StationRecordsSystem : SharedStationRecordsSystem
 
         TryComp<FingerprintComponent>(player, out var fingerprintComponent);
         TryComp<DnaComponent>(player, out var dnaComponent);
+        TryComp<SpeciesAffixComponent>(player, out var affixComponent); // Box Change - Misfit - Species Prefix (Synth Trait) // Box Change - Custom Species Affixes
 
-        CreateGeneralRecord(station, idUid.Value, profile.Name, profile.Age, profile.Species, profile.Gender, jobId, fingerprintComponent?.Fingerprint, dnaComponent?.DNA, profile, records);
+        CreateGeneralRecord(station, idUid.Value, profile.Name, profile.Age, profile.Species, profile.Gender, jobId, fingerprintComponent?.Fingerprint, dnaComponent?.DNA, affixComponent?.Affix, profile, records); // Box Change - Misfit - Species Prefix (Synth Trait) // Box Change - Custom Species Affixes
     }
 
 
@@ -138,6 +140,7 @@ public sealed class StationRecordsSystem : SharedStationRecordsSystem
         string jobId,
         string? mobFingerprint,
         string? dna,
+        string? speciesAffix, // Box Change - Misfit - Add synthetic to species record // Box Change - Custom Species Affixes
         HumanoidCharacterProfile profile,
         StationRecordsComponent records)
     {
@@ -163,7 +166,8 @@ public sealed class StationRecordsSystem : SharedStationRecordsSystem
             Gender = gender,
             DisplayPriority = jobPrototype.RealDisplayWeight,
             Fingerprint = mobFingerprint,
-            DNA = dna
+            DNA = dna,
+            SpeciesAffix = speciesAffix, // Box Change - Misfit - Add synthetic to species record // Box Change - Custom Species Affixes
         };
 
         var key = AddRecordEntry(station, record);
@@ -341,7 +345,9 @@ public sealed class StationRecordsSystem : SharedStationRecordsSystem
             StationRecordFilterType.Job =>
                 !someRecord.JobTitle.ToLower().Contains(filterLowerCaseValue),
             StationRecordFilterType.Species =>
-                !someRecord.Species.ToLower().Contains(filterLowerCaseValue),
+                someRecord.SpeciesAffix != null // Misfit - Add synthetic to species record searching // Box Change - Custom Species Affixes
+                    ? !Loc.GetString(someRecord.SpeciesAffix, ("species", someRecord.Species)).ToLower().Contains(filterLowerCaseValue)
+                    : !someRecord.Species.ToLower().Contains(filterLowerCaseValue),
             StationRecordFilterType.Prints => someRecord.Fingerprint != null
                 && IsFilterWithSomeCodeValue(someRecord.Fingerprint, filterLowerCaseValue),
             StationRecordFilterType.DNA => someRecord.DNA != null

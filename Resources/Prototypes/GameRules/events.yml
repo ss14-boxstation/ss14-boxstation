@@ -24,6 +24,7 @@
     - id: SpiderClownSpawn
     - id: SpiderSpawn
     - id: CarpMigration # Harmony Change
+    - id: LesserDroneSpawn # Box Change: Lesser drones
     - id: VentClog
 
 - type: entityTable
@@ -147,7 +148,7 @@
   - type: StationEvent
     weight: 7
     duration: 1
-    minimumPlayers: 15
+    minimumPlayers: 10 # Box Change: 15 -> 10
   - type: BreakerFlipRule
 
 - type: entity
@@ -229,7 +230,7 @@
     duration: null
     earliestStart: 30
     reoccurrenceDelay: 40 # Harmony 20 -> 40
-    minimumPlayers: 10 # Box 30 -> 10
+    minimumPlayers: 15 # Box 30 -> 15
   - type: SpaceSpawnRule
   - type: AntagLoadProfileRule
   - type: AntagObjectives
@@ -249,7 +250,7 @@
       pickPlayer: false
       startingGear: SpaceNinjaGear
       roleLoadout:
-      - RoleSurvivalEVA
+      - RoleSurvivalSpaceNinja
       briefing:
         text: ninja-role-greeting
         color: Green
@@ -267,6 +268,7 @@
         - NamesNinjaTitle
         - NamesNinja
         nameFormat: name-format-ninja
+      - type: NoAntagTarget # Box Change - Ninjas can't be targets
       mindRoles:
       - MindRoleNinja
   - type: DynamicRuleCost
@@ -286,6 +288,13 @@
     objectiveBlacklist:
       tags:
       - ParadoxCloneObjectiveBlacklist
+  # Box Change Start - Add support to filter out people who can't be targets, like Learners and Nukies
+    filters:
+    - !type:BodyMindBlacklistFilter
+      blacklist:
+        components:
+        - NoAntagTarget
+  # Box Change End
 # Box Change Start - Imp - Saviour PDox
   # - type: AntagObjectives
   #   objectives:
@@ -364,6 +373,7 @@
         - NamesWizardFirst
         - NamesWizardLast
         nameFormat: name-format-wizard
+      - type: NoAntagTarget # Box Change - Wizards can't be targets
       mindRoles:
       - MindRoleWizard
 
@@ -395,7 +405,7 @@
   components:
   - type: StationEvent
     earliestStart: 15
-    minimumPlayers: 15
+    minimumPlayers: 10 # Box Change: 15 -> 10
     weight: 7
     duration: 240
   - type: KudzuGrowthRule
@@ -453,7 +463,7 @@
     startAudio:
       path: /Audio/Announcements/attention.ogg
     earliestStart: 15
-    minimumPlayers: 15
+    minimumPlayers: 10 # Box Change: 15 -> 10
     weight: 5
     duration: 50 # Delta V Change
   - type: VentClogRule
@@ -465,12 +475,13 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
-    minimumPlayers: 15
+    minimumPlayers: 10 # Box Change: 15 -> 10
     weight: 5
     duration: 30 # DeltaV: was 60, used as a delay now
   - type: VentCrittersRule
+    playerRatio: 15 # Box Change: Reduce to 15 from default of 25.
     table: !type:GroupSelector # DeltaV: EntityTable instead of spawn entries
       children:
       - id: MobAdultSlimesBlueAngry
@@ -484,7 +495,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
     minimumPlayers: 15
     weight: 5
@@ -503,12 +514,13 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
-    minimumPlayers: 15
+    minimumPlayers: 10 # Box Change: 15 -> 10
     weight: 5
     duration: 30 # DeltaV: was 60, used as a delay now
   - type: VentCrittersRule
+    playerRatio: 15 # Box Change: Reduce to 15 from default of 25.
     table: # DeltaV: EntityTable instead of spawn entries
       id: MobGiantSpiderAngry
 
@@ -519,7 +531,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/attention.ogg
+      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
     minimumPlayers: 20
     weight: 1.5
@@ -597,6 +609,7 @@
       - type: NpcFactionMember
         factions:
         - Syndicate
+      - type: NoAntagTarget # Box Change - Nukies can't be targets
       mindRoles:
       - MindRoleLoneops
   - type: DynamicRuleCost

@@ -25,6 +25,7 @@
       children:
       - id: BoxBeanbag
       - id: RagItem
+    - id: BoxTeaPouches # Box Change: Add a box of tea pouches so we don't need to fit another full-tile machine into every bar
 
 #- type: entity
 #  id: LockerFormalFilled
@@ -45,7 +46,10 @@
   id: FillClosetChef
   table: !type:AllSelector
     children:
-    - id: VariantCubeBox
+    # Start Box Change: Replace monkey cubes with something more normal
+    #- id: VariantCubeBox
+    - id: ChefCubeBox
+    # End Box Change
     - id: SprayBottleWater
     - id: FoodBoxCloth
     - id: ReagentContainerSugar

@@ -15,6 +15,17 @@
   access:
   - Medical
   - Maintenance
+  # Box Change Start - Learner Role Tweaks
+  extendedAccess:
+  - Chemistry
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagTarget
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Learner Roles should not be valid for BB
+  # Box Change End
 
 - type: startingGear
   id: MedicalInternGear

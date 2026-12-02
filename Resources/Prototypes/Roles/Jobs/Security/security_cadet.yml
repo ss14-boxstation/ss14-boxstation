@@ -21,8 +21,18 @@
   - External
   - Cryogenics
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Box Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Cadet should not be valid for BB
+  # Box Change End
+  # Box Change Start - Learner Role Tweaks
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagTarget # Cadets are probably gonna get shot anyway, no need for them to also be Targeted
+  # Box Change End
 
 - type: startingGear
   id: SecurityCadetGear

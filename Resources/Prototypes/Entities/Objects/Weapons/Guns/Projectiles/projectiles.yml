@@ -63,8 +63,8 @@
       shader: unshaded
   - type: Physics
     bodyType: Dynamic
-    linearDamping: 0
-    angularDamping: 0
+  - type: TileFrictionModifier
+    modifier: 0
   - type: Fixtures
     fixtures:
       projectile:
@@ -532,7 +532,8 @@
     heat: -50000
 
 - type: entity
-  id: BulletKinetic
+  abstract: true # Box Change - PKA Expansion
+  id: WizDenBulletKinetic # Box Change - BulletKinetic > WizDenBulletKinetic - PKA Expansion
   name: kinetic bolt
   parent: BaseBullet
   categories: [ HideSpawnMenu ]
@@ -560,7 +561,8 @@
   - type: PressureProjectile # Harmony change - DeltaV PKA Rework
 
 - type: entity
-  id: BulletKineticShuttle
+  abstract: true # Box Change - PKA Expansion
+  id: WizDenBulletKineticShuttle # Box Change - BulletKineticShuttle > WizDenBulletKineticShuttle - PKA Expansion
   parent: BaseBullet
   categories: [ HideSpawnMenu ]
   components:
@@ -1025,8 +1027,8 @@
   - type: Clickable
   - type: Physics
     bodyType: Dynamic
-    linearDamping: 0
-    angularDamping: 0
+  - type: TileFrictionModifier
+    modifier: 0
   - type: TimedDespawn
     lifetime: 10
   - type: Projectile
@@ -1109,8 +1111,8 @@
         - state: hook
     - type: Physics
       bodyType: Dynamic
-      linearDamping: 0
-      angularDamping: 0
+    - type: TileFrictionModifier
+      modifier: 0
     - type: Projectile
       deleteOnCollide: false
       damage:

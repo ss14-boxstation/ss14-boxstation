@@ -38,16 +38,16 @@
   - type: ComplexInteraction
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/burrower.rsi
+    sprite: _RMC14/Xenonids/Burrower/burrower.rsi # Box Change: RMC Xeno sprites
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: running
+      state: alive # Box Channge: RMC Xeno sprites
   - type: Fixtures
     fixtures:
       fix1:
         shape:
           !type:PhysShapeCircle
-          radius: 0.25
+          radius: 0.35 # Box Change: Larger base fixture to account for RMC sprites
         density: 1000
         mask:
         - MobMask
@@ -69,7 +69,7 @@
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
-      - ReagentId: FluorosulfuricAcid
+      - ReagentId: XenonidBlood # Box Change: FluorosulfuricAcid -> XenonidBlood
         Quantity: 650
   - type: MeleeWeapon
     altDisarm: false
@@ -80,15 +80,20 @@
     damage:
       groups:
         Brute: 6
+      # Start Box Change: Add structural damage
+      types:
+        Structural: 20
+      # End Box Change
   - type: DamageStateVisuals
     states:
       Alive:
-        Base: running
+        Base: alive # Box Channge: RMC Xeno sprites
       Critical:
         Base: crit
       Dead:
         Base: dead
   - type: Puller
+    needsHands: false # Box Change: Let xenos pull (they don't have hands)
   - type: Butcherable
     butcheringType: Spike
     spawned:
@@ -121,6 +126,13 @@
     molsPerSecondPerUnitMass: 0.0005
   - type: Speech
     speechVerb: LargeMob
+  - type: ProtectedFromStepTriggers # Box Change: Don't get damaged by walking over glass shards
+  # Start Box Change: RMC acid blood splash 
+  - type: AcidBloodSplash
+    damage:
+      types:
+        Caustic: 25
+  # End Box Change
 
 - type: entity
   name: praetorian
@@ -129,11 +141,11 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/praetorian.rsi
-    offset: 0,0.4
+    sprite: _RMC14/Xenonids/Praetorian/praetorian.rsi # Box Change: RMC Xeno sprites
+    offset: 0,0 # Box Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: running
+      state: alive # Box Channge: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -162,11 +174,11 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/drone.rsi
-    offset: 0,0.2
+    sprite: _RMC14/Xenonids/Drone/drone.rsi # Box Change: RMC Xeno sprites
+    offset: 0,0 # Box Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: running
+      state: alive # Box Channge: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -178,6 +190,10 @@
     damage:
       groups:
         Brute: 6
+      # Start Box Change: Add structural damage
+      types:
+        Structural: 5
+      # End Box Change
   - type: MovementSpeedModifier
     baseSprintSpeed: 4
   - type: Fixtures
@@ -199,11 +215,11 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/queen.rsi
-    offset: 0,0.4
+    sprite: _RMC14/Xenonids/Queen/queen.rsi # Box Change: RMC Xeno sprites
+    offset: 0,0 # Box Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: running
+      state: alive # Box Channge: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -216,6 +232,10 @@
     damage:
      groups:
        Brute: 12
+     # Start Box Change: Add structural damage
+     types:
+       Structural: 30
+     # End Box Change
   - type: Fixtures
     fixtures:
       fix1:
@@ -227,9 +247,18 @@
         - MobMask
         layer:
         - MobLayer
-  - type: Tag
-    tags:
-    - CannotSuicide
+  # Start Box Change: Don't override tags
+  #- type: Tag
+  #  tags:
+  #  - CannotSuicide
+  # End Box Change
+  # Start Box Change: Queen Footsteps
+  - type: FootstepModifier
+    footstepSoundCollection:
+      collection: XenoFootstepLarge
+      params:
+        volume: 0
+  # End Box Change
 
 - type: entity
   name: ravager
@@ -238,11 +267,11 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/ravager.rsi
-    offset: 0,0.5
+    sprite: _RMC14/Xenonids/Ravager/ravager.rsi # Box Change: RMC Xeno sprites
+    offset: 0,0 # Box Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: running
+      state: alive # Box Channge: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -253,6 +282,10 @@
     damage:
      groups:
        Brute: 10
+     # Start Box Change: Add structural damage
+     types:
+       Structural: 30
+     # End Box Change
   - type: SlowOnDamage
     speedModifierThresholds:
       50: 0.7
@@ -275,23 +308,27 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/runner.rsi
-    offset: 0,0.6
+    sprite: _RMC14/Xenonids/Runner/runner.rsi # Box Change: RMC Xeno sprites
+    offset: 0,0 # Box Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: running
+      state: alive # Box Channge: RMC Xeno sprites
   - type: MovementSpeedModifier
     baseSprintSpeed: 6.0
   - type: MeleeWeapon
     damage:
      groups:
        Brute: 5
+     # Start Box Change: Add structural damage
+     types:
+       Structural: 20
+     # End Box Change
   - type: Fixtures
     fixtures:
       fix1:
         shape:
           !type:PhysShapeCircle
-          radius: 0.35
+          radius: 0.40 # Box Change: 0.35 -> 0.40
         density: 235
         mask:
         - MobMask
@@ -305,8 +342,8 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/rouny.rsi
-    offset: 0,0.6
+    sprite: _RMC14/Xenonids/Rouny/rouny.rsi # Box Change: RMC Xeno sprites
+    offset: 0,0 # Box Change: Remove offset
   - type: Butcherable
     butcheringType: Spike
     spawned:
@@ -320,11 +357,11 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: Mobs/Aliens/Xenos/spitter.rsi
-    offset: 0,0.3
+    sprite: _RMC14/Xenonids/Spitter/spitter.rsi # Box Change: RMC Xeno sprites
+    offset: 0,0 # Box Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: running
+      state: alive # Box Channge: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -497,7 +534,7 @@
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
-      - ReagentId: FluorosulfuricAcid
+      - ReagentId: XenonidBloodWeak # Box Change: FluorosulfuricAcid -> XenonidBloodWeak
         Quantity: 300
   - type: MeleeWeapon
     altDisarm: false
@@ -517,6 +554,7 @@
       Dead:
         Base: dead
   - type: Puller
+    needsHands: false # Box Change: Let xenos pull (they don't have hands)
   - type: Butcherable
     butcheringType: Spike
     spawned:

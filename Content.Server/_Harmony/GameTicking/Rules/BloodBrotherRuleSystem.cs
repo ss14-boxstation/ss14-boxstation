@@ -1,4 +1,5 @@
 using System.Diagnostics.CodeAnalysis;
+using Content.Server._Box.Antag.Components; // Box Change - Mindshield Rework
 using Content.Server._Harmony.GameTicking.Rules.Components;
 using Content.Server._Harmony.Objectives.Components;
 using Content.Server.Actions;
@@ -11,6 +12,7 @@ using Content.Server.Objectives.Components;
 using Content.Server.Objectives.Systems;
 using Content.Server.Popups;
 using Content.Server.Preferences.Managers;
+using Content.Server.Revolutionary.Components; // Box Change - Command Conversion
 using Content.Server.Roles;
 using Content.Server.Stunnable;
 using Content.Shared._Harmony.BloodBrothers.Components;
@@ -18,14 +20,19 @@ using Content.Shared._Harmony.Roles.Components;
 using Content.Shared.Database;
 using Content.Shared.Humanoid;
 using Content.Shared.IdentityManagement;
+using Content.Shared.Mind;
 using Content.Shared.Mindshield.Components;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.NPC.Systems;
 using Content.Shared.Popups;
 using Content.Shared.Roles.Components;
+using Content.Shared.Roles.RoleCodeword;
 using Content.Shared.Zombies;
 using Robust.Server.Player;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using Content.Shared.DoAfter; // Box Change - Command Conversion
+using Content.Shared._Box.BloodBound; // Box Change - Command Conversion
 
 namespace Content.Server._Harmony.GameTicking.Rules;
 
@@ -45,6 +52,10 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
     [Dependency] private readonly RoleSystem _roleSystem = default!;
     [Dependency] private readonly StunSystem _stunSystem = default!;
     [Dependency] private readonly TargetObjectiveSystem _targetObjectiveSystem = default!;
+    [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!; // Box Change - Command conversion
+
+    private static readonly ProtoId<RoleTypePrototype>[] Filter =
+        {"SoloAntagonist", "TeamAntagonist"}; // Traitors and Nukies and other team antags like... bingles?
 
     public override void Initialize()
     {
@@ -53,6 +64,7 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
         SubscribeLocalEvent<BloodBrotherRuleComponent, ObjectivesTextPrependEvent>(OnObjectivesTextPrepend);
         SubscribeLocalEvent<InitialBloodBrotherComponent, BloodBrotherConvertActionEvent>(OnBloodBrotherConvert);
         SubscribeLocalEvent<InitialBloodBrotherComponent, BloodBrotherCheckConvertActionEvent>(OnBloodBrotherCheckConvert);
+        SubscribeLocalEvent<InitialBloodBrotherComponent, BloodBoundConversionDoafterEvent>(OnBloodBoundConversionDoafter); // Box Change - Command Conversion
     }
 
     private void OnObjectivesTextPrepend(Entity<BloodBrotherRuleComponent> entity, ref ObjectivesTextPrependEvent args)
@@ -109,16 +121,52 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
             return;
         }
 
+    // Box Change Start - BB Command Conversion
+        var doAfterLength = HasComp<CommandStaffComponent>(args.Target)
+            ? entity.Comp.CommandConversionTime
+            : entity.Comp.ConversionTime;
+
+        var doAfterTime = TimeSpan.FromSeconds(doAfterLength);
+
+        _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, entity, doAfterTime, new BloodBoundConversionDoafterEvent(), entity, target: args.Target, used: entity)
+        {
+            BreakOnMove = true,
+        });
+
+        if (doAfterLength != 0) // Only show it if there's a doafter that can be cancelled
+        {
+            _popupSystem.PopupEntity(
+                Loc.GetString(entity.Comp.ConversionAttemptText, ("converter", Identity.Entity(entity, _entityManager))),
+                args.Target,
+                args.Target,
+                PopupType.LargeCaution);
+        }
+    }
+
+    private void OnBloodBoundConversionDoafter(Entity<InitialBloodBrotherComponent> entity, ref BloodBoundConversionDoafterEvent args)
+    {
+        if (args.Handled || args.Cancelled)
+            return;
+
+        if (!TryComp<BloodBrotherComponent>(entity, out var originalComponent))
+            return;
+
+        if (args.Args.Target == null)
+            return;
+
+        var target = (EntityUid)args.Args.Target;
+        // Box Change End
+
         if (!_mindSystem.TryGetMind(entity, out var mindId, out var mind))
             return;
 
-        if (!_mindSystem.TryGetMind(args.Target, out var targetMindId, out var targetMind))
+        if (!_mindSystem.TryGetMind(target, out var targetMindId, out var targetMind)) // Box Change - args.Target > target - Command Conversion doafter
             return;
 
         // Actual conversion logic
-        var convertedComp = CopyComp(entity, args.Target, originalComponent);
+        var convertedComp = CopyComp(entity, target, originalComponent); // Box Change - args.Target > target - Command Conversion doafter
 
-        _npcFactionSystem.AddFaction(args.Target, entity.Comp.BloodBrotherFaction);
+        _npcFactionSystem.AddFaction(target, entity.Comp.BloodBrotherFaction); // Box Change - args.Target > target - Command Conversion doafter
 
         _adminLogManager.Add(LogType.Mind,
             LogImpact.Medium,
@@ -159,11 +207,11 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
             if (!HasComp<BloodBrotherTargetComponent>(objective))
                 continue;
 
-            _targetObjectiveSystem.SetTarget(objective, args.Target);
+            _targetObjectiveSystem.SetTarget(objective, target); // Box Change - args.Target > target - Command Conversion doafter
         }
 
         // Visuals
-        _antagSystem.SendBriefing(args.Target,
+        _antagSystem.SendBriefing(target, // Box Change - args.Target > target - Command Conversion doafter
             Loc.GetString(entity.Comp.BriefingText),
             entity.Comp.BriefingColor,
             entity.Comp.BriefingSound);
@@ -172,12 +220,12 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
             Loc.GetString(
                 entity.Comp.ConvertPopupText,
                 ("converter", Identity.Entity(entity, _entityManager)),
-                ("converted", Identity.Entity(args.Target, _entityManager))),
-            args.Target,
+                ("converted", Identity.Entity(target, _entityManager))),
+            target, // Box Change - args.Target > target - Command Conversion doafter
             PopupType.LargeCaution);
 
         if (entity.Comp.ConvertStunTime != null)
-            _stunSystem.TryUpdateParalyzeDuration(args.Target, entity.Comp.ConvertStunTime);
+            _stunSystem.TryUpdateParalyzeDuration(target, entity.Comp.ConvertStunTime); // Box Change - args.Target > target - Command Conversion doafter
 
         // Remove the conversion actions
         _actionsSystem.RemoveAction(entity.Comp.ConvertActionEntity);
@@ -185,7 +233,7 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
 
         // Make sure the components are sent correctly
         Dirty(entity, originalComponent);
-        Dirty(args.Target, convertedComp);
+        Dirty(target, convertedComp); // Box Change - args.Target > target - Command Conversion doafter
     }
 
     private void OnBloodBrotherCheckConvert(Entity<InitialBloodBrotherComponent> entity,
@@ -271,6 +319,13 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
             return false;
         }
 
+        //Prevent Traitors - they have RoleCodewordComponent
+        if (Filter.Contains(targetMind.RoleType))
+        {
+            errorMessage = "blood-brother-convert-failed-preference"; // Dont want the BB to metagame a tot with a different message
+            return false;
+        }
+
         // Check antag preference
         if (entity.Comp.RequiredAntagPreference != null &&
             _preferencesManager.TryGetCachedPreferences(targetMind.UserId.Value, out var preferences))
@@ -291,7 +346,7 @@ public sealed class BloodBrotherRuleSystem : GameRuleSystem<BloodBrotherRuleComp
             return false;
         }
 
-        if (HasComp<MindShieldComponent>(target))
+        if (HasComp<MindShieldComponent>(target) || HasComp<NoAntagConversionComponent>(target)) // Box Change - Add "|| HasComp<NoAntagConversionComponent>(target)" - Mindshield Changes
         {
             errorMessage = "blood-brother-convert-failed-shielded";
             return false;

@@ -534,6 +534,10 @@
         Base: poppy
       Dead:
         Base: poppy_dead
+  # Box Change Start, Make Poppy a steal target
+  - type: StealTarget
+    stealGroup: AnimalPoppy
+  # Box Change End
 
 - type: entity
   name: Morticia
@@ -875,7 +879,7 @@
   - type: Butcherable
     butcheringType: Spike
     spawned:
-    - id: FoodMeat
+    - id: FoodMeatMonkey # Box Change: FoodMeat -> FoodMeatMonkey
       amount: 3
     - id: DrinkTequilaBottleFull
       amount: 1

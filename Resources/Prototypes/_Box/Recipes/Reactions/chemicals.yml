@@ -86,3 +86,33 @@
       amount: 1
   products:
     CarbonMonoxide: 2
+
+# Fire extinguisher foams
+- type: reaction
+  id: FirefightersFoam
+  reactants:
+    CarbonDioxide:
+      amount: 1
+    FoamingAgent:
+      amount: 1
+    Water:
+      amount: 1
+  products:
+    FirefightersFoam: 3
+
+- type: reaction
+  id: MonoammoniumCryonate
+  minTemp: 500
+  reactants:
+    Cryoxadone:
+      amount: 1
+    Ammonia:
+      amount: 1
+    Phosphorus:
+      amount: 1
+    Silicon:
+      amount: 1
+    FirefightersFoam:
+      amount: 1
+  products:
+    MonoammoniumCryonate: 4

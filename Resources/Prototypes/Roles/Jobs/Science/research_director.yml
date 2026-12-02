@@ -29,8 +29,10 @@
   - Brig
   - Cryogenics
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Box Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  # Box Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff

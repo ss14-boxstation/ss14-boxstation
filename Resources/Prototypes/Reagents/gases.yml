@@ -16,7 +16,7 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Human, Animal, Rat, Plant, Harpy ] # DeltaV
+          type: [ Human, Animal, Rat, Plant, Harpy, Thaven ] # Box Change - Add Thaven and Harpy metabs
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:
@@ -47,7 +47,14 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Thaven, Harpy ] #Box Change - Add Thaven and Harpy Metab
+          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Thaven ] #Box Change - Add Thaven Metab
+      # Start Box Change: Harpy metabolism
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Harpy ]
+        factor: 0.5 # Harpies breathe twice as fast, so oxygen has a lessened effect to compensate.
+      # End Box Change
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:
@@ -81,6 +88,7 @@
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
   color: "#7e009e"
+  flammability: 3 # Box Change: Forky reagent fires
   recognizable: true
   boilingPoint: -127.3 # Random values picked between the actual values for CO2 and O2
   meltingPoint: -186.4
@@ -110,6 +118,10 @@
         - !type:MetabolizerTypeCondition
           type: [Thaven ]
           inverted: true
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Thaven ]
 #Box Change End - Thaven Metab
       # We need a metabolism effect on reagent removal
       - !type:AdjustAlert
@@ -122,7 +134,7 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
-        factor: -8
+        factor: -16 # -8 -> -16
       # End Box Change
   reactiveEffects:
     Flammable:
@@ -139,6 +151,7 @@
   - Engineering
   flavor: bitter
   color: "#66ff33"
+  flammability: 4 # Box Change: Forky reagent fires
   tileReactions:
   - !type:FlammableTileReaction
     temperatureMultiplier: 2.0
@@ -168,7 +181,11 @@
         - !type:MetabolizerTypeCondition
           type: [Thaven ]
           inverted: true
-#Box Change Start - Thaven Metab
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Thaven ]
+#Box Change End - Thaven Metab
       # We need a metabolism effect on reagent removal
       - !type:AdjustAlert
         alertType: Toxins
@@ -180,7 +197,7 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
-        factor: -8
+        factor: -16 # -8 -> -16
       # End Box Change
 
 - type: reagent
@@ -190,6 +207,7 @@
   physicalDesc: reagent-physical-desc-odorless
   flavor: bitter
   color: "#66ff33"
+  flammability: -30 # Box Change: Forky reagent fires
   metabolisms:
     Bloodstream:
       effects:
@@ -218,7 +236,7 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
-        factor: -12
+        factor: -24 # -12 -> -24
       # End Box Change
     Respiration:
       effects:
@@ -253,7 +271,7 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
-        factor: -12
+        factor: -24 # -12 -> -24
       # End Box Change
 
 - type: reagent
@@ -386,6 +404,7 @@
   - Chemist
   flavor: bitter
   color: "#3a758c"
+  flammability: -50 # Box Change: Forky reagent fires
   boilingPoint: -195.8
   meltingPoint: -210.0
   metabolisms:
@@ -482,5 +501,5 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
-        factor: -4
+        factor: -8 # -4 -> -8
       # End Box Change

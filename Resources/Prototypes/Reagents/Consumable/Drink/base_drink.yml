@@ -18,7 +18,7 @@
   - !type:PlantAdjustWater
     amount: 1
   tileReactions:
-  - !type:ExtinguishTileReaction { }
+  #- !type:ExtinguishTileReaction { } # Box Change: Water can't stop gas fires
   - !type:SpillIfPuddlePresentTileReaction { }
 
 - type: reagent
@@ -45,6 +45,7 @@
   id: BaseAlcohol
   group: Drinks
   abstract: true
+  flammability: 1 # Box Change: Forky reagent fires
   slipData:
     requiredSlipSpeed: 3.5
   friction: 0.4

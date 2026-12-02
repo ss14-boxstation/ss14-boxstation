@@ -48,6 +48,10 @@
     - RadioImplant
     - ChameleonControllerImplant
     - VoiceMaskImplant
+    # Start Box Change: Instrument implants
+    - WehpetImplant
+    - LyrebirdImplant
+    # End Box Change
     deimplantFailureDamage:
       types:
         Cellular: 50
@@ -302,7 +306,7 @@
 
 - type: entity
   id: FakeMindShieldImplanter
-  name: fake mindshield implanter
+  name: fake centcomm IFF implanter # Box Change - mindshield > centcomm IFF - Kill Mindshields
   parent: BaseImplantOnlyImplanterSyndi
   components:
   - type: Implanter
@@ -312,7 +316,7 @@
 
 - type: entity
   id: MindShieldImplanter
-  name: mindshield implanter
+  name: centcomm IFF implanter # Box Change - mindshield > centcomm IFF - Kill Mindshields
   parent: BaseImplantOnlyImplanter
   components:
   - type: Implanter

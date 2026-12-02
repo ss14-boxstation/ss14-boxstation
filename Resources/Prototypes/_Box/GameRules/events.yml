@@ -31,7 +31,6 @@
       tableId: BasicAntagEventsTableDeltaV
     - !type:NestedSelector
       tableId: DerelictBorgEventTable
-    - id: NinjaSpawn
     - id: RevenantSpawn
     - id: SlimesSpawn
     - id: SnakeSpawn
@@ -39,4 +38,24 @@
     - id: SpiderSpawn
     - id: CarpMigration
     - id: BingleSpawn
+    - id: LesserDroneSpawn
     - id: SyndicateDeadDrop
+
+- type: entity
+  id: LesserDroneSpawn
+  parent: BaseStationEventShortDelay
+  components:
+  - type: StationEvent
+    startAnnouncement: station-event-vent-creatures-start-announcement
+    startAudio:
+      path: /Audio/Announcements/aliens.ogg
+    earliestStart: 20
+    minimumPlayers: 10
+    weight: 1.5
+    duration: 30
+  - type: VentCrittersRule
+    min: 5
+    max: 8
+    playerRatio: 15 # Lessers only have 20 HP, but spawn in much bigger groups. ~3-5 at 10 players, 5-8 at 15, ~7-11 at 20
+    table:
+      id: MobXenoLesserDrone
