@@ -33,13 +33,13 @@ public sealed class SpellToolSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<SpellOnUseComponent, UseInHandEvent>(OnUse);
-        SubscribeLocalEvent<SpellOnUseComponent, SpellToolDoAfterEvent>(OnUseDoAfter);
+        SubscribeLocalEvent<SpellOnUseComponent, SpellToolUseDoAfterEvent>(OnUseDoAfter);
 
         SubscribeLocalEvent<SpellOnTouchComponent, AfterInteractEvent>(OnTouchAfterInteract);
-        SubscribeLocalEvent<SpellOnTouchComponent, SpellToolDoAfterEvent>(CastTouchSpell);
+        SubscribeLocalEvent<SpellOnTouchComponent, SpellToolClickDoAfterEvent>(CastTouchSpell);
 
         SubscribeLocalEvent<SpellOnClickComponent, AfterInteractEvent>(OnClickAfterInteract);
-        SubscribeLocalEvent<SpellOnClickComponent, SpellToolDoAfterEvent>(CastClickSpell);
+        SubscribeLocalEvent<SpellOnClickComponent, SpellToolClickDoAfterEvent>(CastClickSpell);
     }
     private void OnUse(Entity<SpellOnUseComponent> ent, ref UseInHandEvent args)
     {
@@ -53,7 +53,7 @@ public sealed class SpellToolSystem : EntitySystem
 
         var doAfterTime = ent.Comp.CastTime;
 
-        var success = _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolDoAfterEvent(), ent.Owner, target: args.User, used: ent.Owner)
+        var success = _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolUseDoAfterEvent(), ent.Owner, target: args.User, used: ent.Owner)
         {
             NeedHand = true,
             BreakOnMove = true,
@@ -70,7 +70,7 @@ public sealed class SpellToolSystem : EntitySystem
 
         args.Handled = true;
     }
-    private void OnUseDoAfter(Entity<SpellOnUseComponent> ent, ref SpellToolDoAfterEvent args)
+    private void OnUseDoAfter(Entity<SpellOnUseComponent> ent, ref SpellToolUseDoAfterEvent args)
     {
         if (args.Handled || args.Cancelled)
             return;
@@ -91,7 +91,7 @@ public sealed class SpellToolSystem : EntitySystem
         if (!ev.Handled)
             return;
 
-        AfterCasting(args.User, ent.Owner, ent.Comp.Sentence, ent.Comp.Sound);
+        AfterCasting(args.User, ent.Owner, ent.Comp.Sentence, ent.Comp.Emote, ent.Comp.Sound);
 
         args.Handled = true;
     }
@@ -123,7 +123,7 @@ public sealed class SpellToolSystem : EntitySystem
 
         var doAfterTime = ent.Comp.CastTime;
 
-        var success = _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolDoAfterEvent(), ent.Owner, target: args.Target, used: ent.Owner)
+        var success = _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolClickDoAfterEvent(), ent.Owner, target: args.Target, used: ent.Owner)
         {
             NeedHand = true,
             BreakOnMove = true,
@@ -146,7 +146,7 @@ public sealed class SpellToolSystem : EntitySystem
         args.Handled = true;
     }
 
-    private void CastTouchSpell(Entity<SpellOnTouchComponent> ent, ref SpellToolDoAfterEvent args)
+    private void CastTouchSpell(Entity<SpellOnTouchComponent> ent, ref SpellToolClickDoAfterEvent args)
     {
         if (args.Handled || args.Cancelled)
             return;
@@ -178,7 +178,7 @@ public sealed class SpellToolSystem : EntitySystem
         if (!ev.Handled)
             return;
 
-        AfterCasting(args.User, ent.Owner, ent.Comp.Sentence, ent.Comp.Sound);
+        AfterCasting(args.User, ent.Owner, ent.Comp.Sentence, ent.Comp.Emote, ent.Comp.Sound);
 
         args.Handled = true;
     }
@@ -192,7 +192,7 @@ public sealed class SpellToolSystem : EntitySystem
 
         var doAfterTime = ent.Comp.CastTime;
 
-        var success = _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolDoAfterEvent() { ClickLocation = _transform.ToMapCoordinates(args.ClickLocation) }, ent.Owner, used: ent.Owner)
+        var success = _doAfterSystem.TryStartDoAfter(new DoAfterArgs(EntityManager, args.User, doAfterTime, new SpellToolClickDoAfterEvent() { ClickLocation = _transform.ToMapCoordinates(args.ClickLocation) }, ent.Owner, used: ent.Owner)
         {
             NeedHand = true,
             BreakOnMove = true,
@@ -212,7 +212,7 @@ public sealed class SpellToolSystem : EntitySystem
         args.Handled = true;
     }
 
-    private void CastClickSpell(Entity<SpellOnClickComponent> ent, ref SpellToolDoAfterEvent args)
+    private void CastClickSpell(Entity<SpellOnClickComponent> ent, ref SpellToolClickDoAfterEvent args)
     {
         if (args.Handled || args.Cancelled)
             return;
@@ -235,7 +235,7 @@ public sealed class SpellToolSystem : EntitySystem
         if (!ev.Handled)
             return;
 
-        AfterCasting(args.User, ent.Owner, ent.Comp.Sentence, ent.Comp.Sound);
+        AfterCasting(args.User, ent.Owner, ent.Comp.Sentence, ent.Comp.Emote, ent.Comp.Sound);
 
         args.Handled = true;
     }
@@ -260,7 +260,7 @@ public sealed class SpellToolSystem : EntitySystem
     /// <summary>
     /// Generic post-cast actions: Consumes item charge, resets item delay, speaks incantation, plays sound effect.
     /// </summary>
-    private void AfterCasting(EntityUid caster, EntityUid item, LocId? sentence, SoundSpecifier? sound)
+    private void AfterCasting(EntityUid caster, EntityUid item, LocId? sentence, ProtoId<EmotePrototype>? emote, SoundSpecifier? sound)
     {
         _useDelay.TryResetDelay(item);
         _sharedCharges.TryUseCharge(item);
@@ -278,9 +278,13 @@ public sealed class SpellToolSystem : EntitySystem
 }
 
 [Serializable, NetSerializable]
-public sealed partial class SpellToolDoAfterEvent : DoAfterEvent
+public sealed partial class SpellToolClickDoAfterEvent : DoAfterEvent
 {
     public MapCoordinates ClickLocation;
-    public override SpellToolDoAfterEvent Clone() => this;
+    public override SpellToolClickDoAfterEvent Clone() => this;
 }
 
+[Serializable, NetSerializable]
+public sealed partial class SpellToolUseDoAfterEvent : SimpleDoAfterEvent
+{
+}
