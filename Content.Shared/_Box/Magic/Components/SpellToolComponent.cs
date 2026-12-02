@@ -16,7 +16,6 @@ namespace Content.Shared._Box.Magic.Components;
 /// Charge limitations are handled by <see cref="LimitedChargesComponent"/>.
 /// </summary>
 [NetworkedComponent]
-[AutoGenerateComponentState]
 public abstract partial class SpellToolComponent : Component
 {
     /// <summary>
