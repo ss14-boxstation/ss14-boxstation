@@ -90,7 +90,7 @@
   - type: Accentless
     removes:
     - type: ReplacementAccent
-      accent: carp
+      accent: genericAggressive
   - type: Tag
     tags:
     - DoorBumpOpener
