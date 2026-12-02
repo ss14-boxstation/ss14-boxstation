@@ -2,6 +2,8 @@ using Content.Shared.Actions;
 using Content.Shared.Whitelist;
 using Robust.Shared.GameStates;
 using Robust.Shared.Audio;
+using Content.Shared.Chat.Prototypes;
+using Robust.Shared.Prototypes;
 
 namespace Content.Shared._Box.Magic.Components;
 
@@ -14,6 +16,9 @@ public abstract partial class SpellToolComponent : Component
 
     [DataField, AutoNetworkedField]
     public LocId? Sentence;
+
+    [DataField, NonSerialized]
+    public ProtoId<EmotePrototype>? Emote;
 
     [DataField, AutoNetworkedField]
     public float CastTime = 0;

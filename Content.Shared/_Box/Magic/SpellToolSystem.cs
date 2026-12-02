@@ -1,6 +1,7 @@
 using Content.Shared._Box.Magic.Components;
 using Content.Shared.Charges.Systems;
 using Content.Shared.Chat;
+using Content.Shared.Chat.Prototypes;
 using Content.Shared.DoAfter;
 using Content.Shared.Interaction;
 using Content.Shared.Interaction.Events;
@@ -13,6 +14,7 @@ using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 
 namespace Content.Shared._Box.Magic;
@@ -269,6 +271,8 @@ public sealed class SpellToolSystem : EntitySystem
                 _chat.TrySendInGameICMessage(caster, Loc.GetString(sentence), InGameICChatType.Speak, false);
             }
         }
+        if (emote != null)
+            _chat.TryEmoteWithChat(caster, emote);
         _audio.PlayPredicted(sound, caster, caster); //TODO: Cherry-pick #43535 so that projectile spells play their audio for the client.
     }
 }
