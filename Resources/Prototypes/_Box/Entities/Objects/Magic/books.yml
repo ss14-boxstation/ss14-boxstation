@@ -83,10 +83,9 @@
         posData: !type:TargetInFront
       sound: !type:SoundPathSpecifier
         path: /Audio/Magic/forcewall.ogg
-      castTime: 1
       sentence: action-speech-spell-forcewall
     - type: UseDelay
-      delay: 10
+      delay: 20
     - type: LimitedCharges
       maxCharges: 2
     - type: AutoRecharge
@@ -191,7 +190,7 @@
     - type: AutoRecharge
       rechargeDuration: 60
     - type: UseDelay
-      delay: 2
+      delay: 5
 
 - type: entity
   parent: BoxBaseSpellbook
@@ -225,7 +224,7 @@
     - type: AutoRecharge
       rechargeDuration: 60
     - type: UseDelay
-      delay: 10
+      delay: 30
 
 - type: entity
   parent: BoxBaseSpellbook
@@ -277,7 +276,7 @@
       whitelist:
         components:
         - MobState
-      castTime: 3
+      castTime: 6
       startCastPopupTarget: smite-popup-start-target
       startCastPopupTargetOthers: smite-popup-start-target-others
     - type: LimitedCharges
@@ -304,7 +303,7 @@
       blacklist:
         components:
         - Cluwne
-      castTime: 2
+      castTime: 10
 
 - type: entity
   parent: BoxBaseSpellbook
@@ -358,10 +357,10 @@
         - Firelock
         tags:
         - Wall
-      castTime: 2
+      castTime: 1
     - type: TriggerOnInteractUsing
       targetUsed: false
     - type: LimitedCharges
       maxCharges: 2
     - type: UseDelay
-      delay: 1
+      delay: 5
