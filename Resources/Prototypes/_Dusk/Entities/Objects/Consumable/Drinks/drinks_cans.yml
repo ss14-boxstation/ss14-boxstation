@@ -2,7 +2,7 @@
   parent: DrinkCanBaseFull
   id: DrinkIPCACan
   name: IPCA can
-  suffix: Full, BoxStation
+  suffix: Full
   description: Small joy, big taste, no worries!
   components:
   - type: SolutionContainerManager

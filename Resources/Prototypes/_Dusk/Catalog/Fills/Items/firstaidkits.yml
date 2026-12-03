@@ -2,7 +2,7 @@
   parent: MedkitIPC
   id: MedkitIPCFilled
   # name: General IPC Repair Kit
-  suffix: Filled, BoxStation
+  suffix: Filled
   components:
   - type: StorageFill
     contents:
@@ -15,7 +15,7 @@
   parent: MedkitIPCAdvanced
   id: MedkitIPCAdvancedFilled
   # name: Specialized IPC Repair Kit
-  suffix: Filled, BoxStation
+  suffix: Filled
   components:
   - type: StorageFill
     contents:
