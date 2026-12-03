@@ -30,6 +30,7 @@
   id: BoxKnockSpellbook
   name: knock spellbook
   suffix: On Use, Box
+  description: Casts the spell Knock, which opens all nearby doors. This does not disrupt the normal function of airlocks, so they will still close on their own after a few moments.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -62,6 +63,7 @@
   id: BoxForceWallSpellbook
   name: force wall spellbook
   suffix: On Use, Box
+  description: Summons a row of three magical barriers which are intangible to the the caster, but solid for anyone else. They are also solid to any projectiles, including your own, so be mindful that you don't blow yourself up.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -107,7 +109,7 @@
   id: BoxCancerMousePolymorphSpellbook
   name: cancer mouse polymorph spellbook
   suffix: Box
-  description: Transforms you into a cancerous mouse.
+  description: Transforms you into a cancerous mouse. While moving, you will leave a constant trail of glowing radium footprints.
   components:   
     - type: SpellOnUse
       event: !type:PolymorphActionEvent
@@ -167,6 +169,7 @@
   id: BoxBlinkSpellbook
   name: blink spellbook
   suffix: On Click, Box
+  description: Teleports the caster to the chosen location. Requires line of sight, but can go through transparent structures like windows.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -197,6 +200,7 @@
   id: BoxFireballSpellbook
   name: fireball spellbook
   suffix: On Click, Box
+  description: Launches an explosive fireball at the chosen location. Remember that fire is incapable of distinguishing friend from foe.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -231,6 +235,7 @@
   id: BoxSpawnSpellbook
   name: summon magicarp spellbook
   suffix: On Click, Box
+  description: Summons a single magical carp at the chosen location, which will immediately begin to attack anything in the area. Has no cooldown between casts.
   components:
     - type: SpellOnClick
       event: !type:WorldSpawnSpellEvent      
@@ -251,6 +256,7 @@
   id: BoxSmiteSpellbook
   name: smite spellbook
   suffix: On Click, Box
+  description: Casts the spell Smite, which renders the target into a pile of blood and organs. Requires an extended period of physical contact between caster and target.
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -287,6 +293,7 @@
   id: BoxCluwneSpellbook
   name: cluwne curse spellbook
   suffix: Box
+  description: Curses the target with a fate worse than death. Has a fairly long range, but requires that the target remain within that range for its entire lengthy cast period.
   components:
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
@@ -310,6 +317,7 @@
   id: BoxRGBSpellbook
   name: rgb spellbook
   suffix: Box
+  description: Enchants a targeted light source to slowly cycle through the rainbow of colour. 
   components:
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
@@ -336,7 +344,7 @@
   id: BoxEntranceSpellbook
   name: entrance spellbook
   suffix: Box
-  description: Transforms the targeted wall or airlock into a wooden door. Very short range.
+  description: Transforms the targeted wall or airlock into a low-tech metal door. Very short range.
   components:   
     - type: SpellOnTouch
       event: !type:ChangeComponentsSpellEvent
