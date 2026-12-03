@@ -25,7 +25,7 @@
   # Harmony end
     - !type:DepartmentTimeRequirement
       department: Command
-      time: 2h # Harmony: 2.5h -> 4h # Box - 4h -> 2h
+      time: 2h # Harmony: 2.5h -> 4h # Dusk Change - 4h -> 2h
     # Dusk Change Start
     - !type:DepartmentTimeRequirement
       department: Cargo

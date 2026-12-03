@@ -984,7 +984,7 @@
     account: Engineering
     announcementChannel: Engineering
     removeLimitAccess: [ "ChiefEngineer" ]
-    mode: PrintSlip #Box - SendToPrimary > PrintSlip
+    mode: PrintSlip #Dusk Change - SendToPrimary > PrintSlip
   - type: ActiveRadio
     channels:
     - Engineering
@@ -1017,7 +1017,7 @@
     account: Medical
     announcementChannel: Medical
     removeLimitAccess: [ "ChiefMedicalOfficer" ]
-    mode: PrintSlip #Box - SendToPrimary > PrintSlip
+    mode: PrintSlip #Dusk Change - SendToPrimary > PrintSlip
   - type: ActiveRadio
     channels:
     - Medical
@@ -1050,7 +1050,7 @@
     account: Science
     announcementChannel: Science
     removeLimitAccess: [ "ResearchDirector" ]
-    mode: PrintSlip #Box - SendToPrimary > PrintSlip
+    mode: PrintSlip #Dusk Change - SendToPrimary > PrintSlip
   - type: ActiveRadio
     channels:
     - Science
@@ -1083,7 +1083,7 @@
     account: Security
     announcementChannel: Security
     removeLimitAccess: [ "HeadOfSecurity" ]
-    mode: PrintSlip #Box - SendToPrimary > PrintSlip
+    mode: PrintSlip #Dusk Change - SendToPrimary > PrintSlip
   - type: ActiveRadio
     channels:
     - Security
@@ -1116,7 +1116,7 @@
     account: Service
     announcementChannel: Service
     removeLimitAccess: [ "HeadOfPersonnel" ]
-    mode: PrintSlip #Box - SendToPrimary > PrintSlip
+    mode: PrintSlip #Dusk Change - SendToPrimary > PrintSlip
   - type: ActiveRadio
     channels:
     - Service

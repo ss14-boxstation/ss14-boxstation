@@ -91,7 +91,7 @@
   radioChannels:
   - Supply
   - Science
-  - Salvage # Box - Harmony Change - Adds Salvage Radio Channel
+  - Salvage # Dusk - Harmony Change - Adds Salvage Radio Channel
 
   # Visual
   inventoryTemplateId: borgTall

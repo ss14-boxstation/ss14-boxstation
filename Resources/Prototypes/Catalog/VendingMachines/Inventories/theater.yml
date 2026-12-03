@@ -13,13 +13,13 @@
     # ClothingShoesJester: 2
     CostumeBundleJester: 1
     # END Macrocosm
-    ClothingHeadHatBeretFrench: 2 # Box - Macrocosm: Moved to performer section
-    ClothingMaskSadMime: 1 # Box - Macrocosm: Moved to performer section
-    ClothingMaskScaredMime: 1 # Box - Macrocosm: Moved to performer section
+    ClothingHeadHatBeretFrench: 2 # Dusk Change - Macrocosm: Moved to performer section
+    ClothingMaskSadMime: 1 # Dusk Change - Macrocosm: Moved to performer section
+    ClothingMaskScaredMime: 1 # Dusk Change - Macrocosm: Moved to performer section
     ClothingOuterWinterClown: 1
     ClothingOuterWinterMime: 1
     ClothingOuterWinterMusician: 1
-    ClothingOuterClownPriest: 1 # Box - Macrocosm: Moved to performer section
+    ClothingOuterClownPriest: 1 # Dusk Change - Macrocosm: Moved to performer section
     # Box change part 1 end - Preformance clothes cleanup
 
     # Box change start - costume bundles listed
@@ -68,9 +68,9 @@
     # ClothingUniformJumpsuitDameDane: 2
     # ClothingShoesDameDane: 2
     # ClothingOuterDameDane: 2
-    # ClothingOuterClownPriest: 1 # Box - Macrocosm: Move this up with performer items
-    # ClothingMaskSadMime: 1 # Box - Macrocosm: Move this up with performer items
-    # ClothingMaskScaredMime: 1 # Box - Macrocosm: Move this up with performer items
+    # ClothingOuterClownPriest: 1 # Dusk Change - Macrocosm: Move this up with performer items
+    # ClothingMaskSadMime: 1 # Dusk Change - Macrocosm: Move this up with performer items
+    # ClothingMaskScaredMime: 1 # Dusk Change - Macrocosm: Move this up with performer items
     ClothingUniformJumpsuitKimono: 1
     ClothingHeadHatCasa: 1
     FoodPoppy: 1

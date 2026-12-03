@@ -929,7 +929,7 @@
   minLimit: 0
   loadouts:
   - CargoTechnicianWintercoat
-  - BomberCargo # Box - Adds Imp Bomber Jackets
+  - BomberCargo # Dusk Change - Adds Imp Bomber Jackets
 
 - type: loadoutGroup
   id: CargoTechnicianShoes
@@ -1257,7 +1257,7 @@
   - RoboticistLabCoat
   - RoboticistWintercoat
   - SeniorResearcherLabCoat
-  - BomberScience # Box - adds imp bomber jackets
+  - BomberScience # Dusk Change - adds imp bomber jackets
 
 - type: loadoutGroup
   id: ScientistShoes
@@ -1349,7 +1349,7 @@
   - HeadofSecurityCoat
   - HeadofSecurityWinterCoat
   - HeadofSecurityLongcoat # Box
-  - HeadofSecurityBomberJacket # Box - Imp Bomber Jacket
+  - HeadofSecurityBomberJacket # Dusk Change - Imp Bomber Jacket
 
 - type: loadoutGroup
   id: HeadofSecurityJobTrinkets
@@ -1383,7 +1383,7 @@
   - WardenCoat
   - WardenArmoredWinterCoat
   - WardenLongcoat # Box
-  - WardenBomberJacket # Box - Imp Bomber Jackets
+  - WardenBomberJacket # Dusk Change - Imp Bomber Jackets
 
 - type: loadoutGroup
   id: WardenJobTrinkets
@@ -1444,7 +1444,7 @@
   - ArmorVestSlim
   - SecurityOfficerWintercoat
   - LongcoatSecurity # Box
-  - BomberSecurity # Box - adds imp bomber jackets
+  - BomberSecurity # Dusk Change - adds imp bomber jackets
 
 - type: loadoutGroup
   id: SecurityShoes
@@ -1627,7 +1627,7 @@
   - RegularLabCoat
   - MedicalDoctorWintercoat
   - SeniorPhysicianLabCoat
-  - BomberMedical # Box - Adds Imp Bomber Jackets
+  - BomberMedical # Dusk Change - Adds Imp Bomber Jackets
 
 - type: loadoutGroup
   id: MedicalBackpack

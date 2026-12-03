@@ -34,11 +34,11 @@
       required: false
       # Imp: default: [ VoxRArmScales ]
     enum.HumanoidVisualLayers.LHand:
-      limit: 2 # Box - 1 -> 2
+      limit: 2 # Dusk Change - 1 -> 2
       required: true
       # Imp: default: [ VoxLHandScales ]
     enum.HumanoidVisualLayers.RHand:
-      limit: 2 # Box - 1 -> 2
+      limit: 2 # Dusk Change - 1 -> 2
       required: true
       # Imp: default: [ VoxRHandScales ]
     enum.HumanoidVisualLayers.LLeg:

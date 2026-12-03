@@ -33,10 +33,10 @@
       required: true
       default: [ VulpTailVulp ]
     enum.HumanoidVisualLayers.LArm:
-      limit: 3 # Box - 2 -> 3
+      limit: 3 # Dusk Change - 2 -> 3
       required: false
     enum.HumanoidVisualLayers.RArm:
-      limit: 3 # Box - 2 -> 3
+      limit: 3 # Dusk Change - 2 -> 3
       required: false
     enum.HumanoidVisualLayers.LHand:
       limit: 2

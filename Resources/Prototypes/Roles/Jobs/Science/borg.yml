@@ -29,7 +29,7 @@
   playTimeTracker: JobBorg
   requirements:
     - !type:OverallPlaytimeRequirement
-      time: 5h # harmony: 10h -> 4h # Box - 4h > 5h
+      time: 5h # harmony: 10h -> 4h # Dusk Change - 4h > 5h
   canBeAntag: false
   icon: JobIconBorg
   supervisors: job-supervisors-rd

@@ -2,7 +2,7 @@
   parent: [ClothingOuterWinterCoat]
   id: ClothingLongcoatBrigmedic
   name: paramedic's longcoat
-  suffix: BoxStation #Box - Add Suffix
+  suffix: BoxStation #Dusk Change - Add Suffix
   description: A black double-breasted longcoat with silver buttons, blue bands, and sterile fabric cuffs, specifically designed for the paramedic.
   components:
   - type: Sprite

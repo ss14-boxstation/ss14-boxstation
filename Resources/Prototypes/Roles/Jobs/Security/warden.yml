@@ -13,7 +13,7 @@
     # Harmony end
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 8h # Harmony: 10h -> 4h # Box - 4h > 8h
+      time: 8h # Harmony: 10h -> 4h # Dusk Change - 4h > 8h
   weight: 5
   startingGear: WardenGear
   icon: "JobIconWarden"

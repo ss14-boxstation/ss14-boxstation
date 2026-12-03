@@ -83,7 +83,7 @@
         - id: ClothingUniformJumpsuitHosFormal
         - id: ClothingOuterWinterHoS
         - id: ClothingNeckCloakHos
-        - id: ClothingOuterCoatHosBomber #Box - Imp Bomber Jackets
+        - id: ClothingOuterCoatHosBomber #Dusk Change - Imp Bomber Jackets
 
 - type: entity
   id: DresserQuarterMasterFilled

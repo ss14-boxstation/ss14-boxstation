@@ -175,7 +175,7 @@
   name: Urist McRat
   components:
   - type: Hunger
-    baseDecayRate: 0.0221666666578 # 33% faster than usual # Box - Adjusted for lower base-rate compared to Funky/DV
+    baseDecayRate: 0.0221666666578 # 33% faster than usual # Dusk Change - Adjusted for lower base-rate compared to Funky/DV
   - type: Speech
     speechVerb: Rodentia
     speechSounds: Squeak

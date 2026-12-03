@@ -217,7 +217,7 @@
 
 # Snout
 
-- type: marking # Box - Fixed for Nubody - Prevents Linter fails
+- type: marking # Dusk Change - Fixed for Nubody - Prevents Linter fails
   id: VoxBeakColor
   bodyPart: Snout
   groupWhitelist: [ Vox ]
@@ -702,7 +702,7 @@
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
     state: footspines
 
-- type: marking # Box - Fixed for Nubody - Prevents Linter fails
+- type: marking # Dusk Change - Fixed for Nubody - Prevents Linter fails
   id: VoxTailBack
   bodyPart: Tail
   groupWhitelist: [ Vox ]

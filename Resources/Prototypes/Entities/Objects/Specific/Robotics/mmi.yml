@@ -140,7 +140,7 @@
     - type: Tag
       tags:
       - CannotSuicide
-      - SiliconEmotes # Box - Allows use of borg emotes
+      - SiliconEmotes # Dusk Change - Allows use of borg emotes
     - type: GenericVisualizer
       visuals:
         enum.ToggleableGhostRoleVisuals.Status:

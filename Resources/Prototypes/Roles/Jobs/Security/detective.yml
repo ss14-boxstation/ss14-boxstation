@@ -6,7 +6,7 @@
   requirements:
   - !type:RoleTimeRequirement
     role: JobSecurityOfficer
-    time: 4h # Harmony: 5h -> 2h # Box - 2h > 4h
+    time: 4h # Harmony: 5h -> 2h # Dusk Change - 2h > 4h
   # Dusk Change Start
   - !type:DepartmentTimeRequirement
     department: Security

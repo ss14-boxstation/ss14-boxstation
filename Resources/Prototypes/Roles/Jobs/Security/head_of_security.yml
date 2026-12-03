@@ -6,7 +6,7 @@
   requirements:
     - !type:RoleTimeRequirement
       role: JobWarden
-      time: 6h # Harmony: 1h -> 3h # Box - 3h > 6h
+      time: 6h # Harmony: 1h -> 3h # Dusk Change - 3h > 6h
     # Harmony start
       # Dusk Change Start - Uncomment Detective, set to 2hr
     - !type:RoleTimeRequirement
@@ -21,7 +21,7 @@
       department: Security
       time: 10h
     - !type:OverallPlaytimeRequirement
-      time: 15h # Harmony: 10h -> 12h # Box - 12h > 15h
+      time: 15h # Harmony: 10h -> 12h # Dusk Change - 12h > 15h
   weight: 10
   startingGear: HoSGear
   icon: "JobIconHeadOfSecurity"

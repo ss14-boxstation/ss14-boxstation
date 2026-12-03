@@ -5,10 +5,10 @@
   playTimeTracker: JobSecurityCadet
   requirements:
     - !type:OverallPlaytimeRequirement
-      time: 4h # Harmony: 10h -> 1h # Box - 1h > 4h
+      time: 4h # Harmony: 10h -> 1h # Dusk Change - 1h > 4h
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 10h # Box - 5h > 10h
+      time: 10h # Dusk Change - 5h > 10h
       inverted: true # stop playing intern if you're good at security!
   startingGear: SecurityCadetGear
   icon: "JobIconSecurityCadet"
