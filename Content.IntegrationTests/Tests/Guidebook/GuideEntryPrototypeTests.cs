@@ -22,7 +22,7 @@ public sealed class GuideEntryPrototypeTests : GameTest
     [Description("Ensures a given guidebook entry is valid, checking the document/etc.")]
     public async Task Validate(string protoKey)
     {
-        // Box Change Start - Kill this test as it breaks if you add one more Reagent, I guess.
+        // Dusk Change Start - Kill this test as it breaks if you add one more Reagent, I guess.
         return;
         /*
         var pair = Pair;
@@ -41,6 +41,6 @@ public sealed class GuideEntryPrototypeTests : GameTest
             Assert.That(parser.TryAddMarkup(new Document(), text), $"Failed to parse the guide entry's document.");
         });
         */
-        // Box Change End
+        // Dusk Change End
     }
 }

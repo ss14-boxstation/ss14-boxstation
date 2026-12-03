@@ -8,8 +8,8 @@ using Content.Server.Mind;
 using Content.Server.Prayer;
 using Content.Server.Silicons.Laws;
 using Content.Server.Station.Systems;
-using Content.Server.Xenoarchaeology.XenoArtifacts; // Box Change - #IMP - Duo XenoArch
-using Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Components; // Box Change - #IMP - Duo XenoArch
+using Content.Server.Xenoarchaeology.XenoArtifacts; // Dusk Change - #IMP - Duo XenoArch
+using Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Components; // Dusk Change - #IMP - Duo XenoArch
 using Content.Shared.Administration;
 using Content.Shared.Administration.Systems;
 using Content.Shared.Chemistry.Components.SolutionManager;
@@ -482,7 +482,7 @@ namespace Content.Server.Administration.Systems
                 args.Verbs.Add(verb);
             }
 
-            // Box Change Start - Imp Duo XenoArch
+            // Dusk Change Start - Imp Duo XenoArch
             // #IMP OLD XenoArcheology
             if (_adminManager.IsAdmin(player) && TryComp<ArtifactComponent>(args.Target, out var artifact))
             {
@@ -505,7 +505,7 @@ namespace Content.Server.Administration.Systems
                     Impact = LogImpact.High
                 });
             }
-            // Box Change End
+            // Dusk Change End
 
             if (TryComp<InventoryComponent>(args.Target, out var inventoryComponent))
             {

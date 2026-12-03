@@ -28,11 +28,11 @@
   - WireBrush
   - CassetteTape # DeltaV
   - TapeRecorder # DeltaV
-  - DrinkDisposableCup # Box Change: Imp disposable coffee cups # TODO: Move this to service techfab when we have them
-  #  Start Box Change: Frontier napkins # TODO: Move to service techfab
+  - DrinkDisposableCup # Dusk Change: Imp disposable coffee cups # TODO: Move this to service techfab when we have them
+  #  Start Dusk Change: Frontier napkins # TODO: Move to service techfab
   - Napkin
   - NapkinDrum
-  # End Box Change
+  # End Dusk Change
 
 - type: latheRecipePack
   id: ServiceBoardsStatic
@@ -45,7 +45,7 @@
   - BoozeDispenserMachineCircuitboard
   - SodaDispenserMachineCircuitboard
   - SmartFridgeCircuitboard
-  - ImpCoffeeMachineCircuitboard # Box Change: Spacepresso from imp
+  - ImpCoffeeMachineCircuitboard # Dusk Change: Spacepresso from imp
 
 ## Dynamic
 
@@ -56,6 +56,7 @@
   - WeaponSprayNozzle
   - ClothingBackpackWaterTank
   - MegaSprayBottle
+  - WashingMachineCircuitboard # Dusk Change: Forky clothing stains
 
 - type: latheRecipePack
   id: Instruments
@@ -67,7 +68,7 @@
   id: ServiceBoards
   recipes:
   - BiofabricatorMachineCircuitboard
-  - FatExtractorMachineCircuitboard
+  #- FatExtractorMachineCircuitboard # Dusk Change: Kill lipid extractor
   - HydroponicsTrayMachineCircuitboard # roundstart gear being unlocked roundstart when
   - SeedExtractorMachineCircuitboard # ^
   - MassMediaCircuitboard

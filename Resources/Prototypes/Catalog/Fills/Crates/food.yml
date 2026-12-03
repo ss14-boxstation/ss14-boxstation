@@ -11,10 +11,10 @@
         - id: FoodBoxPizzaFilled
           amount: 3
         - id: FoodBoxPizzaCotton
-        # Start Box Change: Remove Salami Lid
+        # Start Dusk Change: Remove Salami Lid
         #- id: LidSalami
         #  prob: 0.01
-        # End Box Change
+        # End Dusk Change
 
 - type: entity
   parent: CratePlastic

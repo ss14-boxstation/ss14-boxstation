@@ -8,12 +8,12 @@
   requirements:
   - !type:RoleTimeRequirement
     role: JobBorg
-    time: 5h # harmony: 5h -> 4h # Box Change - 4h > 5h
-  # Box Change Start
+    time: 5h # harmony: 5h -> 4h # Dusk Change - 4h > 5h
+  # Dusk Change Start
   - !type:DepartmentTimeRequirement
     department: Command
     time: 5h
-  # Box Change End
+  # Dusk Change End
   weight: 10
   canBeAntag: false
   icon: JobIconStationAi
@@ -29,7 +29,7 @@
   playTimeTracker: JobBorg
   requirements:
     - !type:OverallPlaytimeRequirement
-      time: 5h # harmony: 10h -> 4h # Box - 4h > 5h
+      time: 5h # harmony: 10h -> 4h # Dusk Change - 4h > 5h
   canBeAntag: false
   icon: JobIconBorg
   supervisors: job-supervisors-rd

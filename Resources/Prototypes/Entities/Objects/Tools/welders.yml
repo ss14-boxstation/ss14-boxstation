@@ -105,7 +105,7 @@
     price: 40
   - type: IgnitionSource
     temperature: 700
-# Box Change Start, Makes welding a brutepack for IPCs
+# Dusk Change Start, Makes welding a brutepack for IPCs
   - type: WeldingHealing
     damageContainers:
       - Silicon
@@ -117,7 +117,7 @@
       types:
         Cold: -1 # Structural Repair
     bleedingModifier: -2 # Weak but does something, should take 5 doafters to stop full bleedstacks
-# Box Change Ends
+# Dusk Change Ends
 
 - type: entity
   name: industrial welding tool

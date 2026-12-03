@@ -6,12 +6,12 @@
   requirements:
   - !type:RoleTimeRequirement
     role: JobSecurityOfficer
-    time: 4h # Harmony: 5h -> 2h # Box - 2h > 4h
-  # Box Change Start
+    time: 4h # Harmony: 5h -> 2h # Dusk Change - 2h > 4h
+  # Dusk Change Start
   - !type:DepartmentTimeRequirement
     department: Security
     time: 6h
-  # Box Change End
+  # Dusk Change End
   startingGear: DetectiveGear
   icon: "JobIconDetective"
   supervisors: job-supervisors-hos
@@ -24,15 +24,20 @@
   - Cryogenics
   - External
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Dusk Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Det should not be valid for BB
+  # Dusk Change End
 
 - type: startingGear
   id: DetectiveGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
     id: DetectivePDA
-    # ears: ClothingHeadsetSecurity # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetSecurity # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltHolsterFilled
   storage:
     back:

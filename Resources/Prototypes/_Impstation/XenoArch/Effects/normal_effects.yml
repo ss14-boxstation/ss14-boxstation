@@ -185,7 +185,7 @@
 
 - type: entity
   id: InstantEffectVeryLocalKnockdown
-  suffix: "Very local knockdown, Imp" # Box Change - Add Imp Suffix
+  suffix: "Very local knockdown, Imp" # Dusk Change - Add Imp Suffix
   parent: AdminInstantEffectBase
   components:
   - type: StunGridOnTrigger
@@ -561,7 +561,7 @@
 
 - type: entity
   id: InstantEffectLocalKnockdown
-  suffix: "Local knockdown, Imp" # Box Change - Add Imp Suffix
+  suffix: "Local knockdown, Imp" # Dusk Change - Add Imp Suffix
   parent: AdminInstantEffectBase
   components:
   - type: StunGridOnTrigger
@@ -588,7 +588,7 @@
     spawns:
     - id: DelayedEffectLocalKnockdown
 
-# Box Change Start - Presents are. Dangerous.
+# Dusk Change Start - Presents are. Dangerous.
 # - type: artifactEffect
 #   id: EffectLesserPresentSpawn
 #   targetDepth: 3
@@ -606,7 +606,7 @@
 #     - id: PresentRandomInsane
 #       prob: 0.02
 #       orGroup: present
-# Box Change End
+# Dusk Change End
 
 - type: artifactEffect
   id: EffectPolyLuminous
@@ -706,7 +706,7 @@
   - type: SpawnArtifact
     maxSpawns: 1
     spawns:
-    - id: RandomArtifactSpawner # Box Change - OldNewArtifact > Artifact
+    - id: RandomArtifactSpawner # Dusk Change - OldNewArtifact > Artifact
 
 - type: artifactEffect
   id: EffectPortal
@@ -758,10 +758,10 @@
       prob: 0.25
     - id: SpaceCash10000
       prob: 0.1
-    # Box Change Start - We don't have this
+    # Dusk Change Start - We don't have this
     # - id: SpaceCash50000
     #   prob: 0.01
-    # Box Change End
+    # Dusk Change End
 
 - type: artifactEffect
   id: EffectFaunaSpawnDangerous
@@ -792,11 +792,11 @@
     - id: MobGrenadePenguin
       orGroup: fauna
       maxAmount: 2
-    # Box Change Start - We don't have this
+    # Dusk Change Start - We don't have this
     # - id: DuckDuckGooseSpawner
     #   orGroup: fauna
     #   prob: 1
-    # Box Change End
+    # Dusk Change End
     - id: MobPurpleSnake
       orGroup: fauna
     - id: MobSpiderSpace
@@ -832,8 +832,8 @@
     maxFoamAmount: 40
     reagents:
     - SpaceDrugs
-    # - BrosochloricBros # Box Change - We don't have these
-    # - JuiceThatMakesYouUngh # Box Change - We don't have these
+    # - BrosochloricBros # Dusk Change - We don't have these
+    # - JuiceThatMakesYouUngh # Dusk Change - We don't have these
     - Nocturine
     - MuteToxin
     - Phlogiston
@@ -842,10 +842,10 @@
     - BuzzochloricBees
     - JuiceThatMakesYouWeh
     - Lead
-    # - ForeverWeed # Box Change - We don't have these
-    # - UAP # Box Change - We don't have these
+    # - ForeverWeed # Dusk Change - We don't have these
+    # - UAP # Dusk Change - We don't have these
 
-# Box Change Start - We don't really do Zeds here.
+# Dusk Change Start - We don't really do Zeds here.
 # - type: artifactEffect
 #   id: EffectFoamRomerol
 #   targetDepth: 4
@@ -858,7 +858,7 @@
 #     reagents:
 #     - Romerol
 #     - Pilk
-# Box Change End
+# Dusk Change End
 
 - type: artifactEffect
   id: EffectPolyClownSpider
@@ -869,7 +869,7 @@
     polymorphPrototypeName: ArtifactClownSpider
     range: 5
 
-# Box Change Start - Comments out, no FinFin
+# Dusk Change Start - Comments out, no FinFin
 # - type: artifactEffect
 #   id: EffectPolyFinfin
 #   targetDepth: 4
@@ -878,7 +878,7 @@
 #   - type: PolyOthersArtifact
 #     polymorphPrototypeName: ArtifactFinfin
 #    range: 5
-# Box Change Ends
+# Dusk Change Ends
 
 - type: artifactEffect
   id: EffectPolyBee
@@ -889,7 +889,7 @@
     polymorphPrototypeName: ArtifactBee
     range: 5
 
-# Box Change Start - No Artifact Rod Polymorp
+# Dusk Change Start - No Artifact Rod Polymorp
 # - type: artifactEffect
 #   id: EffectPolyRod
 #   targetDepth: 4
@@ -899,7 +899,7 @@
 #   - type: PolyOthersArtifact
 #     polymorphPrototypeName: ArtifactRod
 #     range: 4
-# Box Change End
+# Dusk Change End
 
 - type: artifactEffect
   id: EffectHealAllPowerful
@@ -951,7 +951,7 @@
       types:
         Structural: 50
 
-# Box Change Start - No Presents.
+# Dusk Change Start - No Presents.
 # - type: artifactEffect
 #   id: EffectPresentSpawn
 #   targetDepth: 4
@@ -969,7 +969,7 @@
 #     - id: PresentRandomInsane
 #       prob: 0.1
 #       orGroup: present
-# Box Change End
+# Dusk Change End
 
 - type: artifactEffect
   id: EffectBookSpawnMundane
@@ -983,7 +983,7 @@
     - id: BookRandomStory
       prob: 0.5
       orGroup: book
-    # Box Change Start - Comment out Imp Unique Books
+    # Dusk Change Start - Comment out Imp Unique Books
     # - id: BookKeelBayWorn
     #   prob: 0.1
     #   orGroup: book
@@ -1008,7 +1008,7 @@
     # - id: BookAgony
     #   prob: 0.05
     #   orGroup: book
-    # Box Change End
+    # Dusk Change End
     - id: BookJanitorTale
       prob: 0.05
       orGroup: book
@@ -1103,7 +1103,7 @@
       prob: 0.05
       orGroup: book
 
-# Box Change Start - Don't want these in circulation outside admins.
+# Dusk Change Start - Don't want these in circulation outside admins.
 # - type: artifactEffect
 #   id: EffectBookSpawnMagic
 #   targetDepth: 4
@@ -1140,11 +1140,11 @@
 #     - id: ScrollRunes
 #       prob: 1
 #       orGroup: magicbook
-# Box Change End
+# Dusk Change End
 
 - type: entity
   id: InstantEffectGridKnockdown
-  suffix: "Gridwide knockdown, Imp" # Box Change - Add Imp Suffix
+  suffix: "Gridwide knockdown, Imp" # Dusk Change - Add Imp Suffix
   parent: AdminInstantEffectBase
   components:
   - type: StunGridOnTrigger
@@ -1171,7 +1171,7 @@
     spawns:
     - id: DelayedEffectGridKnockdown
 
-# Box Change Start - Commenting this out, needs an Imp revenant system
+# Dusk Change Start - Commenting this out, needs an Imp revenant system
 # - type: artifactEffect
 #   id: EffectAnimateSingle
 #   targetDepth: 4
@@ -1182,9 +1182,9 @@
 #     range: 6
 #     duration: 10
 #     count: 1
-# Box Change End
+# Dusk Change End
 
-# Box Change Start - Comments out, needs other Imp PR & doesn't seem fun (it looks to be permanent?)
+# Dusk Change Start - Comments out, needs other Imp PR & doesn't seem fun (it looks to be permanent?)
 # - type: artifactEffect
 #   id: EffectScrambleSingleRare
 #   targetDepth: 4
@@ -1194,7 +1194,7 @@
 #   - type: ScrambleDNAArtifact
 #     range: 4
 #     count: 1
-# Box Change End
+# Dusk Change End
 
 - type: artifactEffect
   id: EffectDirectInjectCryptobiolin
@@ -1236,7 +1236,7 @@
     - chemical: Ethylredoxrazine
       amount: 30
 
-# Box Change Start - No Mindless Clones
+# Dusk Change Start - No Mindless Clones
 # - type: artifactEffect
 #   id: EffectMindlessClone
 #   targetDepth: 4
@@ -1254,9 +1254,9 @@
 #     - id: MobMindlessCloneMindswapHostile # ~1 in 20, mindswap + hostile
 #       orGroup: mindlessclones
 #       prob: 0.05
-# Box Change End
+# Dusk Change End
 
-# Box Change Start - Comments out, No Supermatter (yet)
+# Dusk Change Start - Comments out, No Supermatter (yet)
 # - type: artifactEffect
 #   id: EffectSupermatter
 #   targetDepth: 10
@@ -1269,7 +1269,7 @@
 #     - id: PortalSupermatter
 #     - id: SupermatterNoAnnouncementSpawner
 #     - id: ArtifactWeakInstantEffectGravityWell
-# Box Change Ends
+# Dusk Change Ends
 
 - type: artifactEffect
   id: EffectSingulo

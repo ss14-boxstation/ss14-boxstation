@@ -1,0 +1,14 @@
+- type: entity
+  parent: BaseChemistryBottleFilled
+  id: ChemistryBottleSynthanol
+  suffix: synthanol
+  components:
+  - type: Label
+    currentLabel: reagent-name-synthanol
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: Synthanol
+          Quantity: 30

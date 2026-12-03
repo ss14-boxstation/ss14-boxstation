@@ -6,11 +6,11 @@
     ClothingBackpackDuffelSalvage: 3
     OreBag: 3
     ClothingUniformJumpsuitSalvageSpecialist: 3
-    # Start Box Change: Remove missing jumpsuits
+    # Start Dusk Change: Remove missing jumpsuits
     #ClothingUniformJumpskirtSalvageSpecialist: 3
     #ClothingUniformJumpskirtSalvageSpecialistDV: 3
     #ClothingUniformJumpsuitSalvageSpecialistDV: 3
-    # End Box Change
+    # End Dusk Change
     ClothingShoesBootsSalvage: 3
     ClothingMaskGasExplorer: 3
     ClothingHeadsetMining: 3
@@ -19,7 +19,7 @@
     ClothingOuterWinterMiner: 3
     ClothingNeckScarfStripedPurple: 3 #purple propaganda
     ClothingShoesBootsWinterColorPurple: 3 #purple propaganda
-  # Start Box Change: We don't have this
+  # Start Dusk Change: We don't have this
   #contrabandInventory:
   #  ClothingMaskClownCargo: 1
-  # End Box Change
+  # End Dusk Change

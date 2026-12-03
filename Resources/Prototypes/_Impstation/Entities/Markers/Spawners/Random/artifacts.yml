@@ -1,6 +1,6 @@
-# Start Box Change: Too many damn comments, moved to _Box
+# Start Dusk Change: Too many damn comments, moved to _Dusk
 #- type: entity
-#  id: RandomOldArtifactSpawner # Box Change - Add "Old"
+#  id: RandomOldArtifactSpawner # Dusk Change - Add "Old"
 #  name: random natural artifact spawner
 #  suffix: Imp
 #  parent: MarkerBase
@@ -11,7 +11,7 @@
 #        - sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
 #          state: ano01
 #    - type: RandomSpawner
-#      prototypes: # Box Change - Add "Old"
+#      prototypes: # Dusk Change - Add "Old"
 #        - SimpleOldXenoArtifact
 #        - MediumOldXenoArtifact
 #        - MediumOldXenoArtifact
@@ -26,16 +26,16 @@
 #      chance: 1
 
 #- type: entity
-#  id: RandomOldArtifactSpawner20 # Box Change - Add "Old"
+#  id: RandomOldArtifactSpawner20 # Dusk Change - Add "Old"
 #  name: random natural artifact spawner [20]
-#  parent: RandomOldArtifactSpawner # Box Change - Add "Old"
+#  parent: RandomOldArtifactSpawner # Dusk Change - Add "Old"
 #  components:
 #    - type: RandomSpawner
 #      chance: 0.2
 
 #- type: entity
-#  id: RandomArtifactSpawner # Box Change - RandomOldNewArtifactSpawner > RandomArtifactSpawner - easier for Mapping
-#  name: random artifact spawner # Box Change - Don't need the split name. This is easier to search for and map
+#  id: RandomArtifactSpawner # Dusk Change - RandomOldNewArtifactSpawner > RandomArtifactSpawner - easier for Mapping
+#  name: random artifact spawner # Dusk Change - Don't need the split name. This is easier to search for and map
 #  parent: MarkerBase
 #  components:
 #    - type: Sprite
@@ -45,7 +45,7 @@
 #          state: ano01
 #    - type: RandomSpawner
 #      prototypes:
-#      # Box Change Start - Refactors this spawner for a 50/50 chance for old or new arti
+#      # Dusk Change Start - Refactors this spawner for a 50/50 chance for old or new arti
 #        #- SimpleOldXenoArtifact
 #        #- MediumOldXenoArtifact
 #        #- MediumOldXenoArtifact
@@ -71,10 +71,10 @@
 #      chance: 1
 
 #- type: entity
-#  id: RandomArtifactSpawner20 # Box Change - RandomOldNewArtifactSpawner20 > RandomArtifactSpawner20 - easier for Mapping
-#  name: random artifact spawner [20] # Box Change - Don't need the split name. This is easier to search for and map
-#  parent: RandomArtifactSpawner # Box Change - OldNewArtifact > Artifact
+#  id: RandomArtifactSpawner20 # Dusk Change - RandomOldNewArtifactSpawner20 > RandomArtifactSpawner20 - easier for Mapping
+#  name: random artifact spawner [20] # Dusk Change - Don't need the split name. This is easier to search for and map
+#  parent: RandomArtifactSpawner # Dusk Change - OldNewArtifact > Artifact
 #  components:
 #    - type: RandomSpawner
 #      chance: 0.2
-# End Box Change
+# End Dusk Change

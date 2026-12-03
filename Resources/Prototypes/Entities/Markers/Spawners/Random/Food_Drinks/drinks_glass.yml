@@ -120,7 +120,7 @@
       - DrinkShakeWhite
       - DrinkTheMartinez
       - DrinkMoonshineGlass
-# Box Change Start - Synthanol Drinks
+# Dusk Change Start - Synthanol Drinks
       - DrinkIPCAGlass
       - DrinkRobotTearsGlass
       - DrinkTrinaryGlass
@@ -128,7 +128,7 @@
       - DrinkSynthNSodaGlass
       - DrinkSynthignonGlass
       - DrinkUplinkGlass
-# Box Change End
+# Dusk Change End
     chance: 0.8
     offset: 0.0
     #rare

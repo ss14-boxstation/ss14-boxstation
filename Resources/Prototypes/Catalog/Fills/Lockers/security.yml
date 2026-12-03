@@ -47,7 +47,7 @@
     - id: NetworkConfigurator
     - id: Binoculars
     - id: ClothingHeadsetAltWarden # Harmony Change: Adds Warden over-ear headset
-    - id: BorgChargerFlatpack #Box Change - recharger for ipc prisoners
+    - id: BorgChargerFlatpack #Dusk Change - recharger for ipc prisoners
 
 - type: entityTable
   id: FillLockerWardenHarduit
@@ -169,7 +169,7 @@
     - id: BoxEvidenceMarkers
     - id: HandLabeler
     - id: BoxTapeRecorder # DeltaV
-    - id: BriefcaseDetective # Box Change - Add detective's briefcase to their locker
+    - id: BriefcaseDetective # Dusk Change - Add detective's briefcase to their locker
 
 - type: entity
   id: ClosetBombFilled

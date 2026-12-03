@@ -55,12 +55,12 @@
   - type: ExtensionCableReceiver
   - type: LightningTarget
     priority: 1
-  - type: TooShortForUiBlacklist # Box Change: Allulalo blacklist
-  # Start Box Change: Machine hit sparks
+  - type: TooShortForUiBlacklist # Dusk Change: Allulalo blacklist
+  # Start Dusk Change: Machine hit sparks
   - type: ParticleOnHit
     effect: BoxSparks
     minDamage: 4
     chance: 75
     sound:
       collection: sparks
-  # End Box Change
+  # End Dusk Change

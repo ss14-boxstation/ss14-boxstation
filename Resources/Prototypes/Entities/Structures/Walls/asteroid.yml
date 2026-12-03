@@ -13,7 +13,7 @@
   - type: Transform
     noRot: true
   - type: IconSmooth
-    key: asteroid # box change - iconsmooth key walls > asteroid
+    key: asteroid # Dusk Change - iconsmooth key walls > asteroid
     mode: NoSprite
   - type: SmoothEdge
   - type: Icon
@@ -59,11 +59,11 @@
         layer:
         - WallLayer
         density: 2000
-# Box Change Start - Makes basic asteroids drop ore
+# Dusk Change Start - Makes basic asteroids drop ore
   - type: OreVein
     oreChance: 0.33
     oreRarityPrototypeId: RandomOreDistributionStandard
-# Box Change End - Makes basic asteroids drop ore
+# Dusk Change End - Makes basic asteroids drop ore
 
 - type: entity
   abstract: true
@@ -451,22 +451,22 @@
   id: AsteroidRockMining
   parent: AsteroidRock
   name: asteroid rock
-  suffix: High Ore Yield # Box Change, higher ore yield .33 > High Ore Yield
+  suffix: High Ore Yield # Dusk Change, higher ore yield .33 > High Ore Yield
   description: An asteroid.
   components:
   - type: OreVein
-    oreChance: 0.5 # Box Change, increases oreChance to compensate for new base oreChance
+    oreChance: 0.5 # Dusk Change, increases oreChance to compensate for new base oreChance
     oreRarityPrototypeId: RandomOreDistributionStandard
 
 - type: entity
   id: IronRock
   parent: AsteroidRock
   name: ironrock
-  suffix: VGRoid # Box Change, Low Ore Yield > VGRoid
+  suffix: VGRoid # Dusk Change, Low Ore Yield > VGRoid
   description: A rocky asteroid.
   components:
   - type: IconSmooth
-    key: asteroid # box change - iconsmooth key walls > asteroid
+    key: asteroid # Dusk Change - iconsmooth key walls > asteroid
     mode: NoSprite
   - type: Icon
     sprite: Structures/Walls/rock.rsi
@@ -484,11 +484,11 @@
       state: ironrock_north
     - map: [ "enum.EdgeLayer.West" ]
       state: ironrock_west
-# Box Change - Make the basic VGRoid rocks drop cool ore
+# Dusk Change - Make the basic VGRoid rocks drop cool ore
   - type: OreVein
     oreChance: 0.66
     oreRarityPrototypeId: RandomOreDistributionVGRoid # Better loot, higher quality ore, higher chance at getting caches
-# Box Change end
+# Dusk Change end
 
 - type: entity
   id: IronRockMining
@@ -498,7 +498,7 @@
   description: An asteroid.
   components:
   - type: OreVein
-    oreChance: 0.5 # Box Change, 0.33 > 0.5, specific prototype for more mats.
+    oreChance: 0.5 # Dusk Change, 0.33 > 0.5, specific prototype for more mats.
     oreRarityPrototypeId: RandomOreDistributionStandard
 
 - type: entity
@@ -831,7 +831,7 @@
       - !type:DoActsBehavior
         acts: ["Destruction"]
   - type: IconSmooth
-    key: asteroid # Box Change - Iconsmooth changes - walls > asteroid
+    key: asteroid # Dusk Change - Iconsmooth changes - walls > asteroid
     mode: NoSprite
   - type: Icon
     sprite: Structures/Walls/rock.rsi
@@ -850,11 +850,11 @@
       state: rock_north
     - map: [ "enum.EdgeLayer.West" ]
       state: rock_west
-# Box Change Start - Make basic rocks drop ore
+# Dusk Change Start - Make basic rocks drop ore
   - type: OreVein
     oreChance: 0.2
     oreRarityPrototypeId: RandomOreDistributionStandard
-# Box Change End
+# Dusk Change End
 
 # Ore veins
 - type: entity

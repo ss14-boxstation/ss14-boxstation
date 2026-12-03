@@ -92,9 +92,9 @@
     Sneeze:
       collection: MaleSneezes
     Cough:
-      collection: HarpyCoughs # Box Change: New harpy sounds
+      collection: HarpyCoughs # Dusk Change: New harpy sounds
     Sigh:
-      collection: HarpySigh # Box Change: New harpy sounds
+      collection: HarpySigh # Dusk Change: New harpy sounds
     Crying:
       collection: HarpyCry
     Whistle:
@@ -103,10 +103,10 @@
       collection: HarpyHisses
     Meow:
       collection: HarpyMeows
-    # Start Box Change - Remove empty emote
+    # Start Dusk Change - Remove empty emote
     #Mew:
     #  collection: HarpyMews
-    # End Box Change
+    # End Dusk Change
     Growl:
       collection: HarpyGrowls
     Purr:
@@ -154,7 +154,7 @@
     Gasp:
       collection: HarpyGasp
     DefaultDeathgasp:
-      collection: HarpyDeathGasp # Box Change: New harpy sounds
+      collection: HarpyDeathGasp # Dusk Change: New harpy sounds
     #Belch: # Frontier
     #  collection: Belch # Frontier
     Squish: # Frontier
@@ -165,7 +165,15 @@
     #  collection: Pops # Imp
     MonkeyScreeches: # Frontier
       collection: MonkeyScreeches # Frontier
-    # Start Box Change: Yawn
+    # Start Dusk Change: Additional harpy emotes
     Yawn:
       collection: HarpyYawn
-    # End Box Change
+    Ping:
+      collection: HarpyPing
+    Buzz:
+      collection: HarpyBuzz
+    Buzz-Two:
+      collection: HarpyBuzzTwo
+    Chime:
+      collection: HarpyChime
+    # End Dusk Change

@@ -6,7 +6,7 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Medical
-      time: 10h # Box Change - 5h > 10h
+      time: 10h # Dusk Change - 5h > 10h
       inverted: true # stop playing intern if you're good at med!
   startingGear: MedicalInternGear
   icon: "JobIconMedicalIntern"
@@ -15,21 +15,24 @@
   access:
   - Medical
   - Maintenance
-  # Box Change Start - Learner Role Tweaks
+  # Dusk Change Start - Learner Role Tweaks
   extendedAccess:
   - Chemistry
   special:
   - !type:AddComponentSpecial
     components:
       - type: NoAntagTarget
-  # Box Change End
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Learner Roles should not be valid for BB
+  # Dusk Change End
 
 - type: startingGear
   id: MedicalInternGear
   equipment:
     shoes: ClothingShoesColorWhite
     id: MedicalInternPDA
-    # ears: ClothingHeadsetMedical # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetMedical # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltMedicalFilled
     pocket2: BookMedicalReferenceBook
   #storage:

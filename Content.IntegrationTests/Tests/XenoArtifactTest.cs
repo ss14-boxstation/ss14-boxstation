@@ -10,7 +10,7 @@ namespace Content.IntegrationTests.Tests;
 public sealed class XenoArtifactTest : GameTest
 {
     [TestPrototypes]
-// Box Change - BaseXenoArtifact > BaseXAEXenoArtifact
+// Dusk Change - BaseXenoArtifact > BaseXAEXenoArtifact
     private const string Prototypes = @"
 - type: entity
   id: TestArtifact

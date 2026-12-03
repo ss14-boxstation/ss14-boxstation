@@ -7,11 +7,11 @@
     - !type:DepartmentTimeRequirement
       department: Engineering
       time: 0 # 0 hrs
-# Box Change Start
+# Dusk Change Start
     - !type:RoleTimeRequirement
       role: JobStationEngineer
       time: 18000 # 5 hrs
-# Box Change End
+# Dusk Change End
   startingGear: AtmosphericTechnicianGear
   icon: "JobIconAtmosphericTechnician"
   supervisors: job-supervisors-ce
@@ -31,7 +31,7 @@
     eyes: ClothingEyesGlassesMeson
     id: AtmosPDA
     belt: ClothingBeltUtilityEngineering
-    # ears: ClothingHeadsetEngineering # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetEngineering # Dusk Change: Headset moved to loadout option
   #storage:
     #back:
     #- Stuff

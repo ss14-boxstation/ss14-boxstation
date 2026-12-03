@@ -1078,10 +1078,10 @@
       types:
         Heat: 1500 #dont map this
     popupText: powered-light-component-burn-hand
-  # Start Box Change: What
+  # Start Dusk Change: What
   #- type: Contraband
   #  severity: TierXContraband
-  # End Box Change
+  # End Dusk Change
   - type: Destructible
     thresholds:
     - trigger:

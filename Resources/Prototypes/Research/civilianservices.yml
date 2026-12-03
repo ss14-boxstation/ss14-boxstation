@@ -73,13 +73,17 @@
   id: MeatManipulation
   name: research-technology-meat-manipulation
   icon:
-    sprite: Structures/Machines/fat_sucker.rsi
-    state: display
+    # Start Dusk Change: Kill lipid extractorr
+    #sprite: Structures/Machines/fat_sucker.rsi
+    #state: display
+    sprite: Structures/Machines/Medical/biomass_reclaimer.rsi
+    state: icon
+    # End Dusk Change
   discipline: CivilianServices
   tier: 1
   cost: 7500
   recipeUnlocks:
-  - FatExtractorMachineCircuitboard
+  #- FatExtractorMachineCircuitboard # Dusk Change: Kill lipid extractor
   - BiofabricatorMachineCircuitboard
   - BiomassReclaimerMachineCircuitboard
 
@@ -148,6 +152,7 @@
   - AdvMopItem
   - MegaSprayBottle
   - BorgModuleAdvancedCleaning
+  - WashingMachineCircuitboard # Dusk Change: Forky clothing stains
 
 - type: technology
   id: HONKMech
@@ -209,7 +214,7 @@
 
 # Tier 3
 
-# Begin Box Change - Kill speed boots with hammers
+# Begin Dusk Change - Kill speed boots with hammers
 #- type: technology
 #  id: QuantumFiberWeaving
 #  name: research-technology-quantum-fiber-weaving
@@ -221,7 +226,7 @@
 #  cost: 10000
 #  recipeUnlocks:
 #  - ClothingShoesBootsSpeed
-# End Box Change
+# End Dusk Change
 
 - type: technology
   id: BluespaceChemistry

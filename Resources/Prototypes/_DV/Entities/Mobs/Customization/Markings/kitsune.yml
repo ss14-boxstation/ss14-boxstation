@@ -4,7 +4,7 @@
 - type: marking
   id: KitsuneTailDefault
   bodyPart: Tail
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Box Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
   coloring:
     default:
       type: !type:CategoryColoring
@@ -21,7 +21,7 @@
 - type: marking
   id: KitsuneTailsNine
   bodyPart: Tail
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Box Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
   coloring:
     default:
       type: !type:CategoryColoring
@@ -38,7 +38,7 @@
 - type: marking
   id: KitsuneTailsThree
   bodyPart: Tail
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Box Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
   coloring:
     default:
       type: !type:CategoryColoring
@@ -55,7 +55,7 @@
 - type: marking
   id: KitsuneTailsTwo
   bodyPart: Tail
-  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Box Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Vulpkanin, Harpy] # Dusk Change: Match our species list 
   coloring:
     default:
       type: !type:CategoryColoring
@@ -74,7 +74,7 @@
 - type: marking
   id: KitsuneEarsDefault
   bodyPart: HeadTop
-  groupWhitelist: [Slime, Human, IPC, Harpy] # Box Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Harpy] # Dusk Change: Match our species list 
   coloring:
     default:
       type: !type:CategoryColoring
@@ -91,7 +91,7 @@
 - type: marking
   id: KitsuneEarsFox
   bodyPart: HeadTop
-  groupWhitelist: [Slime, Human, IPC, Harpy] # Box Change: Match our species list 
+  groupWhitelist: [Slime, Human, IPC, Harpy] # Dusk Change: Match our species list 
   coloring:
     default:
       type: !type:CategoryColoring

@@ -38,10 +38,10 @@
     intensitySlope: 3
     totalIntensity: 300
     canCreateVacuum: true
-  # Start Box Change: What
+  # Start Dusk Change: What
   #- type: Contraband
   #  severity: TierXContraband
-  # End Box Change
+  # End Dusk Change
   - type: Destructible
     thresholds:
     - trigger:

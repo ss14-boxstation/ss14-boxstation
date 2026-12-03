@@ -1425,7 +1425,7 @@
   - type: Butcherable
     butcheringType: Spike
     spawned:
-    - id: FoodMeat
+    - id: FoodMeatMonkey # Dusk Change: FoodMeat -> FoodMeatMonkey
       amount: 3
   - type: Puller
     needsHands: false
@@ -1638,7 +1638,7 @@
   - type: Butcherable
     butcheringType: Spike
     spawned:
-    - id: FoodMeat
+    - id: FoodMeatKobold # Dusk Change: FoodMeat -> FoodMeatKobold
       amount: 2
   - type: AlwaysRevolutionaryConvertible
   - type: GhostTakeoverAvailable

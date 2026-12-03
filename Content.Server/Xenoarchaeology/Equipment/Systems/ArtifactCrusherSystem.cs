@@ -1,5 +1,5 @@
 using Content.Server.Stack;
-using Content.Server.Xenoarchaeology.XenoArtifacts; // Box Change - #IMP - Duo XenoArch
+using Content.Server.Xenoarchaeology.XenoArtifacts; // Dusk Change - #IMP - Duo XenoArch
 using Content.Shared.Gibbing;
 using Content.Shared.Storage.Components;
 using Content.Shared.Whitelist;
@@ -17,7 +17,7 @@ public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
     [Dependency] private readonly GibbingSystem _gibbing = default!;
     [Dependency] private readonly StackSystem _stack = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
-    [Dependency] private readonly ArtifactSystem _artifact = default!; // Box Change - #IMP - Duo XenoArch
+    [Dependency] private readonly ArtifactSystem _artifact = default!; // Dusk Change - #IMP - Duo XenoArch
 
     // TODO: Move to shared once StackSystem spawning is in Shared and we have RandomPredicted
     public override void FinishCrushing(Entity<ArtifactCrusherComponent, EntityStorageComponent> ent)
@@ -42,10 +42,10 @@ public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
                 }
             }
 
-            // Box Change Start - Imp Duo XenoArch
+            // Dusk Change Start - Imp Duo XenoArch
             if (HasComp<ArtifactComponent>(contained))
                 _artifact.ForceActivateArtifact(contained);
-            // Box Change End
+            // Dusk Change End
 
             var gibs = _gibbing.Gib(contained);
             foreach (var gib in gibs)

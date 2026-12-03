@@ -123,9 +123,11 @@
         reagents:
         - ReagentId: UncookedAnimalProteins
           Quantity: 9
-  - type: SliceableFood
-    count: 3
-    slice: FoodMeatCutlet
+  # Start Dusk Change: Prevent "laundering" human meat
+  #- type: SliceableFood
+  #  count: 3
+  #  slice: FoodMeatCutlet
+  # End Dusk Change
   - type: Item
     storedOffset: -2,1
     inhandVisuals:
@@ -148,7 +150,7 @@
     tags:
     - Raw
     - Meat
-    - CarpFillet # Box Change - Temp Salv Job Board Changes
+    - CarpFillet # Dusk Change - Temp Salv Job Board Changes
   - type: Sprite
     state: fish
   - type: SolutionContainerManager
@@ -421,7 +423,7 @@
       - state: plain-inhand-left
       right:
       - state: plain-inhand-right
-# Box Change Start - Tags & rotting for temp job board changes
+# Dusk Change Start - Tags & rotting for temp job board changes
   - type: Tag
     tags:
     - Raw
@@ -429,7 +431,7 @@
     - GoliathMeat
   - type: RotInto
     entity: FoodMeatRottenGoliath
-# Box Change End
+# Dusk Change End
 
 - type: entity
   parent: FoodMeatBase

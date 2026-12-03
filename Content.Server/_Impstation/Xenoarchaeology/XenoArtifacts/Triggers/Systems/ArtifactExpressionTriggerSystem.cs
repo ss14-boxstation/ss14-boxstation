@@ -1,4 +1,4 @@
-﻿// Box Change Start - Commenting this out, needs an Imp emote system
+﻿// Dusk Change Start - Commenting this out, needs an Imp emote system
 /*
 using Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Components;
 using Content.Server.Chat.Systems;
@@ -39,4 +39,4 @@ public sealed class ArtifacExpressionTriggerSystem : EntitySystem
     }
 }
 */
-// Box Change End
+// Dusk Change End

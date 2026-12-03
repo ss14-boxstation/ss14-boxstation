@@ -1,5 +1,5 @@
 using System.Numerics;
-using Content.Shared._starcup.Footprints; // Box Change: starcup footprints
+using Content.Shared._starcup.Footprints; // Dusk Change: starcup footprints
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.FixedPoint;
@@ -358,7 +358,7 @@ public abstract class SharedAbsorbentSystem : EntitySystem
 
         _melee.DoLunge(user, absorbEnt, Angle.Zero, localPos, null);
 
-        RaiseLocalEvent(target, new FootprintCleanEvent()); // Box Change: starcup footprints
+        RaiseLocalEvent(target, new FootprintCleanEvent()); // Dusk Change: starcup footprints
 
         return true;
     }

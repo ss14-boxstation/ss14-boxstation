@@ -4,11 +4,11 @@
   description: cd-trait-very-lightweight-desc
   category: DrinkingSkill
   cost: 1
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   effects:
   - !type:AddCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: LightweightDrunk
       boozeStrengthMultiplier: 4
 
@@ -18,10 +18,10 @@
   description: cd-trait-heavyweight-desc
   category: DrinkingSkill
   cost: 1
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   effects:
   - !type:AddCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: LightweightDrunk
       boozeStrengthMultiplier: 0.5

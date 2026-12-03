@@ -62,7 +62,7 @@
   - type: Tag
     tags:
     - Trash
-    - LightBulb #imp # Box Change: Tags for imp floor light construction
+    - LightBulb #imp # Dusk Change: Tags for imp floor light construction
   - type: PhysicalComposition
     materialComposition:
       Glass: 25
@@ -111,11 +111,11 @@
             max: 1
       - !type:DoActsBehavior
         acts: [ "Destruction" ]
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag # imp
     tags:
     - LightTube
-  # End Box Change
+  # End Dusk Change
 
 # Lighting color values gathered from
 # https://andi-siess.de/rgb-to-color-temperature/
@@ -136,7 +136,7 @@
     tags:
     - LightBulb
     - Trash
-    - LightNormal #imp # Box Change: Tags for imp floor light construction
+    - LightNormal #imp # Dusk Change: Tags for imp floor light construction
 
 - type: entity
   parent: BaseLightbulb
@@ -156,7 +156,7 @@
     tags:
     - LightBulb
     - Trash
-    - LightLed #imp # Box Change: Tags for imp floor light construction
+    - LightLed #imp # Dusk Change: Tags for imp floor light construction
 
 - type: entity
   parent: BaseLightbulb
@@ -174,7 +174,7 @@
     tags:
     - LightBulb
     - Trash
-    - LightDim #imp # Box Change: Tags for imp floor light construction
+    - LightDim #imp # Dusk Change: Tags for imp floor light construction
 
 - type: entity
   parent: BaseLightbulb
@@ -192,7 +192,7 @@
     tags:
     - LightBulb
     - Trash
-    - LightWarm #imp # Box Change: Tags for imp floor light construction
+    - LightWarm #imp # Dusk Change: Tags for imp floor light construction
 
 - type: entity
   parent: LightBulb
@@ -210,7 +210,7 @@
     tags:
     - LightBulb
     - Trash
-    - LightOld #imp # Box Change: Tags for imp floor light construction
+    - LightOld #imp # Dusk Change: Tags for imp floor light construction
 
 - type: entity
   suffix: Broken
@@ -226,7 +226,7 @@
     tags:
     - LightBulb
     - Trash
-    - Broken #imp # Box Change: Tags for imp floor light construction
+    - Broken #imp # Dusk Change: Tags for imp floor light construction
 
 - type: entity
   parent: BaseLightbulb
@@ -244,7 +244,7 @@
     tags:
     - LightBulb
     - Trash
-    - LightService #imp # Box Change: Tags for imp floor light construction
+    - LightService #imp # Dusk Change: Tags for imp floor light construction
 
 - type: entity
   parent: BaseLightTube
@@ -258,12 +258,12 @@
     lightRadius: 10
     lightSoftness: 1
     PowerUse: 25
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightNormal
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: LightTube
@@ -277,12 +277,12 @@
     lightRadius: 10
     lightSoftness: 1
     PowerUse: 10
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightOld
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   suffix: Broken
@@ -293,13 +293,13 @@
   components:
   - type: LightBulb
     startingState: Broken
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - Broken
       - Trash
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTube
@@ -314,12 +314,12 @@
     lightSoftness: 0.9
     BurningTemperature: 350
     PowerUse: 12
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightLed
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTube
@@ -334,12 +334,12 @@
     lightSoftness: 0.5
     BurningTemperature: 350
     PowerUse: 100
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightExterior
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTube
@@ -354,12 +354,12 @@
     lightSoftness: 0.5
     BurningTemperature: 350
     PowerUse: 100
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightSodium
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTube
@@ -389,12 +389,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalCyan
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightCyan
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTubeCrystal
@@ -410,12 +410,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalBlue
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightBlue
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTubeCrystal
@@ -431,12 +431,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalYellow
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightYellow
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTubeCrystal
@@ -452,12 +452,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalPink
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightPink
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTubeCrystal
@@ -473,12 +473,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalOrange
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightOrange
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTubeCrystal
@@ -497,12 +497,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalBlack
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightBlack
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightTubeCrystal
@@ -518,12 +518,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalRed
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightRed
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: LightTubeCrystalCyan
@@ -539,12 +539,12 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalGreen
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
       - LightGreen
       - LightTube
-  # End Box Change
+  # End Dusk Change
 
 
 - type: entity
@@ -577,13 +577,13 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalCyan
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightCyan
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightbulbCrystal
@@ -599,13 +599,13 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalBlue
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightBlue
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightbulbCrystal
@@ -621,13 +621,13 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalYellow
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightYellow
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightbulbCrystal
@@ -643,13 +643,13 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalPink
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightPink
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightbulbCrystal
@@ -665,13 +665,13 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalOrange
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightOrange
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightbulbCrystal
@@ -690,13 +690,13 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalBlack
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightBlack
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightbulbCrystal
@@ -712,13 +712,13 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalRed
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightRed
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BaseLightbulbCrystal
@@ -734,10 +734,10 @@
     refineResult:
     - id: SheetGlass1
     - id: ShardCrystalGreen
-  # Start Box Change: Tags for imp floor light construction
+  # Start Dusk Change: Tags for imp floor light construction
   - type: Tag #imp
     tags:
     - LightBulb
     - Trash
     - LightGreen
-  # End Box Change
+  # End Dusk Change

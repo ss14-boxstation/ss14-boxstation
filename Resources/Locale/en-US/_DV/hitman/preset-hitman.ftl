@@ -1,4 +1,4 @@
-# Box Change - Hitman > Contract Killer
+# Dusk Change - Hitman > Contract Killer
 hitman-role-greeting-human =
     You're a contract killer hired to kill a target.
     There are conditions for this assassination.

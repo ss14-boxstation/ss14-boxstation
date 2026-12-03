@@ -53,15 +53,17 @@
     - id: PinpointerNuclear
     - id: PlushieNuke
       prob: 0.1
-    - id: RubberStampCaptain
+    - id: BoxCaptainStamps # Dusk Change - RubberStampCaptain > BoxCaptainStamps
     - id: SpaceCash1000
     - id: WeaponDisabler
     - id: ClothingEyesGlassesCommand
-    - id: OrganSkeletonPersonHead # A skull to accompany your skeleton crew
-      conditions:
-      - !type:PlayerCountCondition
-        max: 15
-    - id: HandheldComms # Box Change - Add CO's Handheld Comms
+    # Dusk Change Start - Remove Poor Yorick - People keep wanting to eat this fucking skull
+    # - id: OrganSkeletonPersonHead # A skull to accompany your skeleton crew
+    #   conditions:
+    #   - !type:PlayerCountCondition
+    #     max: 15
+    # Dusk Change End
+    - id: HandheldComms # Dusk Change - Add CO's Handheld Comms
 
 # No laser table + Laser table
 - type: entityTable
@@ -79,7 +81,7 @@
     children:
     - id: ClothingOuterHardsuitCap
     - id: ClothingMaskGasCaptain
-    # - id: JetpackCaptainFilled # Box Change - Swap jetpack obj for handheld comms obj
+    # - id: JetpackCaptainFilled # Dusk Change - Swap jetpack obj for handheld comms obj
     - id: OxygenTankFilled
 
 # No laser locker, used when the antique laser is placed in the special display crate
@@ -137,15 +139,15 @@
       # Yes they do fuck you.
     - id: ClothingBackpackIan
       prob: 0.5
-    - id: ClothingHeadsetCommand
+    - id: ClothingHeadsetHop # Dusk Change - ClothingHeadsetCommand > ClothingHeadsetHop
     - id: ClothingNeckGoldmedal
     - id: DoorRemoteService
     - id: HoPIDCard
-    # - id: WeaponDisabler # Box Change - Remove HoP Disabler
+    # - id: WeaponDisabler # Dusk Change - Remove HoP Disabler
     - id: ClothingEyesHudCommand
     - id: BookSOP # Harmony Change
-    - id: BoxTapeRecorder # Box Change - HoP can use these for recording interviews etc to cut down on paperwork
-    - id: BriefcaseHoP # Box Change - Add HoP's briefcase to their locker
+    - id: BoxTapeRecorder # Dusk Change - HoP can use these for recording interviews etc to cut down on paperwork
+    - id: BriefcaseHoP # Dusk Change - Add HoP's briefcase to their locker
 
 - type: entity
   id: LockerHeadOfPersonnelFilled
@@ -233,7 +235,7 @@
     - id: MedkitFilled
     - id: RubberStampCMO
     - id: MedTekCartridge
-    - id: MedkitIPCAdvancedFilled # Box Change - Roundstart IPC Topicals
+    - id: MedkitIPCAdvancedFilled # Dusk Change - Roundstart IPC Topicals
 
 # Hardsuit table, used for suit storage as well
 - type: entityTable
@@ -324,7 +326,7 @@
   id: LockerFillHeadOfSecurityNoHardsuit
   table: !type:AllSelector
     children:
-   #- id: WeaponEnergyMagnum # Box Change - moves emagnum to HoS spawner
+   #- id: WeaponEnergyMagnum # Dusk Change - moves emagnum to HoS spawner
     - id: BookSpaceLaw
     - id: BoxEncryptionKeySecurity
     - id: CigarGoldCase
@@ -343,7 +345,7 @@
     # - id: WeaponTaser # Harmony
     - id: WantedListCartridge
     - id: DrinkHosFlask
-    - id: BorgChargerFlatpack #Box Change - Adds recharger for IPC prisoners
+    - id: BorgChargerFlatpack #Dusk Change - Adds recharger for IPC prisoners
 
 # Hardsuit table, used for suit storage as well
 - type: entityTable
