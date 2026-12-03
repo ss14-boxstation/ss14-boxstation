@@ -1,5 +1,5 @@
 using Content.Server._Harmony.GameTicking.Rules.Components; // Harmony
-using Content.Server._Box.GameTicking.Rules.Components; // Box
+using Content.Server._Dusk.GameTicking.Rules.Components; // Box
 using Content.Server._DV.GameTicking.Rules.Components; //DV
 using Content.Server.Antag;
 using Content.Server.GameTicking;
@@ -270,7 +270,7 @@ public sealed partial class AdminVerbSystem
         {
             Text = troublemaker,
             Category = VerbCategory.Antag,
-            Icon = new SpriteSpecifier.Rsi(new ResPath("/Textures/_Box/Interface/Misc/job_icons.rsi"), "Troublemaker"),
+            Icon = new SpriteSpecifier.Rsi(new ResPath("/Textures/_Dusk/Interface/Misc/job_icons.rsi"), "Troublemaker"),
             Act = () =>
             {
                 _antag.ForceMakeAntag<TroublemakerRuleComponent>(targetPlayer, DefaultTroublemakerRule);

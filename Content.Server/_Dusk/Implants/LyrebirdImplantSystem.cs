@@ -1,8 +1,8 @@
-using Content.Server._Box.Implants.Components;
-using Content.Server._Box.Instruments;
+using Content.Server._Dusk.Implants.Components;
+using Content.Server._Dusk.Instruments;
 using Content.Shared.Implants;
 
-namespace Content.Server._Box.Implants;
+namespace Content.Server._Dusk.Implants;
 
 public sealed class LyrebirdImplantSystem : EntitySystem
 {

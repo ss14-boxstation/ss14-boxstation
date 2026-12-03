@@ -5,7 +5,7 @@ using Content.Shared.Maps;
 using JetBrains.Annotations;
 using Robust.Shared.Map;
 
-namespace Content.Server._Box.Chemistry.TileReactions;
+namespace Content.Server._Dusk.Chemistry.TileReactions;
 
 /// <summary>
 /// A version of PryTileReaction that instead deconstructs the tile down to lattice.

@@ -1,7 +1,7 @@
-using Content.Server.Xenoarchaeology.XenoArtifacts; // Box Change - imp - Duo XenoArch
+using Content.Server.Xenoarchaeology.XenoArtifacts; // Dusk Change - imp - Duo XenoArch
 using Content.Shared.EntityEffects;
 
-namespace Content.Server._Box.EntityEffects.Effects;
+namespace Content.Server._Dusk.EntityEffects.Effects;
 
 /// <summary>
 /// Force activate the current Natural Artifact node, like with Artifexium

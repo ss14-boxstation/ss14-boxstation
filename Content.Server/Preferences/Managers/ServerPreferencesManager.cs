@@ -22,11 +22,11 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
 using Robust.Shared.Utility;
-// Start Box Change: CD Records
+// Start Dusk Change: CD Records
 using Content.Server._CD.Records;
 using Content.Shared._CD.Records;
-// End Box Change
-using Content.Shared._DV.Traits; // Box Change: DV trait menu
+// End Dusk Change
+using Content.Shared._DV.Traits; // Dusk Change: DV trait menu
 
 namespace Content.Server.Preferences.Managers
 {
@@ -171,10 +171,10 @@ namespace Content.Server.Preferences.Managers
                         groupLoadouts.Add(new Loadout()
                         {
                             Prototype = profLoadout.LoadoutName,
-                            // Start Box Change: Floof item metadata
+                            // Start Dusk Change: Floof item metadata
                             NameOverride = profLoadout.NameOverride, // Floofstation
                             DescriptionOverride = profLoadout.DescriptionOverride, // Floofstation
-                            // End Box Change
+                            // End Dusk Change
                         });
                     }
                 }

@@ -9,7 +9,7 @@ namespace Content.Server.KillTracking;
 /// This is used for entities that track player damage sources and killers.
 /// </summary>
 
-/// [RegisterComponent, Access(typeof(KillTrackingSystem))] // Box Change - Comments out to replace for Death on Crit system
+/// [RegisterComponent, Access(typeof(KillTrackingSystem))] // Dusk Change - Comments out to replace for Death on Crit system
 [RegisterComponent, Access(typeof(KillTrackingSystem), typeof(DeathMatchRuleSystem))] //Box - imp edit, add ", typeof(DeathMatchRuleSystem)"
 public sealed partial class KillTrackerComponent : Component
 {

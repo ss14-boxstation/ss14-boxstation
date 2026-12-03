@@ -1,10 +1,10 @@
 using Content.Shared.Damage.Systems;
 using Content.Shared.Damage.Components;
-using Content.Shared._Box.Silicons;
+using Content.Shared._Dusk.Silicons;
 using Content.Shared.Popups;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
-namespace Content.Server._Box.Silicons
+namespace Content.Server._Dusk.Silicons
 {
     public sealed partial class InfectedIPCSystem : EntitySystem
     {

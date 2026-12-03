@@ -28,7 +28,7 @@ using Robust.Shared.Random;
 using Robust.Shared.Timing;
 // Box change starts - IPC zed interaction
 using Content.Shared._EE.Silicon.Components;
-using Content.Shared._Box.Silicons;
+using Content.Shared._Dusk.Silicons;
 // Box change ends - IPC zed interaction
 
 namespace Content.Server.Zombies
@@ -269,10 +269,10 @@ namespace Content.Server.Zombies
                     if (HasComp<ZombieImmuneComponent>(uid) || cannotSpread || !_random.Prob(GetZombieInfectionChance(uid, entity.Comp)))
                         continue;
 
-                    // Box Change Start - IPC Zed Interaction
+                    // Dusk Change Start - IPC Zed Interaction
                     if (HasComp<SiliconComponent>(uid))
                         EnsureComp<InfectedIPCComponent>(uid);
-                    // Box Change End
+                    // Dusk Change End
 
                     EnsureComp<PendingZombieComponent>(uid);
                     EnsureComp<ZombifyOnDeathComponent>(uid);
@@ -282,13 +282,13 @@ namespace Content.Server.Zombies
                     if (HasComp<ZombieImmuneComponent>(uid) || cannotSpread)
                         continue;
 
-                    // Box Change Start - IPC Zed Interaction
+                    // Dusk Change Start - IPC Zed Interaction
                     if (HasComp<SiliconComponent>(uid))
                         EnsureComp<InfectedIPCComponent>(uid);
-                    // Box Change End
+                    // Dusk Change End
 
                     // If the target is dead and can be infected, infect.
-                    if (!HasComp<SiliconComponent>(uid)) // Box Change - Add if-statement to make sure IPCs don't zombify
+                    if (!HasComp<SiliconComponent>(uid)) // Dusk Change - Add if-statement to make sure IPCs don't zombify
                     {
                         ZombifyEntity(uid);
                         args.Handled = true;

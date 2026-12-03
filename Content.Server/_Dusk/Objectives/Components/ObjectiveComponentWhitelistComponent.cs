@@ -1,7 +1,7 @@
-using Content.Server._Box.Objectives.Systems;
+using Content.Server._Dusk.Objectives.Systems;
 using Content.Shared.Whitelist;
 
-namespace Content.Server._Box.Objectives.Components;
+namespace Content.Server._Dusk.Objectives.Components;
 
 /// <summary>
 /// Specifies a list of components that the attached entity must have in order to roll an objective.

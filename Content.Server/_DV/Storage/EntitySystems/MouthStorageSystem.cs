@@ -35,7 +35,7 @@ public sealed class MouthStorageSystem : SharedMouthStorageSystem
             args.Message = _replacement.ApplyReplacements(args.Message, "mumble");
     }
 
-    // Box Change - Removes this as it broke - TODO: Thorough fix?
+    // Dusk Change - Removes this as it broke - TODO: Thorough fix?
     // Attempting to eat or drink anything with items in your mouth won't work
     /*private void OnIngestAttempt(EntityUid uid, MouthStorageComponent component, IngestionAttemptEvent args)
     {

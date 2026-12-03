@@ -1,4 +1,4 @@
-namespace Content.Server._Box.Antag.Components;
+namespace Content.Server._Dusk.Antag.Components;
 
 /// <summary>
 /// Used to prevent someone from being convertable. NOT INTENDED FOR ZOMBIES.

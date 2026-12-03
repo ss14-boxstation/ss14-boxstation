@@ -4,9 +4,9 @@ using Content.Server.Atmos.Components;
 using Content.Server.Atmos.EntitySystems;
 using Content.Server.Decals;
 using Content.Shared._Funkystation.CCVar;
-//using Content.Shared._Funkystation.Footprints; // Box Change: starcup footprints instead of Forky
+//using Content.Shared._Funkystation.Footprints; // Dusk Change: starcup footprints instead of Forky
 using Content.Shared._Funkystation.ReagentFires;
-using Content.Shared._starcup.Footprints; // Box Change: starcup footprints instead of Forky
+using Content.Shared._starcup.Footprints; // Dusk Change: starcup footprints instead of Forky
 using Content.Shared.Atmos;
 using Content.Shared.Atmos.Components;
 using Content.Shared.Chemistry.EntitySystems;

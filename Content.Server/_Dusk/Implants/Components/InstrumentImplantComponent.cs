@@ -1,4 +1,4 @@
-namespace Content.Server._Box.Implants.Components;
+namespace Content.Server._Dusk.Implants.Components;
 
 /// <summary>
 /// Expands the user's natural instrument selection.

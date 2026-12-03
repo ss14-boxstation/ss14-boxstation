@@ -1,4 +1,4 @@
-using Content.Server._Box.Implants.Components;
+using Content.Server._Dusk.Implants.Components;
 using Content.Server.Instruments;
 using Content.Shared.Implants;
 using Content.Shared.Implants.Components;
@@ -6,7 +6,7 @@ using Content.Shared.Instruments;
 using Content.Shared.Radio.Components;
 using System.Linq;
 
-namespace Content.Server._Box.Implants;
+namespace Content.Server._Dusk.Implants;
 
 public sealed class InstrumentImplantSystem : EntitySystem
 {

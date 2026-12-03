@@ -1,4 +1,4 @@
-namespace Content.Server._Box.Objectives.Components;
+namespace Content.Server._Dusk.Objectives.Components;
 
 /// <summary>
 /// Used to prevent objective assignments. Given to Learner Roles at round start.

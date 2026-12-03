@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 // Harmony refs
 using Robust.Shared.Configuration; // Harmony
 using Content.Shared._Harmony.CCVars; // Harmony
-using Content.Shared._EE.Silicon.Components; // Box Change - EE - IPCs
+using Content.Shared._EE.Silicon.Components; // Dusk Change - EE - IPCs
 
 namespace Content.Server.Chat;
 
@@ -181,13 +181,13 @@ public sealed class SuicideSystem : EntitySystem
             return;
         }
 
-        // Box Change Start - Prevent IPC test fail and make IPC suicide damage more appropriate
+        // Dusk Change Start - Prevent IPC test fail and make IPC suicide damage more appropriate
         // args.DamageType ??= "Bloodloss";
         if (HasComp<SiliconComponent>(victim)) // Goobstation
             args.DamageType ??= "Slash";
         else
             args.DamageType ??= "Bloodloss";
-        // Box Change End
+        // Dusk Change End
         _suicide.ApplyLethalDamage(victim, args.DamageType);
         args.Handled = true;
     }

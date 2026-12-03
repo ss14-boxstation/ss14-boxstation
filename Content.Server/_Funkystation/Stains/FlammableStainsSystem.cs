@@ -20,7 +20,7 @@ namespace Content.Server._Funkystation.Stains
         [Dependency] private FlammableSystem _flammable = null!;
         [Dependency] private InventorySystem _inventory = null!;
         [Dependency] private SharedSolutionContainerSystem _solution = null!;
-        [Dependency] private IPrototypeManager _prototypeManager = null!; // Box Change: Readd protomanager until ProtoMan
+        [Dependency] private IPrototypeManager _prototypeManager = null!; // Dusk Change: Readd protomanager until ProtoMan
         [Dependency] private EntityLookupSystem _lookup = null!;
         [Dependency] private IConfigurationManager _cfg = null!;
         [Dependency] private IAdminLogManager _adminLogger = default!;

@@ -3,7 +3,7 @@ using Content.Shared.Instruments;
 using Content.Shared.Popups;
 using Content.Shared.Verbs;
 
-namespace Content.Server._Box.Instruments;
+namespace Content.Server._Dusk.Instruments;
 
 public sealed class LyrebirdSystem : EntitySystem
 {

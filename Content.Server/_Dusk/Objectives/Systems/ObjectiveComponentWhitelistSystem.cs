@@ -1,8 +1,8 @@
-using Content.Server._Box.Objectives.Components;
+using Content.Server._Dusk.Objectives.Components;
 using Content.Shared.Objectives.Components;
 using Content.Shared.Whitelist;
 
-namespace Content.Server._Box.Objectives.Systems;
+namespace Content.Server._Dusk.Objectives.Systems;
 
 /// <summary>
 /// Checks if the player's character passes a component/tag/etc whitelist, and cancels the objective if they don't.

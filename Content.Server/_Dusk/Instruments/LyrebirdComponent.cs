@@ -1,4 +1,4 @@
-namespace Content.Server._Box.Instruments;
+namespace Content.Server._Dusk.Instruments;
 
 /// <summary>
 /// Allows the entity to toggle DAW-style MIDI playback at will via a right-click verb.

@@ -61,9 +61,9 @@ public sealed class ParadoxCloneRuleSystem : GameRuleSystem<ParadoxCloneRuleComp
             // get possible targets
             var allAliveHumanoids = _mind.GetAliveHumans();
 
-            // Box Change Start - Filter out people who can't be targets, like Learners and Nukies
+            // Dusk Change Start - Filter out people who can't be targets, like Learners and Nukies
             _mind.FilterMinds(allAliveHumanoids, ent.Comp.Filters);
-            // Box Change End
+            // Dusk Change End
 
             // we already checked when starting the gamerule, but someone might have died since then.
             if (allAliveHumanoids.Count == 0)
@@ -91,7 +91,7 @@ public sealed class ParadoxCloneRuleSystem : GameRuleSystem<ParadoxCloneRuleComp
         var gibComp = EnsureComp<GibOnRoundEndComponent>(clone.Value);
         gibComp.SpawnProto = ent.Comp.GibProto;
         gibComp.PreventGibbingObjectives = new() { "ParadoxCloneKillObjective" }; // don't gib them if they killed the original.
-        gibComp.SafetyChance = 0.3f; // Box Change: Give Paradox Clones a 30% chance to not gib at round end, even if their objective wasn't completed.
+        gibComp.SafetyChance = 0.3f; // Dusk Change: Give Paradox Clones a 30% chance to not gib at round end, even if their objective wasn't completed.
 
         // turn their suit sensors off so they don't immediately get noticed
         _sensor.SetAllSensors(clone.Value, SuitSensorMode.SensorOff);

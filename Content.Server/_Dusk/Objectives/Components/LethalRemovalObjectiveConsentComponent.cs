@@ -1,4 +1,4 @@
-namespace Content.Server._Box.Objectives.Components;
+namespace Content.Server._Dusk.Objectives.Components;
 
 /// <summary>
 /// Required for Antags to be able to roll RR objectives
