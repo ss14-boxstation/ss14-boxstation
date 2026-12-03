@@ -245,18 +245,18 @@
             min: 1
             max: 2
 
-# Start Box Change: No engraving
+# Start Dusk Change: No engraving
 # - type: entity
   # id: BaseBannerEngraveable
   # parent: BaseBanner
   # abstract: true
   # components:
   # - type: Engraveable
-# End Box Change
+# End Dusk Change
 
 - type: entity
   id: WallpaperBannerBlackRed
-  parent: BaseBanner # Box Change: No engraving
+  parent: BaseBanner # Dusk Change: No engraving
   name: black and red banner
   description: This shade of red doesn't scare you at all.
   components:
@@ -268,7 +268,7 @@
 
 - type: entity
   id: WallpaperBannerBlueWhite
-  parent: BaseBanner # Box Change: No engraving
+  parent: BaseBanner # Dusk Change: No engraving
   name: blue and white banner
   description: All-purpose triangles of paper for any occasion.
   components:
@@ -280,7 +280,7 @@
 
 - type: entity
   id: WallpaperBannerColorful
-  parent: BaseBanner # Box Change: No engraving
+  parent: BaseBanner # Dusk Change: No engraving
   name: colorful banner
   description: Don't be fooled, the paper on these tastes like shit.
   components:
@@ -292,7 +292,7 @@
 
 - type: entity
   id: WallpaperBannerRainbow
-  parent: BaseBanner # Box Change: No engraving
+  parent: BaseBanner # Dusk Change: No engraving
   name: rainbow banner
   description: All your favorite colors are here.
   components:
@@ -304,7 +304,7 @@
 
 - type: entity
   id: WallpaperBannerSka
-  parent: BaseBanner # Box Change: No engraving
+  parent: BaseBanner # Dusk Change: No engraving
   name: black and white banner
   description: None of your favorite colors are here.
   components:

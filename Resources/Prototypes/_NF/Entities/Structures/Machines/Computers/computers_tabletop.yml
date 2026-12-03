@@ -46,7 +46,7 @@
       state: generic_panel_open
 
 - type: entity
-  parent: [BaseStructureComputerTabletop, ComputerShuttleSyndie] # Shuttle # Box Change: ComputerShuttleAntag -> ComputerShuttleSyndie
+  parent: [BaseStructureComputerTabletop, ComputerShuttleSyndie] # Shuttle # Dusk Change: ComputerShuttleAntag -> ComputerShuttleSyndie
   id: ComputerTabletopShuttleAntag
   components:
   - type: Sprite
@@ -162,7 +162,7 @@
       state: generic_panel_open
 
 - type: entity
-  parent: [BaseStructureComputerTabletop, ComputerCriminalRecords] # Box Change: Remove BaseStructureIndestructible
+  parent: [BaseStructureComputerTabletop, ComputerCriminalRecords] # Dusk Change: Remove BaseStructureIndestructible
   id: ComputerTabletopCriminalRecords
   components:
   - type: Sprite
@@ -277,7 +277,7 @@
       state: generic_panel_open
 
 - type: entity
-  parent: [BaseStructureComputerTabletop, ComputerId] # Box Change: Remove BaseStructureIndestructible
+  parent: [BaseStructureComputerTabletop, ComputerId] # Dusk Change: Remove BaseStructureIndestructible
   id: ComputerTabletopId
   components:
   - type: Sprite
@@ -322,7 +322,7 @@
       state: generic_panel_open
 
 - type: entity
-  parent: [BaseStructureComputerTabletop, ComputerComms] # Box Change: Remove BaseStructureIndestructible
+  parent: [BaseStructureComputerTabletop, ComputerComms] # Dusk Change: Remove BaseStructureIndestructible
   id: ComputerTabletopComms
   components:
   - type: Sprite
@@ -381,7 +381,7 @@
       sprite: _NF/Structures/Machines/computer_tabletop.rsi
       state: generic_keyboard_tabletop
     - map: ["computerLayerScreen"]
-      sprite: Structures/Machines/computers.rsi # Box Change: Remove NF namespace
+      sprite: Structures/Machines/computers.rsi # Dusk Change: Remove NF namespace
       state: solar_screen
     - map: ["computerLayerKeys"]
       sprite: Structures/Machines/computers.rsi
@@ -414,7 +414,7 @@
       state: generic_panel_open
 
 - type: entity
-  parent: [BaseStructureComputerTabletop, ComputerCargoOrders] # Box Change: Remove BaseStructureIndestructible
+  parent: [BaseStructureComputerTabletop, ComputerCargoOrders] # Dusk Change: Remove BaseStructureIndestructible
   id: ComputerTabletopCargoOrders
   components:
   - type: Sprite

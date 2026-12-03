@@ -7,9 +7,9 @@
   description: A hand-held communications computer capable of creating station wide announcements, setting alert levels, and calling the shuttle.
   components:
   - type: Item
-    sprite: _Box/Objects/Devices/handheldcomms.rsi
+    sprite: _Dusk/Objects/Devices/handheldcomms.rsi
   - type: Sprite
-    sprite: _Box/Objects/Devices/handheldcomms.rsi
+    sprite: _Dusk/Objects/Devices/handheldcomms.rsi
     state: icon
   - type: AccessReader
     access: [[ "Command" ]]

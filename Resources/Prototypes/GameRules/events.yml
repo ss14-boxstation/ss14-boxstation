@@ -24,7 +24,7 @@
     - id: SpiderClownSpawn
     - id: SpiderSpawn
     - id: CarpMigration # Harmony Change
-    - id: LesserDroneSpawn # Box Change: Lesser drones
+    - id: LesserDroneSpawn # Dusk Change: Lesser drones
     - id: VentClog
 
 - type: entityTable
@@ -33,7 +33,7 @@
     children:
     - !type:NestedSelector # DeltaV
       tableId: BasicAntagEventsTableDeltaV
-    # - id: ClosetSkeleton # Box Change, Comments out Closet Skeletons
+    # - id: ClosetSkeleton # Dusk Change, Comments out Closet Skeletons
     - id: KingRatMigration
     - id: RevenantSpawn
     - !type:NestedSelector
@@ -47,8 +47,8 @@
     - id: DragonSpawn
     - id: NinjaSpawn
     - id: ParadoxCloneSpawn
-    # - id: SleeperAgents # - Box Change, Comments out Sleeper Agent
-    # - id: ZombieOutbreak # Box Change - Comments out Zeds
+    # - id: SleeperAgents # - Dusk Change, Comments out Sleeper Agent
+    # - id: ZombieOutbreak # Dusk Change - Comments out Zeds
     - id: LoneOpsSpawn
     # - id: WizardSpawn - Harmony Change, disables wizard midround
     - id: BingleSpawn # Harmony
@@ -148,7 +148,7 @@
   - type: StationEvent
     weight: 7
     duration: 1
-    minimumPlayers: 10 # Box Change: 15 -> 10
+    minimumPlayers: 10 # Dusk Change: 15 -> 10
   - type: BreakerFlipRule
 
 - type: entity
@@ -268,7 +268,7 @@
         - NamesNinjaTitle
         - NamesNinja
         nameFormat: name-format-ninja
-      - type: NoAntagTarget # Box Change - Ninjas can't be targets
+      - type: NoAntagTarget # Dusk Change - Ninjas can't be targets
       mindRoles:
       - MindRoleNinja
   - type: DynamicRuleCost
@@ -288,14 +288,14 @@
     objectiveBlacklist:
       tags:
       - ParadoxCloneObjectiveBlacklist
-  # Box Change Start - Add support to filter out people who can't be targets, like Learners and Nukies
+  # Dusk Change Start - Add support to filter out people who can't be targets, like Learners and Nukies
     filters:
     - !type:BodyMindBlacklistFilter
       blacklist:
         components:
         - NoAntagTarget
-  # Box Change End
-# Box Change Start - Imp - Saviour PDox
+  # Dusk Change End
+# Dusk Change Start - Imp - Saviour PDox
   # - type: AntagObjectives
   #   objectives:
   #   - ParadoxCloneKillObjective
@@ -304,7 +304,7 @@
     sets:
     - groups: ParadoxTypeGroups
     maxDifficulty: 2 # will pick two objective
-# Box Change End
+# Dusk Change End
   - type: AntagRandomSpawn # TODO: improve spawning so they only start in maints
   - type: AntagSelection
     agentName: paradox-clone-round-end-agent-name
@@ -373,7 +373,7 @@
         - NamesWizardFirst
         - NamesWizardLast
         nameFormat: name-format-wizard
-      - type: NoAntagTarget # Box Change - Wizards can't be targets
+      - type: NoAntagTarget # Dusk Change - Wizards can't be targets
       mindRoles:
       - MindRoleWizard
 
@@ -405,7 +405,7 @@
   components:
   - type: StationEvent
     earliestStart: 15
-    minimumPlayers: 10 # Box Change: 15 -> 10
+    minimumPlayers: 10 # Dusk Change: 15 -> 10
     weight: 7
     duration: 240
   - type: KudzuGrowthRule
@@ -463,7 +463,7 @@
     startAudio:
       path: /Audio/Announcements/attention.ogg
     earliestStart: 15
-    minimumPlayers: 10 # Box Change: 15 -> 10
+    minimumPlayers: 10 # Dusk Change: 15 -> 10
     weight: 5
     duration: 50 # Delta V Change
   - type: VentClogRule
@@ -475,13 +475,13 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
+      path: /Audio/Announcements/aliens.ogg #Dusk Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
-    minimumPlayers: 10 # Box Change: 15 -> 10
+    minimumPlayers: 10 # Dusk Change: 15 -> 10
     weight: 5
     duration: 30 # DeltaV: was 60, used as a delay now
   - type: VentCrittersRule
-    playerRatio: 15 # Box Change: Reduce to 15 from default of 25.
+    playerRatio: 15 # Dusk Change: Reduce to 15 from default of 25.
     table: !type:GroupSelector # DeltaV: EntityTable instead of spawn entries
       children:
       - id: MobAdultSlimesBlueAngry
@@ -495,7 +495,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
+      path: /Audio/Announcements/aliens.ogg #Dusk Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
     minimumPlayers: 15
     weight: 5
@@ -514,13 +514,13 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
+      path: /Audio/Announcements/aliens.ogg #Dusk Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
-    minimumPlayers: 10 # Box Change: 15 -> 10
+    minimumPlayers: 10 # Dusk Change: 15 -> 10
     weight: 5
     duration: 30 # DeltaV: was 60, used as a delay now
   - type: VentCrittersRule
-    playerRatio: 15 # Box Change: Reduce to 15 from default of 25.
+    playerRatio: 15 # Dusk Change: Reduce to 15 from default of 25.
     table: # DeltaV: EntityTable instead of spawn entries
       id: MobGiantSpiderAngry
 
@@ -531,7 +531,7 @@
   - type: StationEvent
     startAnnouncement: station-event-vent-creatures-start-announcement
     startAudio:
-      path: /Audio/Announcements/aliens.ogg #Box Change: replaces audio - attention.ogg > aliens.ogg
+      path: /Audio/Announcements/aliens.ogg #Dusk Change: replaces audio - attention.ogg > aliens.ogg
     earliestStart: 20
     minimumPlayers: 20
     weight: 1.5
@@ -609,7 +609,7 @@
       - type: NpcFactionMember
         factions:
         - Syndicate
-      - type: NoAntagTarget # Box Change - Nukies can't be targets
+      - type: NoAntagTarget # Dusk Change - Nukies can't be targets
       mindRoles:
       - MindRoleLoneops
   - type: DynamicRuleCost

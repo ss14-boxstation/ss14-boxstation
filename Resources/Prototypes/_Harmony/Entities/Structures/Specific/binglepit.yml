@@ -1,5 +1,5 @@
 - type: entity
-  # parent: [SolutionDrain, SolutionGinormous] # Box Change - No Solution Refactor
+  # parent: [SolutionDrain, SolutionGinormous] # Dusk Change - No Solution Refactor
   id: BinglePit
   name: bingle pit
   description: The core of all bingles. Looks hungry.
@@ -37,12 +37,12 @@
   - type: InteractionOutline
   - type: Clickable
   - type: Damageable
-    damageContainer: Inorganic # Box Change - Readd because we don't have that refactor
-    damageModifierSet: Metallic # Box Change - Slime > Metallic - Revert accidental harmony balance change
-  # Box Change Start - Comment out refactor code
+    damageContainer: Inorganic # Dusk Change - Readd because we don't have that refactor
+    damageModifierSet: Metallic # Dusk Change - Slime > Metallic - Revert accidental harmony balance change
+  # Dusk Change Start - Comment out refactor code
   # - type: Injurable
   #   damageContainer: Inorganic
-  # Box Change End
+  # Dusk Change End
   - type: Destructible
     thresholds:
     - trigger:
@@ -63,12 +63,12 @@
     sound:
       path: /Audio/Weapons/Guns/Gunshots/rocket_launcher.ogg
   - type: RequireProjectileTarget
-  # Box Change Start - No Solution Refactor
+  # Dusk Change Start - No Solution Refactor
   - type: SolutionContainerManager
     solutions:
       drainBuffer:
         maxVol: 1000
-  # Box Change End
+  # Dusk Change End
   - type: Drain
     unitsPerSecond: 10
     unitsDestroyedPerSecond: 10

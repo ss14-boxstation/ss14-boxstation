@@ -24,11 +24,11 @@
   color: "#757245"
   boilingPoint: 2977.0 # Aluminum oxide
   meltingPoint: 2030.0
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
-  # Start Box Change: Forky reagent fires
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
+  # Start Dusk Change: Forky reagent fires
   flammability: 5 # Funky change
   selfOxidizing: true # Funky change
-  # End Box Change
+  # End Dusk Change
   tileReactions:
   - !type:FlammableTileReaction
     temperatureMultiplier: 2
@@ -50,10 +50,10 @@
   contrabandSeverity: Major
   flavor: bitter
   color: "#FA00AF"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
-  # Start Box Change: Forky reagent fires
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
+  # Start Dusk Change: Forky reagent fires
   flammability: 4 # Funky change
-  # End Box Change
+  # End Dusk Change
   tileReactions:
   - !type:FlammableTileReaction
     temperatureMultiplier: 5
@@ -84,11 +84,11 @@
   contrabandSeverity: Major
   flavor: bitter
   color: "#D4872A"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
-  # Start Box Change: Forky reagent fires
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
+  # Start Dusk Change: Forky reagent fires
   flammability: 5 # Funky change
   selfOxidizing: true # Funky change
-  # End Box Change
+  # End Dusk Change
   metabolisms:
     Bloodstream:
       effects:
@@ -118,12 +118,12 @@
   physicalDesc: reagent-physical-desc-blazing
   contrabandSeverity: Major
   flavor: bitter
-  # Start Box Change: Forky reagent fires
+  # Start Dusk Change: Forky reagent fires
   flammability: 5 # Funky change
   selfOxidizing: true # Funky change
-  # End Box Change
+  # End Dusk Change
   color: "#FFC8C8"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   tileReactions:
   - !type:PryTileReaction
   metabolisms:
@@ -180,9 +180,9 @@
   recognizable: true
   boilingPoint: -84.7 # Acetylene. Close enough.
   meltingPoint: -80.7
-  flammability: 2 # Box Change: Forky reagent fires
+  flammability: 2 # Dusk Change: Forky reagent fires
   friction: 0.4
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   tileReactions:
   - !type:FlammableTileReaction {}
   metabolisms:

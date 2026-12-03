@@ -1,5 +1,5 @@
 - type: entity
-  parent: BaseHealingItem # Box Change, parent DV called for wasn't ported
+  parent: BaseHealingItem # Dusk Change, parent DV called for wasn't ported
   id: OmniPatch
   suffix: Full, Box
   name: omni patch
@@ -7,26 +7,26 @@
   components:
   - type: Sprite
     sprite: _DV/Objects/Medical/Omnipatch.rsi
-    state: icon # Box Change, broken if not here for some reason, probably parent change
+    state: icon # Dusk Change, broken if not here for some reason, probably parent change
   - type: Item
     sprite: _DV/Objects/Medical/Omnipatch.rsi
-    heldPrefix: icon # Box Change, broken if not here for some reason, probably parent change
+    heldPrefix: icon # Dusk Change, broken if not here for some reason, probably parent change
   - type: Healing
     damageContainers:
     - HumanoidSilicon
-    # - Silicon # Box Change, as long as Borgs are immune to Radiation, trying to remove radiation damage from them crashes the game
+    # - Silicon # Dusk Change, as long as Borgs are immune to Radiation, trying to remove radiation damage from them crashes the game
     damage:
       groups:
-        Burn: -120 # Box Change - -60 > -120 - 30 per
-        Brute: -90 # Box Change - -60 > -90 - 30 per
+        Burn: -120 # Dusk Change - -60 > -120 - 30 per
+        Brute: -90 # Dusk Change - -60 > -90 - 30 per
       types:
-        Radiation: -30 # Box Change, IPC Omnizine # Box Change - -20 > -30
-    modifyBloodLevel: 45 # restores a lot of blood for IPCs. # Box Change - 25 > 45
+        Radiation: -30 # Dusk Change, IPC Omnizine # Dusk Change - -20 > -30
+    modifyBloodLevel: 45 # restores a lot of blood for IPCs. # Dusk Change - 25 > 45
     bloodlossModifier: -20 # DeltaV - IPCs bleed
   - type: Stack
     stackType: OmniPatch
     count: 10
-  - type: Tag # Box Change - Allow IPC Topicals in Medical Belts
+  - type: Tag # Dusk Change - Allow IPC Topicals in Medical Belts
     tags:
     - IPCTopical
 

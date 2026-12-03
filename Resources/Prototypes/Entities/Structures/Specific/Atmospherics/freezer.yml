@@ -14,7 +14,7 @@
 - type: entity
   parent: [AirSensorFreezerBase, GasVentPump]
   id: GasVentPumpFreezer
-  # Start Box Change: imp - align pipe layers, alt pipe layers
+  # Start Dusk Change: imp - align pipe layers, alt pipe layers
   placement:
     mode: AlignAtmosPipeLayers # imp edit
   components:
@@ -25,12 +25,12 @@
       Secondary: GasVentPumpFreezerAlt1
       Tertiary: GasVentPumpFreezerAlt2
   # imp edit end
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: [AirSensorFreezerBase, GasVentScrubber]
   id: GasVentScrubberFreezer
-  # Start Box Change: imp - align pipe layers, alt pipe layers
+  # Start Dusk Change: imp - align pipe layers, alt pipe layers
   placement:
     mode: AlignAtmosPipeLayers # imp edit
   components:
@@ -41,7 +41,7 @@
       Secondary: GasVentScrubberFreezerAlt1
       Tertiary: GasVentScrubberFreezerAlt2
   # imp edit end
-  # End Box Change
+  # End Dusk Change
 
 # air alarm proto with auto: false to prevent the automatic switching of modes overriding the default values
 - type: entity

@@ -570,7 +570,7 @@
   products:
     Opporozidone: 3
 
-# Box Change Start - Kill Arcryox
+# Dusk Change Start - Kill Arcryox
 # - type: reaction
 #   id: Arcryox
 #   minTemp: 370
@@ -583,7 +583,7 @@
 #       amount: 1
 #   products:
 #     Arcryox: 3
-# Box Change End
+# Dusk Change End
 
 - type: reaction
   id: Necrosol

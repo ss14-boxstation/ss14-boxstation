@@ -5,7 +5,7 @@
 - type: gameMap
   id: Dove
   mapName: 'Dove'
-  mapPath: /Maps/_Box/dove.yml
+  mapPath: /Maps/_Dusk/dove.yml
   minPlayers: 0
   maxPlayers: 35
   stations:

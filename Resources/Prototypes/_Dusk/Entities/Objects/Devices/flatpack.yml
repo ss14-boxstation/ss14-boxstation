@@ -8,7 +8,7 @@
   - type: Flatpack
     entity: BorgCharger
   - type: Sprite
-    sprite: _Box/Objects/Devices/flatpack.rsi
+    sprite: _Dusk/Objects/Devices/flatpack.rsi
     layers:
     - state: borgcharger
 

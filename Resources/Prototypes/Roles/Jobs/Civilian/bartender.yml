@@ -23,7 +23,7 @@
   equipment:
     shoes: ClothingShoesColorBlack
     id: BartenderPDA
-    # ears: ClothingHeadsetService # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
   #storage:
     #back:
     #- Stuff

@@ -71,7 +71,7 @@
   description: bounty-description-ore-geode
   group: SalvageJobTier2
   sprite:
-    sprite: _Box/Objects/Materials/geode.rsi
+    sprite: _Dusk/Objects/Materials/geode.rsi
     state: geode
   entries:
   - name: bounty-item-ore-geode

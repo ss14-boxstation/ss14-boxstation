@@ -12,9 +12,9 @@
   flavor: teaChamomile
   color: "#EEDC82"
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/Tea/chamomileteaglass.rsi # Box Change: Resprite
+    sprite: _Dusk/Objects/Consumable/Drinks/Tea/chamomileteaglass.rsi # Dusk Change: Resprite
     state: icon_empty
-  metamorphicMaxFillLevels: 4 # Box Change: 2 -> 4
+  metamorphicMaxFillLevels: 4 # Dusk Change: 2 -> 4
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
 
@@ -27,9 +27,9 @@
   flavor: teaBerry
   color: "#A23E48"
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/Tea/berryteaglass.rsi # Box Change: Resprite
+    sprite: _Dusk/Objects/Consumable/Drinks/Tea/berryteaglass.rsi # Dusk Change: Resprite
     state: icon_empty
-  metamorphicMaxFillLevels: 4 # Box Change: 2 -> 4
+  metamorphicMaxFillLevels: 4 # Dusk Change: 2 -> 4
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
 
@@ -42,9 +42,9 @@
   flavor: teaFruit
   color: "#FFB347"
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/Tea/fruitteaglass.rsi # Box Change: Resprite
+    sprite: _Dusk/Objects/Consumable/Drinks/Tea/fruitteaglass.rsi # Dusk Change: Resprite
     state: icon_empty
-  metamorphicMaxFillLevels: 4 # Box Change: 2 -> 4
+  metamorphicMaxFillLevels: 4 # Dusk Change: 2 -> 4
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
 
@@ -57,12 +57,12 @@
   flavor: teaYorkshire
   color: "#4B3621"
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/Tea/yorkshireteaglass.rsi # Box Change: Resprite
+    sprite: _Dusk/Objects/Consumable/Drinks/Tea/yorkshireteaglass.rsi # Dusk Change: Resprite
     state: icon_empty
-  metamorphicMaxFillLevels: 4 # Box Change: 2 -> 4
+  metamorphicMaxFillLevels: 4 # Dusk Change: 2 -> 4
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
-  # Start Box Change: consistency with black tea
+  # Start Dusk Change: consistency with black tea
   metabolisms:
     Digestion:
       metabolites:
@@ -74,7 +74,7 @@
         key: Drowsiness
         time: 1.0
         type: Remove
-  # End Box Change
+  # End Dusk Change
 
 - type: reagent
   id: DecafBlackTea
@@ -85,9 +85,9 @@
   flavor: teaDecafBlack
   color: "#4A3B2F"
   metamorphicSprite:
-    sprite: Objects/Consumable/Drinks/teaglass.rsi # Box Change: Use upstream sprite
+    sprite: Objects/Consumable/Drinks/teaglass.rsi # Dusk Change: Use upstream sprite
     state: icon_empty
-  metamorphicMaxFillLevels: 4 # Box Change: 2 -> 4
+  metamorphicMaxFillLevels: 4 # Dusk Change: 2 -> 4
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
 
@@ -100,12 +100,12 @@
   flavor: teaSyndie
   color: "#FF0000"
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/Tea/syndieteaglass.rsi # Box Change: Resprite
+    sprite: _Dusk/Objects/Consumable/Drinks/Tea/syndieteaglass.rsi # Dusk Change: Resprite
     state: icon_empty
-  metamorphicMaxFillLevels: 4 # Box Change: 2 -> 4 # Box Change: 4 -> 2 because it only has 2 sprites...
+  metamorphicMaxFillLevels: 4 # Dusk Change: 2 -> 4 # Dusk Change: 4 -> 2 because it only has 2 sprites...
   metamorphicFillBaseName: fill-
   metamorphicChangeColor: false
-  # Start Box Change: Add caffiene effect and theobromine metabolite. same effects as red bool, just better thirst satiation
+  # Start Dusk Change: Add caffiene effect and theobromine metabolite. same effects as red bool, just better thirst satiation
   metabolisms:
     Digestion:
       metabolites:
@@ -117,7 +117,7 @@
         key: Drowsiness
         time: 2.0
         type: Remove
-  # End Box Change
+  # End Dusk Change
 
 - type: reagent
   id: DecafCoffee

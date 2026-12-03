@@ -12,7 +12,7 @@
 - type: gameMap
   id: Prime
   mapName: Prime
-  mapPath: /Maps/_Box/prime.yml
+  mapPath: /Maps/_Dusk/prime.yml
   minPlayers: 15
   maxPlayers: 45
   stations:

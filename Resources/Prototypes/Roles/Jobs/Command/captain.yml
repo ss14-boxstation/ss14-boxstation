@@ -19,7 +19,7 @@
     - !type:DepartmentTimeRequirement
       department: Command
       time: 8h # Harmony: 4h -> 6h # Box 6h -> 8h
-    # Box Change Start
+    # Dusk Change Start
     - !type:DepartmentTimeRequirement
       department: Cargo
       time: 2h
@@ -28,7 +28,7 @@
       time: 2h
     - !type:OverallPlaytimeRequirement
       time: 15h
-    # Box Change End
+    # Dusk Change End
   weight: 20
   startingGear: CaptainGear
   icon: "JobIconCaptain"
@@ -38,13 +38,13 @@
   accessGroups:
   - AllAccess
   special:
-  # Box Change Start - Mindshield Tweaks
+  # Dusk Change Start - Mindshield Tweaks
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
   - !type:AddComponentSpecial
     components:
       - type: NoAntagConversion # Cap should not be valid for BB
-  # Box Change End
+  # Dusk Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
@@ -56,7 +56,7 @@
     eyes: ClothingEyesGlassesCommand
     gloves: ClothingHandsGlovesCaptain
     id: CaptainPDA
-    # ears: ClothingHeadsetAltCommand # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetAltCommand # Dusk Change: Headset moved to loadout option
   storage:
     back:
     - Flash

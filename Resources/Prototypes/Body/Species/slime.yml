@@ -11,11 +11,11 @@
     enum.HumanoidVisualLayers.Chest:
       limit: 4 # Box - 2 -> 4
       required: false
-  # Box Change Start - Add Head Layer
+  # Dusk Change Start - Add Head Layer
     enum.HumanoidVisualLayers.Head:
       limit: 6
       required: false
-  # Box Change End
+  # Dusk Change End
     enum.HumanoidVisualLayers.LArm:
       limit: 3 # Box - 1 -> 3
       required: false
@@ -40,19 +40,19 @@
     enum.HumanoidVisualLayers.RFoot:
       limit: 2 # Box - 1 -> 2
       required: false
-    # Start Box Change: Tails and ears for slimes
+    # Start Dusk Change: Tails and ears for slimes
     enum.HumanoidVisualLayers.Tail:
       limit: 1
       required: false
     enum.HumanoidVisualLayers.HeadTop:
       limit: 1
       required: false
-    # End Box Change
-  # Box Change Start - Eyes Limits
+    # End Dusk Change
+  # Dusk Change Start - Eyes Limits
     enum.HumanoidVisualLayers.Eyes:
       limit: 4
       required: false
-  # Box Change End
+  # Dusk Change End
   appearances:
     enum.HumanoidVisualLayers.Hair:
       layerAlpha: 0.72
@@ -60,14 +60,14 @@
     enum.HumanoidVisualLayers.FacialHair:
       layerAlpha: 0.72
       matchSkin: true
-    # Start Box Change: Tails and ears for slimes
+    # Start Dusk Change: Tails and ears for slimes
     enum.HumanoidVisualLayers.Tail:
       layerAlpha: 0.72
       matchSkin: true
     enum.HumanoidVisualLayers.HeadTop:
       layerAlpha: 0.72
       matchSkin: true
-    # End Box Change
+    # End Dusk Change
 
 - type: entity
   parent: BaseSpeciesAppearance
@@ -200,10 +200,10 @@
       types:
         Asphyxiation: -1.0
     maxSaturation: 15
-  # Start Box Change: starcup footprints
+  # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: slimeFootprint
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: OrganBaseOrganic

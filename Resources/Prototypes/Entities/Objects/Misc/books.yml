@@ -56,7 +56,7 @@
   - type: Tag
     tags:
     - Book
-    - Guidebook #Box Change: imp guidebookshelf
+    - Guidebook #Dusk Change: imp guidebookshelf
   - type: GuideHelp
     openOnActivation: true
     guides:
@@ -352,7 +352,7 @@
 - type: entity
   id: BookSpaceLaw
   parent: BaseGuidebook
-  name: internal security guidelines # Box Change - space law > internal security guidelines
+  name: internal security guidelines # Dusk Change - space law > internal security guidelines
   description: A set of Nanotrasen guidelines for keeping law and order on their space stations.
   components:
   - type: Sprite
@@ -457,12 +457,12 @@
       color: gold
   - type: Paper
     content: book-text-atmos-distro
-  # Start Box Change: imp guidebookshelf
+  # Start Dusk Change: imp guidebookshelf
   - type: Tag #imp
     tags:
     - Book
     - Guidebook
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BookBase
@@ -482,12 +482,12 @@
       color: gold
   - type: Paper
     content: book-text-atmos-waste
-  # Start Box Change: imp guidebookshelf
+  # Start Dusk Change: imp guidebookshelf
   - type: Tag #imp
     tags:
     - Book
     - Guidebook
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BookBase
@@ -507,12 +507,12 @@
       color: gold
   - type: Paper
     content: book-text-atmos-alarms
-  # Start Box Change: imp guidebookshelf
+  # Start Dusk Change: imp guidebookshelf
   - type: Tag #imp
     tags:
     - Book
     - Guidebook
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: BookBase
@@ -532,9 +532,9 @@
       color: gold
   - type: Paper
     content: book-text-atmos-vents
-  # Start Box Change: imp guidebookshelf
+  # Start Dusk Change: imp guidebookshelf
   - type: Tag #imp
     tags:
     - Book
     - Guidebook
-  # End Box Change
+  # End Dusk Change

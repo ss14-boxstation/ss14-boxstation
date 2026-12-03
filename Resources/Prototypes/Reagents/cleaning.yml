@@ -10,7 +10,7 @@
   color: "#a1000b"
   boilingPoint: 111.0
   meltingPoint: -5.0
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   metabolisms:
     Bloodstream:
       effects:
@@ -25,12 +25,12 @@
         messages: [ "generic-reagent-effect-burning-insides" ]
         probability: 0.33
       - !type:Emote
-        # Box Change Start - IPCs
+        # Dusk Change Start - IPCs
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Robotic]
           inverted: true
-        # Box Change End
+        # Dusk Change End
         emote: Scream
         probability: 0.15
   tileReactions:
@@ -99,7 +99,7 @@
   tileReactions:
   - !type:SpillTileReaction
   friction: 0.05
-  # Box Change Start - SynthChem
+  # Dusk Change Start - SynthChem
   metabolismCategories: [ Artificial ]
   metabolisms:
     Bloodstream:
@@ -117,7 +117,7 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Vox]
-  # Box Change End
+  # Dusk Change End
 
 - type: reagent
   id: SpaceGlue

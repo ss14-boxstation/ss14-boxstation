@@ -13,11 +13,11 @@
       limit: 1
       required: true
       default: [ AvaliTailBase ]
-  # Box Change Start - Add Head Layer Limits
+  # Dusk Change Start - Add Head Layer Limits
     enum.HumanoidVisualLayers.Head:
       limit: 1
       required: false
-  # Box Change End
+  # Dusk Change End
     enum.HumanoidVisualLayers.Snout:
       limit: 1
       required: false
@@ -55,11 +55,11 @@
     enum.HumanoidVisualLayers.RFoot:
       limit: 1
       required: false
-  # Box Change Start - Eyes Limits
+  # Dusk Change Start - Eyes Limits
     enum.HumanoidVisualLayers.Eyes:
       limit: 1
       required: false
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseSpeciesAppearance
@@ -143,13 +143,13 @@
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
-      - ReagentId: AvaliBlood # Box Change: Starlight avali blood
+      - ReagentId: AvaliBlood # Dusk Change: Starlight avali blood
         Quantity: 300
   - type: DamageVisuals
     damageOverlayGroups:
       Brute:
         sprite: Mobs/Effects/brute_damage.rsi
-        color: "#6C3BAA" # Box Change: Update to match blood color (why was this green???)
+        color: "#6C3BAA" # Dusk Change: Update to match blood color (why was this green???)
       Burn:
         sprite: Mobs/Effects/burn_damage.rsi
   - type: Vocal
@@ -166,7 +166,7 @@
       types:
         Slash: 5
   - type: Temperature
-    currentTemperature: 266.15 # Box Change: -7c, was 296.15k/23c
+    currentTemperature: 266.15 # Dusk Change: -7c, was 296.15k/23c
     specificHeat: 48
   - type: TemperatureDamage
     # Start Box Changes: Adjust avali temperature tolerances based off https://avali.nexus/lorebook.pdf, page 14
@@ -186,7 +186,7 @@
       235: 0.8 # 265
       221: 0.6 # 251
       196: 0.4 # 226
-      # End Box Change
+      # End Dusk Change
   - type: ThermalRegulator
     metabolismHeat: 400 # icebirb go brrr
     radiatedHeat: 100
@@ -197,7 +197,7 @@
     normalBodyTemperature: 266.15 # -7c, was 296.15k/23c
     thermalRegulationTemperatureThreshold: 2 # 10 -> 2, Why was this 10
     # End Box Changes
-  # Start Box Change: starcup footprints
+  # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: lizardFootprint
   # End Box change
@@ -221,7 +221,7 @@
   abstract: true
   components:
   - type: Sprite
-    sprite: _Starlight/Mobs/Species/Avali/organs.rsi # Box Change: Starlight avali organs
+    sprite: _Starlight/Mobs/Species/Avali/organs.rsi # Dusk Change: Starlight avali organs
 
 - type: entity
   id: OrganAvaliVisual
@@ -283,26 +283,26 @@
   id: OrganAvaliFootRight
 
 - type: entity
-  parent: [ OrganBaseBrain, OrganAvaliInternal ] # Box Change: Remove OrganSpriteHumanInternal
+  parent: [ OrganBaseBrain, OrganAvaliInternal ] # Dusk Change: Remove OrganSpriteHumanInternal
   id: OrganAvaliBrain
 
 - type: entity
   parent: [ OrganAvaliVisual, OrganBaseEyes, OrganAvaliInternal ]
   id: OrganAvaliEyes
-  # Start Box Change: Use human sprites for these organs
+  # Start Dusk Change: Use human sprites for these organs
   components:
   - type: Sprite
     sprite: Mobs/Species/Human/organs.rsi
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: [ OrganBaseTongue, OrganAvaliInternal ]
   id: OrganAvaliTongue
-  # Start Box Change: Use human sprites for these organs
+  # Start Dusk Change: Use human sprites for these organs
   components:
   - type: Sprite
     sprite: Mobs/Species/Human/organs.rsi
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: [ OrganBaseAppendix, OrganSpriteHumanInternal, OrganAvaliInternal ]
@@ -328,9 +328,9 @@
   id: OrganAvaliStomach
 
 - type: entity
-  parent: [ OrganBaseLiver, OrganAvaliInternal, OrganHumanMetabolizer ] # Box Change: Remove OrganSpriteHumanInternal
+  parent: [ OrganBaseLiver, OrganAvaliInternal, OrganHumanMetabolizer ] # Dusk Change: Remove OrganSpriteHumanInternal
   id: OrganAvaliLiver
 
 - type: entity
-  parent: [ OrganBaseKidneys, OrganAvaliInternal, OrganHumanMetabolizer ] # Box Change: Remove OrganSpriteHumanInternal
+  parent: [ OrganBaseKidneys, OrganAvaliInternal, OrganHumanMetabolizer ] # Dusk Change: Remove OrganSpriteHumanInternal
   id: OrganAvaliKidneys

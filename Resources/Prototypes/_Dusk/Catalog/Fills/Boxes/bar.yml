@@ -5,7 +5,7 @@
   description: A colorful variety of tea (and coffee) to serve the bar's more pompous patrons.
   components:
   - type: Item
-    sprite: _Box/Objects/Storage/boxes.rsi
+    sprite: _Dusk/Objects/Storage/boxes.rsi
     size: Large
     shape:
     - 0,0,3,3
@@ -15,7 +15,7 @@
     - 0,0,8,0
     - 0,1,7,1
   - type: Sprite
-    sprite: _Box/Objects/Storage/boxes.rsi
+    sprite: _Dusk/Objects/Storage/boxes.rsi
     layers:
     - state: boxwide-nanotrasen
     - state: tea

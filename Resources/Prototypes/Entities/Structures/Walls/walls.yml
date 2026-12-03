@@ -220,7 +220,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 300 # weak # Box Change: not weak 100 -> 300
+        damage: 300 # weak # Dusk Change: not weak 100 -> 300
       behaviors:
       - !type:SpawnEntitiesBehavior
         spawn:
@@ -1576,7 +1576,7 @@
     thresholds:
     - trigger:
         !type:DamageTrigger
-        damage: 300 # Box Change: 100 -> 300 to match basic steel walls
+        damage: 300 # Dusk Change: 100 -> 300 to match basic steel walls
       behaviors:
       - !type:DoActsBehavior
         acts: [ "Destruction" ]

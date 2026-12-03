@@ -22,11 +22,11 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    # Start Box Change: Remove announcement for nonhostile vent critters
+    # Start Dusk Change: Remove announcement for nonhostile vent critters
     #startAnnouncement: station-event-vent-creatures-start-announcement
     #startAudio:
     #  path: /Audio/Announcements/attention.ogg
-    # End Box Change
+    # End Dusk Change
     earliestStart: 15
     weight: 6
     duration: 30 # DeltaV: was 50, used as a delay now
@@ -44,11 +44,11 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    # Start Box Change: Remove announcement for nonhostile vent critters
+    # Start Dusk Change: Remove announcement for nonhostile vent critters
     #startAnnouncement: station-event-vent-creatures-start-announcement
     #startAudio:
     #  path: /Audio/Announcements/attention.ogg
-    # End Box Change
+    # End Dusk Change
     earliestStart: 15
     weight: 6
     duration: 30 # DeltaV: was 50, used as a delay now
@@ -69,11 +69,11 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    # Start Box Change: Remove announcement for nonhostile vent critters
+    # Start Dusk Change: Remove announcement for nonhostile vent critters
     #startAnnouncement: station-event-vent-creatures-start-announcement
     #startAudio:
     #  path: /Audio/Announcements/attention.ogg
-    # End Box Change
+    # End Dusk Change
     weight: 6
     duration: 30 # DeltaV: was 50, used as a delay now
   - type: VentCrittersRule
@@ -91,11 +91,11 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    # Start Box Change: Remove announcement for nonhostile vent critters
+    # Start Dusk Change: Remove announcement for nonhostile vent critters
     #startAnnouncement: station-event-vent-creatures-start-announcement
     #startAudio:
     #  path: /Audio/Announcements/attention.ogg
-    # End Box Change
+    # End Dusk Change
     weight: 6
     duration: 30 # DeltaV: was 50, used as a delay now
   - type: VentCrittersRule
@@ -110,11 +110,11 @@
   parent: BaseStationEventShortDelay
   components:
   - type: StationEvent
-    # Start Box Change: Remove announcement for nonhostile vent critters
+    # Start Dusk Change: Remove announcement for nonhostile vent critters
     #startAnnouncement: station-event-vent-creatures-start-announcement
     #startAudio:
     #  path: /Audio/Announcements/attention.ogg
-    # End Box Change
+    # End Dusk Change
     earliestStart: 15
     weight: 6
     duration: 30 # DeltaV: was 50, used as a delay now

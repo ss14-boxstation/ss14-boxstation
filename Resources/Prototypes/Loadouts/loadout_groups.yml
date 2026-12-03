@@ -3,7 +3,7 @@
   id: Trinkets
   name: loadout-group-trinkets
   minLimit: 0
-  maxLimit: 6 # Box Change - Higher trinket limit
+  maxLimit: 6 # Dusk Change - Higher trinket limit
   loadouts:
   - FlowerWreath
   - Hairflower
@@ -11,16 +11,16 @@
   - CardBoxBlack # Harmony Change: Playing Card Port
   - PlushieLizard
   - PlushieSpaceLizard
-  # Start Box Change - More Plushies pt 1
+  # Start Dusk Change - More Plushies pt 1
   - PlushieArachind
   - PlushieDiona
   - PlushieMoth
   - PlushieSlime
-  # End Box Change
+  # End Dusk Change
   - PlushieVox # Harmony
-  - PlushieVulp # Box Change - More Plushies
+  - PlushieVulp # Dusk Change - More Plushies
   - PlushieAvali # Harmony Change: Umbra ported plushie
-  # Start Box Change - More Plushies pt 2
+  # Start Dusk Change - More Plushies pt 2
   - PlushieHuman
   - PlushieSharkBlue
   - PlushieSharkPink
@@ -42,7 +42,7 @@
   - PlushieTeddyBearTrueBlue
   - PlushieTeddyBearRoyalPurple
   - PlushieTeddyBearSweetValley
-  # End Box Change
+  # End Dusk Change
   - ThreeCandles
   - Lighter
   - CigPackGreen
@@ -52,20 +52,20 @@
   - CigarCase
   - CigarGold
   - BoxFolderBaseThreePapers
-  # Start Box Change - More folders
+  # Start Dusk Change - More folders
   - BoxFolderBlackThreePapers
   - BoxFolderRedThreePapers
   - BoxFolderGreenThreePapers
   - BoxFolderBlueThreePapers
-  # End Box Change
+  # End Dusk Change
   - BoxFolderPlasticClipboardThreePapers
   - BoxFolderClipboardThreePapers
-  # Start Box Change: Paper reams
+  # Start Dusk Change: Paper reams
   - BoxReamWhite
   - BoxReamClassic
   - BoxReamBright
-  # End Box Change
-  # Start Box Change - Starcup notebooks
+  # End Dusk Change
+  # Start Dusk Change - Starcup notebooks
   - NotebookPocketBlue
   - NotebookPocketBrown
   - NotebookPocketGreen
@@ -74,8 +74,8 @@
   - NotebookSpiralPurple
   - NotebookSpiralTeal
   - NotebookCompositionBlack
-  # End Box Change
-  # Start Box Change - Scarf & Pride Scarf
+  # End Dusk Change
+  # Start Dusk Change - Scarf & Pride Scarf
   - ClothingNeckScarfStripedRed
   - ClothingNeckScarfStripedGreen
   - ClothingNeckScarfStripedBlue
@@ -95,7 +95,7 @@
   - ClothingNeckScarfStripedNonBinary
   - ClothingNeckScarfStripedRainbow
   - ClothingNeckScarfStripedTrans
-  # End Box Change - Scarf & Pride Scarf
+  # End Dusk Change - Scarf & Pride Scarf
   - ClothingNeckLGBTPin
   - ClothingNeckAllyPin
   - ClothingNeckAromanticPin
@@ -127,14 +127,14 @@
   - ClothingNeckLanyard
   - HarmonicaInstrument
   # End harmony change - Server pins & neck slot items.
-  # Start Box Change - Canes moved to accessibility tab
+  # Start Dusk Change - Canes moved to accessibility tab
   #- OffsetCane
   #- OffsetCaneWood
   #- OffsetCaneClown
   #- OffsetCaneMime
   #- OffsetCaneNT
   #- Cane
-  # End Box Change
+  # End Dusk Change
   - TowelColorWhite
   - TowelColorGray
   - TowelColorBlack
@@ -181,7 +181,7 @@
   - EmergencyNitrogen
   - EmergencyOxygen
   - LoadoutSpeciesVoxNitrogen
-  - EmergencyIPCBox # Box Change, Port DeltaV IPCs
+  - EmergencyIPCBox # Dusk Change, Port DeltaV IPCs
 
 # nitrogen or oxygen tank, depending on what your species needs
 - type: loadoutGroup
@@ -260,7 +260,7 @@
   id: CaptainJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieCaptain
 
@@ -312,7 +312,7 @@
   id: HoPJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieHeadOfPersonnel
 
@@ -383,7 +383,7 @@
   id: PassengerJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushiePassenger
 
@@ -416,7 +416,7 @@
   id: BartenderJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieBartender
   - BartenderGoldenShaker
@@ -425,7 +425,7 @@
   id: ServiceWorkerJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieServiceWorker
 
@@ -463,7 +463,7 @@
   id: ChefJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieChef
 
@@ -480,7 +480,7 @@
   id: LibrarianJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieLibrarian
 
@@ -510,7 +510,7 @@
   id: LawyerJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieLawyer
 
@@ -562,7 +562,7 @@
   id: ChaplainJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieChaplain
 
@@ -612,7 +612,7 @@
   id: JanitorJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieJanitor
   - JanitorGoldenPlunger
@@ -653,7 +653,7 @@
   id: BotanistJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieBotanist
 
@@ -706,13 +706,13 @@
   - EmergencyNitrogenClown
   - EmergencyOxygenClown
   - LoadoutSpeciesVoxNitrogen
-  - EmergencyIPCBox # Box Change, Port DeltaV IPCs
+  - EmergencyIPCBox # Dusk Change, Port DeltaV IPCs
 
 - type: loadoutGroup
   id: ClownJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieClown
   - FlowerWaterClown
@@ -773,13 +773,13 @@
   - EmergencyOxygenMime
   - EmergencySpeciesMothMime
   - LoadoutSpeciesVoxNitrogen
-  - EmergencyIPCBox # Box Change, Port DeltaV IPCs
+  - EmergencyIPCBox # Dusk Change, Port DeltaV IPCs
 
 - type: loadoutGroup
   id: MimeJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieMime
 
@@ -836,7 +836,7 @@
   id: MusicianJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieMusician
 
@@ -881,13 +881,13 @@
   loadouts:
   - BrownShoes
   - CargoWinterBoots
-  - SalvageBoots #Box Change - QM can have salv boots.
+  - SalvageBoots #Dusk Change - QM can have salv boots.
 
 - type: loadoutGroup
   id: QuartermasterJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieQuartermaster
 
@@ -937,7 +937,7 @@
   loadouts:
   - BlackShoes
   - CargoWinterBoots
-  - SalvageBoots #Box Change - Ctech can have salv boots
+  - SalvageBoots #Dusk Change - Ctech can have salv boots
 
 - type: loadoutGroup
   id: CargoTechnicianID
@@ -950,7 +950,7 @@
   id: CargoTechnicianJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieCargoTechnician
 
@@ -980,7 +980,7 @@
   id: SalvageSpecialistJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieSalvageSpecialist
 
@@ -1030,7 +1030,7 @@
   id: ChiefEngineerJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieChiefEngineer
 
@@ -1038,16 +1038,16 @@
   id: TechnicalAssistantJumpsuit
   name: loadout-group-technical-assistant-jumpsuit
   loadouts:
-  # Box Change Start - Supply Assistant - Yellow > Orange
+  # Dusk Change Start - Supply Assistant - Yellow > Orange
   - OrangeJumpsuit
   - OrangeJumpskirt
-  # Box Change End
+  # Dusk Change End
 
 - type: loadoutGroup
   id: TechnicalAssistantJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieTechnicalAssistant
 
@@ -1106,7 +1106,7 @@
   id: StationEngineerJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieStationEngineer
 
@@ -1148,7 +1148,7 @@
   id: AtmosphericTechnicianJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieAtmosphericTechnician
 
@@ -1161,7 +1161,7 @@
   - EmergencyNitrogenExtended
   - EmergencyOxygenExtended
   - LoadoutSpeciesVoxNitrogen
-  - EmergencyIPCBox # Box Change, Port DeltaV IPCs
+  - EmergencyIPCBox # Dusk Change, Port DeltaV IPCs
 
 # Science
 - type: loadoutGroup
@@ -1207,7 +1207,7 @@
   id: ResearchDirectorJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieResearchDirector
 
@@ -1287,7 +1287,7 @@
   id: ScientistJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieScientist
 
@@ -1302,7 +1302,7 @@
   id: ResearchAssistantJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieResearchAssistant
 
@@ -1355,7 +1355,7 @@
   id: HeadofSecurityJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieHeadofSecurity
   - SecStar
@@ -1389,7 +1389,7 @@
   id: WardenJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieWarden
   - SecStar
@@ -1464,7 +1464,7 @@
   id: SecurityJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieSecurity
   - SecStar
@@ -1511,7 +1511,7 @@
   id: DetectiveJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieDetective
   - SecStar
@@ -1527,7 +1527,7 @@
   id: SecurityCadetJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieSecurityCadet
 
@@ -1540,7 +1540,7 @@
   - EmergencyNitrogenSecurity
   - EmergencyOxygenSecurity
   - LoadoutSpeciesVoxNitrogen
-  - EmergencyIPCBox # Box Change, Port DeltaV IPCs
+  - EmergencyIPCBox # Dusk Change, Port DeltaV IPCs
 
 # Medical
 - type: loadoutGroup
@@ -1589,7 +1589,7 @@
   id: ChiefMedicalOfficerJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieChiefMedicalOfficer
 
@@ -1671,7 +1671,7 @@
   id: MedicalDoctorJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieMedicalDoctor
 
@@ -1686,7 +1686,7 @@
   id: MedicalInternJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieMedicalIntern
 
@@ -1718,7 +1718,7 @@
   id: ChemistJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieChemist
 
@@ -1757,7 +1757,7 @@
   id: ParamedicJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieParamedic
 
@@ -1781,7 +1781,7 @@
   - EmergencyNitrogenMedical
   - EmergencyOxygenMedical
   - LoadoutSpeciesVoxNitrogen
-  - EmergencyIPCBox # Box Change, Port DeltaV IPCs
+  - EmergencyIPCBox # Dusk Change, Port DeltaV IPCs
 
 # Wildcards
 - type: loadoutGroup
@@ -1795,7 +1795,7 @@
   id: ReporterJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushieReporter
 
@@ -1810,7 +1810,7 @@
   id: PsychologistJobTrinkets
   name: loadout-group-jobtrinkets
   minLimit: 0
-  maxLimit: 0 # Box Change: Remove upper limit for job trinkets
+  maxLimit: 0 # Dusk Change: Remove upper limit for job trinkets
   loadouts:
   - LizardPlushiePsychologist
 
@@ -1824,7 +1824,7 @@
   - EmergencyNitrogenSyndicate
   - EmergencyOxygenSyndicate
   - LoadoutSpeciesVoxNitrogen
-  - EmergencyIPCBox # Box Change, Port DeltaV IPCs
+  - EmergencyIPCBox # Dusk Change, Port DeltaV IPCs
 
 - type: loadoutGroup
   id: SurvivalMilitaryDouble

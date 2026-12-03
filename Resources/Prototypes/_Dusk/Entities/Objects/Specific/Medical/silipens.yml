@@ -10,7 +10,7 @@
   description: A mixture of chemicals designed to treat IPC injuries, comes with two mini lasers to boot!
   components:
   - type: Sprite
-    sprite: _Box/Objects/Specific/Medical/silipens.rsi
+    sprite: _Dusk/Objects/Specific/Medical/silipens.rsi
     layers:
     - state: silipen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -36,7 +36,7 @@
   description: A mixture of chemicals designed to rapidly stabilize severely injured IPCs.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Specific/Medical/silipens.rsi
+    sprite: _Dusk/Objects/Specific/Medical/silipens.rsi
     layers:
     - state: emergency_silipen
       map: ["enum.SolutionContainerLayers.Fill"]
@@ -63,7 +63,7 @@
   description: A collaboratory Silipen that provides synthetic agents with effects similar to hyperzine.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Specific/Medical/silipens.rsi
+    sprite: _Dusk/Objects/Specific/Medical/silipens.rsi
     layers:
     - state: mechapen
       map: ["enum.SolutionContainerLayers.Fill"]

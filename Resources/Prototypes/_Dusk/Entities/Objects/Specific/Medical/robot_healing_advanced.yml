@@ -5,10 +5,10 @@
   id: BaseAdvancedRobotTopical # Store the sprite path here for easy use
   components:
   - type: Sprite
-    sprite: _Box/Objects/Medical/AdvancedRobotTopicals.rsi
+    sprite: _Dusk/Objects/Medical/AdvancedRobotTopicals.rsi
   - type: Item
     size: Small
-    sprite: _Box/Objects/Medical/AdvancedRobotTopicals.rsi
+    sprite: _Dusk/Objects/Medical/AdvancedRobotTopicals.rsi
     heldPrefix: acid-neutralization
   - type: Tag
     tags:

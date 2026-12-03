@@ -11,7 +11,7 @@
     slots: [mask]
   - type: StaticPrice
     price: 25
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Appearance
   - type: SolutionContainerManager
     solutions:
@@ -25,7 +25,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: maskbloodicon
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true
@@ -68,10 +68,10 @@
         reagents:
         - ReagentId: Fiber
           Quantity: 10
-      # Start Box Change: Forky clothing stains
+      # Start Dusk Change: Forky clothing stains
       stain:
         maxVol: 5
-      # End Box Change
+      # End Dusk Change
   - type: Tag
     tags:
     - ClothMade

@@ -11,7 +11,7 @@
         - ReagentId: IPCA
           Quantity: 30
   - type: Icon
-    sprite: _Box/Objects/Consumable/Drinks/ipca.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/ipca.rsi
     state: synthanolglass
 
 - type: entity
@@ -27,7 +27,7 @@
         - ReagentId: RobotTears
           Quantity: 30
   - type: Icon
-    sprite: _Box/Objects/Consumable/Drinks/robottears.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/robottears.rsi
     state: robottearsglass
 
 - type: entity
@@ -43,7 +43,7 @@
         - ReagentId: Trinary
           Quantity: 30
   - type: Icon
-    sprite: _Box/Objects/Consumable/Drinks/trinary.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/trinary.rsi
     state: trinaryglass
 
 - type: entity
@@ -59,7 +59,7 @@
         - ReagentId: Servo
           Quantity: 30
   - type: Icon
-    sprite: _Box/Objects/Consumable/Drinks/servo.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/servo.rsi
     state: servoglass
 
 - type: entity
@@ -75,7 +75,7 @@
         - ReagentId: SynthNSoda
           Quantity: 30
   - type: Icon
-    sprite: _Box/Objects/Consumable/Drinks/synthnsoda.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/synthnsoda.rsi
     state: synthnsodaglass
 
 - type: entity
@@ -91,7 +91,7 @@
         - ReagentId: Synthignon
           Quantity: 30
   - type: Icon
-    sprite: _Box/Objects/Consumable/Drinks/synthignon.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/synthignon.rsi
     state: synthignonglass
 
 - type: entity
@@ -107,5 +107,5 @@
         - ReagentId: Uplink
           Quantity: 30
   - type: Icon
-    sprite: _Box/Objects/Consumable/Drinks/uplink.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/uplink.rsi
     state: uplinkglass

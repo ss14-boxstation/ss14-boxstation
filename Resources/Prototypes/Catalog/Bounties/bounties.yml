@@ -1,14 +1,14 @@
 - type: cargoBounty
   id: BountyArtifact
   reward: 2500
-  description: bounty-description-artifact-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-artifact-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-artifact
     amount: 1
     whitelist:
       components:
       - XenoArtifact
-      - Artifact # Box Change - IMP - Duo XenoArch
+      - Artifact # Dusk Change - IMP - Duo XenoArch
 
 - type: cargoBounty
   id: BountyBaseballBat
@@ -22,7 +22,7 @@
       tags:
       - BaseballBat
 
-# Start Box Change: Salvagers shouldn't be encouraged to gib random corpses
+# Start Dusk Change: Salvagers shouldn't be encouraged to gib random corpses
 # - type: cargoBounty
   # id: BountyBrain
   # reward: 12500
@@ -33,7 +33,7 @@
     # whitelist:
       # components:
       # - Brain
-# End Box Change
+# End Dusk Change
 
 - type: cargoBounty
   id: BountyBread
@@ -75,7 +75,7 @@
 - type: cargoBounty
   id: BountyCarp
   reward: 12500
-  description: bounty-description-carp-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-carp-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: CC
   entries:
   - name: bounty-item-carp
@@ -84,7 +84,7 @@
       tags:
       - Carp
 
-# Start Box Change: Only available if a spare is mapped, already removed upstream.
+# Start Dusk Change: Only available if a spare is mapped, already removed upstream.
 # - type: cargoBounty
   # id: BountyClownCostume
   # reward: 1700
@@ -100,12 +100,12 @@
     # whitelist:
       # tags:
       # - ClownShoes
-# End Box Change
+# End Dusk Change
 
 - type: cargoBounty
   id: BountyCorn
   reward: 10000
-  description: bounty-description-corn-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-corn-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-corn
     amount: 10
@@ -116,7 +116,7 @@
 - type: cargoBounty
   id: BountyCrayon
   reward: 1500
-  description: bounty-description-crayon-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-crayon-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-crayon
     amount: 24
@@ -162,7 +162,7 @@
 - type: cargoBounty
   id: BountyFlower
   reward: 2000
-  description: bounty-description-flower-box # Box Change: Bounty flavor text rewriter
+  description: bounty-description-flower-box # Dusk Change: Bounty flavor text rewriter
   idPrefix: CC
   entries:
   - name: bounty-item-flower
@@ -174,7 +174,7 @@
 - type: cargoBounty
   id: BountyGalaxyThistle
   reward: 12000
-  description: bounty-description-galaxythistle-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-galaxythistle-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-galaxythistle
     amount: 10
@@ -204,11 +204,11 @@
     whitelist:
       components:
       - Instrument
-    # Start Box Change: Blacklist mobstate to prevent selling harpies
+    # Start Dusk Change: Blacklist mobstate to prevent selling harpies
     blacklist:
       components:
       - MobState
-    # End Box Change
+    # End Dusk Change
 
 - type: cargoBounty
   id: BountyKnife
@@ -237,7 +237,7 @@
 - type: cargoBounty
   id: BountyLime
   reward: 10000
-  description: bounty-description-lime-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-lime-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: CC
   entries:
   - name: bounty-item-lime
@@ -246,7 +246,7 @@
       tags:
       - Lime
 
-# Start Box Change: Organ bounties are weird tonally and simply not interesting post-Nubody.
+# Start Dusk Change: Organ bounties are weird tonally and simply not interesting post-Nubody.
 # - type: cargoBounty
   # id: BountyLung
   # reward: 2000
@@ -257,12 +257,12 @@
     # whitelist:
       # components:
       # - Lung
-# End Box Change
+# End Dusk Change
 
 - type: cargoBounty
   id: BountyMonkeyCube
   reward: 2000
-  description: bounty-description-monkey-cube-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-monkey-cube-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: CC
   entries:
   - name: bounty-item-monkey-cube
@@ -274,7 +274,7 @@
 - type: cargoBounty
   id: BountyMouse
   reward: 2400
-  description: bounty-description-mouse-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-mouse-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: SS13-
   entries:
   - name: bounty-item-mouse
@@ -382,7 +382,7 @@
 - type: cargoBounty
   id: BountySoup
   reward: 6000
-  description: bounty-description-soup-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-soup-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-soup
     amount: 3
@@ -404,7 +404,7 @@
 - type: cargoBounty
   id: BountySyringe
   reward: 5000
-  description: bounty-description-syringe-box # Box Change: Bounty flavor tex- Holy shit what the fuck do you mean there was a bounty description referencing CIA drug trafficking???????
+  description: bounty-description-syringe-box # Dusk Change: Bounty flavor tex- Holy shit what the fuck do you mean there was a bounty description referencing CIA drug trafficking???????
   entries:
   - name: bounty-item-syringe
     amount: 10
@@ -415,7 +415,7 @@
 - type: cargoBounty
   id: BountyTechDisk
   reward: 25000
-  description: bounty-description-tech-disk-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-tech-disk-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: SS13-
   entries:
   - name: bounty-item-tech-disk
@@ -439,7 +439,7 @@
 - type: cargoBounty
   id: BountyTrash
   reward: 500
-  description: bounty-description-trash-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-trash-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-trash
     amount: 10
@@ -482,12 +482,12 @@
 
 - type: cargoBounty
   id: BountyOrgans
-  reward: 1000 # Box Change: 2000 -> 1000
+  reward: 1000 # Dusk Change: 2000 -> 1000
   description: bounty-description-organs
   idPrefix: UNTH
   entries:
   - name: bounty-item-organs
-    amount: 16 # Box Change: 8 -> 16 | Organs are more plentiful post-Nubody, and raising the amount lets us make animals cheaper
+    amount: 16 # Dusk Change: 8 -> 16 | Organs are more plentiful post-Nubody, and raising the amount lets us make animals cheaper
     whitelist:
       components:
       - Organ
@@ -495,7 +495,7 @@
 - type: cargoBounty
   id: BountyLabeler
   reward: 6660
-  description: bounty-description-labeler-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-labeler-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-labeler
     amount: 5
@@ -506,7 +506,7 @@
 - type: cargoBounty
   id: BountyWarmCloth
   reward: 2000
-  description: bounty-description-warm-cloth-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-warm-cloth-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: UNTH
   entries:
   - name: bounty-item-warm-cloth
@@ -523,7 +523,7 @@
 - type: cargoBounty
   id: BountyBattery
   reward: 15000
-  description: bounty-description-battery-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-battery-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: UNTH
   entries:
   - name: bounty-item-battery
@@ -535,7 +535,7 @@
 - type: cargoBounty
   id: BountyLaserGun
   reward: 9600
-  description: bounty-description-lasergun-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-lasergun-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: IV
   entries:
   - name: bounty-item-lasergun
@@ -550,7 +550,7 @@
 - type: cargoBounty
   id: BountyFood
   reward: 4000
-  description: bounty-description-food-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-food-box # Dusk Change: Bounty flavor text rewrite
   idPrefix: UNTH
   entries:
   - name: bounty-item-food
@@ -584,7 +584,7 @@
 - type: cargoBounty
   id: BountyVegetable
   reward: 6000
-  description: bounty-description-vegetable-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-vegetable-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-vegetable
     amount: 14
@@ -633,7 +633,7 @@
 - type: cargoBounty
   id: BountyBandana
   reward: 4000
-  description: bounty-description-bandana-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-bandana-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-bandana
     amount: 7
@@ -644,7 +644,7 @@
 - type: cargoBounty
   id: BountySteak
   reward: 3200
-  description: bounty-description-steak-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-steak-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-steak
     amount: 4
@@ -688,7 +688,7 @@
 - type: cargoBounty
   id: BountyTorch
   reward: 2220
-  description: bounty-description-torch-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-torch-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-torch
     amount: 6
@@ -721,7 +721,7 @@
 - type: cargoBounty
   id: BountyWine
   reward: 1500
-  description: bounty-description-wine-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-wine-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-wine
     amount: 2
@@ -765,7 +765,7 @@
 - type: cargoBounty
   id: BountyRing
   reward: 12500
-  description: bounty-description-ring-box # Box Change: Bounty flavor text rewrite
+  description: bounty-description-ring-box # Dusk Change: Bounty flavor text rewrite
   entries:
   - name: bounty-item-ring
     amount: 2

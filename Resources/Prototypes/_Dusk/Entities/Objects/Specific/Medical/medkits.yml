@@ -19,8 +19,8 @@
   description: A specialized repair kit for serious IPC damage.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Specific/Medical/advipcmedkit.rsi
+    sprite: _Dusk/Objects/Specific/Medical/advipcmedkit.rsi
     state: siliconkit
   - type: Item
-    sprite: _Box/Objects/Specific/Medical/advipcmedkit.rsi
+    sprite: _Dusk/Objects/Specific/Medical/advipcmedkit.rsi
     heldPrefix: siliconkit

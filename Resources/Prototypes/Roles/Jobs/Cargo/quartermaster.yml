@@ -8,11 +8,11 @@
     # - !type:RoleTimeRequirement
     #   role: JobCargoTechnician
     #   time: 5h
-      # Box Change Start - Uncooments salv requirement, sets to 4hrs
+      # Dusk Change Start - Uncooments salv requirement, sets to 4hrs
     - !type:RoleTimeRequirement
       role: JobSalvageSpecialist
       time: 4h
-      # Box Change End
+      # Dusk Change End
     # Harmony end
     - !type:DepartmentTimeRequirement
       department: Cargo
@@ -36,10 +36,10 @@
   - Brig
   - Cryogenics
   special:
-  # Box Change Start - Mindshield Tweaks
+  # Dusk Change Start - Mindshield Tweaks
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
-  # Box Change End
+  # Dusk Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
@@ -48,9 +48,9 @@
   id: QuartermasterGear
   equipment:
     id: QuartermasterPDA
-    # ears: ClothingHeadsetQM # Box Change: Headset moved to loadout option
-    belt: ClothingBeltUtilityCargo # Box Change: Belt slot changed from clipboard to cargo utility belt
-    # pocket1: AppraisalTool # Box Change: comments out appraisal tool and places it into the belt
+    # ears: ClothingHeadsetQM # Dusk Change: Headset moved to loadout option
+    belt: ClothingBeltUtilityCargo # Dusk Change: Belt slot changed from clipboard to cargo utility belt
+    # pocket1: AppraisalTool # Dusk Change: comments out appraisal tool and places it into the belt
   storage:
     back:
     - Flash

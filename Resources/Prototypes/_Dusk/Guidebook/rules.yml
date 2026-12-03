@@ -4,7 +4,7 @@
   id: SpaceLaw
   name: guide-entry-rules-space-law
   priority: 1
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/SpaceLaw/BoxSpaceLaw.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/SpaceLaw/BoxSpaceLaw.xml"
   children:
   - SpaceLawCrimeList
   - SpaceLawContraband
@@ -13,10 +13,10 @@
   id: SpaceLawCrimeList
   name: guide-entry-rules-sl-crime-list
   priority: 5
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/SpaceLaw/BoxSLCrimeList.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/SpaceLaw/BoxSLCrimeList.xml"
 
 - type: guideEntry
   id: SpaceLawContraband
   name: guide-entry-rules-sl-contraband
   priority: 5
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/SpaceLaw/BoxSLContraband.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/SpaceLaw/BoxSLContraband.xml"

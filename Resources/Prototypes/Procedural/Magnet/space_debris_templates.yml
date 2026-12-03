@@ -101,7 +101,7 @@
     - SalvageSpawnerEquipment
     - SalvageSpawnerEquipment
     - SalvageSpawnerEquipmentValuable
-    # End Box Change - adds equipment back to lootpool.
+    # End Dusk Change - adds equipment back to lootpool.
   - !type:BiomeEntityLayer
     allowedTiles:
     - FloorSteel

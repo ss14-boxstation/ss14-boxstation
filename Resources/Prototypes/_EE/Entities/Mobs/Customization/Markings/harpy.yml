@@ -289,7 +289,7 @@
   id: HarpyWingBionic
   bodyPart: RArmExtension # Frontier: RArm<RArmExtension
   groupWhitelist: [Harpy]
-  sprites: # Box Change - Reindented for new unshaded markings
+  sprites: # Dusk Change - Reindented for new unshaded markings
   - sprite: _EE/Mobs/Customization/Harpy/harpy_wings.rsi
     state: bionic_wings_tone_1
   - sprite: _EE/Mobs/Customization/Harpy/harpy_wings.rsi

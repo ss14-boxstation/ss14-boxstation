@@ -1,6 +1,6 @@
 - type: entity
   id: AdminInstantEffectRedspace
-  suffix: RedspaceFlash, Box # Box Change - Adjust Suffix
+  suffix: RedspaceFlash, Box # Dusk Change - Adjust Suffix
   parent: AdminInstantEffectBase
   components:
   - type: SpawnOnTrigger

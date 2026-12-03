@@ -420,7 +420,7 @@
   description: "Contains either an Advanced Positronic Brain, or an Advanced MMI, you're not quite sure."
   components:
    - type: Sprite
-     sprite: _Box/Mobs/Species/IPC/organs.rsi
+     sprite: _Dusk/Mobs/Species/IPC/organs.rsi
      layers:
      - state: ipc-brain-on
    - type: SolutionContainerManager
@@ -490,7 +490,7 @@
   description: A miniature chemical manipulator and biofuel generator.
   components:
   - type: Sprite
-    sprite: _Box/Mobs/Species/IPC/organs.rsi
+    sprite: _Dusk/Mobs/Species/IPC/organs.rsi
     state: ipc-stomach
   - type: Metabolizer
     maxReagents: 3

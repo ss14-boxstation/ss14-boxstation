@@ -170,11 +170,11 @@
     allowedStates:
     - Dead
   - type: Rootable
-  - type: Carriable # Box Change - Carrying system from nyanotrasen.
-  # Start Box Change: starcup footprints
+  - type: Carriable # Dusk Change - Carrying system from nyanotrasen.
+  # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: dionaFootprint
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: OrganBaseOrganic

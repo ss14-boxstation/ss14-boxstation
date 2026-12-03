@@ -11,7 +11,7 @@
   - type: Physics
     bodyType: Static
   - type: Sprite
-    sprite: _Box/Structures/hardlightwindow.rsi
+    sprite: _Dusk/Structures/hardlightwindow.rsi
     layers:
     - state: window
       shader: unshaded
@@ -64,7 +64,7 @@
     thresholds: [5, 30]
     trackAllDamage: true
     damageOverlay:
-      sprite: _Box/Structures/hardlightwindow_overlay.rsi
+      sprite: _Dusk/Structures/hardlightwindow_overlay.rsi
   - type: BlockWeather
   - type: MeleeSound
     soundGroups:
@@ -82,7 +82,7 @@
     tags:
     - HardlightWindowAssembly
   - type: Sprite
-    sprite: _Box/Structures/hardlightwindow.rsi
+    sprite: _Dusk/Structures/hardlightwindow.rsi
     layers: 
     - state: loose
     - state: loose-unlit
@@ -103,7 +103,7 @@
     doAfterDuration: 4.0
   - type: Sprite
     layers:
-      - sprite: _Box/Structures/hardlightwindow.rsi
+      - sprite: _Dusk/Structures/hardlightwindow.rsi
         state: shard1
         map: [ "enum.DamageStateVisualLayers.Base" ]
         shader: unshaded

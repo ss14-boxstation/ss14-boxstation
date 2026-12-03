@@ -19,6 +19,6 @@
         - ReagentId: Iron
           Quantity: 1
   - type: Sprite
-    sprite: _Box/Objects/Consumable/Drinks/ipca_can.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/ipca_can.rsi
   - type: Item
-    sprite: _Box/Objects/Consumable/Drinks/ipca_can.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/ipca_can.rsi

@@ -14,7 +14,7 @@
 - type: gameMap
   id: Elkridge
   mapName: 'Elkridge Depot'
-  mapPath: /Maps/_Box/elkridge.yml
+  mapPath: /Maps/_Dusk/elkridge.yml
   minPlayers: 0
   maxPlayers: 30
   stations:

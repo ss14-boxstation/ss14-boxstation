@@ -26,16 +26,16 @@
         reagents:
         - ReagentId: Fiber
           Quantity: 30
-      # Start Box Change: Forky clothing stains
+      # Start Dusk Change: Forky clothing stains
       stain:
         maxVol: 5
-      # End Box Change
+      # End Dusk Change
   - type: Tag
     tags:
     - ClothMade
     - Recyclable
     - WhitelistChameleon
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Appearance
   - type: Stainable
     clothingVisuals:
@@ -52,7 +52,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: uniformbloodicon
-   # End Box Change
+   # End Dusk Change
 
 - type: entity
   abstract: true
@@ -62,7 +62,7 @@
   - type: Clothing
     slots: [innerclothing]
     femaleMask: UniformTop
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Stainable
     clothingVisuals:
       jumpsuit:
@@ -78,7 +78,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: uniformbloodicon
-   # End Box Change
+   # End Dusk Change
 
 
 - type: entity
@@ -103,7 +103,7 @@
   - type: Clothing
     slots: [innerclothing]
     femaleMask: UniformTop
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Stainable
     clothingVisuals:
       jumpsuit:
@@ -119,7 +119,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: uniformbloodicon
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true

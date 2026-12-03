@@ -11,7 +11,7 @@
     tags:
     - Pickaxe
   - type: Sprite
-    sprite: _Box/Objects/Weapons/Melee/pickaxe_light.rsi
+    sprite: _Dusk/Objects/Weapons/Melee/pickaxe_light.rsi
     state: pickaxe
   - type: MeleeWeapon
     attackRate: 1
@@ -35,7 +35,7 @@
     shape:
     - 0,0,2,0
     - 1,1,1,2
-    sprite: _Box/Objects/Weapons/Melee/pickaxe_light.rsi
+    sprite: _Dusk/Objects/Weapons/Melee/pickaxe_light.rsi
     storedRotation: -45
   - type: UseDelay
 
@@ -48,7 +48,7 @@
   description: Light, sleek, reinforced with plasma! It's still made out of glass though...
   components:
   - type: Sprite
-    sprite: _Box/Objects/Weapons/Melee/pickaxe_ultralight.rsi
+    sprite: _Dusk/Objects/Weapons/Melee/pickaxe_ultralight.rsi
   - type: MeleeWeapon
     attackRate: 1.5
     damage:
@@ -61,4 +61,4 @@
       types:
         Structural: 30
   - type: Item
-    sprite: _Box/Objects/Weapons/Melee/pickaxe_ultralight.rsi
+    sprite: _Dusk/Objects/Weapons/Melee/pickaxe_ultralight.rsi

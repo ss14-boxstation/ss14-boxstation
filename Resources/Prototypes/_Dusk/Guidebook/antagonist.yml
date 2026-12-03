@@ -1,7 +1,7 @@
 - type: guideEntry
   id: Troublemaker
   name: guide-entry-troublemaker
-  text: "/ServerInfo/_Box/Guidebook/Antagonist/Troublemaker.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/Antagonist/Troublemaker.xml"
 
 - type: guideEntry
   id: Hitman

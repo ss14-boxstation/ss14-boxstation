@@ -31,7 +31,7 @@
       components:
       - SurviveCondition
       - KeepAliveCondition
-  - type: ObjectiveComponentWhitelist # Box Change - PDox RR Consent toggle
+  - type: ObjectiveComponentWhitelist # Dusk Change - PDox RR Consent toggle
     whitelist:
       components:
       - RoundRemoveConsent
@@ -46,13 +46,13 @@
   - type: KillPersonCondition
     requireDead: true
   - type: TargetObjective
-    title: objective-condition-kill-head-paradox-title # kill <name>, <job> # Box Change - imp; Savior clones - objective-condition-kill-head-title > objective-condition-kill-head-paradox-title
+    title: objective-condition-kill-head-paradox-title # kill <name>, <job> # Dusk Change - imp; Savior clones - objective-condition-kill-head-title > objective-condition-kill-head-paradox-title
   - type: ObjectiveBlacklistRequirement # Box change - imp; necessary so savior objectives don't get paired with non-savior
     blacklist:
       components:
       - SurviveCondition
       - KeepAliveCondition
-  - type: ObjectiveComponentWhitelist # Box Change - PDox RR Consent toggle
+  - type: ObjectiveComponentWhitelist # Dusk Change - PDox RR Consent toggle
     whitelist:
       components:
       - RoundRemoveConsent

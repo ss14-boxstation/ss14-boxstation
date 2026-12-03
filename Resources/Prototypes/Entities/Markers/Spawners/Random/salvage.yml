@@ -55,7 +55,7 @@
       - WeaponCrusherDagger
       - WeaponCrusherGlaive
       - MiningDrill
-      - PickaxeLight # Box Change - adds new harmony mining tool to the loot pool
+      - PickaxeLight # Dusk Change - adds new harmony mining tool to the loot pool
       offset: 0.0
 
 - type: entity
@@ -90,7 +90,7 @@
         - MobCarpSalvage
         - MobCarpSalvage
         - MobCarpSalvage
-        # Box Change Start - Starcup - Adds new carp variants to spawners
+        # Dusk Change Start - Starcup - Adds new carp variants to spawners
         - MobCarpSalvageSplitfin
         - MobCarpSalvageSplitfin
         - MobCarpSalvageSplitfin
@@ -106,7 +106,7 @@
         - MobCarpSalvageQueen
         - MobCarpSalvageQueen
         - MobCarpSalvageQueen
-        # Box Change End - Starcup - Adds new carp variants to spawners
+        # Dusk Change End - Starcup - Adds new carp variants to spawners
         - MobTickSalvage
         - MobTickSalvage
         - MobTickSalvage

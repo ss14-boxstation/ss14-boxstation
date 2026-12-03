@@ -133,11 +133,11 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Xenoborg
-    # Box Change: Silicon emote refactor
+    # Dusk Change: Silicon emote refactor
     #allowedEmotes:
     #- Laugh
     allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr']
-    # End Box Change
+    # End Dusk Change
   - type: Vocal
     sounds:
       Unsexed: UnisexSiliconXenoborg

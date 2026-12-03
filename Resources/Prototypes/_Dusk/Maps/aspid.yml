@@ -11,7 +11,7 @@
 - type: gameMap
   id: Aspid
   mapName: 'NCS Aspid'
-  mapPath: /Maps/_Box/aspid.yml
+  mapPath: /Maps/_Dusk/aspid.yml
   minPlayers: 20
   maxPlayers: 45
   stations:

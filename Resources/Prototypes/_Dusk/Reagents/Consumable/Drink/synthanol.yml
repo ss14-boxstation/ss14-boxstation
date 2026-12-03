@@ -82,7 +82,7 @@
   color: "#1BB1FF"
   recognizable: true
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/ipca.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/ipca.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
@@ -99,7 +99,7 @@
   color: "#363636"
   recognizable: true
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/robottears.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/robottears.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 6
   metamorphicFillBaseName: fill-
@@ -116,7 +116,7 @@
   color: "#adb21f"
   recognizable: true
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/trinary.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/trinary.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
@@ -132,7 +132,7 @@
   color: "#5b3210"
   recognizable: true
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/servo.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/servo.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 2 # 1 fill level doesn't work
   metamorphicFillBaseName: fill-
@@ -148,7 +148,7 @@
   color: "#7204e7"
   recognizable: true
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/synthnsoda.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/synthnsoda.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 2
   metamorphicFillBaseName: fill-
@@ -164,7 +164,7 @@
   color: "#d004e7"
   recognizable: true
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/synthignon.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/synthignon.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 4
   metamorphicFillBaseName: fill-
@@ -180,7 +180,7 @@
   color: "#e7ae04"
   recognizable: true
   metamorphicSprite:
-    sprite: _Box/Objects/Consumable/Drinks/uplink.rsi
+    sprite: _Dusk/Objects/Consumable/Drinks/uplink.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 4
   metamorphicFillBaseName: fill-

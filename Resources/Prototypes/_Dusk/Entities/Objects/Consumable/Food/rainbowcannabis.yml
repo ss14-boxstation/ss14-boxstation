@@ -14,7 +14,7 @@
       - magical
       - chocolate
   - type: Sprite
-    sprite: _Box/Objects/Consumable/Food/Baked/rainbowbrownies.rsi
+    sprite: _Dusk/Objects/Consumable/Food/Baked/rainbowbrownies.rsi
     state: rainbow-brownie-batch
   - type: SolutionContainerManager
     solutions:
@@ -53,7 +53,7 @@
       - magical
       - chocolate
   - type: Sprite
-    sprite: _Box/Objects/Consumable/Food/Baked/rainbowbrownies.rsi
+    sprite: _Dusk/Objects/Consumable/Food/Baked/rainbowbrownies.rsi
     layers:
       - state: rainbow-brownie-1
         map: [ "skin" ]
@@ -103,7 +103,7 @@
   components:
   - type: Sprite
     layers:
-    - sprite: _Box/Objects/Consumable/Food/Ingredients/rainbowcannabisbutter.rsi
+    - sprite: _Dusk/Objects/Consumable/Food/Ingredients/rainbowcannabisbutter.rsi
       state: butter
       shader: unshaded
   - type: SolutionContainerManager

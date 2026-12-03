@@ -13,11 +13,11 @@
       required: true
       onlyGroupWhitelisted: true
       default: [ RodentiaTailDefault ]
-  # Box Change Start - Add Head Layer Limits
+  # Dusk Change Start - Add Head Layer Limits
     enum.HumanoidVisualLayers.Head:
       limit: 6
       required: false
-  # Box Change End
+  # Dusk Change End
     enum.HumanoidVisualLayers.LLeg:
       limit: 6
       required: false
@@ -34,7 +34,7 @@
       limit: 1
       required: false
     enum.HumanoidVisualLayers.HeadTop:
-      limit: 2 # Box Change: 1 > 2 so you can select ears *and* whiskers
+      limit: 2 # Dusk Change: 1 > 2 so you can select ears *and* whiskers
       required: true
       default: [ RodentiaHeadTopEarDefault ]
     enum.HumanoidVisualLayers.HeadSide:
@@ -43,27 +43,27 @@
     enum.HumanoidVisualLayers.Chest:
       limit: 2
       required: false
-  # Box Change Start - Hands Limits
+  # Dusk Change Start - Hands Limits
     enum.HumanoidVisualLayers.LHand:
       limit: 3
       required: false
     enum.HumanoidVisualLayers.RHand:
       limit: 3
       required: false
-  # Box Change End
-  # Box Change Start - Feet Limits
+  # Dusk Change End
+  # Dusk Change Start - Feet Limits
     enum.HumanoidVisualLayers.LFoot:
       limit: 3
       required: false
     enum.HumanoidVisualLayers.RFoot:
       limit: 3
       required: false
-  # Box Change End
-  # Box Change Start - Eyes Limits
+  # Dusk Change End
+  # Dusk Change Start - Eyes Limits
     enum.HumanoidVisualLayers.Eyes:
       limit: 4
       required: false
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseSpeciesAppearance
@@ -103,7 +103,7 @@
   - type: HumanoidProfile
     species: Rodentia
   - type: Sprite
-    # scale: 0.8, 0.8 # Box Change: Normal scale
+    # scale: 0.8, 0.8 # Dusk Change: Normal scale
     layers:
     # Torso
     - map: [ "enum.HumanoidVisualLayers.Chest" ]
@@ -215,25 +215,25 @@
       Female: FemaleRodentia
       Unsexed: MaleRodentia
   - type: Rummager
-  #- type: AlwaysTriggerMousetrap # Box Change - Didn't port this feature
-  # Start Box Change: No PseudoItem
+  #- type: AlwaysTriggerMousetrap # Dusk Change - Didn't port this feature
+  # Start Dusk Change: No PseudoItem
   #- type: PseudoItem
   #  storedOffset: -10,0
   #  shape:
   #    - 0, 0, 3, 2
   #    - 0, 2, 5, 4
-  # End Box Change
+  # End Dusk Change
   - type: MouthStorage
     mouthProto: CheekStorage
     openStorageAction: ActionOpenMouthStorage
     spitDamageThreshold: 3
-  # Start Box Change: No crawling
+  # Start Dusk Change: No crawling
   #- type: CrawlUnderObjects
   #  actionProto: ActionToggleSneakMode
   #- type: DrawDepthVisualizer
   #  key: enum.SneakingVisuals.Sneaking
   #  depth: SmallMobs
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: OrganBase

@@ -4,7 +4,7 @@
   id: UplinkMechazineSilipenBox
   name: uplink-mechazine-injector-name
   description: uplink-mechazine-injector-desc
-  icon: { sprite: _Box/Objects/Specific/Medical/silipens.rsi, state: mechapen }
+  icon: { sprite: _Dusk/Objects/Specific/Medical/silipens.rsi, state: mechapen }
   productEntity: MechazineSilipen
   discountCategory: usualDiscounts # same as Hyperzine
   discountDownTo:

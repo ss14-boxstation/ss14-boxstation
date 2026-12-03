@@ -8,7 +8,7 @@
   - type: Sprite
     layers:
     - map: [ "enum.PdaVisualLayers.Base" ]
-      sprite: _Box/Objects/Devices/pda.rsi
+      sprite: _Dusk/Objects/Devices/pda.rsi
       state: pda-interncargo
     - sprite: Objects/Devices/pda.rsi
       state: "light_overlay"
@@ -31,5 +31,5 @@
     borderColor: "#717059"
     accentVColor: "#e39751"
   - type: Icon
-    sprite: _Box/Objects/Devices/pda.rsi
+    sprite: _Dusk/Objects/Devices/pda.rsi
     state: pda-interncargo

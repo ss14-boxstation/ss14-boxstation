@@ -133,11 +133,11 @@
         type: HumanoidMarkingModifierBoundUserInterface
       enum.StrippingUiKey.Key:
         type: StrippableBoundUserInterface
-# Start Box Change - Imp - Thaven Mood UI Support
+# Start Dusk Change - Imp - Thaven Mood UI Support
       enum.ThavenMoodsUiKey.Key:
         type: ThavenMoodsBoundUserInterface
         requireInputValidation: false
-# End Box Change - Imp - Thaven Mood UI Support
+# End Dusk Change - Imp - Thaven Mood UI Support
   - type: Puller
   - type: Speech
     speechSounds: Alto
@@ -156,15 +156,15 @@
   - type: MobPrice
     price: 1500 # Kidnapping a living person and selling them for cred is a good move.
     deathPenalty: 0.01 # However they really ought to be living and intact, otherwise they're worth 100x less.
-  - type: CanEscapeInventory # Box Change - Carrying system from nyanotrasen.
-  - type: Carriable # Box Change - Carrying system from nyanotrasen.
+  - type: CanEscapeInventory # Dusk Change - Carrying system from nyanotrasen.
+  - type: Carriable # Dusk Change - Carrying system from nyanotrasen.
   - type: Tag
     tags:
     - CanPilot
     - FootstepSound
     - DoorBumpOpener
     - AnomalyHost
-  # Start Box Change: starcup footprints
+  # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: humanFootprint
   # End Box change
@@ -239,4 +239,4 @@
   - type: FireVisuals
     alternateState: Standing
   - type: StunVisuals
-  - type: FootprintOwner # Box Change: starcup footprints
+  - type: FootprintOwner # Dusk Change: starcup footprints

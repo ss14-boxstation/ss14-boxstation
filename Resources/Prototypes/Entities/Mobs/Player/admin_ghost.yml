@@ -61,10 +61,10 @@
       enum.GeneralStationRecordConsoleKey.Key:
       # who the fuck named this bruh
         type: GeneralStationRecordConsoleBoundUserInterface
-      # Start Box Change - Add CD records key
+      # Start Dusk Change - Add CD records key
       enum.CharacterRecordConsoleKey.Key:
         type: CharacterRecordConsoleBoundUserInterface
-      # End Box Change
+      # End Dusk Change
   - type: IntrinsicUI
     uis:
       enum.SolarControlConsoleUiKey.Key:
@@ -115,12 +115,12 @@
     templateId: aghost
   - type: Loadout
     prototypes: [ MobAghostGear ]
-    # Start Box Change - CD records console components
+    # Start Dusk Change - CD records console components
   - type: CharacterRecordConsole
     consoleType: Admin
     # Needed for security records console functionality
   - type: CriminalRecordsConsole
-    # End Box Change
+    # End Dusk Change
   - type: BypassInteractionChecks
   - type: ExplosionResistance
     damageCoefficient: 0

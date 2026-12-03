@@ -8,11 +8,11 @@
       role: JobWarden
       time: 6h # Harmony: 1h -> 3h # Box - 3h > 6h
     # Harmony start
-      # Box Change Start - Uncomment Detective, set to 2hr
+      # Dusk Change Start - Uncomment Detective, set to 2hr
     - !type:RoleTimeRequirement
       role: JobDetective
       time: 2h #knowing how to use the tools is important
-      # Box Change End
+      # Dusk Change End
     # - !type:RoleTimeRequirement
     #   role: JobSecurityOfficer
     #   time: 18000 #5 hrs
@@ -40,13 +40,13 @@
   - GenpopEnter
   - GenpopLeave
   special:
-  # Box Change Start - Mindshield Tweaks
+  # Dusk Change Start - Mindshield Tweaks
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
   - !type:AddComponentSpecial
     components:
       - type: NoAntagConversion # HoS should not be valid for BB
-  # Box Change End
+  # Dusk Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
@@ -57,7 +57,7 @@
     eyes: ClothingEyesGlassesSecurity
     id: HoSPDA
     gloves: ClothingHandsGlovesCombat
-    # ears: ClothingHeadsetAltSecurity # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetAltSecurity # Dusk Change: Headset moved to loadout option
     pocket1: WeaponDisabler
   storage:
     back:

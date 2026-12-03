@@ -15,21 +15,21 @@
       limit: 1
       required: true
       default: [ HarpyTailPhoenix ]
-  # Box Change Start - Add Head Layer Limits
+  # Dusk Change Start - Add Head Layer Limits
     enum.HumanoidVisualLayers.Head:
       limit: 6
       required: false
-  # Box Change End
+  # Dusk Change End
     enum.HumanoidVisualLayers.HeadTop:
-      limit: 2 # Box Change - 1 > 2 - Allow harpies to have tufts and funny ears
-      required: false # Box Change - true > false
-      # default: [ HarpyEarsDefault ] # Box Change - comment out default
-      onlyGroupWhitelisted: false # Box Change: Other ears for harpies
-  # Box Change Start - Add Snout Layer Limits
+      limit: 2 # Dusk Change - 1 > 2 - Allow harpies to have tufts and funny ears
+      required: false # Dusk Change - true > false
+      # default: [ HarpyEarsDefault ] # Dusk Change - comment out default
+      onlyGroupWhitelisted: false # Dusk Change: Other ears for harpies
+  # Dusk Change Start - Add Snout Layer Limits
     enum.HumanoidVisualLayers.Snout:
       limit: 1
       required: false
-  # Box Change End
+  # Dusk Change End
     enum.HumanoidVisualLayers.Chest:
       limit: 2
       required: true
@@ -48,32 +48,32 @@
       limit: 1
       required: true
       default: [ HarpyWingDefaultHuescale ]
-  # Box Change Start - Hands Limits
+  # Dusk Change Start - Hands Limits
     enum.HumanoidVisualLayers.LHand:
       limit: 3
       required: false
     enum.HumanoidVisualLayers.RHand:
       limit: 3
       required: false
-  # Box Change End
-  # Box Change Start - Feet Limits
+  # Dusk Change End
+  # Dusk Change Start - Feet Limits
     enum.HumanoidVisualLayers.LFoot:
       limit: 3
       required: false
     enum.HumanoidVisualLayers.RFoot:
       limit: 3
       required: false
-  # Box Change End
-  # Box Change Start - Eyes Limits
+  # Dusk Change End
+  # Dusk Change Start - Eyes Limits
     enum.HumanoidVisualLayers.Eyes:
       limit: 4
       required: false
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseSpeciesAppearance
   id: AppearanceHarpy
-  name: harpy appearance # Box Change: Give this a name so it doesn't show up at the very top of the spawn menu
+  name: harpy appearance # Dusk Change: Give this a name so it doesn't show up at the very top of the spawn menu
   components:
   - type: Inventory
     speciesId: harpy
@@ -90,10 +90,10 @@
       Head: OrganHarpyHead
       ArmLeft: OrganHarpyArmLeft
       ArmRight: OrganHarpyArmRight
-      # Box Change: Swap order to un-break the UI
+      # Dusk Change: Swap order to un-break the UI
       HandRight: OrganHarpyHandRight
       HandLeft: OrganHarpyHandLeft
-      # End Box Change
+      # End Dusk Change
       LegLeft: OrganHarpyLegLeft
       LegRight: OrganHarpyLegRight
       FootLeft: OrganHarpyFootLeft
@@ -110,10 +110,10 @@
       Kidneys: OrganHumanKidneys
   - type: HumanoidProfile
     species: Harpy
-  # Box Change: Normal size
+  # Dusk Change: Normal size
   #- type: ScaleVisuals
   #  speciesScale: 0.9, 0.9
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent:
@@ -124,16 +124,16 @@
   components:
   - type: HarpySinger
   - type: Flight # EE - Flight 
-    # Start Box Change: Don't use buggy flap shader
+    # Start Dusk Change: Don't use buggy flap shader
     #isLayerAnimated: true
     #layer: "/Textures/_EE/Mobs/Customization/Harpy/harpy_wings.rsi"
     #animationKey: "Flap"
-    # End Box Change
-    # Start Box Change: Adjust values to match our zero-G movement values
+    # End Dusk Change
+    # Start Dusk Change: Adjust values to match our zero-G movement values
     speedModifier: 1
     accelerationModifer: 1 # Not a typo on my end, DV called it "modifer"
     frictionModifier: 1
-    # End Box Change
+    # End Dusk Change
   - type: Instrument
     allowPercussion: false
     program: 52
@@ -183,14 +183,14 @@
   - type: Speech
     speechSounds: Harpy
     speechVerb: Harpy
-    allowedEmotes: ['Meow', 'Hiss', 'Purr', 'Growl', 'Bark', 'Snarl', 'Whine', 'Howl', 'Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'Beep', 'HarpyRev', 'HarpyCaw', 'Squish', 'Chitter', 'Squeak', 'Click', 'Squish', 'Buzz', 'Buzz-Two', 'Chirp', 'Chime', 'Ping'] # Frontier: add Belch, Squish, Bubble, Pop # Box Change: Add Buzz, Buzz-Two, Chirp, Chime, Ping
+    allowedEmotes: ['Meow', 'Hiss', 'Purr', 'Growl', 'Bark', 'Snarl', 'Whine', 'Howl', 'Honk', 'HarpyRing', 'HarpyPew', 'HarpyBang', 'Beep', 'HarpyRev', 'HarpyCaw', 'Squish', 'Chitter', 'Squeak', 'Click', 'Squish', 'Buzz', 'Buzz-Two', 'Chirp', 'Chime', 'Ping'] # Frontier: add Belch, Squish, Bubble, Pop # Dusk Change: Add Buzz, Buzz-Two, Chirp, Chime, Ping
   - type: Vocal
     sounds:
-      # Start Box Change: Reunify harpy speech sounds until we separate voice from body
+      # Start Dusk Change: Reunify harpy speech sounds until we separate voice from body
       Male: SoundsHarpy
       Female: SoundsHarpy
       Unsexed: SoundsHarpy
-      # End Box Change
+      # End Dusk Change
   - type: InstrumentVisuals
   - type: GenericVisualizer
     visuals:
@@ -199,29 +199,29 @@
           False: {visible: false}
           True: {visible: true}
   - type: MovementSpeedModifier
-    # Start Box Change: Movespeed adjustments
-    baseWeightlessAcceleration: 2.5 # Box Change: Move this to base because DV didn't.
-    baseWeightlessModifier: 1 # Box Change: Faster. Still have extremely low friction so good luck standing still lol.
+    # Start Dusk Change: Movespeed adjustments
+    baseWeightlessAcceleration: 2.5 # Dusk Change: Move this to base because DV didn't.
+    baseWeightlessModifier: 1 # Dusk Change: Faster. Still have extremely low friction so good luck standing still lol.
     #baseWalkSpeed: 2.5
     #baseSprintSpeed: 5
-    # End Box Change
+    # End Dusk Change
   - type: HarpyVisuals
-  #- type: UltraVision # Box Change: No ultraviolet
+  #- type: UltraVision # Dusk Change: No ultraviolet
   - type: Tag
     tags:
     - CanPilot
     - FootstepSound
     - DoorBumpOpener
     - AnomalyHost
-  - type: Carriable # Box Change - Carrying system from Nyanotrasen
-  # Start Box Change: starcup footprints
+  - type: Carriable # Dusk Change - Carrying system from Nyanotrasen
+  # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: lizardFootprint
-  # End Box Change
-  # Start Box Change: Restore harpy fast breathing
+  # End Dusk Change
+  # Start Dusk Change: Restore harpy fast breathing
   - type: Respirator
     updateInterval: 1 # Per inhale/exhale, full cycle is 2s. Default is 2 (4s for full cycle)
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: OrganBase

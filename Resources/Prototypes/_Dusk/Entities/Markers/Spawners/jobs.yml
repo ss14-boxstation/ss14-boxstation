@@ -10,4 +10,4 @@
     layers:
       - state: green
       - state: supplyassistant
-        sprite: _Box/Markers/job.rsi
+        sprite: _Dusk/Markers/job.rsi

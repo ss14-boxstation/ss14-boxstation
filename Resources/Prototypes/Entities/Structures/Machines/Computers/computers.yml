@@ -361,7 +361,7 @@
     color: "#1f8c28"
   - type: Computer
     board: MedicalRecordsComputerCircuitboard
-    # Begin Box Change: CD medical records console component and interface
+    # Begin Dusk Change: CD medical records console component and interface
   - type: CharacterRecordConsole
     consoleType: Medical
   - type: UserInterface
@@ -370,7 +370,7 @@
         type: CharacterRecordConsoleBoundUserInterface
   - type: ActivatableUI
     key: enum.CharacterRecordConsoleKey.Key
-    # End Box Change
+    # End Dusk Change
 
 
 
@@ -383,15 +383,15 @@
   - type: CriminalRecordsConsole
   - type: UserInterface
     interfaces:
-      # Begin Box Change - Swap for CD character records
+      # Begin Dusk Change - Swap for CD character records
       enum.CharacterRecordConsoleKey.Key:
         type: CharacterRecordConsoleBoundUserInterface
-      # End Box Change
+      # End Dusk Change
       enum.WiresUiKey.Key:
         type: WiresBoundUserInterface
   - type: ActivatableUI
-    key: enum.CharacterRecordConsoleKey.Key # Box Change - Swap for CD character records
-  # Begin Box Change - Add CD record console component, comment out unused Wizden UI
+    key: enum.CharacterRecordConsoleKey.Key # Dusk Change - Swap for CD character records
+  # Begin Dusk Change - Add CD record console component, comment out unused Wizden UI
   - type: CharacterRecordConsole
     consoleType: Security
   # Wizden UI
@@ -403,7 +403,7 @@
   #      type: WiresBoundUserInterface
   #- type: ActivatableUI
   #  key: enum.CriminalRecordsConsoleKey.Key
-  # End Box Change
+  # End Dusk Change
   - type: Sprite
     layers:
     - map: ["computerLayerBody"]
@@ -431,12 +431,12 @@
 - type: entity
   parent: BaseComputerAiAccess
   id: ComputerStationRecords
-  # Begin Box Change - Name/description change for CD records system
+  # Begin Dusk Change - Name/description change for CD records system
   name: employment records computer
   description: This can be used to check employment records.
-  # End Box Change
+  # End Dusk Change
   components:
-  # Begin Box Change - Comment out Wizden UI in favour of CD records
+  # Begin Dusk Change - Comment out Wizden UI in favour of CD records
   # Wizden UI
   #- type: GeneralStationRecordConsole
   #- type: UserInterface
@@ -447,21 +447,21 @@
   #        type: WiresBoundUserInterface
   #- type: ActivatableUI
   #  key: enum.GeneralStationRecordConsoleKey.Key
-  # End Box Change
+  # End Dusk Change
   - type: UserInterface
     interfaces:
-      # Begin Box Change - Swap for CD records
+      # Begin Dusk Change - Swap for CD records
       enum.CharacterRecordConsoleKey.Key:
         type: CharacterRecordConsoleBoundUserInterface
-      # End Box Change
+      # End Dusk Change
       enum.WiresUiKey.Key:
         type: WiresBoundUserInterface
   - type: ActivatableUI
-    key: enum.CharacterRecordConsoleKey.Key # Box Change - Swap for CD records
-  # Begin Box Change - Add CD records console component
+    key: enum.CharacterRecordConsoleKey.Key # Dusk Change - Swap for CD records
+  # Begin Dusk Change - Add CD records console component
   - type: CharacterRecordConsole
     consoleType: Employment
-  # End Box Change
+  # End Dusk Change
   - type: PointLight
     radius: 1.5
     energy: 4.0
@@ -582,7 +582,7 @@
       state: generic_panel_open
   - type: ResearchClient
   - type: AnalysisConsole
-  - type: OldAnalysisConsole # Box Change - IMP - Duo XenoArch
+  - type: OldAnalysisConsole # Dusk Change - IMP - Duo XenoArch
     reportEntityId: PaperArtifactAnalyzer
   - type: DeviceList
   - type: DeviceNetwork
@@ -595,7 +595,7 @@
     key: enum.ArtifactAnalyzerUiKey.Key
   - type: UserInterface
     interfaces:
-      enum.OldArtifactAnalyzerUiKey.Key: # Box Change - IMP - Duo XenoArch
+      enum.OldArtifactAnalyzerUiKey.Key: # Dusk Change - IMP - Duo XenoArch
         type: OldAnalysisConsoleBoundUserInterface
       enum.ArtifactAnalyzerUiKey.Key:
         type: AnalysisConsoleBoundUserInterface

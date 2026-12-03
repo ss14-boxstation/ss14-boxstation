@@ -10,7 +10,7 @@
 - type: gameMap
   id: Mira
   mapName: 'Mira'
-  mapPath: /Maps/_Box/mira.yml
+  mapPath: /Maps/_Dusk/mira.yml
   minPlayers: 0
   maxPlayers: 20
   stations:

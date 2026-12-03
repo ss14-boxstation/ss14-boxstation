@@ -36,6 +36,6 @@
     damage:
       types:
         Blunt: 0
-  #- type: DamageOtherOnHit # Box Change: Remove this because we're not EE and not everything needs to do throwing damage
+  #- type: DamageOtherOnHit # Dusk Change: Remove this because we're not EE and not everything needs to do throwing damage
   - type: StaticPrice
     price: 5

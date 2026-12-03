@@ -27,6 +27,6 @@
       briefing:
         text: troublemaker-role-greeting-human
         color: orange
-        sound: /Audio/_Box/Ambience/Antag/Troublemaker_Briefing.ogg
+        sound: /Audio/_Dusk/Ambience/Antag/Troublemaker_Briefing.ogg
       mindRoles:
       - MindRoleTroublemaker

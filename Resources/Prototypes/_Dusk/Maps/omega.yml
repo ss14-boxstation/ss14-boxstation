@@ -14,7 +14,7 @@
 - type: gameMap
   id: Omega
   mapName: 'Omega'
-  mapPath: /Maps/_Box/omega.yml
+  mapPath: /Maps/_Dusk/omega.yml
   minPlayers: 0
   maxPlayers: 35
   stations:

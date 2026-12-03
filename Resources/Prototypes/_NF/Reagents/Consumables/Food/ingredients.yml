@@ -8,15 +8,15 @@
   physicalDesc: reagent-physical-desc-powdery
   recognizable: true # "Waiter, there seems to be grounds in my coffee."
   metabolisms:
-    Digestion: # Box Change: nubody beam Food -> Digestion
-      # Start Box Change: Metabolize into nutriment and theobromine
+    Digestion: # Dusk Change: nubody beam Food -> Digestion
+      # Start Dusk Change: Metabolize into nutriment and theobromine
       metabolites:
         Nutriment: 0.2
         Theobromine: 0.1
       effects:
       #- !type:SatiateHunger
       #  factor: 0.1
-      # End Box Change
+      # End Dusk Change
       - !type:SatiateThirst
         factor: -0.25
         
@@ -32,11 +32,11 @@
   viscosity: 0.5
   recognizable: true
   metabolisms:
-    Digestion: # Box Change: nubody fix Food -> Digestion
+    Digestion: # Dusk Change: nubody fix Food -> Digestion
       effects:
       - !type:SatiateHunger
         conditions:
-        - !type:ReagentCondition # Box Change: ReagentThreshold -> ReagentCondition
+        - !type:ReagentCondition # Dusk Change: ReagentThreshold -> ReagentCondition
           reagent: Nutriment
           min: 0.1
         factor: 1

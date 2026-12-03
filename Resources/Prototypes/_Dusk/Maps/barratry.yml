@@ -14,7 +14,7 @@
 - type: gameMap
   id: Barratry
   mapName: 'Barratry'
-  mapPath: /Maps/_Box/barratry.yml
+  mapPath: /Maps/_Dusk/barratry.yml
   minPlayers: 15
   maxPlayers: 40
   stations:

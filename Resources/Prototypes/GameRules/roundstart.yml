@@ -139,8 +139,8 @@
     - NamesOperationSuffix
     nameFormat: name-format-nuclear-operation
   - type: NukeopsRule
-    warDeclarationMinOps: 1 # Harmony addition # Box Change - 3 > 1
-    warTcAmountPerNukie: 10 # Box Change Start - 40 > 10 - Lowpop NukeOps tweaks
+    warDeclarationMinOps: 1 # Harmony addition # Dusk Change - 3 > 1
+    warTcAmountPerNukie: 10 # Dusk Change Start - 40 > 10 - Lowpop NukeOps tweaks
   - type: RuleGrids
   - type: AntagSelection
   - type: AntagLoadProfileRule
@@ -158,7 +158,7 @@
   - type: GameRule
     # minPlayers: 20 # Box Station - Enable Nukies
   - type: LoadMapRule
-    mapPath: /Maps/_Box/Nonstations/nukieplanet.yml
+    mapPath: /Maps/_Dusk/Nonstations/nukieplanet.yml
   - type: AntagSelection
     selectionTime: PrePlayerSpawn
     definitions:
@@ -177,7 +177,7 @@
       - type: NpcFactionMember
         factions:
         - Syndicate
-      - type: NoAntagTarget # Box Change - Nukies can't be targets
+      - type: NoAntagTarget # Dusk Change - Nukies can't be targets
       mindRoles:
       - MindRoleNukeopsCommander
     - prefRoles: [ NukeopsMedic ]
@@ -195,15 +195,15 @@
       - type: NpcFactionMember
         factions:
         - Syndicate
-      - type: NoAntagTarget # Box Change - Nukies can't be targets
+      - type: NoAntagTarget # Dusk Change - Nukies can't be targets
       mindRoles:
       - MindRoleNukeopsMedic
     - prefRoles: [ Nukeops ]
       fallbackRoles: [ NukeopsCommander, NukeopsMedic ]
       spawnerPrototype: SpawnPointNukeopsOperative
-      min: 0 # Box Change
-      # max: 2 # Box Change - Reset to default (1)
-      playerRatio: 20 # Box Change - 10 > 20
+      min: 0 # Dusk Change
+      # max: 2 # Dusk Change - Reset to default (1)
+      playerRatio: 20 # Dusk Change - 10 > 20
       startingGear: SyndicateOperativeGearFull
       roleLoadout:
       - RoleSurvivalNukie
@@ -216,7 +216,7 @@
       - type: NpcFactionMember
         factions:
         - Syndicate
-      - type: NoAntagTarget # Box Change - Nukies can't be targets
+      - type: NoAntagTarget # Dusk Change - Nukies can't be targets
       mindRoles:
       - MindRoleNukeops
   - type: DynamicRuleCost
@@ -405,7 +405,7 @@
         - NamesWizardFirst
         - NamesWizardLast
         nameFormat: name-format-wizard
-      - type: NoAntagTarget # Box Change - Wizards can't be targets
+      - type: NoAntagTarget # Dusk Change - Wizards can't be targets
       mindRoles:
       - MindRoleWizard
   - type: DynamicRuleCost
@@ -565,7 +565,7 @@
     - id: BasicTrashVariationPass
     - id: SolidWallRustingVariationPass
     - id: ReinforcedWallRustingVariationPass
-    # - id: CutWireVariationPass # Box Change - Removes doors and other machines randomly having wires cut at roundstart
+    # - id: CutWireVariationPass # Dusk Change - Removes doors and other machines randomly having wires cut at roundstart
     - id: BasicPuddleMessVariationPass
       prob: 0.99
       orGroup: puddleMess

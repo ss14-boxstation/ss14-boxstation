@@ -93,19 +93,19 @@
   parent: CrateSecgear
   id: CrateSecurityTrackingMindshieldImplants
   name: implanter crate
-  # Box Change Start - Kill Mindshields
+  # Dusk Change Start - Kill Mindshields
   # description: Contains 4 MindShield implants and 4 tracking implant. Requires Security access to open.
   description: Contains 4 tracking implanters. Requires Security access to open.
-  # Box Change End
+  # Dusk Change End
   components:
   - type: EntityTableContainerFill
     containers:
       entity_storage: !type:AllSelector
         children:
-        # Box Change Start - Kill Mindshields
+        # Dusk Change Start - Kill Mindshields
         # - id: MindShieldImplanter
         #   amount: 4
-        # Box Change End
+        # Dusk Change End
         - id: TrackingImplanter
           amount: 4
 

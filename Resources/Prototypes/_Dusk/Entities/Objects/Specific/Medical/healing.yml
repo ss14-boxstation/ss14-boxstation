@@ -44,10 +44,10 @@
   description: A bundle of cables capable of replacing any burnt out wiring inside an ipc.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Medical/cable_pack.rsi
+    sprite: _Dusk/Objects/Medical/cable_pack.rsi
     state: cable_pack
   - type: Item
-    sprite: _Box/Objects/Medical/cable_pack.rsi
+    sprite: _Dusk/Objects/Medical/cable_pack.rsi
     heldPrefix: cable_pack
   - type: Healing
     damageContainers:
@@ -79,10 +79,10 @@
   description: a set of spare components to repair damage caused by radiaton and electrocution on ipcs.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Medical/componentpack.rsi
+    sprite: _Dusk/Objects/Medical/componentpack.rsi
     state: icon
   - type: Item
-    sprite: _Box/Objects/Medical/componentpack.rsi
+    sprite: _Dusk/Objects/Medical/componentpack.rsi
     heldPrefix: icon
   - type: Healing
     damageContainers:
@@ -116,10 +116,10 @@
   description: Everything you need to repair and replace damaged or brittle components inside a robot.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Medical/robostruct_pack.rsi
+    sprite: _Dusk/Objects/Medical/robostruct_pack.rsi
     state: icon
   - type: Item
-    sprite: _Box/Objects/Medical/robostruct_pack.rsi
+    sprite: _Dusk/Objects/Medical/robostruct_pack.rsi
     heldPrefix: icon
   - type: Healing
     damageContainers:
@@ -155,10 +155,10 @@
   description: a pair of replacement lenses for repairing robot vision.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Medical/replacement_lenses.rsi
+    sprite: _Dusk/Objects/Medical/replacement_lenses.rsi
     state: icon
   - type: Item
-    sprite: _Box/Objects/Medical/replacement_lenses.rsi
+    sprite: _Dusk/Objects/Medical/replacement_lenses.rsi
     heldPrefix: icon
   - type: BlindHealing
     damageContainers:
@@ -180,10 +180,10 @@
   suffix: Full, Box
   components:
   - type: Sprite
-    sprite: _Box/Objects/Medical/chassis_patch.rsi
+    sprite: _Dusk/Objects/Medical/chassis_patch.rsi
     state: icon
   - type: Item
-    sprite: _Box/Objects/Medical/chassis_patch.rsi
+    sprite: _Dusk/Objects/Medical/chassis_patch.rsi
     heldPrefix: icon
   - type: Construction
     graph: ChassisPatch

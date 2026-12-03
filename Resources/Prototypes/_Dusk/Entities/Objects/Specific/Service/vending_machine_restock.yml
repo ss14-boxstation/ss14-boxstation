@@ -8,7 +8,7 @@
     canRestock:
     - WinterDrobeInventory
   - type: Sprite
-    sprite: _Box/Objects/Specific/Service/vending_machine_restock.rsi
+    sprite: _Dusk/Objects/Specific/Service/vending_machine_restock.rsi
     layers:
     - state: base
     - state: green_bit

@@ -1,7 +1,7 @@
 - type: rcd
   id: HardlightWindow
   category: WindowsAndGrilles
-  sprite: /Textures/_Box/Interface/Radial/RCD/hardlightwindow.png
+  sprite: /Textures/_Dusk/Interface/Radial/RCD/hardlightwindow.png
   mode: ConstructObject
   prototype: HardlightWindow
   cost: 3

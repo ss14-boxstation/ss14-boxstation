@@ -16,21 +16,21 @@
 - type: entity
   parent: [ClothingOuterWinterCoat, BaseCommandContraband]
   id: ClothingLongcoatQM
-  name: quartermaster's longcoat # Box Change - changes name/description LO --> QM
+  name: quartermaster's longcoat # Dusk Change - changes name/description LO --> QM
   suffix: BoxStation #Box - Add Suffix
-  description: A saturated brown double-breasted longcoat with mossy trim, specifically designed for the Quartermaster. Longcoats are fairly robust, offering some protection from the elements. #Box Change - LO --> QM
+  description: A saturated brown double-breasted longcoat with mossy trim, specifically designed for the Quartermaster. Longcoats are fairly robust, offering some protection from the elements. #Dusk Change - LO --> QM
   components:
   - type: Sprite
-    sprite: _Box/Clothing/OuterClothing/Longcoats/quartermaster.rsi
+    sprite: _Dusk/Clothing/OuterClothing/Longcoats/quartermaster.rsi
   - type: Clothing
-    sprite: _Box/Clothing/OuterClothing/Longcoats/quartermaster.rsi
+    sprite: _Dusk/Clothing/OuterClothing/Longcoats/quartermaster.rsi
 
 - type: entity
   parent: [ClothingOuterWinterCoat, ClothingUniformFoldableBase, BaseCommandContraband]
   id: ClothingLongcoatRD
-  name: research director's longcoat # Box Change - Mystagogue --> RD
+  name: research director's longcoat # Dusk Change - Mystagogue --> RD
   suffix: BoxStation #Box - Add Suffix
-  description: A pure white double-breasted longcoat with a purple stripe, specifically designed for the research director. Longcoats are fairly robust, offering some protection from the elements. # Box Change - Mystagogue --> RD
+  description: A pure white double-breasted longcoat with a purple stripe, specifically designed for the research director. Longcoats are fairly robust, offering some protection from the elements. # Dusk Change - Mystagogue --> RD
   components:
   - type: Sprite
     sprite: _Floof/Clothing/OuterClothing/Longcoats/mystagogue.rsi

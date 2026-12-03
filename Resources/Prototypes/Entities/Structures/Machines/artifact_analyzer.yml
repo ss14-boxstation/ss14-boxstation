@@ -50,13 +50,13 @@
   - type: ApcPowerReceiver
     powerLoad: 5000
   - type: ArtifactAnalyzer
-  - type: OldArtifactAnalyzer # Box Change - IMP - Duo XenoArch
-  - type: TraversalDistorter # Box Change - IMP - Duo XenoArch
+  - type: OldArtifactAnalyzer # Dusk Change - IMP - Duo XenoArch
+  - type: TraversalDistorter # Dusk Change - IMP - Duo XenoArch
   - type: ItemPlacer
     whitelist:
       components:
       - XenoArtifact
-      - Artifact # Box Change - IMP - Duo XenoArch
+      - Artifact # Dusk Change - IMP - Duo XenoArch
   - type: DeviceNetwork
     deviceNetId: Wired
     receiveFrequencyId: BasicDevice
@@ -92,7 +92,7 @@
     crushingWhitelist:
       components:
       - XenoArtifact
-      - Artifact # Box Change - IMP - Duo XenoArch
+      - Artifact # Dusk Change - IMP - Duo XenoArch
     crushingDamage:
       types:
         Blunt: 10
@@ -130,7 +130,7 @@
     whitelist:
       components:
       - XenoArtifact
-      - Artifact # Box Change - IMP - Duo XenoArch
+      - Artifact # Dusk Change - IMP - Duo XenoArch
       tags:
       - CanPilot # People
       - VimPilot # Pets

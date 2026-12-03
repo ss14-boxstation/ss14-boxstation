@@ -865,7 +865,7 @@
 - type: entity
   id: BorgModuleTopicals
   parent: [ BaseBorgModuleMedical, BaseProviderBorgModule ]
-  name: topicals cyborg module # Box Change: first aid -> topicals
+  name: topicals cyborg module # Dusk Change: first aid -> topicals
   components:
   - type: Sprite
     layers:
@@ -874,7 +874,7 @@
   - type: ItemBorgModule
     hands:
     - item: HandheldHealthAnalyzer
-    #- item: AdvancedJetInjector # Box Change: Move jet injector to chem module
+    #- item: AdvancedJetInjector # Dusk Change: Move jet injector to chem module
     - item: Gauze
       hand:
         emptyLabel: borg-slot-topicals-empty
@@ -896,7 +896,7 @@
         whitelist:
           components:
           - Healing
-    # Start Box Change: Re-add bloodpack
+    # Start Dusk Change: Re-add bloodpack
     - item: Bloodpack
       hand:
         emptyLabel: borg-slot-topicals-empty
@@ -904,7 +904,7 @@
         whitelist:
           components:
           - Healing
-    # End Box Change
+    # End Dusk Change
   - type: BorgModuleIcon
     icon: { sprite: Interface/Actions/actions_borg.rsi, state: treatment-module }
 
@@ -938,9 +938,9 @@
     - state: icon-chemist
   - type: ItemBorgModule
     hands:
-    - item: HandheldHealthAnalyzer # Box Change: Give the chemical module a health analyzer for consistency and qol
+    - item: HandheldHealthAnalyzer # Dusk Change: Give the chemical module a health analyzer for consistency and qol
     - item: HandLabeler 
-    - item: AdvancedJetInjector # Box Change: Move advanced jet injector from topicals module
+    - item: AdvancedJetInjector # Dusk Change: Move advanced jet injector from topicals module
     - item: Syringe
       hand:
         emptyLabel: borg-slot-injector-dropper-empty
@@ -982,7 +982,7 @@
 - type: entity
   id: BorgModuleAdvancedTopical
   parent: [ BaseBorgModuleMedical, BaseProviderBorgModule ]
-  name: advanced chemical cyborg module # Box Change: first aid -> chemical. id remains unchanged.
+  name: advanced chemical cyborg module # Dusk Change: first aid -> chemical. id remains unchanged.
   description: Advanced medical module containing the cyborg adaptation of the highly coveted hypospray. Now your cyborgs can inject crew-harmers with chloral hydrate even faster!
   components:
   - type: Sprite
@@ -993,7 +993,7 @@
     hands:
     - item: HandheldHealthAnalyzer
     - item: BorgHypo
-    # Start Box Change: Revert advanced chem module nerf
+    # Start Dusk Change: Revert advanced chem module nerf
     #- item: Gauze
     #  hand:
     #    emptyLabel: borg-slot-topicals-empty
@@ -1044,7 +1044,7 @@
           - FitsInDispenser
           tags:
           - ChemDispensable
-    # End Box Change
+    # End Dusk Change
   - type: BorgModuleIcon
     icon: { sprite: Interface/Actions/actions_borg.rsi, state: adv-chem-module }
 
@@ -1696,7 +1696,7 @@
     - state: icon-xenoborg-projector
   - type: ItemBorgModule
     hands:
-    - item: ChameleonProjector # Box Change: ChameleonProjectorNoBattery -> ChameleonProjector
+    - item: ChameleonProjector # Dusk Change: ChameleonProjectorNoBattery -> ChameleonProjector
   - type: BorgModuleIcon
     icon: { sprite: Interface/Actions/actions_borg.rsi, state: xenoborg-projector-module }
 

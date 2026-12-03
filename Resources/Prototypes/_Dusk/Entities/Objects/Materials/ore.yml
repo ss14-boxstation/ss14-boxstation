@@ -9,10 +9,10 @@
   - type: Stack
     stackType: Geode
   - type: Sprite
-    sprite: _Box/Objects/Materials/geode.rsi
+    sprite: _Dusk/Objects/Materials/geode.rsi
     state: geode
   - type: Item
-    sprite: _Box/Objects/Materials/geode.rsi
+    sprite: _Dusk/Objects/Materials/geode.rsi
     size: Normal
   - type: StackPrice # TODO - make this instead drop random ore when cracked open
     price: 75
@@ -38,10 +38,10 @@
   description: A buried tube, filled with lost treasure. It has been aged by time.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Materials/buried_cache.rsi
+    sprite: _Dusk/Objects/Materials/buried_cache.rsi
     state: buried_cache
   - type: Item
-    sprite: _Box/Objects/Materials/buried_cache.rsi
+    sprite: _Dusk/Objects/Materials/buried_cache.rsi
     storedRotation: 90
     size: Small
   - type: Fixtures

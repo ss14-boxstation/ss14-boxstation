@@ -8,7 +8,7 @@
           steps:
             - tag: HardlightWindowAssembly
               icon:
-                sprite: _Box/Structures/hardlightwindow.rsi
+                sprite: _Dusk/Structures/hardlightwindow.rsi
                 state: loose
               name: construction-graph-tag-hardlight-window-assembly
               doAfter: 2

@@ -5,9 +5,9 @@
   description: A high-capacity fire extinguisher in Atmospherics colors. Typically comes loaded with a dry chemical capable of extinguishing most fires, including burning gases.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Specific/Atmos/atmos_fire_extinguisher.rsi
+    sprite: _Dusk/Objects/Specific/Atmos/atmos_fire_extinguisher.rsi
   - type: Item
-    sprite: _Box/Objects/Specific/Atmos/atmos_fire_extinguisher.rsi
+    sprite: _Dusk/Objects/Specific/Atmos/atmos_fire_extinguisher.rsi
   - type: SolutionContainerManager
     solutions:
       spray:

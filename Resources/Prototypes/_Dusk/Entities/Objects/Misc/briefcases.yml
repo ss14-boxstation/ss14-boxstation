@@ -6,7 +6,7 @@
   description: A robust metal briefcase for storing important documents. Lock can be edited with an Access Configurator.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_secure.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_secure.rsi
     layers:
       - state: icon
         map: [ base ]
@@ -16,7 +16,7 @@
         shader: unshaded
     state: icon
   - type: Item
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_secure.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_secure.rsi
   - type: Lock
   - type: LockedStorage
   - type: LockVisuals
@@ -75,9 +75,9 @@
   description: A robust metal briefcase for storing your most valued paperwork. Seems like it's been chewed on a bit.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_hop.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_hop.rsi
   - type: Item
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_hop.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_hop.rsi
   - type: AccessReader
     access: [["HeadOfPersonnel"]]
   - type: StealTarget
@@ -103,9 +103,9 @@
   description: A robust metal briefcase with a leather exterior, for storing evidence. Seems to have blocked its fair share of bullets.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_detective.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_detective.rsi
   - type: Item
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_detective.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_detective.rsi
   - type: AccessReader
     access: [["Detective"]]
   - type: StealTarget
@@ -141,9 +141,9 @@
   description: A robust metal briefcase for storing witness testimony. Smells like a stuffy courtroom.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_lawyer.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_lawyer.rsi
   - type: Item
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_lawyer.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_lawyer.rsi
   - type: AccessReader
     access: [["Lawyer"]]
   - type: StealTarget

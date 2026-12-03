@@ -12,17 +12,17 @@
       - id: EffectFlashRedspace
 
 - type: entity
-  parent: [ BaseSubfloorAnchorStorageAnchored, BriefcaseSecure, BaseSyndicateContraband ] #Box Change - BriefcaseSyndi --> BriefcaseSecure
+  parent: [ BaseSubfloorAnchorStorageAnchored, BriefcaseSecure, BaseSyndicateContraband ] #Dusk Change - BriefcaseSyndi --> BriefcaseSecure
   id: BriefcaseSyndieDeadDrop
-  categories: [ DoNotMap ] # Box Change
+  categories: [ DoNotMap ] # Dusk Change
   name: syndicate briefcase
-  suffix: Dead Drop, Box # Box Change - Adjust Suffix
+  suffix: Dead Drop, Box # Dusk Change - Adjust Suffix
   description: A robust operatives briefcase with a MI13 patent lock. Accessible only to those with Syndicate access, or the patience to force it open.
   components:
   - type: Sprite
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_syndicate.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_syndicate.rsi
   - type: Item
-    sprite: _Box/Objects/Storage/Briefcases/briefcase_syndicate.rsi
+    sprite: _Dusk/Objects/Storage/Briefcases/briefcase_syndicate.rsi
   - type: AccessReader
     access: [["NuclearOperative"], ["SyndicateAgent"]]
   - type: EntityTableContainerFill
@@ -58,7 +58,7 @@
         - id: CombatMedipen
         - id: VestineChemistryVial
         - id: CigPackSyndicate
-        - id: MechazineSilipen # Box Change - IPC intergration
+        - id: MechazineSilipen # Dusk Change - IPC intergration
         # Fun
         - id: SyndicatePersonalAI
         - id: RubberStampSyndicate

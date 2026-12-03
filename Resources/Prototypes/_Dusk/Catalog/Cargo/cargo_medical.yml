@@ -11,7 +11,7 @@
 - type: cargoProduct
   id: IPCAdvancedRepairCrate
   icon:
-    sprite: _Box/Objects/Specific/Medical/advipcmedkit.rsi
+    sprite: _Dusk/Objects/Specific/Medical/advipcmedkit.rsi
     state: siliconkit
   product: CrateIPCRepairAdvanced
   cost: 2400
@@ -21,7 +21,7 @@
 - type: cargoProduct
   id: IPCBloodlossRepairCrate
   icon:
-    sprite: _Box/Objects/Medical/chassis_patch.rsi
+    sprite: _Dusk/Objects/Medical/chassis_patch.rsi
     state: icon
   product: CrateIPCRepairBloodloss
   cost: 900
