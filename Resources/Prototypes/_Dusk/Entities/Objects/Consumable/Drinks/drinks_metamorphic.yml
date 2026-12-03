@@ -1,7 +1,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkIPCAGlass
-  suffix: IPCA, BoxStation
+  suffix: IPCA
   components:
   - type: SolutionContainerManager
     solutions:
@@ -17,7 +17,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkRobotTearsGlass
-  suffix: robot tears, BoxStation
+  suffix: robot tears
   components:
   - type: SolutionContainerManager
     solutions:
@@ -33,7 +33,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkTrinaryGlass
-  suffix: trinary, BoxStation
+  suffix: trinary
   components:
   - type: SolutionContainerManager
     solutions:
@@ -49,7 +49,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkServoGlass
-  suffix: servo, BoxStation
+  suffix: servo
   components:
   - type: SolutionContainerManager
     solutions:
@@ -65,7 +65,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkSynthNSodaGlass
-  suffix: synth 'n soda, BoxStation
+  suffix: synth 'n soda
   components:
   - type: SolutionContainerManager
     solutions:
@@ -81,7 +81,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkSynthignonGlass
-  suffix: synthignon, BoxStation
+  suffix: synthignon
   components:
   - type: SolutionContainerManager
     solutions:
@@ -97,7 +97,7 @@
 - type: entity
   parent: DrinkGlass
   id: DrinkUplinkGlass
-  suffix: uplink, BoxStation
+  suffix: uplink
   components:
   - type: SolutionContainerManager
     solutions:

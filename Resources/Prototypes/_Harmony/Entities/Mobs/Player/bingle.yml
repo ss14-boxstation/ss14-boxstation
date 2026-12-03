@@ -2,7 +2,7 @@
   parent: MobSpaceBasic
   id: MobBingle
   name: bingle
-  suffix: Basic, Box
+  suffix: Basic
   description: Bingle.
   components:
   # Visuals
@@ -123,7 +123,7 @@
   parent: MobBingle
   id: MobBingleUpgraded
   name: bingler
-  suffix: Upgraded, Box
+  suffix: Upgraded
   description: More bingle per bingle.
   components:
   - type: Sprite

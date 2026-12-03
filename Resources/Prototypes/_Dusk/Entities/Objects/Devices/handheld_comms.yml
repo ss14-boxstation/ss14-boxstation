@@ -38,7 +38,7 @@
 - type: entity
   parent: HandheldComms
   id: HandheldCommsEmpty
-  suffix: Empty, Box
+  suffix: Empty
   components:
   - type: ItemSlots
     slots:

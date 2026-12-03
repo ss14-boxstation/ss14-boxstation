@@ -2,7 +2,7 @@
 - type: entity
   parent: BoxSurvival
   id: BoxSurvivalHumanoidSilicon
-  suffix: IPC, Box
+  suffix: IPC
   components:
   - type: EntityTableContainerFill
     containers:

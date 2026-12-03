@@ -2,7 +2,7 @@
 - type: entity
   id: IronRockStation
   parent: IronRock
-  suffix: Station, Box
+  suffix: Station
   description: A rocky asteroid.
   components:
   - type: OreVein

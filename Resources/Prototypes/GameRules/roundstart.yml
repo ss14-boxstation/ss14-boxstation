@@ -156,7 +156,7 @@
   id: Nukeops
   components:
   - type: GameRule
-    # minPlayers: 20 # Box Station - Enable Nukies
+    # minPlayers: 20 # Dusk Change - Enable Nukies
   - type: LoadMapRule
     mapPath: /Maps/_Dusk/Nonstations/nukieplanet.yml
   - type: AntagSelection

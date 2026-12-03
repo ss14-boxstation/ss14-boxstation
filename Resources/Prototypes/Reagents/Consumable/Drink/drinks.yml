@@ -394,7 +394,7 @@
   desc: reagent-desc-tea
   physicalDesc: reagent-physical-desc-aromatic
   flavor: tea
-  color: "#3B2F2F" # Box change: Mono edit, change tea color
+  color: "#3B2F2F" # Dusk Change: Mono edit, change tea color
   recognizable: true
   metabolisms:
     Digestion:

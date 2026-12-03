@@ -3,7 +3,7 @@
   parent: OreBase
   id: Geode
   name: geode
-  suffix: Full, Box
+  suffix: Full
   description: A pretty-looking formation of crystals inside a rock housing. It looks expensive.
   components:
   - type: Stack
@@ -24,7 +24,7 @@
 - type: entity
   parent: Geode
   id: Geode1
-  suffix: Single, Box
+  suffix: Single
   components:
   - type: Stack
     count: 1

@@ -16,7 +16,7 @@
   id: BriefcaseSyndieDeadDrop
   categories: [ DoNotMap ] # Dusk Change
   name: syndicate briefcase
-  suffix: Dead Drop, Box # Dusk Change - Adjust Suffix
+  suffix: Dead Drop # Dusk Change - Adjust Suffix
   description: A robust operatives briefcase with a MI13 patent lock. Accessible only to those with Syndicate access, or the patience to force it open.
   components:
   - type: Sprite

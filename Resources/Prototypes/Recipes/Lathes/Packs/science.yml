@@ -35,7 +35,7 @@
   - ClothingBackpackHolding
   - ClothingBackpackSatchelHolding
   - ClothingBackpackDuffelHolding
-  - ClothingNeckMantleMoon # Box change - Moonmantle recipe
+  - ClothingNeckMantleMoon # Dusk Change - Moonmantle recipe
 
 - type: latheRecipePack
   id: PowerCells

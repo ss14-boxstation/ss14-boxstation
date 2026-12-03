@@ -1,7 +1,7 @@
 - type: entity
   parent: BaseHealingItem # Dusk Change, parent DV called for wasn't ported
   id: OmniPatch
-  suffix: Full, Box
+  suffix: Full
   name: omni patch
   description: A topical patch of specially grown silica microbots, curated to heal machine entities. Smells of ozone.
   components:
@@ -33,7 +33,7 @@
 - type: entity
   id: Omnipatch1
   parent: OmniPatch
-  suffix: Single, Box
+  suffix: Single
   components:
   - type: Stack
     count: 1

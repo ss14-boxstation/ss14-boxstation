@@ -1,5 +1,5 @@
 - type: entity
-  suffix: splitfin, Box
+  suffix: splitfin
   parent: MobCarp
   id: MobCarpSplitfin
   components:
@@ -61,7 +61,7 @@
       amount: 5
 
 - type: entity
-  suffix: blue, Box
+  suffix: blue
   parent: MobShark
   id: MobSharkBlue
   components:
@@ -69,7 +69,7 @@
       sprite: _starcup/Mobs/Aliens/Carps/Sharkminnows/sharkminnowblue.rsi
 
 - type: entity
-  suffix: brown, Box
+  suffix: brown
   parent: MobShark
   id: MobSharkBrown
   components:
@@ -77,7 +77,7 @@
       sprite: _starcup/Mobs/Aliens/Carps/Sharkminnows/sharkminnowbrown.rsi
 
 - type: entity
-  suffix: green, Box
+  suffix: green
   parent: MobShark
   id: MobSharkGreen
   components:
@@ -105,7 +105,7 @@
 
 - type: entity
   name: shellminnow
-  suffix: blue, Box
+  suffix: blue
   parent: MobSharkShelled
   id: MobSharkShelledBlue
   components:
@@ -114,7 +114,7 @@
 
 - type: entity
   name: shellminnow
-  suffix: brown, Box
+  suffix: brown
   parent: MobSharkShelled
   id: MobSharkShelledBrown
   components:
@@ -123,7 +123,7 @@
 
 - type: entity
   name: shellminnow
-  suffix: green, Box
+  suffix: green
   parent: MobSharkShelled
   id: MobSharkShelledGreen
   components:
@@ -247,7 +247,7 @@
 
 - type: entity
   name: tiburadon
-  suffix: sharkminnow boss, Box
+  suffix: sharkminnow boss
   parent: MobSharkDire
   id: MobSharkTiburadon
   description: An ancient bred of sharkminnow from the deepest confines of space.
@@ -273,83 +273,83 @@
 - type: entity
   parent: MobCarpSplitfin
   id: MobCarpSalvageSplitfin
-  suffix: splitfin, Salvage Ruleset, Box
+  suffix: splitfin, Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   parent: MobCarpVampire
   id: MobCarpSalvageVampire
-  suffix: Salvage Ruleset, Box
+  suffix: Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   parent: MobCarpQueen
   id: MobCarpSalvageQueen
-  suffix: Salvage Ruleset, Box
+  suffix: Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageBlue
   parent: MobSharkBlue
-  suffix: blue, Salvage Ruleset, Box
+  suffix: blue, Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageBrown
   parent: MobSharkBrown
-  suffix: brown, Salvage Ruleset, Box
+  suffix: brown, Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageGreen
   parent: MobSharkGreen
-  suffix: green, Salvage Ruleset, Box
+  suffix: green, Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageShelled
   parent: MobSharkShelled
-  suffix: Salvage Ruleset, Box
+  suffix: Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageShelledBlue
   parent: MobSharkShelledBlue
-  suffix: blue, Salvage Ruleset, Box
+  suffix: blue, Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageShelledBrown
   parent: MobSharkShelledBrown
-  suffix: brown, Salvage Ruleset, Box
+  suffix: brown, Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageShelledGreen
   parent: MobSharkShelledGreen
-  suffix: green, Salvage Ruleset, Box
+  suffix: green, Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageAbyssal
   parent: MobSharkAbyssal
-  suffix: Salvage Ruleset, Box
+  suffix: Salvage Ruleset
   components:
   - type: SalvageMobRestrictions
 
 - type: entity
   id: MobSharkSalvageVampire
   parent: MobSharkVampire
-  suffix: Salvage Ruleset, Box
+  suffix: Salvage Ruleset
   components:
   - type: SalvageMobRestrictions

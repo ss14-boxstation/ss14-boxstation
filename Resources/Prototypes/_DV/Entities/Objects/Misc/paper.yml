@@ -1,7 +1,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedPink
-  suffix: pink, Box # Dusk Change: Suffix
+  suffix: pink # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -21,7 +21,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedRed
-  suffix: red, Box # Dusk Change: Suffix
+  suffix: red # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -41,7 +41,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedOrange
-  suffix: orange, Box # Dusk Change: Suffix
+  suffix: orange # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -61,7 +61,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedYellow
-  suffix: yellow, Box # Dusk Change: Suffix
+  suffix: yellow # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -81,7 +81,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedGrass
-  suffix: grass, Box # Dusk Change: Suffix
+  suffix: grass # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -101,7 +101,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedGreen
-  suffix: green, Box # Dusk Change: Suffix
+  suffix: green # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -121,7 +121,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedOcean
-  suffix: ocean, Box # Dusk Change: Suffix
+  suffix: ocean # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -141,7 +141,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedSky
-  suffix: sky, Box # Dusk Change: Suffix
+  suffix: sky # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -161,7 +161,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedPurple
-  suffix: purple, Box # Dusk Change: Suffix
+  suffix: purple # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -181,7 +181,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedTan
-  suffix: tan, Box # Dusk Change: Suffix
+  suffix: tan # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -201,7 +201,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedBrown
-  suffix: brown, Box # Dusk Change: Suffix
+  suffix: brown # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi

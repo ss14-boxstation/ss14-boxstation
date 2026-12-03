@@ -21,7 +21,7 @@
   parent: BaseAdvancedRobotTopical
   id: RobotBurnPatch
   name: robot burn patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A carefully calibrated pneumatic device capable of treating terrible burns on mechanical entities.
   components:
   - type: Sprite
@@ -46,7 +46,7 @@
 - type: entity
   parent: RobotBurnPatch
   id: RobotBurnPatch1
-  suffix: Single, BoxStation
+  suffix: Single
   components:
   - type: Stack
     stackType: RobotBurnPatch
@@ -57,7 +57,7 @@
   parent: BaseAdvancedRobotTopical
   id: RobotTraumaPatch
   name: robot trauma patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: An electric welder capable of vaporizing metallically-charged medicinal compounds in the name of robot repair.
   components:
   - type: Sprite
@@ -82,7 +82,7 @@
 - type: entity
   parent: RobotTraumaPatch
   id: RobotTraumaPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: RobotTraumaPatch
@@ -95,7 +95,7 @@
   parent: BaseAdvancedRobotTopical
   id: AcidNeutralizationPatch
   name: acid neutralization patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A transmetallodermal patch infused with an alkaline agent capable of neutralizing acids and reconstructing the damaged elements.
   components:
   - type: Sprite
@@ -117,7 +117,7 @@
 - type: entity
   parent: AcidNeutralizationPatch
   id: AcidNeutralizationPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: AcidNeutralizationPatch
@@ -128,7 +128,7 @@
   parent: BaseAdvancedRobotTopical
   id: CoolingPatch
   name: cooling patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A medicinally-infused device capable of boosting a machine's cooling systems and repairing the damage of overheating
   components:
   - type: Sprite
@@ -150,7 +150,7 @@
 - type: entity
   parent: CoolingPatch
   id: CoolingPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: CoolingPatch
@@ -161,7 +161,7 @@
   parent: BaseAdvancedRobotTopical
   id: DentRepairPatch
   name: dent repair patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A suction cup infused with a medicinal agent capable of removing dents from metal exteriors.
   components:
   - type: Sprite
@@ -183,7 +183,7 @@
 - type: entity
   parent: DentRepairPatch
   id: DentRepairPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: DentRepairPatch
@@ -194,7 +194,7 @@
   parent: BaseAdvancedRobotTopical
   id: ElectronicRepairPatch
   name: electronic repair patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A medicinally infused tool capable of repairing damage caused to components by unexpected short circuiting.
   components:
   - type: Sprite
@@ -216,7 +216,7 @@
 - type: entity
   parent: ElectronicRepairPatch
   id: ElectronicRepairPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: ElectronicRepairPatch
@@ -227,7 +227,7 @@
   parent: BaseAdvancedRobotTopical
   id: PunctureRepairPatch
   name: puncture repair patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A transmetallodermal patch capable of repairing both the surface wounds and internal damaged associated with puncture wounds, such as those caused by bullets.
   components:
   - type: Sprite
@@ -249,7 +249,7 @@
 - type: entity
   parent: PunctureRepairPatch
   id: PunctureRepairPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: PunctureRepairPatch
@@ -260,7 +260,7 @@
   parent: BaseAdvancedRobotTopical
   id: ShieldingPatch
   name: shielding patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A medicated shielded pcb capable of replacing and repairing components damaged by strong sources of radiation.
   components:
   - type: Sprite
@@ -282,7 +282,7 @@
 - type: entity
   parent: ShieldingPatch
   id: ShieldingPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: ShieldingPatch
@@ -293,7 +293,7 @@
   parent: BaseAdvancedRobotTopical
   id: GashRepairPatch
   name: gash repair patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: A medicinal metallic foam applicator capable of securely sealing lacerations in mechanical entities.
   components:
   - type: Sprite
@@ -315,7 +315,7 @@
 - type: entity
   parent: GashRepairPatch
   id: GashRepairPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: GashRepairPatch
@@ -326,7 +326,7 @@
   parent: BaseAdvancedRobotTopical
   id: ThawingPatch
   name: thawing patch
-  suffix: Full, BoxStation
+  suffix: Full
   description: An ointment capable of reversing the damage on structural plastics caused by freezing temperatures.
   components:
   - type: Sprite
@@ -348,7 +348,7 @@
 - type: entity
   parent: ThawingPatch
   id: ThawingPatch1
-  suffix: Singe, BoxStation
+  suffix: Singe
   components:
   - type: Stack
     stackType: ThawingPatch

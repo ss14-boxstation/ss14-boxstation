@@ -4,8 +4,8 @@
 - type: vendingMachineInventory
   id: AutoDrobeInventory
   startingInventory:
-    ## Box change - Macrocosm Autodrobe cleanup
-    # Box change part 1 start - Preformance clothes cleanup
+    ## Dusk Change - Macrocosm Autodrobe cleanup
+    # Dusk Change part 1 start - Preformance clothes cleanup
     # ClothingHeadHatJester: 1
     # ClothingUniformJumpsuitJester: 1
     # ClothingHeadHatJesterAlt: 1
@@ -20,9 +20,9 @@
     ClothingOuterWinterMime: 1
     ClothingOuterWinterMusician: 1
     ClothingOuterClownPriest: 1 # Dusk Change - Macrocosm: Moved to performer section
-    # Box change part 1 end - Preformance clothes cleanup
+    # Dusk Change part 1 end - Preformance clothes cleanup
 
-    # Box change start - costume bundles listed
+    # Dusk Change start - costume bundles listed
     CostumeBundleCardborg: 2
     CostumeBundleChicken: 2
     CostumeBundleGladiator: 2
@@ -34,9 +34,9 @@
     CostumeBundleSkub: 2
     CostumeBundleWitch: 2
     CostumeBundleYakuza: 2
-    # Box change end - costume bundles listed
+    # Dusk Change end - costume bundles listed
 
-    # Box change start - remove individual costume parts and relocated items
+    # Dusk Change start - remove individual costume parts and relocated items
     ClothingMaskJoy: 2
     # ClothingHeadHatCardborg: 2
     # ClothingOuterCardborg: 2
@@ -83,7 +83,7 @@
     ClothingShoesBootsCowboyBrown: 1
     ClothingShoesBootsCowboyBlack: 1
     ClothingShoesBootsCowboyWhite: 1
-    # Box change end - remove individual costume parts and relocated items
+    # Dusk Change end - remove individual costume parts and relocated items
   contrabandInventory:
     ClothingHeadHatRichard: 1
     ToyFigurineBoxer: 1

@@ -42,14 +42,14 @@
     Ointment: 5
     Bloodpack: 5
     Tourniquet: 2
-    # Box change start - IPC Topicals
+    # Dusk Change start - IPC Topicals
     ChassisPatch: 2
     CablePack: 2
     RobotStructPack: 2
     IPCOilPack: 1
     # ideally there should be another topical here akin to tourniquets
     # But Tourniquets are niche so its fine
-    # Box change end
+    # Dusk Change end
     ChemistryBottleEpinephrine: 3
     ChemistryBottleBicaridine: 1
     Syringe: 5
