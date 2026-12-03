@@ -4,7 +4,7 @@
   shape:
     type: CircleFill
     radius: 0
-    
+
 - type: particleEffect
   parent: SfFireContinuous
   id: SfFireContinuousFireplace
@@ -12,7 +12,7 @@
   shape:
     type: CircleFill
     radius: 0
-    
+
 - type: particleEffect
   parent: SfFireContinuous
   id: SfFireContinuousRapid
@@ -28,7 +28,7 @@
     radius: 0
 
 - type: particleEffect
-  id: BoxAcidSpray
+  id: DuskAcidSpray
   sprite:
     sprite: _Starfall/Particles/generic.rsi
     state: dot
@@ -39,7 +39,7 @@
   speed: 50
   speedVariance: 2.5
   particleSize: 4
-  sizeVariance: 0.3  
+  sizeVariance: 0.3
   sizeOverLifetime:
     - time: 0
       value: 1

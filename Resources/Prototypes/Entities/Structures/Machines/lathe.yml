@@ -314,7 +314,7 @@
     - RoboticsStatic
     - BorgModulesStatic
     - BorgLimbsStatic
-    - BoxIPCMedicalStatic # Dusk Change, Adds IPC repair items to the Exosuit Fab, Re-evaluate?
+    - DuskIPCMedicalStatic # Dusk Change, Adds IPC repair items to the Exosuit Fab, Re-evaluate?
     dynamicPacks:
     - Robotics
     - BorgModules
@@ -480,7 +480,7 @@
     - EmptyMedkitsStatic
     - SurgeryStatic
     - HarmonyMedicalStatic # Harmony
-    - BoxIPCMedicalStatic # Dusk Change, allows ipc gauze and ipc oculine to be made here
+    - DuskIPCMedicalStatic # Dusk Change, allows ipc gauze and ipc oculine to be made here
     - AACTabletStatic # Dusk Change, AAC tablet can be made here
     - ImpMedStatic # Dusk Change: Imp medical pack: Prescription lenses
     dynamicPacks:

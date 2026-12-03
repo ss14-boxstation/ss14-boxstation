@@ -78,6 +78,6 @@ public sealed partial class AcidBloodSplashComponent : Component
     public SoundSpecifier AcidSplashSound = new SoundCollectionSpecifier("XenoAcidSizzle");
     // Start Dusk Change: Particle effect to spawn when acid spray triggers
     [DataField]
-    public ProtoId<ParticleEffectPrototype> Effect = "BoxAcidSpray";
+    public ProtoId<ParticleEffectPrototype> Effect = "DuskAcidSpray";
     // End Dusk Change
 }

@@ -1,6 +1,6 @@
 # Basic speech-only replacement traits
 - type: trait
-  id: BoxRaisedByScurrets
+  id: DuskRaisedByScurrets
   name: trait-raisedbyscurrets-name
   description: trait-raisedbyscurrets-desc
   cost: 0
@@ -106,7 +106,7 @@
 
 # Full speech and vocal replacement traits
 - type: trait
-  id: BoxScurretVocals
+  id: DuskScurretVocals
   name: trait-scurretvocals-name
   description: trait-scurretvocals-desc
   cost: 0
@@ -308,7 +308,7 @@
       damageAtMaxCorruption: 200
 
 - type: trait
-  id: BoxXenoborgVocals
+  id: DuskXenoborgVocals
   name: trait-xenoborgvocals-name
   description: trait-xenoborgvocals-desc
   cost: 0
