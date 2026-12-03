@@ -1,4 +1,4 @@
-using Content.Shared._Box.Particles;
+using Content.Shared._Dusk.Particles;
 using Content.Shared.Body.Components;
 using Content.Shared.Chemistry.Reagent;
 using Content.Shared.Damage.Systems;
@@ -6,7 +6,7 @@ using Robust.Shared.Audio.Systems;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 
-namespace Content.Server._Box.Particles;
+namespace Content.Server._Dusk.Particles;
 
 public sealed class ParticleOnHitSystem : EntitySystem
 {
