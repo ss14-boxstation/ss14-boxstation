@@ -1,4 +1,4 @@
-using Content.Shared._Box.Light;
+using Content.Shared._Dusk.Light;
 using Content.Shared._Starfall.Particles;
 using Robust.Shared.Random;
 
@@ -8,7 +8,7 @@ public sealed partial class ParticleOnEventSystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     private readonly Dictionary<EntityUid, ActiveEmitter> _lightEmitters = new();
-    public void BoxInit()
+    public void DuskInit()
     {
         SubscribeNetworkEvent<LightBreakEvent>(OnBreak);
         SubscribeLocalEvent<ParticleOnLightBreakComponent, PredictedLightBreakEvent>(OnPredictedBreak);

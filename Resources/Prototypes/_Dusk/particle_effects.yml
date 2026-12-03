@@ -28,7 +28,7 @@
     radius: 0
     
 - type: particleEffect
-  id: BoxSparks
+  id: DuskSparks
   sprite:
     sprite: _Starfall/Particles/generic.rsi
     state: dot
@@ -74,8 +74,8 @@
   spreadAngle: 270
   
 - type: particleEffect
-  parent: BoxSparks
-  id: BoxSparksOffset
+  parent: DuskSparks
+  id: DuskSparksOffset
   rotateWithEmitter: true
   spawnOffset: 0, -0.2
 

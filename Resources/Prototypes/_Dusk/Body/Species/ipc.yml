@@ -313,7 +313,7 @@
     guides:
       - IPC
   - type: ParticleOnHit
-    effect: BoxSparks
+    effect: DuskSparks
     minDamage: 4
     chance: 60
     damageTypes:

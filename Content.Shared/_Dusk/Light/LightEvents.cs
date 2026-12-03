@@ -1,6 +1,6 @@
 using Robust.Shared.Serialization;
 
-namespace Content.Shared._Box.Light;
+namespace Content.Shared._Dusk.Light;
 
 [Serializable, NetSerializable]
 public sealed class LightBreakEvent : EntityEventArgs

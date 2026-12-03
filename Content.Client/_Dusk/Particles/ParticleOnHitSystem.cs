@@ -1,7 +1,7 @@
 using Content.Client._Starfall.Particles;
-using Content.Shared._Box.Particles;
+using Content.Shared._Dusk.Particles;
 
-namespace Content.Client._Box.Particles;
+namespace Content.Client._Dusk.Particles;
 
 public sealed class ParticleOnHitSystem : EntitySystem
 {

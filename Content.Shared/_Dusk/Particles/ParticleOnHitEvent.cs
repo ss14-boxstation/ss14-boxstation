@@ -4,7 +4,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 using System.Numerics;
 
-namespace Content.Shared._Box.Particles;
+namespace Content.Shared._Dusk.Particles;
 
 [Serializable, NetSerializable]
 public sealed class ParticleOnHitEvent : EntityEventArgs

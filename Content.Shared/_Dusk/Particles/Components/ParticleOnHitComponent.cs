@@ -3,7 +3,7 @@ using Robust.Shared.Audio;
 using Robust.Shared.Prototypes;
 using System.Numerics;
 
-namespace Content.Shared._Box.Particles;
+namespace Content.Shared._Dusk.Particles;
 
 /// <summary>
 /// Used to spawn particles when an entity is hit, with optional sound, at a random chance.
