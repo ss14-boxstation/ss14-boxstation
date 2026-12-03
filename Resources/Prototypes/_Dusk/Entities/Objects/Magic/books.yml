@@ -97,7 +97,6 @@
   parent: DuskBaseSpellbook
   id: DuskCatPolymorphSpellbook
   name: cat polymorph spellbook
-  suffix: Dusk
   description: Transforms you into a cat.
   components:   
     - type: SpellOnUse
@@ -108,7 +107,6 @@
   parent: DuskBaseSpellbook
   id: DuskCancerMousePolymorphSpellbook
   name: cancer mouse polymorph spellbook
-  suffix: Dusk
   description: Transforms you into a cancerous mouse. While moving, you will leave a constant trail of glowing radium footprints.
   components:   
     - type: SpellOnUse
@@ -120,7 +118,6 @@
   parent: DuskBaseSpellbook
   id: DuskSharkminnowPolymorphSpellbook
   name: sharkminnow polymorph spellbook
-  suffix: Dusk
   description: Transforms you into a sharkminnow.
   components:   
     - type: SpellOnUse
@@ -134,7 +131,7 @@
   parent: DuskBaseSpellbook
   id: DuskMundaneMissileSpellbook
   name: mundane missile spellbook
-  suffix: Admeme
+  suffix: Admeme, Dusk
   description: The most powerful spell of all.
   components:
     - type: Sprite
@@ -234,7 +231,6 @@
   parent: DuskBaseSpellbook
   id: DuskSpawnSpellbook
   name: summon magicarp spellbook
-  suffix: On Click, Dusk
   description: Summons a single magical carp at the chosen location, which will immediately begin to attack anything in the area. Has no cooldown between casts.
   components:
     - type: SpellOnClick
@@ -292,7 +288,6 @@
   parent: DuskBaseSpellbook
   id: DuskCluwneSpellbook
   name: cluwne curse spellbook
-  suffix: Dusk
   description: Curses the target with a fate worse than death. Has a fairly long range, but requires that the target remain within that range for its entire lengthy cast period.
   components:
     - type: SpellOnTouch
@@ -316,7 +311,6 @@
   parent: DuskBaseSpellbook
   id: DuskRGBSpellbook
   name: rgb spellbook
-  suffix: Dusk
   description: Enchants a targeted light source to slowly cycle through the rainbow of colour. 
   components:
     - type: SpellOnTouch
@@ -343,7 +337,6 @@
   parent: DuskBaseSpellbook
   id: DuskEntranceSpellbook
   name: entrance spellbook
-  suffix: Dusk
   description: Transforms the targeted wall or airlock into a low-tech metal door. Very short range.
   components:   
     - type: SpellOnTouch
