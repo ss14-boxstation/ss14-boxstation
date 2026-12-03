@@ -1,7 +1,7 @@
 - type: gameMap
   id: Banana
   mapName: 'Banana'
-  mapPath: /Maps/_Box/banana.yml
+  mapPath: /Maps/_Dusk/banana.yml
   minPlayers: 0
   maxPlayers: 7
   stations:
@@ -16,7 +16,7 @@
         - type: StationEmergencyShuttle
           emergencyShuttlePath: /Maps/Shuttles/emergency.yml
         - type: StationCargoShuttle
-          path: /Maps/_Box/Shuttles/cargo_banana.yml
+          path: /Maps/_Dusk/Shuttles/cargo_banana.yml
         - type: StationJobs
           availableJobs: # Total of 25 jobs roundstart, max of 29 inc. latejoins and trainees.
             # command - 8
@@ -38,7 +38,7 @@
             Musician: [ 1, 1 ]
             Chaplain: [ 1, 1 ]
             Reporter: [ 1, 1 ]
-            Librarian: [ 1, 1 ] # Box Change: Add librarian
+            Librarian: [ 1, 1 ]
             # engineering - 2-3
             AtmosphericTechnician: [ 1, 1 ]
             StationEngineer: [ 1, 1 ]
