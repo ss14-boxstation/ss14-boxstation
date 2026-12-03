@@ -145,7 +145,7 @@ namespace Content.Server.Doors.Systems
         AirtightComponent airtight,
         EntityQuery<AirtightComponent> airtightQuery,
         bool checkEvenIfOpen = false) // Dusk Change: Forky reagent fires
-        {
+        { 
             // Start Dusk Change: Forky reagent fires
             //if (!airtight.AirBlocked)
             if (!checkEvenIfOpen && !airtight.AirBlocked)
