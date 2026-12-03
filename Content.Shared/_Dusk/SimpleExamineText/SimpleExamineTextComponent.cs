@@ -1,6 +1,6 @@
 using Robust.Shared.GameStates;
 
-namespace Content.Shared._Box.SimpleExamineText;
+namespace Content.Shared._Dusk.SimpleExamineText;
 
 /// <summary>
 /// Adds a line of text to the entity's examine window.

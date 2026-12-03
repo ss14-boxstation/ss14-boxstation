@@ -1,6 +1,6 @@
-// Ported from _Misfit, renamespaced to _Box
-// Box Change - Refactored to allow custom Species Affixes
-using Content.Shared._Box.Traits;
+// Ported from _Misfit, renamespaced to _Dusk
+// Dusk Change - Refactored to allow custom Species Affixes
+using Content.Shared._Dusk.Traits;
 
 namespace Content.Shared.Humanoid;
 

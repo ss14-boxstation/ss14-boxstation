@@ -19,7 +19,7 @@ public sealed partial class RummageableComponent : Component
     [AutoNetworkedField]
     public bool Looted;
 
-    // Box Change Start - Port Funky/DV Rodentia
+    // Dusk Change Start - Port Funky/DV Rodentia
 
     /// <summary>
     /// DeltaV: Last time the object was looted, used to check if cooldown has expired
@@ -34,7 +34,7 @@ public sealed partial class RummageableComponent : Component
     [AutoNetworkedField]
     public TimeSpan RummageCooldown = TimeSpan.FromMinutes(5);
 
-    // Box Change End
+    // Dusk Change End
 
     /// <summary>
     /// How long it takes to rummage through a rummageable container.

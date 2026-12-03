@@ -1,8 +1,8 @@
 using Content.Shared.Tools.Components;
 using Content.Shared.Trigger;
-using Content.Shared._Box.Trigger.Components.Triggers;
+using Content.Shared._Dusk.Trigger.Components.Triggers;
 
-namespace Content.Shared._Box.Trigger.Systems;
+namespace Content.Shared._Dusk.Trigger.Systems;
 
 /// This is a clone of TriggerOnToolUseSystem that actually checks if the doAfter was completed succesfully.
 /// This is presumably how it's supposed to function, but it is not.

@@ -1,5 +1,5 @@
 //Based on RMC14 code found at https://github.com/RMC-14/RMC-14/blob/f365e04dd8d4053149ae324af773633ef287253f/Content.Shared/_RMC14/Voicelines/HumanoidVoicelinesSystem.cs
-//Renamespaced to _Box after a thorough rewrite.
+//Renamespaced to _Dusk after a thorough rewrite.
 using Content.Shared._RMC14.CCVar;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Interaction.Components;
@@ -10,7 +10,7 @@ using Robust.Shared.Configuration;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 
-namespace Content.Shared._Box.Audio;
+namespace Content.Shared._Dusk.Audio;
 
 /// <summary>
 /// System for muting speech, emote, and interaction sounds based on user options.

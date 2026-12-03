@@ -2,7 +2,7 @@ using Content.Shared._Starfall.Particles;
 using Robust.Shared.Prototypes;
 using System.Numerics;
 
-namespace Content.Shared._Box.Particles;
+namespace Content.Shared._Dusk.Particles;
 
 /// <summary>
 /// A component used to add compound fire and smoke particles to an entity, without needing to actually light it on fire.

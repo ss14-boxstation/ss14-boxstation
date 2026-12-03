@@ -1,7 +1,7 @@
 using Content.Shared.Damage;
 using Robust.Shared.GameStates;
 
-namespace Content.Shared._Box.Silicons;
+namespace Content.Shared._Dusk.Silicons;
 
 /// <summary>
 /// Entities with this component take caustic damage over time as they are infected.

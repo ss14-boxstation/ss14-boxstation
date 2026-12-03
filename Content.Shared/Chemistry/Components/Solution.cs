@@ -928,7 +928,7 @@ namespace Content.Shared.Chemistry.Components
             return GetColorWithout(protoMan);
         }
 
-        // Start Box Change: Forky reagent fires
+        // Start Dusk Change: Forky reagent fires
         public int GetSolutionFlammability(IPrototypeManager? protoMan)
         {
             if (Volume <= 0)
@@ -983,7 +983,7 @@ namespace Content.Shared.Chemistry.Components
             _heatCapacityDirty = true;
             ValidateSolution();
         }
-        // End Box Change
+        // End Dusk Change
         public Color GetColorWithOnly(IPrototypeManager? protoMan, params ProtoId<ReagentPrototype>[] included)
         {
             if (Volume == FixedPoint2.Zero)

@@ -6,7 +6,7 @@ using Content.Shared.Forensics;
 using Content.Shared.Forensics.Components;
 using Robust.Shared.Prototypes;
 
-namespace Content.Shared._Box.Traits.Effects;
+namespace Content.Shared._Dusk.Traits.Effects;
 
 /// <summary>
 /// Effect that changes the player entity's bloodstream reagent.

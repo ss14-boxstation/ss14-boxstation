@@ -1,11 +1,11 @@
-using Content.Shared._Box.Metabolism;
+using Content.Shared._Dusk.Metabolism;
 using Content.Shared._DV.Traits.Effects;
 using Content.Shared.Body;
 using Content.Shared.Metabolism;
 using Content.Shared.Whitelist;
 using Robust.Shared.Prototypes;
 
-namespace Content.Shared._Box.Traits.Effects;
+namespace Content.Shared._Dusk.Traits.Effects;
 
 /// <summary>
 /// Effect that adds metabolism categories to the player entity's organs.

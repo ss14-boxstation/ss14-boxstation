@@ -1,4 +1,4 @@
-using Content.Shared._Box.Metabolism;
+using Content.Shared._Dusk.Metabolism;
 using Content.Shared._DV.Traits.Effects;
 using Content.Shared.Body;
 using Content.Shared.Metabolism;
@@ -7,7 +7,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Toolshed.Commands.Math;
 using System.Linq;
 
-namespace Content.Shared._Box.Traits.Effects;
+namespace Content.Shared._Dusk.Traits.Effects;
 
 /// <summary>
 /// Effect that removes metabolizer types from the player entity's organs.

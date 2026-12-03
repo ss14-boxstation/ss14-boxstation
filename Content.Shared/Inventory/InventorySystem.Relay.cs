@@ -101,7 +101,7 @@ public partial class InventorySystem
         SubscribeLocalEvent<InventoryComponent, GetVerbsEvent<EquipmentVerb>>(OnGetEquipmentVerbs);
         SubscribeLocalEvent<InventoryComponent, GetVerbsEvent<InnateVerb>>(OnGetInnateVerbs);
 
-        SubscribeLocalEvent<InventoryComponent, Content.Shared._Funkystation.Fluids.SpilledOnEvent>(RelayInventoryEvent); // Box Change: Forky clothing stains
+        SubscribeLocalEvent<InventoryComponent, Content.Shared._Funkystation.Fluids.SpilledOnEvent>(RelayInventoryEvent); // Dusk Change: Forky clothing stains
     }
 
     protected void RefRelayInventoryEvent<T>(EntityUid uid, InventoryComponent component, ref T args) where T : IInventoryRelayEvent
@@ -190,13 +190,13 @@ public sealed class InventoryRelayedEvent<TEvent> : EntityEventArgs
         Owner = owner;
     }
 
-    // Start Box Change: Forky clothing stains
+    // Start Dusk Change: Forky clothing stains
     public InventoryRelayedEvent(TEvent args)
     {
         Args = args;
         Owner = EntityUid.Invalid;
     }
-    // End Box Change
+    // End Dusk Change
 }
 
 public interface IClothingSlots

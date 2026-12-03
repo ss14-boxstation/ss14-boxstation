@@ -16,13 +16,13 @@ using Content.Shared.Storage;
 using Content.Shared.Storage.EntitySystems;
 using Robust.Shared.Containers;
 using Robust.Shared.Map;
-// Start Box Change
+// Start Dusk Change
 using Content.Shared.Stunnable;
 using Robust.Shared.Random;
 using System.Linq;
 using Content.Shared.Popups;
 using Robust.Shared.Player;
-// End Box Change
+// End Dusk Change
 
 namespace Content.Shared._DV.Storage.EntitySystems;
 
@@ -31,18 +31,18 @@ public abstract class SharedMouthStorageSystem : EntitySystem
     // [Dependency] private readonly DumpableSystem _dumpableSystem = default!; // Box - Removed because broken
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
     [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
-    // Start Box Change: Additions for DropAllContents refactor
+    // Start Dusk Change: Additions for DropAllContents refactor
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transformSystem = default!;
-    // End Box Change
+    // End Dusk Change
 
     public override void Initialize()
     {
         base.Initialize();
 
         SubscribeLocalEvent<MouthStorageComponent, MapInitEvent>(OnMouthStorageInit);
-        SubscribeLocalEvent<MouthStorageComponent, StunnedEvent>(DropAllContents); // Box Change: Use StunnedEvent instead of KnockedDownEvent so that you don't spit out items when you go prone
+        SubscribeLocalEvent<MouthStorageComponent, StunnedEvent>(DropAllContents); // Dusk Change: Use StunnedEvent instead of KnockedDownEvent so that you don't spit out items when you go prone
         SubscribeLocalEvent<MouthStorageComponent, DisarmedEvent>(DropAllContents);
         SubscribeLocalEvent<MouthStorageComponent, DamageChangedEvent>(OnDamageModified);
         SubscribeLocalEvent<MouthStorageComponent, ExaminedEvent>(OnExamined);
@@ -73,9 +73,9 @@ public abstract class SharedMouthStorageSystem : EntitySystem
             _actionsSystem.AddAction(uid, ref component.Action, component.OpenStorageAction, mouth);
     }
 
-    private void DropAllContents<T>(EntityUid uid, MouthStorageComponent component, ref T _) // Box Change - Port fix from Starcup
+    private void DropAllContents<T>(EntityUid uid, MouthStorageComponent component, ref T _) // Dusk Change - Port fix from Starcup
     {
-        // Start Box Change: Complete refactor
+        // Start Dusk Change: Complete refactor
         //if (component.MouthId == null)
         //    return;
         // _dumpableSystem.DumpContents(component.MouthId.Value, uid, uid);
@@ -92,7 +92,7 @@ public abstract class SharedMouthStorageSystem : EntitySystem
                 _transformSystem.SetWorldPositionRotation(ent, targetPos + _random.NextVector2Box() / 4, _random.NextAngle(), transform);
             }
         }
-        //End Box Change
+        //End Dusk Change
     }
 
     private void OnDamageModified(EntityUid uid, MouthStorageComponent component, DamageChangedEvent args)
@@ -102,7 +102,7 @@ public abstract class SharedMouthStorageSystem : EntitySystem
             || args.DamageDelta.GetTotal() < component.SpitDamageThreshold)
             return;
 
-        DropAllContents(uid, component, ref args); // Box Change - Port Fix from Starcup
+        DropAllContents(uid, component, ref args); // Dusk Change - Port Fix from Starcup
     }
 
     // Other people can see if this person has items in their mouth.

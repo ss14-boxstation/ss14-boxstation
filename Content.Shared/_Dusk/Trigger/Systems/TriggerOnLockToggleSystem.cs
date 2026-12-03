@@ -1,8 +1,8 @@
 using Content.Shared.Lock;
 using Content.Shared.Trigger;
-using Content.Shared._Box.Trigger.Components.Triggers;
+using Content.Shared._Dusk.Trigger.Components.Triggers;
 
-namespace Content.Shared._Box.Trigger.Systems;
+namespace Content.Shared._Dusk.Trigger.Systems;
 
 public sealed class TriggerOnLockToggleSystem : TriggerOnXSystem
 {

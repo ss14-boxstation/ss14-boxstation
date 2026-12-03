@@ -1,6 +1,6 @@
 using Robust.Shared.GameStates;
 
-namespace Content.Shared._Box.Traits;
+namespace Content.Shared._Dusk.Traits;
 
 /// <summary>
 /// Set an affix to all instances of the players original species

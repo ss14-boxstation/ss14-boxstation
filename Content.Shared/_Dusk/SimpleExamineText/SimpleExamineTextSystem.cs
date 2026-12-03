@@ -1,6 +1,6 @@
 using Content.Shared.Examine;
 
-namespace Content.Shared._Box.SimpleExamineText;
+namespace Content.Shared._Dusk.SimpleExamineText;
 
 public sealed class SimpleExamineTextSystem : EntitySystem
 {

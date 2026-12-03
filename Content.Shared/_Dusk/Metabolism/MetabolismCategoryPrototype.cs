@@ -1,6 +1,6 @@
 using Robust.Shared.Prototypes;
 
-namespace Content.Shared._Box.Metabolism;
+namespace Content.Shared._Dusk.Metabolism;
 
 /// <summary>
 /// Metabolism Category identifier used to determine if a specific entity and a specific reagent are compatible.

@@ -21,8 +21,8 @@ using Robust.Shared.Utility;
 using Robust.Shared;
 using YamlDotNet.RepresentationModel;
 
-using Content.Shared._CD.Records; // Box Change - CD imports
-using Content.Shared._DV.Traits; // Box Change: DeltaV - Traits rework
+using Content.Shared._CD.Records; // Dusk Change - CD imports
+using Content.Shared._DV.Traits; // Dusk Change: DeltaV - Traits rework
 
 namespace Content.Shared.Preferences
 {
@@ -126,10 +126,10 @@ namespace Content.Shared.Preferences
         public PreferenceUnavailableMode PreferenceUnavailable { get; private set; } =
             PreferenceUnavailableMode.SpawnAsOverflow;
 
-        // Start Box Change - CD records
+        // Start Dusk Change - CD records
         [DataField("cosmaticDriftCharacterRecords")]
         public PlayerProvidedCharacterRecords? CDCharacterRecords;
-        // End Box Change
+        // End Dusk Change
 
 
         public HumanoidCharacterProfile(
@@ -146,7 +146,7 @@ namespace Content.Shared.Preferences
             HashSet<ProtoId<AntagPrototype>> antagPreferences,
             HashSet<ProtoId<TraitPrototype>> traitPreferences,
             Dictionary<string, RoleLoadout> loadouts,
-            PlayerProvidedCharacterRecords? cdCharacterRecords) //Box Change - Added CD records
+            PlayerProvidedCharacterRecords? cdCharacterRecords) //Dusk Change - Added CD records
         {
             Name = name;
             FlavorText = flavortext;
@@ -161,7 +161,7 @@ namespace Content.Shared.Preferences
             _antagPreferences = antagPreferences;
             _traitPreferences = traitPreferences;
             _loadouts = loadouts;
-            CDCharacterRecords = cdCharacterRecords; // Box Change - Added CD records
+            CDCharacterRecords = cdCharacterRecords; // Dusk Change - Added CD records
 
             var hasHighPrority = false;
             foreach (var (key, value) in _jobPriorities)
@@ -277,7 +277,7 @@ namespace Content.Shared.Preferences
                 Gender = gender,
                 Species = species,
                 Appearance = HumanoidCharacterAppearance.Random(species, sex),
-                CDCharacterRecords = PlayerProvidedCharacterRecords.DefaultRecords(), // Box Change - CD: Fix records on the RNG development characters
+                CDCharacterRecords = PlayerProvidedCharacterRecords.DefaultRecords(), // Dusk Change - CD: Fix records on the RNG development characters
             };
         }
 
@@ -417,12 +417,12 @@ namespace Content.Shared.Preferences
             // Category not found so dump it.
             TraitCategoryPrototype? traitCategory = null;
 
-            if (!protoManager.Resolve(category, out traitCategory)) // Box Change: DeltaV 13/01/26 - Traits: Category is no longer nullable
+            if (!protoManager.Resolve(category, out traitCategory)) // Dusk Change: DeltaV 13/01/26 - Traits: Category is no longer nullable
                 return new(this);
 
             var list = new HashSet<ProtoId<TraitPrototype>>(_traitPreferences) { traitId };
 
-            if (traitCategory.MaxPoints < 0) // Box Change: DeltaV 13/01/26 - Traits: Changed to MaxPoints
+            if (traitCategory.MaxPoints < 0) // Dusk Change: DeltaV 13/01/26 - Traits: Changed to MaxPoints
             {
                 return new(this)
                 {
@@ -443,7 +443,7 @@ namespace Content.Shared.Preferences
                 count += otherProto.Cost;
             }
 
-            if (count > traitCategory.MaxPoints && traitProto.Cost != 0) // Box Change: DeltaV 13/01/26 - Traits: Changed to MaxPoints
+            if (count > traitCategory.MaxPoints && traitProto.Cost != 0) // Dusk Change: DeltaV 13/01/26 - Traits: Changed to MaxPoints
             {
                 return new(this);
             }
@@ -454,12 +454,12 @@ namespace Content.Shared.Preferences
             };
         }
 
-        //Start Box Change - CD records
+        //Start Dusk Change - CD records
         public HumanoidCharacterProfile WithCDCharacterRecords(PlayerProvidedCharacterRecords records)
         {
             return new HumanoidCharacterProfile(this) { CDCharacterRecords = records };
         }
-        //End Box Change
+        //End Dusk Change
 
         public HumanoidCharacterProfile WithoutTraitPreference(ProtoId<TraitPrototype> traitId, IPrototypeManager protoManager)
         {
@@ -495,7 +495,7 @@ namespace Content.Shared.Preferences
             if (!Loadouts.SequenceEqual(other.Loadouts)) return false;
             if (FlavorText != other.FlavorText) return false;
             if (CDCharacterRecords != null && other.CDCharacterRecords != null &&
-                !CDCharacterRecords.MemberwiseEquals(other.CDCharacterRecords)) return false; //Box Change - CD Records
+                !CDCharacterRecords.MemberwiseEquals(other.CDCharacterRecords)) return false; //Dusk Change - CD Records
             return Appearance.Equals(other.Appearance);
         }
 
@@ -646,7 +646,7 @@ namespace Content.Shared.Preferences
             _traitPreferences.Clear();
             _traitPreferences.UnionWith(GetValidTraits(traits, prototypeManager));
 
-            //Start Box Change - Ensure CD records are valid
+            //Start Dusk Change - Ensure CD records are valid
             if (CDCharacterRecords == null)
             {
                 CDCharacterRecords = PlayerProvidedCharacterRecords.DefaultRecords();
@@ -655,7 +655,7 @@ namespace Content.Shared.Preferences
             {
                 CDCharacterRecords!.EnsureValid();
             }
-            //End Box Change
+            //End Dusk Change
 
             // Checks prototypes exist for all loadouts and dump / set to default if not.
             var toRemove = new ValueList<string>();
@@ -695,13 +695,13 @@ namespace Content.Shared.Preferences
                     continue;
 
                 // Always valid.
-                // Start Box Change: DeltaV 13/01/26 - Traits rework
-                // if (traitProto.Category == null) 
+                // Start Dusk Change: DeltaV 13/01/26 - Traits rework
+                // if (traitProto.Category == null)
                 // {
                 //     result.Add(trait);
                 //     continue;
                 // }
-                // End Box Change
+                // End Dusk Change
 
                 // No category so dump it.
                 if (!protoManager.Resolve(traitProto.Category, out var category))
@@ -711,7 +711,7 @@ namespace Content.Shared.Preferences
                 existing += traitProto.Cost;
 
                 // Too expensive.
-                if (existing > category.MaxPoints) // Box Change: DeltaV 13/01/26 - Traits:  Was MaxTraitPoints
+                if (existing > category.MaxPoints) // Dusk Change: DeltaV 13/01/26 - Traits:  Was MaxTraitPoints
                     continue;
 
                 groups[category.ID] = existing;

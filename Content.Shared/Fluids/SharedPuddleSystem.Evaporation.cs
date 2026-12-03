@@ -54,7 +54,7 @@ public abstract partial class SharedPuddleSystem
             var evaporationSpeeds = GetEvaporationSpeeds(puddleSolution);
             if (evaporationSpeeds.Count == 0)
             {
-                RemComp(uid, evaporation); //Box Change: starcup footprints: remove component from puddles that aren't evaporating
+                RemComp(uid, evaporation); //Dusk Change: starcup footprints: remove component from puddles that aren't evaporating
                 continue;
             }
 

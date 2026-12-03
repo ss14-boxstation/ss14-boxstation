@@ -2,7 +2,7 @@ using Content.Shared.Tools.Components;
 using Content.Shared.Trigger.Components.Triggers;
 using Robust.Shared.GameStates;
 
-namespace Content.Shared._Box.Trigger.Components.Triggers;
+namespace Content.Shared._Dusk.Trigger.Components.Triggers;
 
 /// <summary>
 /// This is a clone of <see cref="TriggerOnSimpleToolUsageComponent"/> that actually checks if the doAfter was completed succesfully.

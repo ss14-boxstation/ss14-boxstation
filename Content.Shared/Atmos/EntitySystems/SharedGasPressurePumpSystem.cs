@@ -31,7 +31,7 @@ public abstract class SharedGasPressurePumpSystem : EntitySystem
 
         SubscribeLocalEvent<GasPressurePumpComponent, AtmosDeviceDisabledEvent>(OnPumpLeaveAtmosphere);
         SubscribeLocalEvent<GasPressurePumpComponent, ExaminedEvent>(OnExamined);
-        SubscribeLocalEvent<GasPressurePumpComponent, MapInitEvent>(OnMapInit); // Box Change: Pre-enabled atmos devices
+        SubscribeLocalEvent<GasPressurePumpComponent, MapInitEvent>(OnMapInit); // Dusk Change: Pre-enabled atmos devices
     }
 
     private void OnExamined(Entity<GasPressurePumpComponent> ent, ref ExaminedEvent args)
@@ -102,7 +102,7 @@ public abstract class SharedGasPressurePumpSystem : EntitySystem
     {
     }
 
-    // Start Box Change: Frontier - Enable on map init
+    // Start Dusk Change: Frontier - Enable on map init
     private void OnMapInit(EntityUid uid, GasPressurePumpComponent pump, MapInitEvent args)
     {
         if (!pump.StartEnabled)
@@ -110,5 +110,5 @@ public abstract class SharedGasPressurePumpSystem : EntitySystem
         pump.Enabled = true;
         UpdateAppearance((uid, pump));
     }
-    // End Box Change
+    // End Dusk Change
 }
