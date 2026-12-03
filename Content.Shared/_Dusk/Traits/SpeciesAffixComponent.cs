@@ -8,7 +8,7 @@ namespace Content.Shared._Dusk.Traits;
 /// </summary>
 /// <remark>
 /// based heavily on the Cosmatic Drift synth trait
-/// Box - Added support for custom strings and generalizes it to any affix
+/// Dusk Change - Added support for custom strings and generalizes it to any affix
 /// </remark>
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 public sealed partial class SpeciesAffixComponent : Component

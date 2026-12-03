@@ -141,7 +141,7 @@ public sealed class HarpySingerSystem : SharedHarpySingerSystem
         }
     }
 
-    // Box TODO: As it stands, this cancels the UI openinng in a kinda scuffed way that leaves the singing visuals stuck on your character permanently.
+    // Dusk Change TODO: As it stands, this cancels the UI openinng in a kinda scuffed way that leaves the singing visuals stuck on your character permanently.
     //           We should probably find a way to remove the action completely instead.
     /// <summary>
     /// Prevent the player from opening the MIDI UI under some circumstances.

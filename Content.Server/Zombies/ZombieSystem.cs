@@ -26,10 +26,10 @@ using Content.Shared.Zombies;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
-// Box change starts - IPC zed interaction
+// Dusk Change starts - IPC zed interaction
 using Content.Shared._EE.Silicon.Components;
 using Content.Shared._Dusk.Silicons;
-// Box change ends - IPC zed interaction
+// Dusk Change ends - IPC zed interaction
 
 namespace Content.Server.Zombies
 {

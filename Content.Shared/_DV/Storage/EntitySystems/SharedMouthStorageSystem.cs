@@ -28,7 +28,7 @@ namespace Content.Shared._DV.Storage.EntitySystems;
 
 public abstract class SharedMouthStorageSystem : EntitySystem
 {
-    // [Dependency] private readonly DumpableSystem _dumpableSystem = default!; // Box - Removed because broken
+    // [Dependency] private readonly DumpableSystem _dumpableSystem = default!; // Dusk Change - Removed because broken
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
     [Dependency] private readonly SharedActionsSystem _actionsSystem = default!;
     // Start Dusk Change: Additions for DropAllContents refactor

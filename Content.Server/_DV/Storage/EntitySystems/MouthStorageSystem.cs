@@ -13,7 +13,7 @@ using Content.Shared._DV.Storage.Components;
 using Content.Shared._DV.Storage.EntitySystems;
 using Content.Shared.Nutrition;
 using Content.Shared.Storage;
-using Content.Shared.Speech; // Box - Fixes stuff I think
+using Content.Shared.Speech; // Dusk Change - Fixes stuff I think
 
 namespace Content.Server._DV.Storage.EntitySystems;
 
@@ -25,7 +25,7 @@ public sealed class MouthStorageSystem : SharedMouthStorageSystem
         base.Initialize();
 
         SubscribeLocalEvent<MouthStorageComponent, AccentGetEvent>(OnAccent);
-        // SubscribeLocalEvent<MouthStorageComponent, IngestionAttemptEvent>(OnIngestAttempt); // Box - Disabled For Now
+        // SubscribeLocalEvent<MouthStorageComponent, IngestionAttemptEvent>(OnIngestAttempt); // Dusk Change - Disabled For Now
     }
 
     // Force you to mumble if you have items in your mouth

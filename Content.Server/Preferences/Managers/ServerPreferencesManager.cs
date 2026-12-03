@@ -148,7 +148,7 @@ namespace Content.Server.Preferences.Managers
                 markings = _marking.ConvertMarkings(markingsList, species);
             }
 
-            // Box Start - CD: get character records or create default records
+            // Dusk Change Start - CD: get character records or create default records
             var cdRecords = profile.CDProfile?.CharacterRecords != null
                 ? RecordsSerialization.Deserialize(profile.CDProfile.CharacterRecords, profile.CDProfile.CharacterRecordEntries)
                 : PlayerProvidedCharacterRecords.DefaultRecords();

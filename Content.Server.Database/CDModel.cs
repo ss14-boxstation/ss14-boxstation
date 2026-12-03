@@ -23,18 +23,18 @@ public static class CDModel
         public int ProfileId { get; set; }
         public Profile Profile { get; set; } = null!;
 
-        // Box Change - Remove height functionality
-        //public float Height { get; set; } = 1f; 
+        // Dusk Change - Remove height functionality
+        //public float Height { get; set; } = 1f;
 
         [Column("character_records", TypeName = "jsonb")]
         public JsonDocument? CharacterRecords { get; set; }
 
         public List<CharacterRecordEntry> CharacterRecordEntries { get; set; } = new();
 
-        // Box Change - Remove custom species name functionality
+        // Dusk Change - Remove custom species name functionality
         //public string? CustomSpeciesName { get; set; } = null;
 
-        // Box Change - Remove allergy functionality
+        // Dusk Change - Remove allergy functionality
         //public List<CharacterAllergy> CharacterAllergies { get; set; } = new();
     }
 

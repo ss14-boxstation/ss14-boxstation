@@ -1,7 +1,7 @@
 ﻿using Content.Shared.FixedPoint;
 using Content.Shared.Mobs;
 using Robust.Shared.Network;
-using Content.Server.GameTicking.Rules; // Box - imp - Deathmatch Death on Crit
+using Content.Server.GameTicking.Rules; // Dusk Change - imp - Deathmatch Death on Crit
 
 namespace Content.Server.KillTracking;
 
@@ -10,7 +10,7 @@ namespace Content.Server.KillTracking;
 /// </summary>
 
 /// [RegisterComponent, Access(typeof(KillTrackingSystem))] // Dusk Change - Comments out to replace for Death on Crit system
-[RegisterComponent, Access(typeof(KillTrackingSystem), typeof(DeathMatchRuleSystem))] //Box - imp edit, add ", typeof(DeathMatchRuleSystem)"
+[RegisterComponent, Access(typeof(KillTrackingSystem), typeof(DeathMatchRuleSystem))] // Dusk Change - imp edit, add ", typeof(DeathMatchRuleSystem)"
 public sealed partial class KillTrackerComponent : Component
 {
     /// <summary>

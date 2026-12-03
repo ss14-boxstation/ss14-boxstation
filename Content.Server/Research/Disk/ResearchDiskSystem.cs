@@ -5,9 +5,9 @@ using Content.Shared.Research.Prototypes;
 using Content.Server.Research.Systems;
 using Content.Shared.Research.Components;
 using Robust.Shared.Prototypes;
-using Content.Server.Research.Components; // Box - imp - Research disks into R&D console
-using Robust.Shared.Audio;  // Box - imp - Research disks into R&D console
-using Robust.Shared.Audio.Systems;  // Box - imp - Research disks into R&D console
+using Content.Server.Research.Components; // Dusk Change - imp - Research disks into R&D console
+using Robust.Shared.Audio;  // Dusk Change - imp - Research disks into R&D console
+using Robust.Shared.Audio.Systems;  // Dusk Change - imp - Research disks into R&D console
 
 namespace Content.Server.Research.Disk
 {
@@ -16,9 +16,9 @@ namespace Content.Server.Research.Disk
         [Dependency] private readonly IPrototypeManager _prototype = default!;
         [Dependency] private readonly PopupSystem _popupSystem = default!;
         [Dependency] private readonly ResearchSystem _research = default!;
-        [Dependency] private readonly SharedAudioSystem _audio = default!; // Box - imp - Research disks into R&D console
+        [Dependency] private readonly SharedAudioSystem _audio = default!; // Dusk Change - imp - Research disks into R&D console
 
-        private static readonly SoundPathSpecifier ApproveSound = new("/Audio/Effects/Cargo/ping.ogg"); // Box - imp - Research disks into R&D console
+        private static readonly SoundPathSpecifier ApproveSound = new("/Audio/Effects/Cargo/ping.ogg"); // Dusk Change - imp - Research disks into R&D console
         public override void Initialize()
         {
             base.Initialize();
@@ -31,7 +31,7 @@ namespace Content.Server.Research.Disk
             if (!args.CanReach)
                 return;
 
-            // Box Start - imp - Research disks into R&D console
+            // Dusk Change Start - imp - Research disks into R&D console
             if (HasComp<ResearchConsoleComponent>(args.Target))
             {
                 if (!_research.TryGetClientServer(args.Target.Value, out var serverEnt, out var clientServer))
@@ -44,7 +44,7 @@ namespace Content.Server.Research.Disk
                 args.Handled = true;
                 return;
             }
-            // Box end - imp - Research disks into R&D console
+            // Dusk Change end - imp - Research disks into R&D console
 
             if (!TryComp<ResearchServerComponent>(args.Target, out var server))
                 return;

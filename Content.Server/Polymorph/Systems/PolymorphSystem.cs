@@ -334,10 +334,10 @@ public sealed partial class PolymorphSystem : EntitySystem
             _damageable.SetDamage((parent, damageParent), damage);
         }
 
-        //Box Start - DeltaV - Drop MindContainer entities on polymorph
+        // Dusk Change Start - DeltaV - Drop MindContainer entities on polymorph
         var beforePolymorphedEv = new BeforePolymorphedEvent();
         RaiseLocalEvent(uid, ref beforePolymorphedEv);
-        //Box End - DeltaV - Drop MindContainer entities on polymorph
+        // Dusk Change End - DeltaV - Drop MindContainer entities on polymorph
 
         if (component.Configuration.Inventory == PolymorphInventoryChange.Transfer)
         {

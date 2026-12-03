@@ -1,4 +1,4 @@
-// Box TODO: revert this shit the milisecond floorlights get refactored this sucks
+// Dusk Change TODO: revert this shit the milisecond floorlights get refactored this sucks
 using Content.Shared.Destructible;
 using Content.Shared.Light.Components;
 using Content.Shared.Tag; // Dusk Change: imp floorlights

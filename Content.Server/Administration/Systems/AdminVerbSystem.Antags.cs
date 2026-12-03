@@ -1,5 +1,5 @@
 using Content.Server._Harmony.GameTicking.Rules.Components; // Harmony
-using Content.Server._Dusk.GameTicking.Rules.Components; // Box
+using Content.Server._Dusk.GameTicking.Rules.Components; // Dusk Change
 using Content.Server._DV.GameTicking.Rules.Components; //DV
 using Content.Server.Antag;
 using Content.Server.GameTicking;
@@ -37,7 +37,7 @@ public sealed partial class AdminVerbSystem
     private static readonly EntProtoId DefaultNinjaRule = "NinjaSpawn";
     private static readonly EntProtoId DefaultBloodBrotherRule = "BloodBrothers"; // Harmony
     private static readonly EntProtoId DefaultConspiratorRule = "Conspirators"; // Harmony
-    private static readonly EntProtoId DefaultTroublemakerRule = "Troublemaker"; // Box
+    private static readonly EntProtoId DefaultTroublemakerRule = "Troublemaker"; // Dusk Change
     private static readonly EntProtoId DefaultHitmanRule = "Hitman"; //_DV
     private static readonly ProtoId<StartingGearPrototype> PirateGearId = "PirateGear";
 
@@ -264,7 +264,7 @@ public sealed partial class AdminVerbSystem
         };
         args.Verbs.Add(conspirator);
         // Harmony end
-        // Box start - adds Troublemaker
+        // Dusk Change start - adds Troublemaker
         var troublemaker = Loc.GetString("admin-verb-make-troublemaker");
         Verb troublemakers = new()
         {
@@ -279,7 +279,7 @@ public sealed partial class AdminVerbSystem
             Message = string.Join(": ", troublemaker, Loc.GetString("admin-verb-text-make-troublemaker")),
         };
         args.Verbs.Add(troublemakers);
-        // Box End - adds Troublemaker
+        // Dusk Change End - adds Troublemaker
         // start DeltaV Additions - add hitman
         var hitmanName = Loc.GetString("admin-verb-make-hitman");
         Verb hitman = new()

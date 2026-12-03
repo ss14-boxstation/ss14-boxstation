@@ -517,7 +517,7 @@ public abstract partial class SharedStationAiSystem : EntitySystem
 
         ClearEye(ent);
         ent.Comp.Remote = true;
-        EnsureComp<InputMoverComponent>(args.Entity); // Box change, ensures AI has the InputMover component upon insertion so they can ghost using the move keys if their core is damaged.
+        EnsureComp<InputMoverComponent>(args.Entity); // Dusk Change, ensures AI has the InputMover component upon insertion so they can ghost using the move keys if their core is damaged.
 
         if (SetupEye(ent))
             AttachEye(ent);
@@ -535,7 +535,7 @@ public abstract partial class SharedStationAiSystem : EntitySystem
 
         // Remove eye relay
         RemCompDeferred<RelayInputMoverComponent>(args.Entity);
-        RemCompDeferred<InputMoverComponent>(args.Entity); // Box change, ensures carded AI does not have the InputMover component, as this throws an assert and crashes the server.
+        RemCompDeferred<InputMoverComponent>(args.Entity); // Dusk Change, ensures carded AI does not have the InputMover component, as this throws an assert and crashes the server.
 
         if (TryComp(args.Entity, out EyeComponent? eyeComp))
         {
