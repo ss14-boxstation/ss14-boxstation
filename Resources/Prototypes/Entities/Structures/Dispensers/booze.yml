@@ -47,5 +47,5 @@
         - id: DrinkVodkaBottleFull
         - id: DrinkWhiskeyBottleFull
         - id: DrinkWineBottleFull
-        - id: DrinkIPCAJug # Box Change - Synthanol Drinks for IPCs
-        - id: DrinkSynthignonJug # Box Change - Synthanol Drinks for IPCs
+        - id: DrinkIPCAJug # Dusk Change - Synthanol Drinks for IPCs
+        - id: DrinkSynthignonJug # Dusk Change - Synthanol Drinks for IPCs

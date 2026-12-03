@@ -58,7 +58,7 @@
     damage:
       types:
         Radiation: 10
-  # Box Change Start - Imp Port - Anomalies are TP points
+  # Dusk Change Start - Imp Port - Anomalies are TP points
   - type: WarpPoint
     blacklist:
       tags:
@@ -68,7 +68,7 @@
     - GhostOnlyWarp
   - type: NameIdentifier
     group: Anomaly
-  # Box Change End - Imp Port - Anomalies are TP points
+  # Dusk Change End - Imp Port - Anomalies are TP points
 
 - type: entity
   id: AnomalyPyroclastic
@@ -283,7 +283,7 @@
       - MobFleshClamp
       - MobFleshLover
       - FleshKudzu
-  # Start Box Change: Anomaly wall conversion
+  # Start Dusk Change: Anomaly wall conversion
   - type: WallSpawnAnomaly #imp
     entries:
     - settings:
@@ -300,7 +300,7 @@
         maxAmount: 30
         maxRange: 10
       wall: WallMeatAnomaly
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   id: AnomalyBluespace
@@ -406,7 +406,7 @@
     damage:
       types:
         Cold: 10
-  # Start Box Change: Anomaly wall conversion
+  # Start Dusk Change: Anomaly wall conversion
   - type: WallSpawnAnomaly #imp
     entries:
     - settings:
@@ -423,7 +423,7 @@
         maxAmount: 30
         maxRange: 10
       wall: WallIce
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   id: AnomalyRockBase
@@ -464,7 +464,7 @@
         maxAmount: 50
         maxRange: 12
       floor: FloorAsteroidTile
-  # Start Box Change: Anomaly wall conversion
+  # Start Dusk Change: Anomaly wall conversion
   - type: WallSpawnAnomaly #imp
     entries:
     - settings:
@@ -481,7 +481,7 @@
         maxAmount: 30
         maxRange: 10
       wall: WallAsteroidCobblebrick # AsteroidRock -> WallAsteroidCobblebrick
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   id: AnomalyRockUranium
@@ -582,7 +582,7 @@
         maxRange: 5
       spawns:
       - MobSpawnCrabBananium
-  # Start Box Change: Anomaly wall conversion
+  # Start Dusk Change: Anomaly wall conversion
   # Bananium anomalies spawn bananium walls. Because funny.
   - type: WallSpawnAnomaly #imp
     entries:
@@ -600,7 +600,7 @@
         maxAmount: 30
         maxRange: 10
       wall: WallClown
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   id: AnomalyRockQuartz
@@ -1150,7 +1150,7 @@
         maxAmount: 30
         maxRange: 15
       floor: FloorChromite
-  # Start Box Change: Anomaly wall conversion
+  # Start Dusk Change: Anomaly wall conversion
   - type: WallSpawnAnomaly #imp
     entries:
     - settings:
@@ -1167,7 +1167,7 @@
         maxAmount: 30
         maxRange: 10
       wall: WallChromiteCobblebrick # WallRockChromite -> WallChromiteCobblebrick
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   id: AnomalyTech
@@ -1266,7 +1266,7 @@
         maxAmount: 5
         maxRange: 5
       spawns:
-      #- PresentRandomUnsafe #Box Change - Harmony - comments out unsafe present.
+      #- PresentRandomUnsafe #Dusk Change - Harmony - comments out unsafe present.
       - PresentRandom
       - PresentRandomCoal
       - PresentRandomCash
@@ -1278,8 +1278,8 @@
         maxAmount: 20
         maxRange: 6
       spawns:
-      # - PresentRandomInsane #Box Change - Harmony - comments out unsafe present.
-        - PresentRandom #Box Change - Harmony - replaces insane present with normal variety.
+      # - PresentRandomInsane #Dusk Change - Harmony - comments out unsafe present.
+        - PresentRandom #Dusk Change - Harmony - replaces insane present with normal variety.
   - type: ProjectileAnomaly
     projectilePrototype: DrinkLemonLimeCranberryCan
     minProjectiles: 1

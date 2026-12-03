@@ -49,7 +49,7 @@
         - id: JugDermaline
         - id: JugDylovene
         - id: JugHyronalin
-        - id: JugUniversalBlood # Box Change: Saline -> Universal Blood
+        - id: JugUniversalBlood # Dusk Change: Saline -> Universal Blood
         - id: JugDexalinPlus
         - id: JugTranexamicAcid
 

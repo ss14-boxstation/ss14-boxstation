@@ -14,7 +14,7 @@ public struct BeforeThrowEvent
     }
 
     public EntityUid ItemUid { get; set; }
-    public Vector2 Direction { get; set; } // Box Change - Frontier - Set
+    public Vector2 Direction { get; set; } // Dusk Change - Frontier - Set
     public float ThrowSpeed { get; set;}
     public EntityUid PlayerUid { get; }
 

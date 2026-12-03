@@ -29,3 +29,10 @@
   - type: TargetObjective
     title: objective-condition-teach-person-title
   - type: PickRandomPerson
+    # Dusk Change Start - No Target System
+    filters:
+    - !type:BodyMindBlacklistFilter
+      blacklist:
+        components:
+        - NoAntagTarget
+    # Dusk Change End

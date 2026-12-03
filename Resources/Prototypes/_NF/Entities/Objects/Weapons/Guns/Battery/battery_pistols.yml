@@ -70,7 +70,7 @@
     maxCharge: 960
     startingCharge: 960
   - type: BatterySelfRecharger 
-    # autoRecharge: true # Box Change: Remove deprecated field
+    # autoRecharge: true # Dusk Change: Remove deprecated field
     autoRechargeRate: 3 # Default recharge rate: 1 shot per 20 seconds with 60 fireCost
   - type: StaticPrice
     price: 250
@@ -108,7 +108,7 @@
       - state: inhand-right-unshaded
         shader: unshaded
   - type: Gun
-    # examineCaliber: gun-examine-energybolt-holoflare # Box Change: frontier field
+    # examineCaliber: gun-examine-energybolt-holoflare # Dusk Change: frontier field
     selectedMode: SemiAuto
     fireRate: 2
     availableModes:
@@ -120,14 +120,14 @@
     maxCharge: 1200
     startingCharge: 1200
   - type: BatterySelfRecharger 
-    # autoRecharge: true # Box Change: Remove deprecated field
+    # autoRecharge: true # Dusk Change: Remove deprecated field
     autoRechargeRate: 10
-  - type: BatteryAmmoProvider # Box Change: Update component name
+  - type: BatteryAmmoProvider # Dusk Change: Update component name
     proto: HoloFlareCyan
     fireCost: 240
-  - type: BatteryWeaponFireModes # Box Change: Update component name
+  - type: BatteryWeaponFireModes # Dusk Change: Update component name
     fireModes:
-    # Start Box Change: Unused fields
+    # Start Dusk Change: Unused fields
     - proto: HoloFlareCyan
       fireCost: 240
       #name: cyan
@@ -140,7 +140,7 @@
       fireCost: 240
       #name: yellow
       #state: yellow
-    # End Box Change
+    # End Dusk Change
   - type: MagazineVisuals
     magState: mag
     steps: 3
@@ -148,13 +148,13 @@
   - type: Appearance
   - type: GenericVisualizer
     visuals:
-      enum.BatteryWeaponFireModeVisuals.State: # Box Change: Update name
+      enum.BatteryWeaponFireModeVisuals.State: # Dusk Change: Update name
         Firemode:
-          # Start Box Change: Use prototype names
+          # Start Dusk Change: Use prototype names
           HoloFlareCyan: { state: mode-cyan }
           HoloFlareRed: { state: mode-red }
           HoloFlareYellow: { state: mode-yellow }
-          # End Box Change
+          # End Dusk Change
   - type: PacifismAllowedGun # harmless
   - type: StaticPrice
     price: 250

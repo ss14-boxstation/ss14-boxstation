@@ -79,7 +79,7 @@
   storage:
     back:
     - PlushieVox
-  groupBy: "Plushie" # Box Change - Collapse plushie trinkets
+  groupBy: "Plushie" # Dusk Change - Collapse plushie trinkets
 
 - type: loadout
   id: SilverRing

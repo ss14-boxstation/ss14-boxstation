@@ -7,20 +7,20 @@
   playTimeTracker: JobChiefMedicalOfficer
   requirements:
     # Harmony start
-      # Box Change Start - Uncomment Chemist, 2.5h > 4h
+      # Dusk Change Start - Uncomment Chemist, 2.5h > 4h
     - !type:RoleTimeRequirement
       role: JobChemist
       time: 4h
-        # Box Change End
+        # Dusk Change End
     # - !type:RoleTimeRequirement
     #   role: JobMedicalDoctor
     #   time: 5h
     # Harmony end
-  # Box Change Start
+  # Dusk Change Start
     - !type:RoleTimeRequirement
       role: JobParamedic
       time: 14400 # 4 hrs
-  # Box Change End
+  # Dusk Change End
     - !type:DepartmentTimeRequirement
       department: Medical
       time: 8h # Harmony: 10h -> 8h
@@ -42,8 +42,10 @@
   - Brig
   - Cryogenics
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Dusk Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  # Dusk Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
@@ -52,7 +54,7 @@
   id: CMOGear
   equipment:
     id: CMOPDA
-    # ears: ClothingHeadsetCMO # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetCMO # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltMedicalFilled
   storage:
     back:

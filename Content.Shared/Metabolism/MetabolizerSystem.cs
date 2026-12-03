@@ -203,7 +203,7 @@ public sealed class MetabolizerSystem : EntitySystem
             if (isDead && !proto.WorksOnTheDead)
                 continue;
 
-            var compatibleMetabolism = ent.Comp1.MetabolismCategories.Overlaps(proto.MetabolismCategories); // Box Change - SynthMetabolism
+            var compatibleMetabolism = ent.Comp1.MetabolismCategories.Overlaps(proto.MetabolismCategories); // Dusk Change - SynthMetabolism
 
             var actualEntity = ent.Comp2?.Body ?? solutionOwner.Value;
 
@@ -220,10 +220,10 @@ public sealed class MetabolizerSystem : EntitySystem
                 if (effect.Conditions != null && !CanMetabolizeEffect(actualEntity, ent, solutionEntity.Value, effect.Conditions))
                     continue;
 
-                // Box Change Start - SynthMetabolism
+                // Dusk Change Start - SynthMetabolism
                 if (!compatibleMetabolism)
                     continue;
-                // Box Change End
+                // Dusk Change End
 
                 ApplyEffect(effect);
 

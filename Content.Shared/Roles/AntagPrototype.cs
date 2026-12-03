@@ -57,7 +57,7 @@ public sealed partial class AntagPrototype : IPrototype
     [DataField]
     public List<ProtoId<GuideEntryPrototype>>? Guides;
 
-    // Box Change Start - Admin Controlled Antag
+    // Dusk Change Start - Admin Controlled Antag
 
     /// <summary>
     ///     CD Field. If the antag will be shown on the preferences list.
@@ -66,5 +66,5 @@ public sealed partial class AntagPrototype : IPrototype
     [DataField]
     public bool VisiblePreference { get; private set; }
 
-    // Box Change End
+    // Dusk Change End
 }

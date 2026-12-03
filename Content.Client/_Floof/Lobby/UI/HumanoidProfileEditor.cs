@@ -20,12 +20,12 @@ public sealed partial class HumanoidProfileEditor
         // Loadout metadata editor
         _loadoutWindow!.OnRequestLoadoutMetadataEdit += (groupProto, loadoutProto) =>
         {
-            _loadoutMetadataEditorDialog?.Dispose(); // Box Change: Close it before trying to make a new one
+            _loadoutMetadataEditorDialog?.Dispose(); // Dusk Change: Close it before trying to make a new one
             if (!roleLoadout.SelectedLoadouts.TryGetValue(groupProto, out var group)
                 || group.Find(it => it.Prototype == loadoutProto) is not { } loadout)
                 return;
 
-            // Start Box Change: Replace "var dlg" with the singular window variable, get item name for use in window title
+            // Start Dusk Change: Replace "var dlg" with the singular window variable, get item name for use in window title
             var loadoutSystem = collection.Resolve<IEntityManager>().System<LoadoutSystem>();
             string title = "";
             if (_prototypeManager.Resolve(loadoutProto, out var loadoutResolved))
@@ -34,7 +34,7 @@ public sealed partial class HumanoidProfileEditor
             }
             _loadoutMetadataEditorDialog = new LoadoutMetadataEditorDialog(loadout, loadoutProto, groupProto) { Title = title };
             _loadoutMetadataEditorDialog.OnSave += (args) =>
-            // End Box Change
+            // End Dusk Change
             {
                 var (newLoadout, copyMetadataToAll, copyLoadoutToAll) = args;
                 // The role loadouts could have changed, we cant trust the old value
@@ -73,7 +73,7 @@ public sealed partial class HumanoidProfileEditor
                 SetDirty();
                 ReloadPreview();
             };
-            _loadoutMetadataEditorDialog.OpenCentered(); //Box Change: Replace "var dlg" with the singular window variable
+            _loadoutMetadataEditorDialog.OpenCentered(); //Dusk Change: Replace "var dlg" with the singular window variable
         };
     }
 }

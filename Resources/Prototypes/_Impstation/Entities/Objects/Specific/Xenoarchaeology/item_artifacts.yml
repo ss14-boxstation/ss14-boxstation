@@ -1,8 +1,8 @@
 ﻿- type: entity
   parent: BaseItem
-  id: BaseOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
+  id: BaseOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
   name: natural alien artifact
-  suffix: Imp # Box Change
+  suffix: Imp # Dusk Change
   description: A strange handheld alien device.
   abstract: true
   components:
@@ -78,27 +78,27 @@
 
 
 - type: entity
-  parent: BaseOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  id: SimpleOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  suffix: Simple, Imp # Box Change - Add Imp Suffix
+  parent: BaseOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  id: SimpleOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  suffix: Simple, Imp # Dusk Change - Add Imp Suffix
   components:
   - type: Artifact
     nodesMin: 3
     nodesMax: 6
 
 - type: entity
-  parent: BaseOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  id: MediumOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  suffix: Medium, Imp # Box Change - Add Imp Suffix
+  parent: BaseOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  id: MediumOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  suffix: Medium, Imp # Dusk Change - Add Imp Suffix
   components:
   - type: Artifact
     nodesMin: 7
     nodesMax: 11
 
 - type: entity
-  parent: BaseOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  id: ComplexOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  suffix: Complex, Imp # Box Change - Add Imp Suffix
+  parent: BaseOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  id: ComplexOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  suffix: Complex, Imp # Dusk Change - Add Imp Suffix
   components:
   - type: Artifact
     nodesMin: 12
@@ -106,9 +106,9 @@
 
 # this exists for crafting item artifacts so that the final result can be simple, medium, or complex.
 - type: entity
-  parent: BaseOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  id: VariedOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
-  suffix: Varied, Imp # Box Change - Add Imp Suffix
+  parent: BaseOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  id: VariedOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
+  suffix: Varied, Imp # Dusk Change - Add Imp Suffix
   components:
   - type: Artifact
     nodesMin: 3

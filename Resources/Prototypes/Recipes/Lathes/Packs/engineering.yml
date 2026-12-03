@@ -28,7 +28,7 @@
   recipes:
   - AirTank
   - GasAnalyzer
-  - HardlightWindowAssembly # Box Change
+  - HardlightWindowAssembly # Dusk Change
 
 - type: latheRecipePack
   id: ElectronicsStatic

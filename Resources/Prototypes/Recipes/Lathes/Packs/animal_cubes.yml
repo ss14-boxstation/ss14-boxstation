@@ -7,6 +7,11 @@
   - KoboldCube
   - CowCube
   - GoatCube
+  # Start Dusk Change: Add more cubes
+  - PigCube
+  - ChickenCube
+  - DuckCube
+  # End Dusk Change
   - MothroachCube
   - MouseCube
   - CockroachCube

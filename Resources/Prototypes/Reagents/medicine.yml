@@ -137,10 +137,10 @@
             Brute: 1.5
 
 - type: reagent
-  id: WizDenBicaridine # Box Change - Bicaridine > WizDenBicaridine - Hardfork AdmiralChem
+  id: WizDenBicaridine # Dusk Change - Bicaridine > WizDenBicaridine - Hardfork AdmiralChem
   name: reagent-name-bicaridine
   group: Medicine
-  abstract: true # Box Change - Hardfork AdmiralChem
+  abstract: true # Dusk Change - Hardfork AdmiralChem
   desc: reagent-desc-bicaridine
   physicalDesc: reagent-physical-desc-opaque
   flavor: medicine
@@ -181,7 +181,7 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: medicine
   color: "#0091ff"
-  worksOnTheDead: true # Box Change - Kill Arcryox - Tweak Cryox to heal airloss on the dead
+  worksOnTheDead: true # Dusk Change - Kill Arcryox - Tweak Cryox to heal airloss on the dead
   plantMetabolism:
   - !type:PlantAdjustToxins
     amount: -5
@@ -196,17 +196,17 @@
           - !type:TemperatureCondition
             # this is a little arbitrary but they gotta be pretty cold
             max: 213.0
-          # Box Change Start
+          # Dusk Change Start
           - !type:TotalDamageCondition
             max: 200
-          # Box Change End
+          # Dusk Change End
           damage:
           # todo scale with temp like SS13
             Airloss: -3
-            Brute: -1 # Box Change - Kill Arcryox - -2 > -1 - Nerfed because Traumoxadone
-            Burn: -1 # Box Change - Kill Arcryox - -2 > -1 - Nerfed to allow for Aloxa to shine more
-            # Toxin: -2 # Box Change - Kill Arcryox - Removed because Stelloxadone
-      # Box Change Start - Kill Arcryox - Add Airloss healing when dead
+            Brute: -1 # Dusk Change - Kill Arcryox - -2 > -1 - Nerfed because Traumoxadone
+            Burn: -1 # Dusk Change - Kill Arcryox - -2 > -1 - Nerfed to allow for Aloxa to shine more
+            # Toxin: -2 # Dusk Change - Kill Arcryox - Removed because Stelloxadone
+      # Dusk Change Start - Kill Arcryox - Add Airloss healing when dead
         - !type:EvenHealthChange
           conditions:
           - !type:TemperatureCondition
@@ -222,7 +222,7 @@
           - !type:TotalDamageCondition
             min: 150
           amount: 4
-      # Box Change End
+      # Dusk Change End
 
 - type: reagent
   id: Doxarubixadone
@@ -674,7 +674,7 @@
   physicalDesc: reagent-physical-desc-crisp
   flavor: medicine
   color: "#86caf7"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem - Lets IPCs metabolize Ambuzol
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem - Lets IPCs metabolize Ambuzol
   metabolisms:
     Bloodstream:
       effects:
@@ -692,7 +692,7 @@
   physicalDesc: reagent-physical-desc-crisp
   flavor: medicine
   color: "#1274b5"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem - Lets IPCs metabolize Ambuzol+
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem - Lets IPCs metabolize Ambuzol+
   metabolisms:
     Bloodstream:
       effects:
@@ -1018,7 +1018,7 @@
         messages: ["ethyloxyephedrine-effect-feeling-awake", "ethyloxyephedrine-effect-clear-mind"]
         type: Local
         probability: 0.1
-    # Start Box Change: Allow to process in stomach, to fix narcolepsy pills.
+    # Start Dusk Change: Allow to process in stomach, to fix narcolepsy pills.
     Digestion:
       effects:
       - !type:Jitter
@@ -1039,7 +1039,7 @@
         messages: ["ethyloxyephedrine-effect-feeling-awake", "ethyloxyephedrine-effect-clear-mind"]
         type: Local
         probability: 0.1
-    # End Box Change
+    # End Dusk Change
 
 - type: reagent
   id: Diphenylmethylamine
@@ -1066,7 +1066,7 @@
         messages: ["ethyloxyephedrine-effect-feeling-awake", "ethyloxyephedrine-effect-clear-mind"]
         type: Local
         probability: 0.1
-    # Start Box Change: Allow to process in stomach, to fix narcolepsy pills.
+    # Start Dusk Change: Allow to process in stomach, to fix narcolepsy pills.
     Digestion:
       effects:
       - !type:ModifyStatusEffect
@@ -1083,13 +1083,13 @@
         messages: ["ethyloxyephedrine-effect-feeling-awake", "ethyloxyephedrine-effect-clear-mind"]
         type: Local
         probability: 0.1
-    # End Box Change
+    # End Dusk Change
 
 - type: reagent
-  id: WizDenSigynate # Box Change - Sigynate > WizDenSigynate - Hardfork AdmiralChem
+  id: WizDenSigynate # Dusk Change - Sigynate > WizDenSigynate - Hardfork AdmiralChem
   name: reagent-name-sigynate
   group: Medicine
-  abstract: true # Box Change - Hardfork AdmiralChem
+  abstract: true # Dusk Change - Hardfork AdmiralChem
   desc: reagent-desc-sigynate
   physicalDesc: reagent-physical-desc-thick
   flavor: sweet
@@ -1147,10 +1147,10 @@
         probability: 0.2
 
 - type: reagent
-  id: WizDenLacerinol # Box Change - Lacerinol > WizDenLacerinol - Hardfork AdmiralChem
+  id: WizDenLacerinol # Dusk Change - Lacerinol > WizDenLacerinol - Hardfork AdmiralChem
   name: reagent-name-lacerinol
   group: Medicine
-  abstract: true # Box Change - Hardfork AdmiralChem
+  abstract: true # Dusk Change - Hardfork AdmiralChem
   desc: reagent-desc-lacerinol
   physicalDesc: reagent-physical-desc-viscous
   flavor: syrupy
@@ -1174,10 +1174,10 @@
             Cold: 1.5 # 6 per u
 
 - type: reagent
-  id: WizDenPuncturase # Box Change - Puncturase > WizDenPuncturase - Hardfork AdmiralChem
+  id: WizDenPuncturase # Dusk Change - Puncturase > WizDenPuncturase - Hardfork AdmiralChem
   name: reagent-name-puncturase
   group: Medicine
-  abstract: true # Box Change - Hardfork AdmiralChem
+  abstract: true # Dusk Change - Hardfork AdmiralChem
   desc: reagent-desc-puncturase
   physicalDesc: reagent-physical-desc-fizzy
   flavor: fizzy
@@ -1201,10 +1201,10 @@
             Blunt: 3 # 12 per u
 
 - type: reagent
-  id: WizDenBruizine # Box Change - Bruizine > WizDenBruizine - Hardfork AdmiralChem
+  id: WizDenBruizine # Dusk Change - Bruizine > WizDenBruizine - Hardfork AdmiralChem
   name: reagent-name-bruizine
   group: Medicine
-  abstract: true # Box Change - Hardfork AdmiralChem
+  abstract: true # Dusk Change - Hardfork AdmiralChem
   desc: reagent-desc-bruizine
   physicalDesc: reagent-physical-desc-mucus-like
   flavor: sour
@@ -1313,10 +1313,10 @@
         probability: 0.2
 
 - type: reagent
-  id: WizDenInsuzine # Box Change - Insuzine > WizDenInsuzine - Hardfork AdmiralChem
+  id: WizDenInsuzine # Dusk Change - Insuzine > WizDenInsuzine - Hardfork AdmiralChem
   name: reagent-name-insuzine
   group: Medicine
-  abstract: true # Box Change - Hardfork AdmiralChem
+  abstract: true # Dusk Change - Hardfork AdmiralChem
   desc: reagent-desc-insuzine
   physicalDesc: reagent-physical-desc-frosty
   flavor: metallic
@@ -1385,7 +1385,7 @@
   id: Arcryox
   name: reagent-name-arcryox
   group: Medicine
-  abstract: true # Box Change - Kill Arcryox
+  abstract: true # Dusk Change - Kill Arcryox
   desc: reagent-desc-arcryox
   physicalDesc: reagent-physical-desc-arcryox
   flavor: medicine
@@ -1463,8 +1463,8 @@
         - !type:TemperatureCondition
           max: 213.0
         damage:
-          Burn: -2 # Box Change - -4.5 > -2 - Nerf Aloxa when patient is not dead and not very injured
-  # Box Change Start - Kill Arcryox, Buff Aloxa in respone
+          Burn: -2 # Dusk Change - -4.5 > -2 - Nerf Aloxa when patient is not dead and not very injured
+  # Dusk Change Start - Kill Arcryox, Buff Aloxa in respone
       - !type:EvenHealthChange
         conditions:
         - !type:TemperatureCondition
@@ -1485,7 +1485,7 @@
           min: 500
         damage:
           Burn: -4.5
-  # Box Change End
+  # Dusk Change End
 
 - type: reagent
   id : Mannitol # currently this is just a way to create psicodine

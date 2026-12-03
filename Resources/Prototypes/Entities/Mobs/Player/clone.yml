@@ -67,9 +67,11 @@
   - IlleismAccent
   - Speech # For raisedBy traits
   # Hamrony addons end
-  - BloodDeficiency # Box Change - For blood deficiency traits
-  - BlockWriting # Box Change: DV dysgraphia trait
-  - RoundRemoveConsent # Box Change - Best implementation I could find for PDox RR Consent
+  # Dusk Change Start
+  - BloodDeficiency
+  - BlockWriting # DV dysgraphia trait
+  - RoundRemoveConsent # Best implementation I could find for PDox RR Consent
+  # Dusk Change End
   eventComponents:
   - Vocal # voice sounds
 
@@ -83,6 +85,8 @@
   - MimePowers
   - SpaceNinja
   - Thieving
+  - NoAntagTarget # Dusk Change - Learner Roles
+  - NoAntagConversion # Dusk Change - BB
 
 # antag roles
 - type: cloningSettings

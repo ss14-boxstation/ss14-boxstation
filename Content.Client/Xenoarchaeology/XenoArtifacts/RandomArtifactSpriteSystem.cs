@@ -11,13 +11,13 @@ public sealed class RandomArtifactSpriteSystem : VisualizerSystem<RandomArtifact
         if (args.Sprite == null)
             return;
 
-        // Box Change Start - Imp Dual XenoArch
+        // Dusk Change Start - Imp Dual XenoArch
         if (!HasComp<XenoArtifactComponent>(uid))
         {
             OldXenoAppearanceChange(uid, component, ref args);
             return;
         }
-        // Box Change End
+        // Dusk Change End
 
         if (!AppearanceSystem.TryGetData<int>(uid, SharedArtifactsVisuals.SpriteIndex, out var spriteIndex, args.Component))
             return;
@@ -52,7 +52,7 @@ public sealed class RandomArtifactSpriteSystem : VisualizerSystem<RandomArtifact
             SpriteSystem.LayerSetRsiState((uid, args.Sprite), ArtifactsVisualLayers.Base, spriteState);
         }
     }
-    // Box Change Start - Imp Dual XenoArch
+    // Dusk Change Start - Imp Dual XenoArch
     private void OldXenoAppearanceChange(EntityUid uid, RandomArtifactSpriteComponent component, ref AppearanceChangeEvent args)
     {
         if (args.Sprite == null)
@@ -83,7 +83,7 @@ public sealed class RandomArtifactSpriteSystem : VisualizerSystem<RandomArtifact
             SpriteSystem.LayerSetRsiState((uid, args.Sprite), ArtifactsVisualLayers.Base, spriteState);
         }
     }
-    // Box Change End
+    // Dusk Change End
 }
 
 public enum ArtifactsVisualLayers : byte

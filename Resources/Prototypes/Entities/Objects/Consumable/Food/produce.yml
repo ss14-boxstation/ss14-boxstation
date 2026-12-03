@@ -2448,7 +2448,7 @@
     seedId: bungo
   - type: SpaceGarbage
   - type: BadFood
-  # Box Change Start - Harmony - Bungo Bomber
+  # Dusk Change Start - Harmony - Bungo Bomber
   - type: Fixtures
     fixtures:
       fix1:
@@ -2473,7 +2473,7 @@
     damage:
       types:
         Blunt: 10
-  # Box Change end
+  # Dusk Change end
 
 - type: entity
   parent: FoodProduceBase

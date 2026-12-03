@@ -28,6 +28,12 @@
       blacklist:
         components:
         - KillPersonCondition
+    # Dusk Change Start - No Target System
+    - !type:BodyMindBlacklistFilter
+      blacklist:
+        components:
+        - NoAntagTarget
+    # Dusk Change End
 
 - type: entity
   parent: [BaseHitmanObjective, HitmanTeachLessonRandomPersonObjective]
@@ -43,6 +49,12 @@
       whitelist:
         components:
         - CommandStaff
+    # Dusk Change Start - No Target System
+    - !type:BodyMindBlacklistFilter
+      blacklist:
+        components:
+        - NoAntagTarget
+    # Dusk Change End
     # Can't have multiple objectives to kill the same person.
     - !type:TargetObjectiveMindFilter
       blacklist:

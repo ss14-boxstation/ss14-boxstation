@@ -15,7 +15,7 @@
   - OreProcessorIndustrialMachineCircuitboard
   - ClothingMaskWeldingGas
   - ClothingShoesBootsJump
-  - PickaxeLight # Box Change, adds alternate mining tool upgrades
+  - PickaxeLight # Dusk Change, adds alternate mining tool upgrades
 
 - type: technology
   id: SpaceScanning
@@ -184,7 +184,7 @@
     - MiningDrillDiamond
     - AdvancedMineralScannerEmpty
     - BorgModuleAdvancedMining
-    - PickaxeUltralight # Box Change, adds alternate mining tool upgrades
+    - PickaxeUltralight # Dusk Change, adds alternate mining tool upgrades
 
 # Tier 3
 

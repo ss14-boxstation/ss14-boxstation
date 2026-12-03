@@ -131,7 +131,7 @@
     - id: ClothingHeadsetMedical
     - id: ClothingMaskSterile
     - id: HandheldGPSBasic
-    - id: HandheldCrewMonitor # Box change - Paramedic gets the handheld crew monitor.
+    - id: HandheldCrewMonitor # Dusk Change - Paramedic gets the handheld crew monitor.
     - id: MedkitFilled
       prob: 0.3
     - id: JetInjector

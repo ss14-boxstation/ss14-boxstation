@@ -1,0 +1,36 @@
+# IPC Topical Tag for Medical Belt
+- type: Tag
+  id: IPCTopical
+
+- type: Tag
+  id: IPCFood
+
+# Temporary Salv Job Board Tags
+- type: Tag
+  id: TreasureDatadiskEncrypted
+
+- type: Tag
+  id: TreasureSampleTube
+
+- type: Tag
+  id: TreasureCPUSupercharged
+
+- type: Tag
+  id: CarpFillet
+
+- type: Tag
+  id: OreGeode
+
+- type: Tag
+  id: GoliathMeat
+
+- type: Tag
+  id: HardlightWindowAssembly
+
+# IPC Mask Tag for smoking
+- type: Tag
+  id: IPCMaskWearable
+  
+# DAW circuit board tag for lyrebird implanter craft
+- type: Tag
+  id: DawCircuitBoard

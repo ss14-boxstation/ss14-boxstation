@@ -114,5 +114,5 @@ public enum SpeciesNaming : byte
     FirstDashFirst,
     TheFirstofLast,
     LastFirst, // DeltaV
-    FirstDashLast, // Box Change - Goobstation - IPCs
+    FirstDashLast, // Dusk Change - Goobstation - IPCs
 }

@@ -177,7 +177,7 @@
         type: HumanoidMarkingModifierBoundUserInterface
       enum.StrippingUiKey.Key:
         type: StrippableBoundUserInterface
-  - type: Carriable # Box Change - Carrying system from nyanotrasen.
+  - type: Carriable # Dusk Change - Carrying system from nyanotrasen.
   - type: InteractionPopup
     successChance: 1
     interactSuccessString: hugging-success-generic

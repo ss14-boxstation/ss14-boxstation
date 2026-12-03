@@ -9,11 +9,11 @@
     offState: off
     brokenState: broken
     normalState: normal-unshaded
-    #soundVend: /Audio/_Impstationn/Machines/vending_drop.ogg # Box Change: WizDen sounds 
-  # Start Box Change: Advertise -> DatasetVocalizer
+    #soundVend: /Audio/_Impstationn/Machines/vending_drop.ogg # Dusk Change: WizDen sounds
+  # Start Dusk Change: Advertise -> DatasetVocalizer
   - type: DatasetVocalizer
     dataset: SalvDrobeAds
-  # End Box Change
+  # End Dusk Change
   - type: SpeakOnUIClosed
     pack: GenericVendGoodbyes
   - type: Sprite
@@ -32,7 +32,7 @@
     color: "#b89f25"
   - type: AccessReader
     access: [["Cargo"]]
-  # Start Box Change: Don't steal the drip please
+  # Start Dusk Change: Don't steal the drip please
   #- type: StealTarget #imp
   #  stealGroup: SalvDrobe
-  # End Box Change
+  # End Dusk Change

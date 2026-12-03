@@ -8,7 +8,7 @@
   contrabandSeverity: Syndicate
   flavor: metallic
   color: "#9188BF"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   metabolisms:
     Bloodstream:
       effects:

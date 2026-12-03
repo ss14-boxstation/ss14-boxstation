@@ -6,7 +6,7 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Science
-      time: 10h # Box Change - 5h > 10h
+      time: 10h # Dusk Change - 5h > 10h
       inverted: true # stop playing intern if you're good at science!
   startingGear: ResearchAssistantGear
   icon: "JobIconResearchAssistant"
@@ -15,13 +15,22 @@
   access:
   - Research
   - Maintenance
+  # Dusk Change Start - Learner Role Tweaks
+  special:
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagTarget
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Learner Roles should not be valid for BB
+  # Dusk Change End
 
 - type: startingGear
   id: ResearchAssistantGear
   equipment:
     shoes: ClothingShoesColorWhite
     id: ResearchAssistantPDA
-    # ears: ClothingHeadsetScience # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetScience # Dusk Change: Headset moved to loadout option
     pocket2: BookScientistsGuidebook
   #storage:
     #back:

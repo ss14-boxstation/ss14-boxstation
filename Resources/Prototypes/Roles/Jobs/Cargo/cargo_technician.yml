@@ -3,12 +3,12 @@
   name: job-name-cargotech
   description: job-description-cargotech
   playTimeTracker: JobCargoTechnician
-# Box Change Start
+# Dusk Change Start
   requirements:
     - !type:DepartmentTimeRequirement
       department: Cargo
       time: 18000 # 5 hrs
-# Box Change End
+# Dusk Change End
   startingGear: CargoTechGear
   icon: "JobIconCargoTechnician"
   supervisors: job-supervisors-qm
@@ -25,11 +25,11 @@
 - type: startingGear
   id: CargoTechGear
   equipment:
-    # ears: ClothingHeadsetCargo # Box Change: Headset moved to loadout option
-#Box change start - comments out appraisal tool and places it into the belt
+    # ears: ClothingHeadsetCargo # Dusk Change: Headset moved to loadout option
+# Dusk Change change start - comments out appraisal tool and places it into the belt
     #pocket1: AppraisalTool
     belt: ClothingBeltUtilityCargo
-#Box change end - comments out appraisal tool and places it into the belt
+# Dusk Change change end - comments out appraisal tool and places it into the belt
   #storage:
     #back:
     #- Stuff

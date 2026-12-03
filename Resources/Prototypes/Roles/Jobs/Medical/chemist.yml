@@ -7,11 +7,11 @@
     - !type:DepartmentTimeRequirement
       department: Medical
       time: 0 # Harmony: 5h -> 0
-  # Box Change Start
+  # Dusk Change Start
     - !type:RoleTimeRequirement
       role: JobMedicalDoctor
       time: 5h
-  # Box Change End
+  # Dusk Change End
   startingGear: ChemistGear
   icon: "JobIconChemist"
   supervisors: job-supervisors-cmo
@@ -24,7 +24,7 @@
   id: ChemistGear
   equipment:
     id: ChemistryPDA
-    # ears: ClothingHeadsetMedical # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetMedical # Dusk Change: Headset moved to loadout option
     belt: ChemBag
     pocket1: HandLabeler
     eyes: ClothingEyesGlassesChemical

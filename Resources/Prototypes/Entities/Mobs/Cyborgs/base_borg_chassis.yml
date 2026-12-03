@@ -144,9 +144,10 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Borg
+    allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr'] # Dusk Change: Silicon emote refactor
   - type: Vocal
     sounds:
-      Unsexed: UnisexIPC # Box Change - starcup: silicon emotes
+      Unsexed: UnisexIPC # Dusk Change - starcup: silicon emotes
     wilhelmProbability: 0
   - type: DamagedSiliconAccent
   - type: UnblockableSpeech
@@ -480,8 +481,11 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Xenoborg
-    allowedEmotes:
-    - Laugh
+    # Start Dusk Change: Silicon emote refactor
+    allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr']
+    #allowedEmotes:
+    #- Laugh
+    # End Dusk Change
   - type: Vocal
     sounds:
       Unsexed: UnisexSiliconXenoborg

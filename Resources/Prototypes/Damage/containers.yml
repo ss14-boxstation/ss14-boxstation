@@ -5,11 +5,11 @@
     - Burn
     - Toxin
     - Airloss
-  # Box Change Start
+  # Dusk Change Start
     # - Genetic # Commented out for Data damage
   supportedTypes:
     - Cellular
-  # Box Change End
+  # Dusk Change End
 
 - type: damageContainer
   id: Inorganic
@@ -74,9 +74,9 @@
   - Burn
   - Toxin
   - Airloss
-  # - Genetic # Box Change - Commented out for Data damage
+  # - Genetic # Dusk Change - Commented out for Data damage
   - Metaphysical
-  # Box Change Start
+  # Dusk Change Start
   supportedTypes:
     - Cellular
-  # Box Change End
+  # Dusk Change End

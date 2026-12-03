@@ -6,8 +6,8 @@
   name: guide-entry-rules
   ruleEntry: true
   # priority: 50
-# Box Change Start - Box Rules
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/BoxRules.xml"
+# Dusk Change Start - Dusk Rules
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/DuskRules.xml"
   children:
   - CommunityRules
   - GameRules
@@ -17,14 +17,14 @@
   name: guide-entry-rules-community
   ruleEntry: false
   priority: 30
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/communityrules.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/communityrules.xml"
 
 - type: guideEntry
   id: GameRules
   name: guide-entry-rules-game
   ruleEntry: false
   priority: 40
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/gamerules.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/gamerules.xml"
   children:
   - RoleplayRules
   - SecCommandRules
@@ -36,31 +36,31 @@
   name: guide-entry-rules-roleplay
   ruleEntry: false
   priority: 50
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/roleplayrules.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/roleplayrules.xml"
 
 - type: guideEntry
   id: SecCommandRules
   name: guide-entry-rules-sec-command
   ruleEntry: false
   priority: 60
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/seccommandrules.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/seccommandrules.xml"
 
 - type: guideEntry
   id: AntagRules
   name: guide-entry-rules-antag
   ruleEntry: false
   priority: 70
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/antagrules.xml"
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/antagrules.xml"
 
 - type: guideEntry
   id: SiliconRules
   name: guide-entry-rules-silicon
   ruleEntry: false
   priority: 80
-  text: "/ServerInfo/_Box/Guidebook/ServerRules/siliconrules.xml"
-# Box Change End
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/siliconrules.xml"
+# Dusk Change End
 
-# Box Change Start - Comment out WizDen rules
+# Dusk Change Start - Comment out WizDen rules
 # - type: guideEntry
 #   id: CoreRuleset
 #   name: guide-entry-rules-core-only
@@ -428,4 +428,4 @@
 #   name: guide-entry-rules-ban-durations
 #   ruleEntry: true
 #   text: "/ServerInfo/Guidebook/ServerRules/BanDurations.xml"
-# Box Change End
+# Dusk Change End

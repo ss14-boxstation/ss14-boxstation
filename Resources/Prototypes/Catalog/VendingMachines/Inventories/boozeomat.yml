@@ -4,18 +4,18 @@
     DrinkGlass: 20 #Kept glasses at top for ease to differentiate from booze.
     DrinkShotGlass: 10
     DrinkGlassCoupeShaped: 10
-    DrinkMug: 10 # Box Change: Add mugs (for coffee/tea/etc)
+    DrinkMug: 10 # Dusk Change: Add mugs (for coffee/tea/etc)
     DrinkVacuumFlask: 5
     DrinkFlaskBar: 5
     DrinkShaker: 5
     DrinkJigger: 5
     DrinkIceBucket: 2
     BarSpoon: 3
-    # Start Box Change: Add tea brewing equipment
+    # Start Dusk Change: Add tea brewing equipment
     Teaspoon: 3
     Kettle: 2
     DrinkTeapotEmpty: 2
-    # End Box Change
+    # End Dusk Change
     CustomDrinkJug: 2 #to allow for custom drinks in the soda/booze dispensers
     DrinkAbsintheBottleFull: 2
     DrinkAleBottleFull: 5
@@ -53,11 +53,11 @@
     DrinkSakeBottleFull: 3
     DrinkBeerCan: 5
     DrinkWineCan: 5
-    DrinkIPCACan: 5 # Box Change - Synthanol Drinks for IPCs
-    DrinkDisposableCup: 5 # Box Change: Disposable coffee cup from imp
+    DrinkIPCACan: 5 # Dusk Change - Synthanol Drinks for IPCs
+    DrinkDisposableCup: 5 # Dusk Change: Disposable coffee cup from imp
   contrabandInventory:
     ChemistryBottleEthanol: 3
-    ChemistryBottleSynthanol: 3 # Box Change - Ethanol for IPCs
+    ChemistryBottleSynthanol: 3 # Dusk Change - Ethanol for IPCs
     DrinkBottleOfNothingFull: 1
     DrinkPoisonWinebottleFull: 2
   # Harmony Change Start - Readd Emag interactions

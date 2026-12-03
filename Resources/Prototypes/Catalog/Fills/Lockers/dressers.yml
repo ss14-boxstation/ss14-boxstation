@@ -73,17 +73,17 @@
       storagebase: !type:AllSelector
         children:
         - id: ClothingHeadHatBeretHoS
-# Box Start - Comments out some items to make room for the bomber jacket
+# Dusk Change Start - Comments out some items to make room for the bomber jacket
 #       - id: ClothingHeadHatHoshat
 #       - id: ClothingMaskNeckGaiter
-# Box End - Comments out some items to make room for the bomber jacket
+# Dusk Change End - Comments out some items to make room for the bomber jacket
         - id: ClothingUniformJumpskirtHoSAlt
         - id: ClothingUniformJumpsuitHoSAlt
         - id: ClothingUniformJumpskirtHosFormal
         - id: ClothingUniformJumpsuitHosFormal
         - id: ClothingOuterWinterHoS
         - id: ClothingNeckCloakHos
-        - id: ClothingOuterCoatHosBomber #Box - Imp Bomber Jackets
+        - id: ClothingOuterCoatHosBomber #Dusk Change - Imp Bomber Jackets
 
 - type: entity
   id: DresserQuarterMasterFilled
@@ -131,4 +131,4 @@
         - id: ClothingHeadHatBeretWarden
         - id: ClothingUniformJumpskirtWarden
         - id: ClothingUniformJumpsuitWarden
-        - id: ClothingOuterCoatWardenBomber # Box Change - Imp Bomber Jacket
+        - id: ClothingOuterCoatWardenBomber # Dusk Change - Imp Bomber Jacket

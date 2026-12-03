@@ -19,14 +19,14 @@
   - type: SolutionContainerVisuals
     maxFillLevels: 1
     fillBaseName: teaspoon
-    inHandsMaxFillLevels: 0 # TODO: Add inHandsMaxFillLevels # Box Change: Uncomment and set to 0 to fix linter
+    inHandsMaxFillLevels: 0 # TODO: Add inHandsMaxFillLevels # Dusk Change: Uncomment and set to 0 to fix linter
     # inHandsFillBaseName: -fill-
   - type: SolutionContainerManager
     solutions:
       injector:
         maxVol: 1
   - type: Injector
-    # Start Box Change: Injector updates
+    # Start Dusk Change: Injector updates
     #injectOnly: false
     ignoreMobs: true
     ignoreClosed: false
@@ -38,7 +38,7 @@
     allowedModes:
     - DropperDrawMode
     - DropperInjectMode
-    # End Box Change
+    # End Dusk Change
   - type: StaticPrice
     price: 40
   - type: Tag

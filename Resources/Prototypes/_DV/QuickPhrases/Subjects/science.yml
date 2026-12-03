@@ -48,7 +48,7 @@
   parent: BaseScienceSubjectPhrase
   text: phrase-research-console
   
-# Start Box Change: We are not an epistemics fork
+# Start Dusk Change: We are not an epistemics fork
 # - type: quickPhrase
   # id: OraclePhrase
   # parent: BaseScienceSubjectPhrase
@@ -78,7 +78,7 @@
   # id: MindbreakPhase
   # parent: BaseScienceSubjectPhrase
   # text: phrase-mindbreak-phase
-# End Box Change
+# End Dusk Change
 
 - type: quickPhrase
   id: ProtolathePhrase

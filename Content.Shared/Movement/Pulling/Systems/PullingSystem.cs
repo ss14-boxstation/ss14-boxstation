@@ -15,8 +15,8 @@ using Content.Shared.Inventory.VirtualItem;
 using Content.Shared.Item;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Systems;
-using Content.Shared.MouseRotator; // Box Change: Rotate to face pulled entities
-using Content.Shared.Movement.Components; // Box Change: Rotate to face pulled entities
+using Content.Shared.MouseRotator; // Dusk Change: Rotate to face pulled entities
+using Content.Shared.Movement.Components; // Dusk Change: Rotate to face pulled entities
 using Content.Shared.Movement.Events;
 using Content.Shared.Movement.Pulling.Components;
 using Content.Shared.Movement.Pulling.Events;
@@ -55,10 +55,10 @@ public sealed class PullingSystem : EntitySystem
     [Dependency] private readonly HeldSpeedModifierSystem _clothingMoveSpeed = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedVirtualItemSystem _virtual = default!;
-    // Start Box Change: Rotate to face pulled entities
+    // Start Dusk Change: Rotate to face pulled entities
     [Dependency] private readonly RotateToFaceSystem _rotate = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
-    // End Box Change
+    // End Dusk Change
 
     public override void Initialize()
     {
@@ -76,7 +76,7 @@ public sealed class PullingSystem : EntitySystem
         SubscribeLocalEvent<PullableComponent, StopBeingPulledAlertEvent>(OnStopBeingPulledAlert);
         SubscribeLocalEvent<PullableComponent, GetInteractingEntitiesEvent>(OnGetInteractingEntities);
 
-        SubscribeLocalEvent<PullerComponent, PullStartedMessage>(OnStartPulling); // Box Change: Rotate to face pulled entities
+        SubscribeLocalEvent<PullerComponent, PullStartedMessage>(OnStartPulling); // Dusk Change: Rotate to face pulled entities
         SubscribeLocalEvent<PullerComponent, MobStateChangedEvent>(OnStateChanged, after: [typeof(MobThresholdSystem)]);
         SubscribeLocalEvent<PullerComponent, AfterAutoHandleStateEvent>(OnAfterState);
         SubscribeLocalEvent<PullerComponent, EntGotInsertedIntoContainerMessage>(OnPullerContainerInsert);
@@ -98,7 +98,7 @@ public sealed class PullingSystem : EntitySystem
             .Register<PullingSystem>();
     }
 
-    // Start Box Change: Rotate to face pulled entities
+    // Start Dusk Change: Rotate to face pulled entities
     public override void Update(float frameTime)
     {
         var pullingQuery = EntityQueryEnumerator<PullerComponent, ActivePullerComponent>();
@@ -139,7 +139,7 @@ public sealed class PullingSystem : EntitySystem
         ent.Comp.FaceTowards = ent.Comp.NeedsHands ? pulling.FaceTowards : false; // Hands-free pulling (i.e. lizard/scurret tail pull) always faces away.
 
     }
-    // End Box Change
+    // End Dusk Change
 
     private void OnTargetHandcuffed(Entity<ActivePullerComponent> ent, ref TargetHandcuffedEvent args)
     {
@@ -188,10 +188,10 @@ public sealed class PullingSystem : EntitySystem
             break;
         }
 
-        // Start Box Change: Rotate towards pulled entities
+        // Start Dusk Change: Rotate towards pulled entities
         if (!_timing.ApplyingState && !HasComp<MouseRotatorComponent>(uid))
             RemCompDeferred<NoRotateOnMoveComponent>(uid);
-        // End Box Change
+        // End Dusk Change
     }
 
     private void OnStateChanged(EntityUid uid, PullerComponent component, ref MobStateChangedEvent args)
@@ -226,12 +226,13 @@ public sealed class PullingSystem : EntitySystem
     private void OnAfterState(Entity<PullerComponent> ent, ref AfterAutoHandleStateEvent args)
     {
         if (ent.Comp.Pulling == null)
-        // Start Box Change: Ensure NoRotateOnMove is removed as well
+        // Start Dusk Change: Ensure NoRotateOnMove is removed as well
         {
             RemComp<ActivePullerComponent>(ent.Owner);
-            RemComp<NoRotateOnMoveComponent>(ent.Owner); // The bingle pit causes bingles to be stuck in NoRotate
+            if (!HasComp<MouseRotatorComponent>(ent.Owner))
+                RemComp<NoRotateOnMoveComponent>(ent.Owner); // The bingle pit causes bingles to be stuck in NoRotate
         }
-        // End Box Change
+        // End Dusk Change
         else
             EnsureComp<ActivePullerComponent>(ent.Owner);
     }

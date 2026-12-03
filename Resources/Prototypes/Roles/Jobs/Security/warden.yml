@@ -5,15 +5,15 @@
   playTimeTracker: JobWarden
   requirements:
     # Harmony start
-      # Box Change Start - Uncomments, sets to 6h
+      # Dusk Change Start - Uncomments, sets to 6h
     - !type:RoleTimeRequirement
       role: JobSecurityOfficer
       time: 6h
-      # Box Change End
+      # Dusk Change End
     # Harmony end
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 8h # Harmony: 10h -> 4h # Box - 4h > 8h
+      time: 8h # Harmony: 10h -> 4h # Dusk Change - 4h > 8h
   weight: 5
   startingGear: WardenGear
   icon: "JobIconWarden"
@@ -30,15 +30,20 @@
   - GenpopEnter
   - GenpopLeave
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Dusk Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  - !type:AddComponentSpecial
+    components:
+      - type: NoAntagConversion # Warden should not be valid for BB
+  # Dusk Change End
 
 - type: startingGear
   id: WardenGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
     id: WardenPDA
-    # ears: ClothingHeadsetWarden # Harmony # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetWarden # Harmony # Dusk Change: Headset moved to loadout option
     pocket1: WeaponDisabler # Harmony
   storage:
     back:

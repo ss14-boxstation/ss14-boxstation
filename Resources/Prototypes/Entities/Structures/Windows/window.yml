@@ -139,6 +139,7 @@
   - type: Tag
     tags:
       - Window
+      - DirectionalWindow # Dusk Change: Forky wall stains
   - type: MeleeSound
     soundGroups:
       Brute:

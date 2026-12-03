@@ -16,7 +16,7 @@
       required: True
       default: [ AllulaloEyesDefault ]
     enum.HumanoidVisualLayers.HeadTop:
-      limit: 2 # Box Change - 1 > 2
+      limit: 2 # Dusk Change - 1 > 2
       required: false
     enum.HumanoidVisualLayers.UndergarmentTop:
       limit: 1
@@ -199,7 +199,7 @@
     damage:
       types:
         Piercing: 4
-  # Start Box Change: De-solution refactor
+  # Start Dusk Change: De-solution refactor
   # - type: SolutionManager
     # solutions:
     # - SolutionVenomAllulalo
@@ -209,17 +209,17 @@
         reagents:
         - ReagentId: Ethanotoxin
           Quantity: 4 #you can bite someone four times. upped from two based on feedback
-  # End Box Change
+  # End Dusk Change
   - type: MeleeChemicalInjector
     solution: melee
-  # Start Box Change: De-solution refactor
+  # Start Dusk Change: De-solution refactor
   - type: SolutionRegeneration
     solution: melee
     generated:
       reagents:
       - ReagentId: Ethanotoxin
         Quantity: 0.05 #20 second cooldown between bites working full power
-  # End Box Change
+  # End Dusk Change
   - type: StaminaResistance
     damageCoefficient: 1.25 #takes the disabler/batong hits needed to stun from 4 > 3
   - type: Butcherable
@@ -245,7 +245,7 @@
     baseSprintSpeed: 5
   - type: UnableToWield
 
-# Start Box Change: De-solution refactor
+# Start Dusk Change: De-solution refactor
 # - type: entity
   # id: SolutionVenomAllulalo
   # categories: [ HideSpawnMenu ]
@@ -261,7 +261,7 @@
       # reagents:
       # - ReagentId: Ethanotoxin
         # Quantity: 0.05 #20 second cooldown between bites working full power
-# End Box Change
+# End Dusk Change
 
 - type: entity
   parent: OrganBase

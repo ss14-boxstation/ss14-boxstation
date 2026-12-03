@@ -1,5 +1,5 @@
 using System.Linq;
-using Content.Shared.Body.Systems; // Box Change: Blood change traits
+using Content.Shared.Body.Systems; // Dusk Change: Blood change traits
 using Content.Shared._DV.CCVars;
 using Content.Shared._DV.Traits;
 using Content.Shared._DV.Traits.Conditions;
@@ -9,11 +9,11 @@ using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Humanoid;
 using Content.Shared.Humanoid.Prototypes;
-using Content.Shared.Players.PlayTimeTracking; // Box Change: Playtime requirements
+using Content.Shared.Players.PlayTimeTracking; // Dusk Change: Playtime requirements
 using Content.Shared.Preferences;
 using Content.Shared.Roles;
 using Content.Shared.StatusEffectNew;
-using Content.Shared.Whitelist; // Box Change: Whitelist system
+using Content.Shared.Whitelist; // Dusk Change: Whitelist system
 using Robust.Shared.Configuration;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
@@ -31,14 +31,14 @@ public sealed class TraitSystem : EntitySystem
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly SharedHandsSystem _hands = default!;
     [Dependency] private readonly StatusEffectsSystem _statusEffects = default!;
-    [Dependency] private readonly ISharedPlaytimeManager _playtimeManager = default!; // Box Change: Playtime requirements
-    [Dependency] private readonly SharedBloodstreamSystem _bloodstream = default!; // Box Change: Bloodstream system for use in blood swap traits
-    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!; // Box Change: Whitelist system
+    [Dependency] private readonly ISharedPlaytimeManager _playtimeManager = default!; // Dusk Change: Playtime requirements
+    [Dependency] private readonly SharedBloodstreamSystem _bloodstream = default!; // Dusk Change: Bloodstream system for use in blood swap traits
+    [Dependency] private readonly EntityWhitelistSystem _whitelist = default!; // Dusk Change: Whitelist system
 
-    // Start Box Change: Disable global limits
+    // Start Dusk Change: Disable global limits
     //private int _maxTraitCount;
     //private int _maxTraitPoints;
-    // End Box Change
+    // End Dusk Change
 
     public override void Initialize()
     {
@@ -46,10 +46,10 @@ public sealed class TraitSystem : EntitySystem
 
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnPlayerSpawnComplete);
 
-        // Start Box Change: Disable global limits
+        // Start Dusk Change: Disable global limits
         //Subs.CVar(_config, DCCVars.MaxTraitCount, value => _maxTraitCount = value, true);
         //Subs.CVar(_config, DCCVars.MaxTraitPoints, value => _maxTraitPoints = value, true);
-        // End Box Change
+        // End Dusk Change
     }
 
     private void OnPlayerSpawnComplete(PlayerSpawnCompleteEvent args)
@@ -106,7 +106,7 @@ public sealed class TraitSystem : EntitySystem
         var traitCount = 0;
         var categoryTraitCounts = new Dictionary<ProtoId<TraitCategoryPrototype>, int>();
         var categoryPointTotals = new Dictionary<ProtoId<TraitCategoryPrototype>, int>();
-        var playtimes = session != null ? _playtimeManager.GetPlayTimes(session) : null; // Box Change: Playtime requirements
+        var playtimes = session != null ? _playtimeManager.GetPlayTimes(session) : null; // Dusk Change: Playtime requirements
 
         // Build condition context
         var conditionCtx = new TraitConditionContext
@@ -123,7 +123,7 @@ public sealed class TraitSystem : EntitySystem
             StatusEffects = _statusEffects,
             SelectedTraits = selectedTraits,
             PlayTimes = playtimes
-        }; // Box Change: Playtime requirements
+        }; // Dusk Change: Playtime requirements
 
         foreach (var traitId in selectedTraits)
         {
@@ -135,7 +135,7 @@ public sealed class TraitSystem : EntitySystem
 
             var rejectionReasons = new List<string>();
 
-            // Start Box Change: Disable global limits
+            // Start Dusk Change: Disable global limits
             // Check global trait count limit
             //if (traitCount >= _maxTraitCount)
             //{
@@ -153,7 +153,7 @@ public sealed class TraitSystem : EntitySystem
             //    disabledTraits[traitId] = rejectionReasons;
             //    continue;
             //}
-            // End Box Change
+            // End Dusk Change
 
             // Check category limits
             if (!ValidateCategoryLimits(trait, categoryTraitCounts, categoryPointTotals, rejectionReasons))
@@ -294,8 +294,8 @@ public sealed class TraitSystem : EntitySystem
             LogMan = _log,
             Transform = transform,
             StatusEffects = _statusEffects,
-            Bloodstream = _bloodstream, // Box Change: Bloodstream system for use in blood swap traits
-            Whitelist = _whitelist // Box Change: Whitelist system
+            Bloodstream = _bloodstream, // Dusk Change: Bloodstream system for use in blood swap traits
+            Whitelist = _whitelist // Dusk Change: Whitelist system
         };
 
         foreach (var effect in trait.Effects)

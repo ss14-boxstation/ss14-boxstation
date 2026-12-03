@@ -2,12 +2,12 @@
   parent: MobSpaceBasic
   id: MobBingle
   name: bingle
-  suffix: Basic, Box
+  suffix: Basic
   description: Bingle.
   components:
   # Visuals
   - type: Sprite
-    sprite: _Box/Mobs/Aliens/Bingles/binglerevamp.rsi # Points towards the revamped sprite
+    sprite: _Dusk/Mobs/Aliens/Bingles/binglerevamp.rsi # Points towards the revamped sprite
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
       state: alive
@@ -123,11 +123,11 @@
   parent: MobBingle
   id: MobBingleUpgraded
   name: bingler
-  suffix: Upgraded, Box
+  suffix: Upgraded
   description: More bingle per bingle.
   components:
   - type: Sprite
-    sprite: _Box/Mobs/Aliens/Bingles/binglerevamp_upgraded.rsi # Points towards the revamped sprite
+    sprite: _Dusk/Mobs/Aliens/Bingles/binglerevamp_upgraded.rsi # Points towards the revamped sprite
   - type: Bingle
     upgraded: true
   - type: MeleeWeapon
@@ -146,10 +146,10 @@
     damageModifierSet: BingleUpgraded
   - type: Insulated
     coefficient: 0
-  # Box Change Start - Comment out refactor code
+  # Dusk Change Start - Comment out refactor code
   # - type: Injurable
   #   damageContainer: Biological
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: MobBingleUpgraded

@@ -48,10 +48,10 @@ public sealed class VentCrittersRule : StationEventSystem<VentCrittersRuleCompon
             return;
 
         var nearest = beacon?.Comp?.Text!;
-        // Start Box Change: Don't send an announcement if StartAnnouncement is null
+        // Start Dusk Change: Don't send an announcement if StartAnnouncement is null
         if (Comp<StationEventComponent>(uid).StartAnnouncement != null)
             Comp<StationEventComponent>(uid).StartAnnouncement = Loc.GetString("station-event-vent-creatures-start-announcement-deltav", ("location", nearest));
-        // End Box Change
+        // End Dusk Change
         base.Added(uid, comp, gameRule, args);
     }
 

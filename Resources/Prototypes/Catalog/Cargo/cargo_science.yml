@@ -19,11 +19,11 @@
   group: market
 
 - type: cargoProduct
-  id: RandomXAEArtifact # Box Change - IMP XAE in name - Duo XenoArch
+  id: RandomXAEArtifact # Dusk Change - IMP XAE in name - Duo XenoArch
   icon:
     sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
     state: ano13
-  product: RandomXAEArtifactSpawner # Box Change - RandomArtifact > RandomXAEArtifact - Imp Duo XenoArch
+  product: RandomXAEArtifactSpawner # Dusk Change - RandomArtifact > RandomXAEArtifact - Imp Duo XenoArch
   cost: 2000
   category: cargoproduct-category-name-science
   group: market
