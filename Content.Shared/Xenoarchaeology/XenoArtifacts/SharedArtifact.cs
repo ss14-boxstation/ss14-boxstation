@@ -1,5 +1,5 @@
 using Robust.Shared.Serialization;
-using Content.Shared.Actions; // Box Change - #IMP - Duo XenoArch
+using Content.Shared.Actions; // Dusk Change - #IMP - Duo XenoArch
 
 namespace Content.Shared.Xenoarchaeology.XenoArtifacts;
 

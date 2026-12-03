@@ -1,7 +1,7 @@
 - type: entity
-  abstract: true # Box Change - PKA Expansion
+  abstract: true # Dusk Change - PKA Expansion
   name: proto-kinetic accelerator
-  id: WizDenWeaponProtoKineticAccelerator # Box Change - WeaponProtoKineticAccelerator > WizDenWeaponProtoKineticAccelerator - ID Snipe for PKA Expansion
+  id: WizDenWeaponProtoKineticAccelerator # Dusk Change - WeaponProtoKineticAccelerator > WizDenWeaponProtoKineticAccelerator - ID Snipe for PKA Expansion
   parent: [WeaponProtoKineticAcceleratorBase, BaseCargoContraband]
   description: Fires low-damage kinetic bolts at a short range.
   components:

@@ -101,7 +101,7 @@
 #      - MagazinePistol
 #      - MagazinePistol
 
-#Start Box Change - Comments out extended announcement rule
+#Start Dusk Change - Comments out extended announcement rule
 #- type: entity
 #  parent: BaseStationEventShortDelay
 #  id: ExtendedHarmonyAnnouncement
@@ -113,7 +113,7 @@
 #      path: /Audio/_Harmony/Announcements/attention_alt.ogg
 #    duration: 1500 # 25 mins
 #  - type: EmptyRule
-#End Box Change - comments out extended announcement rule
+#End Dusk Change - comments out extended announcement rule
 
 - type: entity
   parent: BaseGameRule

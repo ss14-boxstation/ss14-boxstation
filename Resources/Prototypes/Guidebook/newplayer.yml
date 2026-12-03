@@ -26,7 +26,7 @@
   children:
   - YourFirstCharacter
   - Species
-  - Records # Box Change - CD records
+  - Records # Dusk Change - CD records
 
 - type: guideEntry
   id: YourFirstCharacter

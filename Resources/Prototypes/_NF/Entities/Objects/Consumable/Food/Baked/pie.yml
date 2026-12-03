@@ -23,10 +23,10 @@
           Quantity: 6
         - ReagentId: Vitamin
           Quantity: 4
-        # Start Box Change: Kill flavorol
+        # Start Dusk Change: Kill flavorol
         #- ReagentId: Flavorol
         #  Quantity: 3
-        # End Box Change
+        # End Dusk Change
   - type: SliceableFood
     slice: FoodPieAppleHoneySlice
   - type: Tag

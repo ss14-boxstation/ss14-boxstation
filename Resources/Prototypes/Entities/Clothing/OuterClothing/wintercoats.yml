@@ -30,10 +30,10 @@
         reagents:
         - ReagentId: Fiber
           Quantity: 30
-      # Start Box Change: Forky clothing stains
+      # Start Dusk Change: Forky clothing stains
       stain:
         maxVol: 5
-      # End Box Change
+      # End Dusk Change
   - type: Tag
     tags:
     - ClothMade
@@ -909,7 +909,7 @@
     clothingVisuals:
       outerClothing:
       - state: coatybits-equipped-OUTERCLOTHING
-        color: "#3f3f3f" # Box Change: imp, "#1d1d1d" -> "#3f3f3f" for consistency
+        color: "#3f3f3f" # Dusk Change: imp, "#1d1d1d" -> "#3f3f3f" for consistency
       - state: winterbits-equipped-OUTERCLOTHING
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadHatHoodWinterColorBlack

@@ -3,163 +3,163 @@
   id: HarmonyRaisedByArachnids
   name: trait-raisedbyarachnids-name
   description: trait-raisedbyarachnids-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechVerb: Arachnid
       speechSounds: Arachnid
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: spider
 
 - type: trait
   id: HarmonyRaisedByDiona
   name: trait-raisedbydiona-name
   description: trait-raisedbydiona-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Alto
       speechVerb: Plant
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: diona
 
 - type: trait
   id: HarmonyRaisedByDwarfs
   name: trait-raisedbydwarfs-name
   description: trait-raisedbydwarfs-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Bass
       speechVerb: Default
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: default
 
 - type: trait
   id: HarmonyRaisedByHumans
   name: trait-raisedbyhumans-name
   description: trait-raisedbyhumans-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Alto
       speechVerb: Default
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: default
 
 - type: trait
   id: HarmonyRaisedByMoths
   name: trait-raisedbymoths-name
   description: trait-raisedbymoths-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Alto
       speechVerb: Moth
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: moth
 
 - type: trait
   id: HarmonyRaisedByReptilians
   name: trait-raisedbyreptilians-name
   description: trait-raisedbyreptilians-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Lizard
       speechVerb: Reptilian
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: lizard
 
 - type: trait
   id: HarmonyRaisedBySlimes
   name: trait-raisedbyslimes-name
   description: trait-raisedbyslimes-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechVerb: Slime
       speechSounds: Slime
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: slime
 
 - type: trait
   id: HarmonyRaisedByVox
   name: trait-raisedbyvox-name
   description: trait-raisedbyvox-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechVerb: Vox
       speechSounds: Vox
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: vox
 
 - type: trait
   id: HarmonyIlleism
   name: trait-illeism-name
   description: trait-illeism-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   category: Accents
   cost: 0
   effects:
   - !type:AddCompsEffect
     components:
     - type: IlleismAccent
-  # End Box Change
+  # End Dusk Change
 
 # Full speech and vocal replacement traits
 - type: trait
   id: HarmonyArachnidVocals
   name: trait-arachnidvocals-name
   description: trait-arachnidvocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechVerb: Arachnid
       speechSounds: Arachnid
@@ -169,20 +169,20 @@
         Male: UnisexArachnid
         Female: UnisexArachnid
         Unsexed: UnisexArachnid
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: spider
 
 - type: trait
   id: HarmonyDionaVocals
   name: trait-dionavocals-name
   description: trait-dionavocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Alto
       speechVerb: Plant
@@ -191,20 +191,20 @@
         Male: UnisexDiona
         Female: UnisexDiona
         Unsexed: UnisexDiona
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: diona
 
 - type: trait
   id: HarmonyDwarfVocals
   name: trait-dwarfvocals-name
   description: trait-dwarfvocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Bass
       speechVerb: Default
@@ -215,20 +215,20 @@
         Male: UnisexDwarf
         Female: FemaleDwarf
         Unsexed: UnisexDwarf
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: default
 
 - type: trait
   id: HarmonyHumanVocals
   name: trait-humanvocals-name
   description: trait-humanvocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechSounds: Alto
       speechVerb: Default
@@ -237,20 +237,20 @@
         Male: MaleHuman
         Female: FemaleHuman
         Unsexed: MaleHuman
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: default
 
 - type: trait
   id: HarmonyMothsVocals
   name: trait-mothvocals-name
   description: trait-mothvocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: MothAccent
     - type: Speech
       speechSounds: Alto
@@ -261,20 +261,20 @@
         Male: UnisexMoth
         Female: UnisexMoth
         Unsexed: UnisexMoth
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: moth
 
 - type: trait
   id: HarmonyReptilianVocals
   name: trait-reptilianvocals-name
   description: trait-reptilianvocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: LizardAccent
     - type: Speech
       speechSounds: Lizard
@@ -284,20 +284,20 @@
         Male: MaleReptilian
         Female: FemaleReptilian
         Unsexed: MaleReptilian
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: lizard
 
 - type: trait
   id: HarmonySlimeVocals
   name: trait-slimevocals-name
   description: trait-slimevocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechVerb: Slime
       speechSounds: Slime
@@ -307,20 +307,20 @@
         Male: MaleSlime
         Female: FemaleSlime
         Unsexed: MaleSlime
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: slime
 
 - type: trait
   id: HarmonyVoxVocals
   name: trait-voxvocals-name
   description: trait-voxvocals-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   cost: 0
   category: Vocal
   effects:
   - !type:OverrideCompsEffect
     components:
-  # End Box Change
+  # End Dusk Change
     - type: Speech
       speechVerb: Vox
       speechSounds: Vox
@@ -329,31 +329,31 @@
         Male: UnisexVox
         Female: UnisexVox
         Unsexed: UnisexVox
-    - type: TypingIndicator # Box Change - Typing Indicator on vocal traits
+    - type: TypingIndicator # Dusk Change - Typing Indicator on vocal traits
       proto: vox
 
 - type: trait
   id: IrishAccent
   name: trait-irish-name
   description: trait-irish-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   category: Accents
   cost: 0
   effects:
   - !type:AddCompsEffect
     components:
     - type: IrishAccent
-  # End Box Change
+  # End Dusk Change
 
 - type: trait
   id: ScandinavianAccent
   name: trait-scandinavian-name
   description: trait-scandinavian-desc
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   category: Accents
   cost: 0
   effects:
   - !type:AddCompsEffect
     components:
     - type: ScandinavianAccent
-  # End Box Change
+  # End Dusk Change

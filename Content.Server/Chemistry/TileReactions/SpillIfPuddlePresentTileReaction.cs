@@ -19,7 +19,7 @@ namespace Content.Server.Chemistry.TileReactions
             List<ReagentData>? data)
         {
             var spillSystem = entityManager.System<PuddleSystem>();
-            if (!spillSystem.TryGetPuddle(tile, out _, false)) // Box Change: Don't ignore footprints
+            if (!spillSystem.TryGetPuddle(tile, out _, false)) // Dusk Change: Don't ignore footprints
                 return FixedPoint2.Zero;
 
             return spillSystem.TrySpillAt(tile, new Solution(reagent.ID, reactVolume, data), out _, sound: false, tileReact: false)

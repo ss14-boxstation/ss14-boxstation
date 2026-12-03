@@ -37,7 +37,7 @@
     - map: [ "gloves" ]
     - map: [ "shoes" ]
     # - map: [ "ears" ] # Harmony Change: Moves ears over facialhair and headside
-    # - map: [ "eyes" ] # Box Change: Moves eyes over facialhair
+    # - map: [ "eyes" ] # Dusk Change: Moves eyes over facialhair
     # - map: [ "belt" ] # Harmony Change: Moves Belt back over outerclothing
     - map: [ "id" ]
     - map: [ "outerClothing" ]
@@ -49,7 +49,7 @@
     # Stuff that goes in front of equipment
     - map: [ "enum.HumanoidVisualLayers.SnoutCover" ]
     - map: [ "enum.HumanoidVisualLayers.FacialHair" ]
-    - map: [ "eyes" ] # Box Change: Moves eyes over facialhair but behind hair
+    - map: [ "eyes" ] # Dusk Change: Moves eyes over facialhair but behind hair
     - map: [ "enum.HumanoidVisualLayers.Hair" ]
     - map: [ "enum.HumanoidVisualLayers.HeadSide" ]
     - map: [ "enum.HumanoidVisualLayers.HeadTop" ]
@@ -70,14 +70,14 @@
       state: body-overlay-2
       visible: false
 
-    # Start Box Change: Harpy stuff
+    # Start Dusk Change: Harpy stuff
     - map: [ "enum.HumanoidVisualLayers.RArmExtension" ]
     - map: [ "enum.HumanoidVisualLayers.LArmExtension" ]
     - map: [ enum.InstrumentVisuals.Layer ]
       sprite: _DV/Effects/harpysinger.rsi
       state: singing_music_notes
       visible: false
-    # End Box Change
+    # End Dusk Change
 
 - type: entity
   id: BaseSpeciesAppearance

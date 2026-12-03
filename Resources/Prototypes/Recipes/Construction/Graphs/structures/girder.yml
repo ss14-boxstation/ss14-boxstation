@@ -264,7 +264,7 @@
             - tool: Prying
               doAfter: 5
               
-    # Start Box Change: Anomaly meat wall (requires more effort to deconstruct)
+    # Start Dusk Change: Anomaly meat wall (requires more effort to deconstruct)
     - node: meatWallAnomaly
       entity: WallMeatAnomaly
       edges:
@@ -284,7 +284,7 @@
               doAfter: 5
             - tool: Prying
               doAfter: 5
-    # End Box Change
+    # End Dusk Change
 
     - node: reinforcedGirder
       entity: ReinforcedGirder

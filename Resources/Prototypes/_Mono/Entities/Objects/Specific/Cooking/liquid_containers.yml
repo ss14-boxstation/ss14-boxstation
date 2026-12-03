@@ -38,19 +38,19 @@
     price: 25
 
 - type: entity
-  parent: DrinkTeapot # Box Change: DrinkGlassBase -> DrinkTeapot
+  parent: DrinkTeapot # Dusk Change: DrinkGlassBase -> DrinkTeapot
   id: DrinkTeapotEmpty
-  # Start Box Change: Don't redefine name now that we're parenting from the normal teapot
+  # Start Dusk Change: Don't redefine name now that we're parenting from the normal teapot
   #name: teapot
   #description: An elegant teapot. It simply oozes class.
-  # End Box Change
+  # End Dusk Change
   suffix: Empty
   components:
-  # Start Box Change: Remove sprite definition, override solutions
+  # Start Dusk Change: Remove sprite definition, override solutions
   #- type: Sprite
   #  sprite: Objects/Consumable/Drinks/teapot.rsi
   - type: SolutionContainerManager
     solutions:
       drink:
         maxVol: 100
-  # End Box Change
+  # End Dusk Change

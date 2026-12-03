@@ -39,14 +39,14 @@
   parent: BaseCrewSpeciesPhrase
   text: species-name-vulpkanin
 
-# Start Box Change: No.
+# Start Dusk Change: No.
 #- type: quickPhrase
 #  id: SpeciesFelinidPhrase
 #  parent: BaseCrewSpeciesPhrase
 #  text: species-name-felinid
-# End Box Change
+# End Dusk Change
 
-# Start Box Change: We don't have these at the moment
+# Start Dusk Change: We don't have these at the moment
 #- type: quickPhrase
 #  id: SpeciesHarpyPhrase
 #  parent: BaseCrewSpeciesPhrase
@@ -56,7 +56,7 @@
 #  id: SpeciesOniPhrase
 #  parent: BaseCrewSpeciesPhrase
 #  text: species-name-oni
-# End Box Change
+# End Dusk Change
 
 - type: quickPhrase
   id: SpeciesSkeletonPhrase

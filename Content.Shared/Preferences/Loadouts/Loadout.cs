@@ -12,7 +12,7 @@ public sealed partial class Loadout : IEquatable<Loadout>
     [DataField]
     public ProtoId<LoadoutPrototype> Prototype;
 
-    // Start Box Change: Floofstation item metadata
+    // Start Dusk Change: Floofstation item metadata
     /// <summary>
     ///     Metadata overrides for the entity. Color is hex-encoded.
     /// </summary>
@@ -29,16 +29,16 @@ public sealed partial class Loadout : IEquatable<Loadout>
         NameOverride = copy.NameOverride;
         DescriptionOverride = copy.DescriptionOverride;
     }
-    //  End Box Change
+    //  End Dusk Change
 
     public bool Equals(Loadout? other)
     {
         if (ReferenceEquals(null, other)) return false;
         if (ReferenceEquals(this, other)) return true;
-        // Start Box Change: Floofstation item metadata
+        // Start Dusk Change: Floofstation item metadata
         if (NameOverride != other.NameOverride) return false;
         if (DescriptionOverride != other.DescriptionOverride) return false;
-        // End Box Change
+        // End Dusk Change
         return Prototype.Equals(other.Prototype);
     }
 
@@ -49,9 +49,9 @@ public sealed partial class Loadout : IEquatable<Loadout>
 
     public override int GetHashCode()
     {
-        // Start Box Change: Floofstation item metadata
+        // Start Dusk Change: Floofstation item metadata
         //return Prototype.GetHashCode();
         return HashCode.Combine(Prototype.GetHashCode(), NameOverride?.GetHashCode() ?? 0, DescriptionOverride?.GetHashCode() ?? 0);
-        //End Box Change
+        //End Dusk Change
     }
 }

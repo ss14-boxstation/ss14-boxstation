@@ -9,7 +9,7 @@ namespace Content.Shared.Weapons.Ranged.Upgrades.Components;
 [RegisterComponent, NetworkedComponent, Access(typeof(GunUpgradeSystem))]
 public sealed partial class GunUpgradeDamageComponent : Component
 {
-// Box Change Start - Move to coefficient
+// Dusk Change Start - Move to coefficient
     // /// <summary>
     // /// Additional damage added onto the projectile's base damage.
     // /// </summary>
@@ -22,5 +22,5 @@ public sealed partial class GunUpgradeDamageComponent : Component
     /// </summary>
     [DataField]
     public float DamageCoefficient = 0.5f; // Could this be replaced with a coefficient per damage type?
-// Box Change End
+// Dusk Change End
 }

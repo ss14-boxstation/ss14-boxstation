@@ -3,10 +3,10 @@ using Content.Shared.Chat.Prototypes;
 using Content.Shared.Speech;
 using Robust.Shared.Audio;
 using Robust.Shared.Random;
-// Start Box Change: Emote sound muting
+// Start Dusk Change: Emote sound muting
 using Robust.Shared.Player;
-using Content.Shared._Box.Audio;
-// End Box Change
+using Content.Shared._Dusk.Audio;
+// End Dusk Change
 
 namespace Content.Shared.Chat;
 
@@ -14,7 +14,7 @@ public abstract partial class SharedChatSystem
 {
     private FrozenDictionary<string, EmotePrototype> _wordEmoteDict = FrozenDictionary<string, EmotePrototype>.Empty;
 
-    [Dependency] private readonly SpeciesMutingSystem _speciesMutingSystem = default!; // Box Change: Emote sound muting
+    [Dependency] private readonly SpeciesMutingSystem _speciesMutingSystem = default!; // Dusk Change: Emote sound muting
 
     private void CacheEmotes()
     {
@@ -162,14 +162,14 @@ public abstract partial class SharedChatSystem
 
         // optional override params > general params for all sounds in set > individual sound params
         var param = audioParams ?? proto.GeneralParams ?? sound.Params;
-        // Start Box Change: Emote sound muting
+        // Start Dusk Change: Emote sound muting
         // _audio.PlayPvs(sound, uid, param);
         var filter = Filter.Pvs(uid).RemoveWhere(s => !_speciesMutingSystem.ShouldPlayEmote(uid, s));
         if (filter.Count == 0)
             return false;
 
         _audio.PlayEntity(sound, filter, uid, true, param);
-        // End Box Change
+        // End Dusk Change
         return true;
     }
     /// <summary>

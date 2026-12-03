@@ -1,2 +1,2 @@
-# Box Change - Hitman > Contract Killer
+# Dusk Change - Hitman > Contract Killer
 role-subtype-hitman = Contract Killer

@@ -44,7 +44,7 @@ public abstract partial class SharedStaminaSystem : EntitySystem
     [Dependency] private readonly SharedColorFlashEffectSystem _color = default!;
     [Dependency] private readonly StatusEffectsSystem _status = default!;
     [Dependency] protected readonly SharedStunSystem StunSystem = default!;
-    [Dependency] private readonly MovementSpeedModifierSystem _movement = default!; // Box Change: EE - Harpy Flight
+    [Dependency] private readonly MovementSpeedModifierSystem _movement = default!; // Dusk Change: EE - Harpy Flight
 
     /// <summary>
     /// How much of a buffer is there between the stun duration and when stuns can be re-applied.
@@ -264,7 +264,7 @@ public abstract partial class SharedStaminaSystem : EntitySystem
 
     public void TakeStaminaDamage(EntityUid uid, float value, StaminaComponent? component = null,
         EntityUid? source = null, EntityUid? with = null, bool visual = true, SoundSpecifier? sound = null, bool ignoreResist = false,
-        bool? allowsSlowdown = true) // Box Change: EE - Harpy Flight
+        bool? allowsSlowdown = true) // Dusk Change: EE - Harpy Flight
     {
         if (!Resolve(uid, ref component, false))
             return;
@@ -282,10 +282,10 @@ public abstract partial class SharedStaminaSystem : EntitySystem
 
         value = UniversalStaminaDamageModifier * value;
 
-        // Start Box Change: EE - Harpy Flight
-        if (allowsSlowdown == true) 
+        // Start Dusk Change: EE - Harpy Flight
+        if (allowsSlowdown == true)
             _movement.RefreshMovementSpeedModifiers(uid);
-        // End Box Change
+        // End Dusk Change
 
         // Have we already reached the point of max stamina damage?
         if (component.Critical)
@@ -366,13 +366,13 @@ public abstract partial class SharedStaminaSystem : EntitySystem
         {
             // Just in case we have active but not stamina we'll check and account for it.
             if (!stamQuery.TryGetComponent(uid, out var comp) ||
-                comp.StaminaDamage <= 0f && !comp.Critical && comp.ActiveDrains.Count == 0) // Box Change: EE - Harpy Flight
+                comp.StaminaDamage <= 0f && !comp.Critical && comp.ActiveDrains.Count == 0) // Dusk Change: EE - Harpy Flight
             {
                 RemComp<ActiveStaminaComponent>(uid);
                 continue;
             }
 
-            // Start Box Change: EE - Harpy Flight
+            // Start Dusk Change: EE - Harpy Flight
             if (comp.ActiveDrains.Count > 0)
                 foreach (var (source, (drainRate, modifiesSpeed)) in comp.ActiveDrains)
                     TakeStaminaDamage(uid,
@@ -381,7 +381,7 @@ public abstract partial class SharedStaminaSystem : EntitySystem
                     source: source,
                     visual: false,
                     allowsSlowdown: modifiesSpeed);
-            // End Box Change
+            // End Dusk Change
 
             // Shouldn't need to consider paused time as we're only iterating non-paused stamina components.
             var nextUpdate = comp.NextUpdate;
@@ -395,7 +395,7 @@ public abstract partial class SharedStaminaSystem : EntitySystem
 
             comp.NextUpdate += TimeSpan.FromSeconds(1f);
 
-            if (comp.ActiveDrains.Count == 0) // Box Change: EE - Harpy Flight
+            if (comp.ActiveDrains.Count == 0) // Dusk Change: EE - Harpy Flight
                 TakeStaminaDamage(
                     uid,
                     comp.AfterCritical ? -comp.Decay * comp.AfterCritDecayMultiplier : -comp.Decay, // Recover faster after crit

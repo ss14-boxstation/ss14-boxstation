@@ -7,10 +7,10 @@
     FoodBreadBun: 1
   reagents:
     Honey: 5
-  # Start Box Change: Remove Frontier recipeType field
+  # Start Dusk Change: Remove Frontier recipeType field
   #recipeType:
   #- Oven
-  # End Box Change
+  # End Dusk Change
 
 - type: microwaveMealRecipe
   id: RecipeHoneyChallah
@@ -22,10 +22,10 @@
     PoppySeeds: 1
   reagents:
     Honey: 10
-  # Start Box Change: Remove Frontier recipeType field
+  # Start Dusk Change: Remove Frontier recipeType field
   #recipeType:
   #- Oven
-  # End Box Change
+  # End Dusk Change
 
 - type: microwaveMealRecipe
   id: RecipeGlazedHam
@@ -37,10 +37,10 @@
   reagents:
     Honey: 10
     TableSalt: 5
-  # Start Box Change: Remove Frontier recipeType field
+  # Start Dusk Change: Remove Frontier recipeType field
   #recipeType:
   #- Oven
-  # End Box Change
+  # End Dusk Change
 
 - type: microwaveMealRecipe
   id: RecipeAppleHoneyDutchBaby
@@ -54,10 +54,10 @@
   reagents:
     Honey: 10
     Oats: 10
-  # Start Box Change: Remove Frontier recipeType field
+  # Start Dusk Change: Remove Frontier recipeType field
   #recipeType:
   #- Oven
-  # End Box Change
+  # End Dusk Change
 
 - type: microwaveMealRecipe
   id: RecipeAppleStrudelBite
@@ -70,7 +70,7 @@
     FoodButterSlice: 1
   reagents:
     Honey: 5
-  # Start Box Change: Remove Frontier recipeType field
+  # Start Dusk Change: Remove Frontier recipeType field
   #recipeType:
   #- Oven
-  # End Box Change
+  # End Dusk Change

@@ -184,7 +184,7 @@
       - DiscreteHealthAnalyzer
       - SurgeryTool
       - Dropper
-      - IPCTopical # Box Change - Allow IPC Topicals into medical belts
+      - IPCTopical # Dusk Change - Allow IPC Topicals into medical belts
       components:
       - Injector
       - Pill

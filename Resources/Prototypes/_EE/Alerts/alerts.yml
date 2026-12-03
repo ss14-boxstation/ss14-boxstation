@@ -1,4 +1,4 @@
-# starcup: temporary, kill once rewritten # Box: If we can fix this later, We Should (probably)
+# starcup: temporary, kill once rewritten # Dusk Change - If we can fix this later, We Should (probably)
 - type: alert
   parent: BorgBattery
   id: IpcBattery

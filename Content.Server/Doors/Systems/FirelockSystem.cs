@@ -62,7 +62,7 @@ namespace Content.Server.Doors.Systems
                 if (door.State != DoorState.Closed
                     && door.State != DoorState.Welded
                     && door.State != DoorState.Denying
-                    && door.State != DoorState.Open) // Box Change: Forky reagent fires
+                    && door.State != DoorState.Open) // Dusk Change: Forky reagent fires
                 {
                     continue;
                 }
@@ -71,7 +71,7 @@ namespace Content.Server.Doors.Systems
                     && xformQuery.TryGetComponent(uid, out var xform)
                     && appearanceQuery.TryGetComponent(uid, out var appearance))
                 {
-                    // Start Box Change: Forky reagent fires
+                    // Start Dusk Change: Forky reagent fires
                     //var (pressure, fire) = CheckPressureAndFire(uid, firelock, xform, airtight, airtightQuery);
                     //_appearance.SetData(uid, DoorVisuals.ClosedLights, fire || pressure, appearance);
                     //firelock.Temperature = fire;
@@ -105,7 +105,7 @@ namespace Content.Server.Doors.Systems
                         {
                             _pointLight.SetEnabled(uid, fire | pressure, pointLight);
                         }
-                    // End Box Change
+                    // End Dusk Change
                     }
                 }
             }
@@ -144,12 +144,12 @@ namespace Content.Server.Doors.Systems
         TransformComponent xform,
         AirtightComponent airtight,
         EntityQuery<AirtightComponent> airtightQuery,
-        bool checkEvenIfOpen = false) // Box Change: Forky reagent fires
+        bool checkEvenIfOpen = false) // Dusk Change: Forky reagent fires
         { 
-            // Start Box Change: Forky reagent fires
+            // Start Dusk Change: Forky reagent fires
             //if (!airtight.AirBlocked)
             if (!checkEvenIfOpen && !airtight.AirBlocked)
-            // End Box Change
+            // End Dusk Change
                 return (false, false);
 
             if (TryComp(uid, out DockingComponent? dock) && dock.Docked)
@@ -158,7 +158,7 @@ namespace Content.Server.Doors.Systems
                 return (false, false);
             }
 
-            // Start Box Change: Forky reagent fires
+            // Start Dusk Change: Forky reagent fires
             //if (!HasComp<GridAtmosphereComponent>(xform.ParentUid))
             //    return (false, false);
             if (!HasComp<GridAtmosphereComponent>(xform.ParentUid) ||
@@ -167,7 +167,7 @@ namespace Content.Server.Doors.Systems
             {
                 return (false, false);
             }
-            // End Box Change
+            // End Dusk Change
 
             var grid = Comp<MapGridComponent>(xform.ParentUid);
             var pos = _mapping.CoordinatesToTile(xform.ParentUid, grid, xform.Coordinates);

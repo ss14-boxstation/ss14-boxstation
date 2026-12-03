@@ -1,5 +1,5 @@
 using System.Numerics;
-using Content.Shared._CD.Records; // Box Change - Character Records
+using Content.Shared._CD.Records; // Dusk Change - Character Records
 using Content.Shared.Humanoid.Markings;
 using Content.Shared.Humanoid.Prototypes;
 using Content.Shared.Preferences;
@@ -9,7 +9,7 @@ using Content.Shared.Traits;
 using Robust.Shared.Enums;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
-using Content.Shared._DV.Traits; // Box Change: DV trait menu
+using Content.Shared._DV.Traits; // Dusk Change: DV trait menu
 
 namespace Content.Shared.Humanoid;
 
@@ -81,12 +81,12 @@ public sealed partial class HumanoidCharacterProfileV1
     [DataField]
     public PreferenceUnavailableMode PreferenceUnavailable;
 
-    [DataField("cosmaticDriftCharacterRecords")] // Box Change - Character Records
+    [DataField("cosmaticDriftCharacterRecords")] // Dusk Change - Character Records
     public PlayerProvidedCharacterRecords? PlayerProvidedCharacterRecords;
 
     public HumanoidCharacterProfile ToV2()
     {
-        return new(Name, FlavorText, Species, Age, Sex, Gender, Appearance.ToV2(Species), SpawnPriority, JobPriorities, PreferenceUnavailable, AntagPreferences, TraitPreferences, Loadouts, PlayerProvidedCharacterRecords); // Box Change - Character Records
+        return new(Name, FlavorText, Species, Age, Sex, Gender, Appearance.ToV2(Species), SpawnPriority, JobPriorities, PreferenceUnavailable, AntagPreferences, TraitPreferences, Loadouts, PlayerProvidedCharacterRecords); // Dusk Change - Character Records
     }
 }
 

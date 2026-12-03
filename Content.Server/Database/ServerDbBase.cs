@@ -20,11 +20,11 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Manager;
 using Robust.Shared.Utility;
 
-// Start Box Change - CD: imports
+// Start Dusk Change - CD: imports
 using Content.Server._CD.Records;
 using Content.Shared._CD.Records;
-// End Box Change
-using Content.Shared._DV.Traits; // Box Change: DV - Traits
+// End Dusk Change
+using Content.Shared._DV.Traits; // Dusk Change: DV - Traits
 
 namespace Content.Server.Database
 {
@@ -53,11 +53,11 @@ namespace Content.Server.Database
                 .Include(p => p.Profiles).ThenInclude(h => h.Jobs)
                 .Include(p => p.Profiles).ThenInclude(h => h.Antags)
                 .Include(p => p.Profiles).ThenInclude(h => h.Traits)
-                // Start Box Change - CD: Store CD info
+                // Start Dusk Change - CD: Store CD info
                 .Include(p => p.Profiles)
                     .ThenInclude(h => h.CDProfile)
                     .ThenInclude(cd => cd != null ? cd.CharacterRecordEntries : null)
-                // End Box Change
+                // End Dusk Change
                 .Include(p => p.Profiles)
                     .ThenInclude(h => h.Loadouts)
                     .ThenInclude(l => l.Groups)
@@ -271,7 +271,7 @@ namespace Content.Server.Database
                 humanoid.TraitPreferences
                         .Select(t => new Trait {TraitName = t})
             );
-            // Start Box Change - CD: CD Character Data
+            // Start Dusk Change - CD: CD Character Data
             profile.CDProfile ??= new CDModel.CDProfile();
             // There are JsonIgnore annotations to ensure that entries are not stored as JSON.
             profile.CDProfile.CharacterRecords = JsonSerializer.SerializeToDocument(humanoid.CDCharacterRecords ?? PlayerProvidedCharacterRecords.DefaultRecords());
@@ -280,7 +280,7 @@ namespace Content.Server.Database
                 profile.CDProfile.CharacterRecordEntries.Clear();
                 profile.CDProfile.CharacterRecordEntries.AddRange(RecordsSerialization.GetEntries(humanoid.CDCharacterRecords));
             }
-            // End Box Change
+            // End Dusk Change
 
             profile.Loadouts.Clear();
 
@@ -304,10 +304,10 @@ namespace Content.Server.Database
                         profileGroup.Loadouts.Add(new ProfileLoadout()
                         {
                             LoadoutName = loadout.Prototype,
-                            // Start Box Change: Floof item metadata
+                            // Start Dusk Change: Floof item metadata
                             NameOverride = loadout.NameOverride, // Floofstation
                             DescriptionOverride = loadout.DescriptionOverride, // Floofstation
-                            // End Box Change
+                            // End Dusk Change
                         });
                     }
 

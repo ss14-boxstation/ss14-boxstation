@@ -15,7 +15,7 @@
   sprites:
   - sprite: _MACRO/Mobs/Customization/Allulalo/chest.rsi
     state: allulaloChestHeartMonitor
-  shaders: # Box Change - Enable Unshaded
+  shaders: # Dusk Change - Enable Unshaded
     allulaloChestHeartMonitor: unshaded
 
 # Head
@@ -80,7 +80,7 @@
     state: allulaloEyesUnshadedLeft
   - sprite: _MACRO/Mobs/Customization/Allulalo/eyes.rsi
     state: allulaloEyesUnshadedRight
-  shaders: # Box Change - Enable Unshaded
+  shaders: # Dusk Change - Enable Unshaded
     allulaloEyesUnshadedLeft: unshaded
     allulaloEyesUnshadedRight: unshaded
 

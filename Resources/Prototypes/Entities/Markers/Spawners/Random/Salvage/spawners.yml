@@ -411,7 +411,7 @@
       children:
       - id: MobCarpSalvage
         weight: 2
-    #Box Change Start - Removes landmines from spawning pool
+    #Dusk Change Start - Removes landmines from spawning pool
     #  - !type:AllSelector
     #    weight: 1
     #    children:
@@ -419,13 +419,13 @@
     #    - !type:NestedSelector # what's that thing underneath the scrap?
     #      prob: 0.33
     #      tableId: SalvageScrapSpawnerCommon
-    #Box Change End - Removes landmines from spawning pool
+    #Dusk Change End - Removes landmines from spawning pool
     - !type:GroupSelector # scary monsters
       weight: 5
       children:
       - !type:AllSelector
         children:
-        # Box Change Start - begin starcup: expanded carp and sharkminnows
+        # Dusk Change Start - begin starcup: expanded carp and sharkminnows
         - !type:GroupSelector
           children:
           - id: MobSharkSalvage
@@ -447,7 +447,7 @@
         # - id: MobSharkSalvage
         # - id: MobCarpSalvage
         #   amount: 2
-        # Box Change End - end starcup: expanded carp and sharkminnows
+        # Dusk Change End - end starcup: expanded carp and sharkminnows
         - !type:NestedSelector
           rolls: 1, 3
           tableId: SalvageTreasureSpawnerValuable

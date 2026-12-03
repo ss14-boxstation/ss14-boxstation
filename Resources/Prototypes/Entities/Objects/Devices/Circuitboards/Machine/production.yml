@@ -809,11 +809,11 @@
           amount: 1
           defaultPrototype: SaxophoneInstrument
           examineName: construction-insert-info-examine-name-instrument-woodwind
-  # Start Box Change: Tag for lyrebird implanter craft
+  # Start Dusk Change: Tag for lyrebird implanter craft
   - type: Tag
     tags:
     - DawCircuitBoard
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   id: PortableGeneratorPacmanMachineCircuitboard
@@ -1068,7 +1068,7 @@
         Cable: 2
 
 - type: entity
-  abstract: true # Box Change: Kill lipid extractor
+  abstract: true # Dusk Change: Kill lipid extractor
   id: FatExtractorMachineCircuitboard
   parent: BaseMachineCircuitboard
   name: lipid extractor machine board

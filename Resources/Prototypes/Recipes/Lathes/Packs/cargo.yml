@@ -7,7 +7,7 @@
   - Pickaxe
   - UtilityKnife
   - BoxFolderClipboard # Harmony
-  - NFWeaponHoloflareGun # Box Change: Add holoflare pistols; if we decide to add departmental techfabs down the line this should be moved to the salvage techfab instead of the autolathe
+  - NFWeaponHoloflareGun # Dusk Change: Add holoflare pistols; if we decide to add departmental techfabs down the line this should be moved to the salvage techfab instead of the autolathe
 
 - type: latheRecipePack
   id: CargoBoardsStatic
@@ -25,10 +25,10 @@
   - MineralScannerEmpty
   - AdvancedMineralScannerEmpty
   - OreBagOfHolding
-  # Box Change Start, Adds Upgraded Pickaxes
+  # Dusk Change Start, Adds Upgraded Pickaxes
   - PickaxeLight
   - PickaxeUltralight
-  # Box Change End, Adds Upgraded Pickaxes
+  # Dusk Change End, Adds Upgraded Pickaxes
 
 - type: latheRecipePack
   id: CargoBoards

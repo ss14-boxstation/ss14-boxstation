@@ -25,7 +25,7 @@
   - LedLightBulb
   - DimLightBulb
   - WarmLightBulb
-  - UvLightTube # Box Change: Imp UV lights
+  - UvLightTube # Dusk Change: Imp UV lights
 
 - type: latheRecipePack
   id: PowerCellsStatic
@@ -70,7 +70,7 @@
   id: SalvageSecurityWeapons
   recipes:
   - WeaponProtoKineticAccelerator
-  - WeaponSalvageAcceleratorSidearm # Box Change - PKA Expansion
+  - WeaponSalvageAcceleratorSidearm # Dusk Change - PKA Expansion
   - PKAUpgradeDamage
   - PKAUpgradeRange
   - PKAUpgradeFireRate

@@ -1,8 +1,8 @@
 - type: entity
-  id: BaseXAEXenoArtifact # Box Change - XenoArtifact > XAEXenoartifact - Imp Duo XenoArch
+  id: BaseXAEXenoArtifact # Dusk Change - XenoArtifact > XAEXenoartifact - Imp Duo XenoArch
   parent: BaseMob # we use this since it can technically get inhabited
-  name: reticulated artifact # Box Change - adds "reticulated" to the name
-  suffix: Imp # Box Change - Imp Duo XenoArch - For Mapping
+  name: reticulated artifact # Dusk Change - adds "reticulated" to the name
+  suffix: Imp # Dusk Change - Imp Duo XenoArch - For Mapping
   description: A strange artifact from time unknown. Looks like a good time.
   abstract: true
   noSpawn: true
@@ -50,7 +50,7 @@
       Flammable: [Touch]
       Extinguish: [Touch]
       Acidic: [Touch]
-#Start Box Change - Imp Port - Teleport list Xenoarch
+#Start Dusk Change - Imp Port - Teleport list Xenoarch
   - type: WarpPoint
     blacklist:
       tags:
@@ -60,7 +60,7 @@
     - GhostOnlyWarp
   - type: NameIdentifier
     group: Artifact
-#End Box Change - Imp Port - Teleport list Xenoarch
+#End Dusk Change - Imp Port - Teleport list Xenoarch
 
 - type: entity
   parent: BaseAction
@@ -74,4 +74,4 @@
       state: ano29
     useDelay: 300
   - type: InstantAction
-    event: !type:XAEArtifactSelfActivateEvent # Box Change - IMP: Renamed to "XAEArtifact..." from "Artifact..." - Duo XenoArch
+    event: !type:XAEArtifactSelfActivateEvent # Dusk Change - IMP: Renamed to "XAEArtifact..." from "Artifact..." - Duo XenoArch

@@ -9,9 +9,9 @@
   - type: Bloodstream
     bloodReferenceSolution:
       reagents:
-      - ReagentId: ShimmeringBlood # Box Change: Give fish shimmering blood
+      - ReagentId: ShimmeringBlood # Dusk Change: Give fish shimmering blood
         Quantity: 650
-  # Start Box Change: Unique organs
+  # Start Dusk Change: Unique organs
   - type: EntityTableContainerFill
     containers:
      body_organs: !type:AllSelector
@@ -21,7 +21,7 @@
         - id: OrganCarpStomach
         - id: OrganCarpLiver
         - id: OrganCarpKidneys
-  # End Box Change
+  # End Dusk Change
   - type: GhostRole
     allowMovement: true
     allowSpeech: true

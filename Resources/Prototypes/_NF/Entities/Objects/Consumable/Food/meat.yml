@@ -26,14 +26,14 @@
           Quantity: 12
         - ReagentId: Vitamin
           Quantity: 8
-        # Start Box Change: Kill flavorol
+        # Start Dusk Change: Kill flavorol
         #- ReagentId: Flavorol
         #  Quantity: 4
-        # End Box Change
+        # End Dusk Change
   - type: Tag
     tags:
     - Meat
-  # Start Box Change: Make the ham shank a melee weapon :>
+  # Start Dusk Change: Make the ham shank a melee weapon :>
   - type: MeleeWeapon
     wideAnimationRotation: 90
     damage:
@@ -41,7 +41,7 @@
         Blunt: 4
     soundHit:
       collection: desecration # splat
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   name: honey glazed ham slice
@@ -63,10 +63,10 @@
           Quantity: 3
         - ReagentId: Vitamin
           Quantity: 2
-        # Start Box Change: Kill flavorol
+        # Start Dusk Change: Kill flavorol
         #- ReagentId: Flavorol
         #  Quantity: 1
-        # End Box Change
+        # End Dusk Change
   - type: Sprite
     sprite: _NF/Objects/Consumable/Food/meat.rsi
     layers:

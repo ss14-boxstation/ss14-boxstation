@@ -9,7 +9,7 @@
     sprite: _Funkystation/Effects/wallstain.rsi
     state: splatter
   - type: WallStain
-  # Start Box Change: Pre-solution refactor
+  # Start Dusk Change: Pre-solution refactor
   # - type: Solution
   #   id: stain
   #   solution:
@@ -18,7 +18,7 @@
     solutions:
       stain:
         maxVol: 5
-  # End Box Change
+  # End Dusk Change
   - type: Forensics
   - type: FlammableWallStain
   - type: Appearance

@@ -14,7 +14,7 @@
   name: guide-entry-bartender
   text: "/ServerInfo/Guidebook/Service/Bartender.xml"
   filterEnabled: True
-  children: # Box Change - SynthChem & Synthanol Drinks
+  children: # Dusk Change - SynthChem & Synthanol Drinks
   - SynthanolDrinks
 
 - type: guideEntry
