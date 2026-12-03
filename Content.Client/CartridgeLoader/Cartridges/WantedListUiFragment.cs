@@ -102,14 +102,14 @@ public sealed partial class WantedListUiFragment : BoxContainer
             "wanted-list-job-label",
             ("job", record.TargetInfo.JobTitle.ToLower())
         ));
-        // Box Change Start - Misfit - Synth Prefix
+        // Dusk Change Start - Misfit - Synth Prefix
         var species = record.TargetInfo.SpeciesAffix != null // Misfit - Add synthetic prefix to wanted list cart // Box - Refactor so it takes custom strings
             ? Loc.GetString(record.TargetInfo.SpeciesAffix, ("species", record.TargetInfo.Species)).ToLower()
             : record.TargetInfo.Species.ToLower();
-        // Box Change End
+        // Dusk Change End
         TargetSpecies.SetMessage(GetLoc(
             "wanted-list-species-label",
-            ("species", species) // Box Change - Misfit - Add synthetic prefix to wanted list cart
+            ("species", species) // Dusk Change - Misfit - Add synthetic prefix to wanted list cart
         ));
         TargetGender.SetMessage(GetLoc(
             "wanted-list-gender-label",

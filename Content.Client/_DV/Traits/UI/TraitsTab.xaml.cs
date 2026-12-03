@@ -44,16 +44,16 @@ public sealed partial class TraitsTab : BoxContainer
         _prototype.PrototypesReloaded += OnProtoReload;
 
         // Subscribe to CVars
-		// Start Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+		// Start Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
         //_cfg.OnValueChanged(DCCVars.MaxTraitCount, OnMaxTraitCountChanged, true);
         //_cfg.OnValueChanged(DCCVars.MaxTraitPoints, OnMaxTraitPointsChanged, true);
-		// End Box Change
+		// End Dusk Change
 
         PopulateCategories();
-        // UpdateGlobalStats(); // Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+        // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
     }
 
-	// Start Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+	// Start Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
 	//
     // private void OnMaxTraitCountChanged(int value)
     // {
@@ -66,7 +66,7 @@ public sealed partial class TraitsTab : BoxContainer
         // _maxGlobalPoints = value;
         // UpdateGlobalStats();
     // }
-	// End Box Change
+	// End Dusk Change
 
     private void OnProtoReload(PrototypesReloadedEventArgs args)
     {
@@ -81,7 +81,7 @@ public sealed partial class TraitsTab : BoxContainer
     public void RefreshTraits()
     {
         PopulateCategories();
-        // UpdateGlobalStats(); // Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+        // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
     }
 
     private void PopulateCategories()
@@ -120,7 +120,7 @@ public sealed partial class TraitsTab : BoxContainer
 
         if (selected)
         {
-		    // Start Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+		    // Start Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
             // Check global limits
             // if (_currentTraitCount >= _maxGlobalTraits)
             // {
@@ -133,7 +133,7 @@ public sealed partial class TraitsTab : BoxContainer
                 // RevertTraitToggle(traitId);
                 // return;
             // }
-			// End Box Change
+			// End Dusk Change
 
             // Check category limits
             if (_categoryUis.TryGetValue(trait.Category, out var categoryUi))
@@ -186,7 +186,7 @@ public sealed partial class TraitsTab : BoxContainer
             _currentPointsSpent -= trait.Cost;
         }
 
-        // UpdateGlobalStats(); // Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+        // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
         UpdateAllConditions();
         UpdateCategoryStats(trait.Category);
         OnTraitsChanged?.Invoke(_selectedTraits);
@@ -201,16 +201,16 @@ public sealed partial class TraitsTab : BoxContainer
         }
     }
 
-	// Start Box Change: Don't display total points or trait limit; revert this later if we decide to implement positive traits and global point balancing
+	// Start Dusk Change: Don't display total points or trait limit; revert this later if we decide to implement positive traits and global point balancing
     //private void UpdateGlobalStats()
     //{
        // GlobalTraitCountLabel.Text = $"{_currentTraitCount} / {_maxGlobalTraits}";
        // GlobalPointsLabel.Text = $"{_maxGlobalPoints - _currentPointsSpent} / {_maxGlobalPoints}";
-	
+
         // Calculate remaining points (clamped to not go below 0 in display)
        // var remainingPoints = _maxGlobalPoints - _currentPointsSpent;
        // GlobalPointsLabel.Text = $"{remainingPoints} / {_maxGlobalPoints}";
-    
+
         // Calculate progress bar percentage - clamp between 0 and 1
        // var percentage = _maxGlobalPoints > 0
            // ? Math.Clamp((float)remainingPoints / _maxGlobalPoints, 0f, 1f)
@@ -254,12 +254,12 @@ public sealed partial class TraitsTab : BoxContainer
             // categoryUi.UpdateGlobalPointsLock(remainingPoints);
         // }
     // }
-	// End Box Change
+	// End Dusk Change
 
     private void OnProgressBarParentResized()
     {
         _awaitingLayoutUpdate = false;
-        // UpdateGlobalStats(); // Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+        // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
     }
 
     private void UpdateCategoryStats(ProtoId<TraitCategoryPrototype> categoryId)
@@ -284,7 +284,7 @@ public sealed partial class TraitsTab : BoxContainer
         }
     }
 
-    // Start Box Change: Force all traits to be unlocked so we can set them properly when switching profiles
+    // Start Dusk Change: Force all traits to be unlocked so we can set them properly when switching profiles
     public void ForcePassAllConditions()
     {
         foreach (var (_, categoryUi) in _categoryUis)
@@ -292,7 +292,7 @@ public sealed partial class TraitsTab : BoxContainer
             categoryUi.ForcePassAllConditions();
         }
     }
-    // End Box Change
+    // End Dusk Change
 
     /// <summary>
     /// Updates all trait conditions based on current job and species.
@@ -341,7 +341,7 @@ public sealed partial class TraitsTab : BoxContainer
             }
         }
 
-        // UpdateGlobalStats(); // Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+        // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
         foreach (var (categoryId, _) in _categoryUis)
         {
             UpdateCategoryStats(categoryId);
@@ -385,7 +385,7 @@ public sealed partial class TraitsTab : BoxContainer
             }
         }
 
-        // UpdateGlobalStats(); // Box Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
+        // UpdateGlobalStats(); // Dusk Change: Disable global trait/points limit ; revert this later if we decide to implement positive traits and global point balancing
         foreach (var (categoryId, _) in _categoryUis)
         {
             UpdateCategoryStats(categoryId);

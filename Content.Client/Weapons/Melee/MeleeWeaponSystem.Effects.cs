@@ -43,7 +43,7 @@ public sealed partial class MeleeWeaponSystem
             return;
         }
 
-        var length = 0.4f; // Box Change: Fixed melee animation length
+        var length = 0.4f; // Dusk Change: Fixed melee animation length
         var offset = 1f;
 
         var spriteRotation = Angle.Zero;
@@ -59,7 +59,7 @@ public sealed partial class MeleeWeaponSystem
             if (meleeWeaponComponent.SwingLeft)
                 angle *= -1;
 
-            // length = (1 / meleeWeaponComponent.AttackRate) * 0.6f; // Box Change: Fixed melee animation length
+            // length = (1 / meleeWeaponComponent.AttackRate) * 0.6f; // Dusk Change: Fixed melee animation length
             offset = meleeWeaponComponent.AnimationOffset;
         }
         _sprite.SetRotation((animationUid, sprite), localPos.ToWorldAngle());
@@ -74,14 +74,14 @@ public sealed partial class MeleeWeaponSystem
                 track.User = user;
                 _animation.Play(animationUid, GetSlashAnimation((animationUid, sprite), angle, spriteRotation, length, offset), SlashAnimationKey);
                 if (arcComponent.Fadeout)
-                    _animation.Play(animationUid, GetFadeAnimation(sprite, length * 0.3f, length), FadeAnimationKey); // Box Change: Melee animation tweaks
+                    _animation.Play(animationUid, GetFadeAnimation(sprite, length * 0.3f, length), FadeAnimationKey); // Dusk Change: Melee animation tweaks
                 break;
             case WeaponArcAnimation.Thrust:
                 track = EnsureComp<TrackUserComponent>(animationUid);
                 track.User = user;
                 _animation.Play(animationUid, GetThrustAnimation((animationUid, sprite), offset, spriteRotation, length), ThrustAnimationKey);
                 if (arcComponent.Fadeout)
-                    _animation.Play(animationUid, GetFadeAnimation(sprite, length * 0.5f, length), FadeAnimationKey); // Box Change: Melee animation tweaks
+                    _animation.Play(animationUid, GetFadeAnimation(sprite, length * 0.5f, length), FadeAnimationKey); // Dusk Change: Melee animation tweaks
                 break;
             case WeaponArcAnimation.None:
                 var (mapPos, mapRot) = TransformSystem.GetWorldPositionRotation(userXform);

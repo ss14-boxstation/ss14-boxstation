@@ -1,8 +1,8 @@
 using Content.Client._Starfall.Particles;
-using Content.Shared._Box.Particles;
+using Content.Shared._Dusk.Particles;
 using Robust.Client.GameObjects;
 
-namespace Content.Client._Box.Particles;
+namespace Content.Client._Dusk.Particles;
 
 /// <summary>
 /// Spawns particles when Xeno acid spray triggers.

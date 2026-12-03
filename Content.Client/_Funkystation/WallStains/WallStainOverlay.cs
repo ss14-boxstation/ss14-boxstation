@@ -154,10 +154,10 @@ public sealed partial class WallStainOverlay : Overlay
                 continue;
 
             // Finally, make sure the entity is one of the following:
-            // Start Box Change: We don't have WallComponent
+            // Start Dusk Change: We don't have WallComponent
             //if (!_entityManager.HasComponent<WallComponent>(uid) &&
             if (!_tagSystem.HasTag(uid, WallTag) &&
-            // End Box Change
+            // End Dusk Change
                 !_tagSystem.HasTag(uid, WindowTag) &&
                 !_tagSystem.HasTag(uid, AirlockTag))
             {
