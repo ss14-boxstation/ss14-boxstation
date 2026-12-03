@@ -7,7 +7,7 @@
   - CargoTechnician
   - Quartermaster
   - SalvageSpecialist
-  - SupplyAssistant # Box Change
+  - SupplyAssistant # Dusk Change
 
 - type: department
   id: Civilian
@@ -74,7 +74,7 @@
   - ERTSecurity
   - ERTEngineer
   - DeathSquad
-  - CommandingOfficer # Box Change
+  - CommandingOfficer # Dusk Change
   primary: false
   weight: 100
 

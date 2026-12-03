@@ -130,7 +130,7 @@ public sealed partial class CharacterRecordViewer : FancyWindow
             var status = (SecurityStatus)args.Id;
             // This should reflect SetStatus in CriminalRecordsConsoleWindow.xaml.cs
             if (status == SecurityStatus.Wanted || status == SecurityStatus.Suspected || status == SecurityStatus.Hostile
-            || status == SecurityStatus.Search || status == SecurityStatus.Monitor) // Box: Fix missing reason prompts
+            || status == SecurityStatus.Search || status == SecurityStatus.Monitor) // Dusk Change - Fix missing reason prompts
                 SetStatusWithReason(status);
             else
                 OnSetSecurityStatus?.Invoke(status, null);

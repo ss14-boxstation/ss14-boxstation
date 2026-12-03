@@ -23,18 +23,18 @@ public static class CDModel
         public int ProfileId { get; set; }
         public Profile Profile { get; set; } = null!;
 
-        // Box Change - Remove height functionality
-        //public float Height { get; set; } = 1f; 
+        // Dusk Change - Remove height functionality
+        //public float Height { get; set; } = 1f;
 
         [Column("character_records", TypeName = "jsonb")]
         public JsonDocument? CharacterRecords { get; set; }
 
         public List<CharacterRecordEntry> CharacterRecordEntries { get; set; } = new();
 
-        // Box Change - Remove custom species name functionality
+        // Dusk Change - Remove custom species name functionality
         //public string? CustomSpeciesName { get; set; } = null;
 
-        // Box Change - Remove allergy functionality
+        // Dusk Change - Remove allergy functionality
         //public List<CharacterAllergy> CharacterAllergies { get; set; } = new();
     }
 
@@ -43,7 +43,7 @@ public static class CDModel
          Medical = 0, Security = 1, Employment = 2, Admin = 3,
     }
 
-    // Start Box Change - Remove allergy functionality
+    // Start Dusk Change - Remove allergy functionality
     /*[Table("cd_character_allergies")]
     [Index(nameof(CDProfileId), nameof(Allergen))]
     [PrimaryKey(nameof(CDProfileId), nameof(Allergen))]
@@ -58,7 +58,7 @@ public static class CDModel
 
         public CDProfile CDProfile { get; set; } = null!;
     }*/
-    // End Box Change
+    // End Dusk Change
 
     [Table("cd_character_record_entries"), Index(nameof(Id))]
     public sealed class CharacterRecordEntry

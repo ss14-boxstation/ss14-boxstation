@@ -5,10 +5,10 @@
   physicalDesc: reagent-physical-desc-acidic
   flavor: bitter
   color: "#AF14B7"
-  # Start Box Change: Forky reagent fires
+  # Start Dusk Change: Forky reagent fires
   flammability: 3 # Funky change
   selfOxidizing: true # Funky change
-  # End Box Change
+  # End Dusk Change
   boilingPoint: 55.5
   meltingPoint: -50.0
 
@@ -21,7 +21,7 @@
   color: "#E7EA91"
   boilingPoint: 55.5
   meltingPoint: -50.0
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   metabolisms:
     Bloodstream:
       effects:
@@ -39,7 +39,7 @@
   color: "#22282b"
   boilingPoint: 4200.0
   meltingPoint: 3550.0
-  flammability: 2 # Box Change: Forky reagent fires
+  flammability: 2 # Dusk Change: Forky reagent fires
   metabolisms:
     Bloodstream:
       effects:
@@ -89,7 +89,7 @@
   allowedDepartments:
   - Science
   color: "#776291"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   metabolisms:
     Bloodstream:
       effects:
@@ -103,10 +103,10 @@
       effects:
       - !type:ArtifactUnlock
         minScale: 5
-# Box Change Start - Imp Duo XenoArch
+# Dusk Change Start - Imp Duo XenoArch
       - !type:ActivateArtifact #IMP
         minScale: 5
-# Box Change End
+# Dusk Change End
 
 - type: reagent
   parent: Artifexium
@@ -131,10 +131,10 @@
   allowedJobs:
   - Chemist
   color: "#E7EA91"
-  # Start Box Change: Forky reagent fires
+  # Start Dusk Change: Forky reagent fires
   flammability: 2 # Funky change
   selfOxidizing: true # Funky change
-  # End Box Change
+  # End Dusk Change
   boilingPoint: 353.2
   meltingPoint: 278.7
   metabolisms:
@@ -220,7 +220,7 @@
   group: Biological
   flavor: tingly
   physicalDesc: reagent-physical-desc-refreshing
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   color: "#bf1365"
   metabolisms:
     Bloodstream:

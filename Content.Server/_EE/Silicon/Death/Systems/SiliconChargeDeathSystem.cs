@@ -1,4 +1,4 @@
-using Content.Shared.Power.Components; // Box Change - BatteryComponent was moved to Shared
+using Content.Shared.Power.Components; // Dusk Change - BatteryComponent was moved to Shared
 using Content.Shared._EE.Silicon.Systems;
 using Content.Shared.Bed.Sleep;
 using Content.Server._EE.Silicon.Charge;
@@ -6,26 +6,26 @@ using Content.Server._EE.Power.Components;
 using Content.Server.Humanoid;
 using Content.Shared.Humanoid;
 using Content.Shared.StatusEffectNew; // starcup
- // Box Change Start - IPC No Battery Refactor
+ // Dusk Change Start - IPC No Battery Refactor
 using Content.Shared.Stunnable;
 using Content.Shared.Puppet;
 using Content.Shared.Speech;
 using Content.Shared.Speech.Muting;
 using Content.Shared._Harmony.Speech.Hypophonia;
 using Content.Server.Popups;
-// Box Change End
+// Dusk Change End
 
 namespace Content.Server._EE.Silicon.Death;
 
 public sealed class SiliconDeathSystem : EntitySystem
-{ 
+{
     [Dependency] private readonly SleepingSystem _sleep = default!;
     [Dependency] private readonly SiliconChargeSystem _silicon = default!;
     [Dependency] private readonly StatusEffectsSystem _statusEffect = default!; // starcup
-    // Box Change Start - IPC No Battery Refactor
+    // Dusk Change Start - IPC No Battery Refactor
     [Dependency] private readonly SharedStunSystem _stun = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;
-    // Box Change End
+    // Dusk Change End
 
     public override void Initialize()
     {
@@ -33,10 +33,10 @@ public sealed class SiliconDeathSystem : EntitySystem
 
         SubscribeLocalEvent<SiliconDownOnDeadComponent, SiliconChargeStateUpdateEvent>(OnSiliconChargeStateUpdate);
 
-    // Box Change Start - IPC No Battery Refactor
+    // Dusk Change Start - IPC No Battery Refactor
         SubscribeLocalEvent<SiliconDownOnDeadComponent, StandUpAttemptEvent>(OnStandUpAttempt);
         SubscribeLocalEvent<SiliconDownOnDeadComponent, SpeakAttemptEvent>(OnSpeakAttempt);
-    // Box Change End
+    // Dusk Change End
     }
 
     private void OnSiliconChargeStateUpdate(EntityUid uid, SiliconDownOnDeadComponent siliconDeadComp, SiliconChargeStateUpdateEvent args)
@@ -56,7 +56,7 @@ public sealed class SiliconDeathSystem : EntitySystem
                 SiliconUnDead(uid, siliconDeadComp, batteryComp, uid);
     }
 
-    private void SiliconDead(EntityUid uid, SiliconDownOnDeadComponent siliconDeadComp, BatteryComponent? batteryComp, EntityUid batteryUid) // Box Change: Battery system got refactored
+    private void SiliconDead(EntityUid uid, SiliconDownOnDeadComponent siliconDeadComp, BatteryComponent? batteryComp, EntityUid batteryUid) // Dusk Change: Battery system got refactored
     {
         var deadEvent = new SiliconChargeDyingEvent(uid, batteryComp, batteryUid);
         RaiseLocalEvent(uid, deadEvent);
@@ -64,33 +64,33 @@ public sealed class SiliconDeathSystem : EntitySystem
         if (deadEvent.Cancelled)
             return;
 
-        // Box Change Start - IPC No Battery Refactor
+        // Dusk Change Start - IPC No Battery Refactor
         // EntityManager.EnsureComponent<SleepingComponent>(uid);
         // _statusEffect.TrySetStatusEffectDuration(uid, SleepingSystem.StatusEffectForcedSleeping); // starcup: edited for status effects refactor
-        // Box Change End
+        // Dusk Change End
 
         siliconDeadComp.Dead = true;
 
-        EnsureComp<KnockedDownComponent>(uid); // Box Change - IPC No Battery Refactor
+        EnsureComp<KnockedDownComponent>(uid); // Dusk Change - IPC No Battery Refactor
 
         RaiseLocalEvent(uid, new SiliconChargeDeathEvent(uid, batteryComp, batteryUid));
     }
 
-    private void SiliconUnDead(EntityUid uid, SiliconDownOnDeadComponent siliconDeadComp, BatteryComponent? batteryComp, EntityUid batteryUid) // Box Change: Battery system got refactored
+    private void SiliconUnDead(EntityUid uid, SiliconDownOnDeadComponent siliconDeadComp, BatteryComponent? batteryComp, EntityUid batteryUid) // Dusk Change: Battery system got refactored
     {
-        // Box Change Start - IPC No Battery Refactor
+        // Dusk Change Start - IPC No Battery Refactor
         // _statusEffect.TryRemoveStatusEffect(uid, SleepingSystem.StatusEffectForcedSleeping); // starcup: edited for status effects refactor
         // _sleep.TryWaking(uid, true, null);
-        // Box Change End
+        // Dusk Change End
 
         siliconDeadComp.Dead = false;
 
-        _stun.TryStanding(uid); // Box Change - IPC No Battery Refactor
+        _stun.TryStanding(uid); // Dusk Change - IPC No Battery Refactor
 
         RaiseLocalEvent(uid, new SiliconChargeAliveEvent(uid, batteryComp, batteryUid));
     }
 
-// Box Change Start - Alt Low Battery System
+// Dusk Change Start - Alt Low Battery System
     // Disallow Standing
     private void OnStandUpAttempt(EntityUid uid, SiliconDownOnDeadComponent siliconDeadComp, ref StandUpAttemptEvent args)
     {
@@ -121,7 +121,7 @@ public sealed class SiliconDeathSystem : EntitySystem
         args.Cancel();
     }
 
-// Box Change End
+// Dusk Change End
 }
 
 /// <summary>
@@ -134,10 +134,10 @@ public sealed class SiliconDeathSystem : EntitySystem
 public sealed class SiliconChargeDyingEvent : CancellableEntityEventArgs
 {
     public EntityUid SiliconUid { get; }
-    public BatteryComponent? BatteryComp { get; } // Box Change: Battery system got refactored
+    public BatteryComponent? BatteryComp { get; } // Dusk Change: Battery system got refactored
     public EntityUid BatteryUid { get; }
 
-    public SiliconChargeDyingEvent(EntityUid siliconUid, BatteryComponent? batteryComp, EntityUid batteryUid) // Box Change: Battery system got refactored
+    public SiliconChargeDyingEvent(EntityUid siliconUid, BatteryComponent? batteryComp, EntityUid batteryUid) // Dusk Change: Battery system got refactored
     {
         SiliconUid = siliconUid;
         BatteryComp = batteryComp;
@@ -151,10 +151,10 @@ public sealed class SiliconChargeDyingEvent : CancellableEntityEventArgs
 public sealed class SiliconChargeDeathEvent : EntityEventArgs
 {
     public EntityUid SiliconUid { get; }
-    public BatteryComponent? BatteryComp { get; } // Box Change: Battery system got refactored
+    public BatteryComponent? BatteryComp { get; } // Dusk Change: Battery system got refactored
     public EntityUid BatteryUid { get; }
 
-    public SiliconChargeDeathEvent(EntityUid siliconUid, BatteryComponent? batteryComp, EntityUid batteryUid) // Box Change: Battery system got refactored
+    public SiliconChargeDeathEvent(EntityUid siliconUid, BatteryComponent? batteryComp, EntityUid batteryUid) // Dusk Change: Battery system got refactored
     {
         SiliconUid = siliconUid;
         BatteryComp = batteryComp;
@@ -168,10 +168,10 @@ public sealed class SiliconChargeDeathEvent : EntityEventArgs
 public sealed class SiliconChargeAliveEvent : EntityEventArgs
 {
     public EntityUid SiliconUid { get; }
-    public BatteryComponent? BatteryComp { get; } // Box Change: Battery system got refactored
+    public BatteryComponent? BatteryComp { get; } // Dusk Change: Battery system got refactored
     public EntityUid BatteryUid { get; }
 
-    public SiliconChargeAliveEvent(EntityUid siliconUid, BatteryComponent? batteryComp, EntityUid batteryUid) // Box Change: Battery system got refactored
+    public SiliconChargeAliveEvent(EntityUid siliconUid, BatteryComponent? batteryComp, EntityUid batteryUid) // Dusk Change: Battery system got refactored
     {
         SiliconUid = siliconUid;
         BatteryComp = batteryComp;

@@ -4,11 +4,11 @@
 
 - type: entity
   id: CrateVendingMachineRestockBaristaFilled
-  parent: CratePlastic # Box Change: CratePlasticBiodegradable -> CratePlastic
+  parent: CratePlastic # Dusk Change: CratePlasticBiodegradable -> CratePlastic
   name: BaristaVend Restock Crate
   description: Contains a restock box for the BaristaVend.
   components:
-  # Start Box Change: Update to EntityTableContainerFill
+  # Start Dusk Change: Update to EntityTableContainerFill
   #- type: StorageFill
   #  contents:
   #    - id: VendingMachineRestockBarista
@@ -17,4 +17,4 @@
     containers:
       entity_storage:
         id: VendingMachineRestockBarista
-  # End Box Change
+  # End Dusk Change

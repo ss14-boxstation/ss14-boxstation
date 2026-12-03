@@ -38,10 +38,10 @@ public sealed class FlammableParticleSystem : EntitySystem
 
     private void OnAppearanceChange(Entity<FlammableComponent> ent, ref AppearanceChangeEvent args)
     {
-        // Start Box Change: Stop candles from having fire particles
+        // Start Dusk Change: Stop candles from having fire particles
         if (!ent.Comp.FireParticles)
             return;
-        // End Box Change
+        // End Dusk Change
 
         if (!_appearance.TryGetData(ent, FireVisuals.OnFire, out bool onFire))
             onFire = false;

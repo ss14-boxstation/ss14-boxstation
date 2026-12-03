@@ -23,7 +23,7 @@
         Heat: 0.80
   - type: ExplosionResistance
     damageCoefficient: 0.90
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Stainable
     clothingVisuals:
       outerClothing:
@@ -32,7 +32,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: armorbloodicon
-  # End Box Change
+  # End Dusk Change
 
 #Standard armor vest, allowed for security and bartenders
 - type: entity
@@ -132,7 +132,7 @@
     sprintModifier: 1.0
   - type: HeldSpeedModifier
   - type: GroupExamine
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: StainBlocker
     slots: [INNERCLOTHING]
   - type: Stainable
@@ -143,7 +143,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: armorbloodicon
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: [ClothingOuterArmorBaseCarapace, BaseCommandContraband]

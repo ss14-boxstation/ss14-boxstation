@@ -1,7 +1,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedPink
-  suffix: pink, Box # Box Change: Suffix
+  suffix: pink # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -21,7 +21,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedRed
-  suffix: red, Box # Box Change: Suffix
+  suffix: red # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -41,7 +41,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedOrange
-  suffix: orange, Box # Box Change: Suffix
+  suffix: orange # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -61,7 +61,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedYellow
-  suffix: yellow, Box # Box Change: Suffix
+  suffix: yellow # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -81,7 +81,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedGrass
-  suffix: grass, Box # Box Change: Suffix
+  suffix: grass # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -101,7 +101,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedGreen
-  suffix: green, Box # Box Change: Suffix
+  suffix: green # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -121,7 +121,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedOcean
-  suffix: ocean, Box # Box Change: Suffix
+  suffix: ocean # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -141,7 +141,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedSky
-  suffix: sky, Box # Box Change: Suffix
+  suffix: sky # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -161,7 +161,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedPurple
-  suffix: purple, Box # Box Change: Suffix
+  suffix: purple # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -181,7 +181,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedTan
-  suffix: tan, Box # Box Change: Suffix
+  suffix: tan # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -201,7 +201,7 @@
 - type: entity
   parent: Paper
   id: PaperDyedBrown
-  suffix: brown, Box # Box Change: Suffix
+  suffix: brown # Dusk Change: Suffix
   components:
   - type: Sprite
     sprite: Objects/Misc/bureaucracy.rsi
@@ -222,7 +222,6 @@
   parent: BoxBase
   id: BoxReamClassic
   name: Papermoon classic color paper ream
-  suffix: Box # Box Change: Suffix
   description: Brighten up your records and more with Papermoon colored paper, in the six classic colors you've come to know and love. Dyed throughout for maximum colorfastness.
   components:
   - type: Sprite
@@ -233,14 +232,14 @@
     containers:
       storagebase: !type:Container
         ents: []
-  # Start Box Change: Resize to 1x2 and tag as folder (so it will fit in paperwork belts etc)
+  # Start Dusk Change: Resize to 1x2 and tag as folder (so it will fit in paperwork belts etc)
   - type: Item
     size: Small
     shape: null
   - type: Tag
     tags:
     - Folder
-  # End Box Change
+  # End Dusk Change
   - type: Storage
     grid:
     - 0,0,3,5
@@ -266,7 +265,6 @@
   parent: BoxReamClassic
   id: BoxReamBright
   name: Papermoon happy color paper ream
-  suffix: Box # Box Change: Suffix
   description: Make getting a pink slip a joyous occassion with Papermoon colored paper, in six cheerful and vibrant colors. Dyed throughout for maximum colorfastness.
   components:
   - type: Sprite
@@ -287,15 +285,14 @@
       amount: 4
     - id: PaperDyedPurple
       amount: 4
-      
+
 - type: entity
   parent: BoxReamClassic
   id: BoxReamWhite
-  # Start Box Change: Remove Epistemics references
+  # Start Dusk Change: Remove Epistemics references
   name: Papermoon white paper ream
-  suffix: Box # Box Change: Suffix
   description: Create reports that are sure to get noticed with Papermoon white paper. Bleached throughout for maximum desaturation.
-  # End Box Change
+  # End Dusk Change
   components:
   - type: Sprite
     sprite: _DV/Objects/Misc/bureaucracy.rsi

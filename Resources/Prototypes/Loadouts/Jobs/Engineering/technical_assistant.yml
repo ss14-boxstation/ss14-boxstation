@@ -1,10 +1,10 @@
 # Jumpsuit
 - type: loadout
-  id: OrangeJumpsuit # Box Change - Supply Assistant - Yellow > Orange
+  id: OrangeJumpsuit # Dusk Change - Supply Assistant - Yellow > Orange
   equipment:
-    jumpsuit: ClothingUniformJumpsuitColorOrange # Box Change - Supply Assistant - Yellow > Orange
+    jumpsuit: ClothingUniformJumpsuitColorOrange # Dusk Change - Supply Assistant - Yellow > Orange
 
 - type: loadout
-  id: OrangeJumpskirt # Box Change - Supply Assistant - Yellow > Orange
+  id: OrangeJumpskirt # Dusk Change - Supply Assistant - Yellow > Orange
   equipment:
-    jumpsuit: ClothingUniformJumpskirtColorOrange # Box Change - Supply Assistant - Yellow > Orange
+    jumpsuit: ClothingUniformJumpskirtColorOrange # Dusk Change - Supply Assistant - Yellow > Orange

@@ -1157,14 +1157,14 @@
 
 - type: reaction
   id: Tea
-  minTemp: 369.15 # 96C # Box Change: Mono edit, require heat for tea
+  minTemp: 369.15 # 96C # Dusk Change: Mono edit, require heat for tea
   reactants:
     TeaPowder:
       amount: 1
     Water:
       amount: 5
   products:
-    Tea: 5 # Box Change: Mono edit, 6 -> 5
+    Tea: 5 # Dusk Change: Mono edit, 6 -> 5
 
 - type: reaction
   id: TequilaSunrise

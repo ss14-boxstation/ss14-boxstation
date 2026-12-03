@@ -16,7 +16,7 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Human, Animal, Rat, Plant, Harpy, Thaven ] # Box Change - Add Thaven and Harpy metabs
+          type: [ Human, Animal, Rat, Plant, Harpy, Thaven ] # Dusk Change - Add Thaven and Harpy metabs
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:
@@ -47,12 +47,19 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Thaven, Harpy ] #Box Change - Add Thaven and Harpy Metab
+          type: [ Human, Animal, Rat, Plant, Arachnid, Moth, Thaven ] #Dusk Change - Add Thaven Metab
+      # Start Dusk Change: Harpy metabolism
+      - !type:Oxygenate
+        conditions:
+        - !type:MetabolizerTypeCondition
+          type: [ Harpy ]
+        factor: 0.5 # Harpies breathe twice as fast, so oxygen has a lessened effect to compensate.
+      # End Dusk Change
       # Convert Oxygen into CO2.
       - !type:ModifyLungGas
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Vox, Thaven ] #Box Change - Thaven Metab
+          type: [ Vox, Thaven ] #Dusk Change - Thaven Metab
           inverted: true
         ratios:
           CarbonDioxide: 1.0
@@ -81,7 +88,7 @@
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
   color: "#7e009e"
-  flammability: 3 # Box Change: Forky reagent fires
+  flammability: 3 # Dusk Change: Forky reagent fires
   recognizable: true
   boilingPoint: -127.3 # Random values picked between the actual values for CO2 and O2
   meltingPoint: -186.4
@@ -107,7 +114,7 @@
             Poison:
               0.1
         conditions:
-#Box Change Start - Thaven Metab
+#Dusk Change Start - Thaven Metab
         - !type:MetabolizerTypeCondition
           type: [Thaven ]
           inverted: true
@@ -115,20 +122,20 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
-#Box Change End - Thaven Metab
+#Dusk Change End - Thaven Metab
       # We need a metabolism effect on reagent removal
       - !type:AdjustAlert
         alertType: Toxins
         minScale: 1.5
         clear: True
         time: 5
-      # Start Box Change: Harpy metabolism
+      # Start Dusk Change: Harpy metabolism
       - !type:Oxygenate # DeltaV - Harpy sensitive to air quality
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
         factor: -16 # -8 -> -16
-      # End Box Change
+      # End Dusk Change
   reactiveEffects:
     Flammable:
       methods: [ Touch ]
@@ -144,7 +151,7 @@
   - Engineering
   flavor: bitter
   color: "#66ff33"
-  flammability: 4 # Box Change: Forky reagent fires
+  flammability: 4 # Dusk Change: Forky reagent fires
   tileReactions:
   - !type:FlammableTileReaction
     temperatureMultiplier: 2.0
@@ -170,7 +177,7 @@
             Radiation:
               1
         conditions:
-#Box Change Start - Thaven Metab
+#Dusk Change Start - Thaven Metab
         - !type:MetabolizerTypeCondition
           type: [Thaven ]
           inverted: true
@@ -178,20 +185,20 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
-#Box Change End - Thaven Metab
+#Dusk Change End - Thaven Metab
       # We need a metabolism effect on reagent removal
       - !type:AdjustAlert
         alertType: Toxins
         minScale: 1.5
         clear: True
         time: 5
-      # Start Box Change: Harpy metabolism
+      # Start Dusk Change: Harpy metabolism
       - !type:Oxygenate # DeltaV - Harpy sensitive to air quality
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
         factor: -16 # -8 -> -16
-      # End Box Change
+      # End Dusk Change
 
 - type: reagent
   id: CarbonDioxide
@@ -200,7 +207,7 @@
   physicalDesc: reagent-physical-desc-odorless
   flavor: bitter
   color: "#66ff33"
-  flammability: -30 # Box Change: Forky reagent fires
+  flammability: -30 # Dusk Change: Forky reagent fires
   metabolisms:
     Bloodstream:
       effects:
@@ -224,24 +231,24 @@
           type: [ Plant, Harpy ] # DeltaV - Harpy moved below
           inverted: true
         factor: -4
-      # Start Box Change: Harpy metabolism
+      # Start Dusk Change: Harpy metabolism
       - !type:Oxygenate # DeltaV - Harpy more sensitive to air quality
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
         factor: -24 # -12 -> -24
-      # End Box Change
+      # End Dusk Change
     Respiration:
       effects:
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Plant, Thaven ] #Box Change - Thaven Metab
+          type: [ Plant, Thaven ] #Dusk Change - Thaven Metab
       - !type:HealthChange
         minScale: 0.5
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Plant, Vox, Thaven ] # Box Change - Thaven Metab
+          type: [ Plant, Vox, Thaven ] # Dusk Change - Thaven Metab
           inverted: true
         # Don't want people to get toxin damage from the gas they just
         # exhaled, right?
@@ -253,19 +260,19 @@
       - !type:Oxygenate # carbon dioxide displaces oxygen from the bloodstream, causing asphyxiation
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Plant, Thaven, Harpy ] # Box Change - Thaven and Harpy Metab
+          type: [ Plant, Thaven, Harpy ] # Dusk Change - Thaven and Harpy Metab
           inverted: true
         factor: -4
       # We need a metabolism effect on reagent removal
       #- !type:AdjustAlert
       #  alertType: CarbonDioxide
-      # Start Box Change: Harpy metabolism
+      # Start Dusk Change: Harpy metabolism
       - !type:Oxygenate # DeltaV - Harpy more sensitive to air quality
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
         factor: -24 # -12 -> -24
-      # End Box Change
+      # End Dusk Change
 
 - type: reagent
   id: Nitrogen
@@ -288,7 +295,7 @@
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Vox, Slime, Thaven ] # Box Change - Thaven Metab
+          type: [ Vox, Slime, Thaven ] # Dusk Change - Thaven Metab
       # Converts Nitrogen into Ammonia
       - !type:ModifyLungGas
         conditions:
@@ -323,17 +330,17 @@
             Poison: 1
     Respiration:
       effects:
-# Box Change Start - Thaven Metab
+# Dusk Change Start - Thaven Metab
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
-# Box Change End
+# Dusk Change End
       - !type:Emote
         minScale: 0.2
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Slime, Thaven ] # Box Change - Thaven Metab
+          type: [ Slime, Thaven ] # Dusk Change - Thaven Metab
           inverted: true
         emote: Laugh
         showInChat: true
@@ -342,7 +349,7 @@
         minScale: 0.2
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Slime, Thaven ] # Box Change - Thaven Metab
+          type: [ Slime, Thaven ] # Dusk Change - Thaven Metab
           inverted: true
         emote: Scream
         showInChat: true
@@ -351,7 +358,7 @@
         minScale: 0.5
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Slime, Thaven ] # Box Change - Thaven Metab
+          type: [ Slime, Thaven ] # Dusk Change - Thaven Metab
           inverted: true
         type: Local
         visualType: Medium
@@ -361,7 +368,7 @@
         minScale: 1
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Slime, Thaven ] # Box Change - Thaven Metab
+          type: [ Slime, Thaven ] # Dusk Change - Thaven Metab
           inverted: true
         walkSpeedModifier: 0.65
         sprintSpeedModifier: 0.65
@@ -369,7 +376,7 @@
         minScale: 1.8
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Slime, Thaven ] # Box Change - Thaven Metab
+          type: [ Slime, Thaven ] # Dusk Change - Thaven Metab
           inverted: true
         effectProto: StatusEffectForcedSleeping
         time: 3
@@ -378,7 +385,7 @@
         minScale: 3.5
         conditions:
         - !type:MetabolizerTypeCondition
-          type: [ Slime, Thaven ] # Box Change - Thaven Metab
+          type: [ Slime, Thaven ] # Dusk Change - Thaven Metab
           inverted: true
         ignoreResistances: true
         scaling: true
@@ -397,7 +404,7 @@
   - Chemist
   flavor: bitter
   color: "#3a758c"
-  flammability: -50 # Box Change: Forky reagent fires
+  flammability: -50 # Dusk Change: Forky reagent fires
   boilingPoint: -195.8
   meltingPoint: -210.0
   metabolisms:
@@ -428,71 +435,71 @@
         minScale: 2
     Respiration:
       effects:
-# Box Change Start - Thaven Metab
+# Dusk Change Start - Thaven Metab
       - !type:Oxygenate
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
-# Box Change End - Thaven Metab
+# Dusk Change End - Thaven Metab
       - !type:HealthChange
-# Box Change Start - Thaven Metab
+# Dusk Change Start - Thaven Metab
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
           inverted: true
-# Box Change End - Thaven Metab
+# Dusk Change End - Thaven Metab
         minScale: 0.5
         ignoreResistances: true
         damage:
           types:
             Cellular: 0.05
       - !type:ModifyStatusEffect
-# Box Change Start - Thaven Metab
+# Dusk Change Start - Thaven Metab
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
           inverted: true
-# Box Change End - Thaven Metab
+# Dusk Change End - Thaven Metab
         minScale: 1
         effectProto: StatusEffectSeeingRainbow
         type: Add
         time: 500
       - !type:Drunk
         boozePower: 500
-# Box Change Start - Thaven Metab
+# Dusk Change Start - Thaven Metab
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
           inverted: true
-# Box Change End - Thaven Metab
+# Dusk Change End - Thaven Metab
         minScale: 1
       - !type:PopupMessage
-# Box Change Start - Thaven Metab
+# Dusk Change Start - Thaven Metab
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
           inverted: true
-# Box Change End - Thaven Metab
+# Dusk Change End - Thaven Metab
         type: Local
         messages: [ "frezon-lungs-cold" ]
         probability: 0.1
         minScale: 1
       - !type:PopupMessage
-# Box Change Start - Thaven Metab
+# Dusk Change Start - Thaven Metab
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
           inverted: true
-# Box Change End - Thaven Metab
+# Dusk Change End - Thaven Metab
         type: Local
         visualType: Medium
         messages: [ "frezon-euphoric" ]
         probability: 0.1
         minScale: 1
-      # Start Box Change: Harpy metabolism
+      # Start Dusk Change: Harpy metabolism
       - !type:Oxygenate # DeltaV - Harpy sensitive to air quality
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Harpy ]
         factor: -8 # -4 -> -8
-      # End Box Change
+      # End Dusk Change

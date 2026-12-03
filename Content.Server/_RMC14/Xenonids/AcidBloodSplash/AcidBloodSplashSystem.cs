@@ -1,5 +1,5 @@
 using System.Collections.Immutable;
-using Content.Shared.Damage.Systems; // Box Change: Update namespace
+using Content.Shared.Damage.Systems; // Dusk Change: Update namespace
 using Content.Shared.Damage.Prototypes;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
@@ -7,10 +7,10 @@ using Content.Shared.Mobs.Systems;
 using Robust.Shared.Random;
 using Content.Shared.Coordinates;
 using Content.Shared.Chat.Prototypes;
-//using Content.Shared._RMC14.Emote; // Box Change: Unused
+//using Content.Shared._RMC14.Emote; // Dusk Change: Unused
 using Content.Shared.Popups;
 using Robust.Shared.Player;
-//using Content.Shared._RMC14.Xenonids; // Box Change: Unused
+//using Content.Shared._RMC14.Xenonids; // Dusk Change: Unused
 using Robust.Shared.Audio.Systems;
 using System.Linq;
 using Content.Server._RMC14.Decals;
@@ -18,12 +18,12 @@ using Content.Server.Spawners.Components;
 using Content.Shared.Decals;
 using Content.Shared.Body.Events;
 using Content.Shared.Effects;
-using Content.Shared.Chat; // Box Change
-using Content.Shared.Gibbing; // Box Change
-using Content.Shared.Mobs.Components; // Box Change
-using Content.Shared.Body.Components; // Box Change
-using Content.Shared.Chemistry.Reagent; // Box Change
-using Content.Shared._Box.Particles; // Box Change
+using Content.Shared.Chat; // Dusk Change
+using Content.Shared.Gibbing; // Dusk Change
+using Content.Shared.Mobs.Components; // Dusk Change
+using Content.Shared.Body.Components; // Dusk Change
+using Content.Shared.Chemistry.Reagent; // Dusk Change
+using Content.Shared._Dusk.Particles; // Dusk Change
 
 namespace Content.Server._RMC14.Xenonids.AcidBloodSplash;
 
@@ -32,7 +32,7 @@ public sealed class AcidBloodSplashSystem : EntitySystem
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly IComponentFactory _compFactory = default!;
     [Dependency] private readonly DamageableSystem _damageable = default!;
-    [Dependency] private readonly SharedChatSystem _emote = default!; // Box Change: SharedRMCEmoteSystem -> SharedChatSystem
+    [Dependency] private readonly SharedChatSystem _emote = default!; // Dusk Change: SharedRMCEmoteSystem -> SharedChatSystem
     [Dependency] private readonly EntityLookupSystem _entityLookup = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
@@ -41,7 +41,7 @@ public sealed class AcidBloodSplashSystem : EntitySystem
     [Dependency] private readonly RMCDecalSystem _rmcDecal = default!;
     [Dependency] private readonly SharedColorFlashEffectSystem _colorFlash = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
-    //[Dependency] private readonly XenoSystem _xeno = default!; // Box Change: Unused
+    //[Dependency] private readonly XenoSystem _xeno = default!; // Dusk Change: Unused
 
     private static readonly ProtoId<EmotePrototype> ScreamProto = "Scream";
     private static readonly ProtoId<DamageGroupPrototype> BruteGroup = "Brute";
@@ -73,7 +73,7 @@ public sealed class AcidBloodSplashSystem : EntitySystem
             // create decal, probability inside prototype
             Spawn(comp.BloodDecalSpawnerPrototype, uid.ToCoordinates());
         }
-        // Start Box Change: Spawn particle effect
+        // Start Dusk Change: Spawn particle effect
         var color = Color.FromHex("#b3c22a"); // Default xeno blood color
         if (TryComp<BloodstreamComponent>(uid, out var bloodstream))
         {
@@ -88,7 +88,7 @@ public sealed class AcidBloodSplashSystem : EntitySystem
             Color = color
         };
         RaiseNetworkEvent(ev);
-        // End Box Change
+        // End Dusk Change
 
         var i = 0; // parity moment, I would prefer a for loop if I knew how to do it in not ugly way.
         var targetsSet = _entityLookup.GetEntitiesInRange(uid.ToCoordinates(), splashRadius);
@@ -97,12 +97,12 @@ public sealed class AcidBloodSplashSystem : EntitySystem
         _random.Shuffle(targetsList);
         foreach (var target in targetsList)
         {
-            // Box Change: Replace with custom logic
+            // Dusk Change: Replace with custom logic
             //if (!_xeno.CanAbilityAttackTarget(uid, target))
             // Prevent if the target is self, another xeno, not a mob, or is dead.
             if (uid == target || HasComp<AcidBloodSplashComponent>(target) || !TryComp<MobStateComponent>(target, out var mobState) || _mobState.IsDead(target, mobState))
                 continue;
-            // End Box Change
+            // End Dusk Change
 
             var hitProbability = comp.BaseHitProbability - i * 5;
 
@@ -115,10 +115,10 @@ public sealed class AcidBloodSplashSystem : EntitySystem
                 continue;
 
             comp.NextSplashAvailable = _timing.CurTime + comp.SplashCooldown;
-            // Start Box Change: Remove RMC mechanic
+            // Start Dusk Change: Remove RMC mechanic
             //_damageable.TryChangeDamage(target, _xeno.TryApplyXenoAcidDamageMultiplier(target, comp.Damage));
             _damageable.TryChangeDamage(target, comp.Damage);
-            // End Box Change
+            // End Dusk Change
             i++;
 
             _audio.PlayPvs(comp.AcidSplashSound, target);

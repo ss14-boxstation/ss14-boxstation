@@ -236,10 +236,10 @@
 - type: particleEffect
   id: SfFireSmoke
   sprite:
-    # Start Box Change: Moff smoke particles
+    # Start Dusk Change: Moff smoke particles
     sprite: _Moffstation/Particles/pixel.rsi
     state: smoke_puff
-    # End Box Change
+    # End Dusk Change
   startColor: "#555555AA"
   endColor: "#33333300"
   alphaOverLifetime:

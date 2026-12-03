@@ -4,18 +4,18 @@
   text: "/ServerInfo/Guidebook/Mobs/Species.xml"
   children:
     - Arachnid
-    - Allulalo # Box Change - Imp - Adds Allulalo
+    - Allulalo # Dusk Change - Imp - Adds Allulalo
     - Avali # harmony
     - Diona
     - Dwarf
     - Human
-    - Harpy # Box Change - Harpies
+    - Harpy # Dusk Change - Harpies
     - IPC # Harmony Change
     - Moth
     - Reptilian
-    - Rodentia # Box Change
+    - Rodentia # Dusk Change
     - SlimePerson
-    - Thaven # Box Change - Imp - Adds Thaven
+    - Thaven # Dusk Change - Imp - Adds Thaven
     - Vox
     - Vulpkanin
 
@@ -62,4 +62,4 @@
 - type: guideEntry
   id: Vulpkanin
   name: species-name-vulpkanin
-  text: "/ServerInfo/_Box/Guidebook/Mobs/Vulpkanin.xml" # Box Change: Move Vulp guidebook to _Box
+  text: "/ServerInfo/_Dusk/Guidebook/Mobs/Vulpkanin.xml" # Dusk Change: Move Vulp guidebook to _Dusk

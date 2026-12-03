@@ -34,11 +34,11 @@
   whitelist:
     components:
     - Vocal
-  #Start Box Change
+  #Start Dusk Change
   #blacklist:
     #tags:
     #- SiliconEmotes
-  #End Box Change
+  #End Dusk Change
   chatMessages: ["chat-emote-msg-laugh"]
   chatTriggers:
     - laugh
@@ -62,7 +62,7 @@
   name: chat-emote-name-honk
   category: Vocal
   icon: Interface/Emotes/honk.png
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  requireAll: true
@@ -70,7 +70,7 @@
   #  - Vocal
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-honk"]
   chatTriggers:
     - honk
@@ -86,7 +86,7 @@
   whitelist:
     components:
     - Vocal
-  #Start Box Change
+  #Start Dusk Change
   #blacklist:
   #  tags:
   #  - SiliconEmotes
@@ -104,11 +104,11 @@
   whitelist:
     components:
     - Vocal
-  # Start Box Change
+  # Start Dusk Change
   #blacklist:
   #  tags:
   #  - SiliconEmotes
-  #End Box Change
+  #End Dusk Change
   chatMessages: ["chat-emote-msg-whistle"]
   chatTriggers:
     - whistle
@@ -123,11 +123,11 @@
   whitelist:
     components:
     - Vocal
-  # Start Box Change
+  # Start Dusk Change
   #blacklist:
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-crying"]
   chatTriggers:
     - cry
@@ -146,11 +146,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-squish"]
   chatTriggers:
     - squish
@@ -166,11 +166,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-chitter"]
   chatTriggers:
    - chitter
@@ -186,11 +186,11 @@
   whitelist:
     components:
       - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-squeak"]
   chatTriggers:
    - squeak
@@ -206,11 +206,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-click"]
   chatTriggers:
    - click
@@ -225,11 +225,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-bark"]
   chatTriggers:
   - bark
@@ -245,11 +245,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-snarl"]
   chatTriggers:
   - snarl
@@ -265,11 +265,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-whine"]
   chatTriggers:
   - whine
@@ -285,11 +285,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-howl"]
   chatTriggers:
   - howl
@@ -305,11 +305,11 @@
   whitelist:
     components:
     - Vocal
-# Start Box Change: Silicon emote refactor
+# Start Dusk Change: Silicon emote refactor
 #  blacklist:
 #    tags:
 #    - SiliconEmotes
-# End Box Change
+# End Dusk Change
   chatMessages: ["chat-emote-msg-growl"]
   chatTriggers:
   - growl
@@ -461,7 +461,7 @@
   name: chat-emote-name-buzz
   category: Vocal
   icon: Interface/Emotes/buzz.png
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  requireAll: true
@@ -469,7 +469,7 @@
   #  - Vocal
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-buzz"]
   chatTriggers:
     - buzzing
@@ -497,7 +497,7 @@
   category: Vocal
   available: false
   icon: Interface/Emotes/chirp.png
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   #whitelist:
   #  components:
   #  - Nymph
@@ -505,7 +505,7 @@
   #blacklist:
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-chirp"]
   chatTriggers:
     - chirp
@@ -519,7 +519,7 @@
   name: chat-emote-name-beep
   category: Vocal
   icon: Interface/Emotes/beep.png
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  requireAll: true
@@ -527,7 +527,7 @@
   #  - Vocal
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-beep"]
   chatTriggers:
     - beep
@@ -540,7 +540,7 @@
   name: chat-emote-name-chime
   category: Vocal
   icon: Interface/Emotes/chime.png
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  requireAll: true
@@ -548,7 +548,7 @@
   #  - Vocal
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-chime"]
   chatTriggers:
     - chime
@@ -561,7 +561,7 @@
   name: chat-emote-name-buzztwo
   category: Vocal
   icon: Interface/Emotes/buzztwo.png
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  requireAll: true
@@ -569,7 +569,7 @@
   #  - Vocal
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-buzzestwo"]
   chatTriggers:
     - buzztwice
@@ -588,7 +588,7 @@
   name: chat-emote-name-ping
   category: Vocal
   icon: Interface/Emotes/ping.png
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  requireAll: true
@@ -596,7 +596,7 @@
   #  - Vocal
   #  tags:
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: ["chat-emote-msg-ping"]
   chatTriggers:
     - ping

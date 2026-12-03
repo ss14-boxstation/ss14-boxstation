@@ -7,7 +7,7 @@
       weight: 5
       reagents:
       - Stimulants
-      - Mechazine # Box Change - Box Change - adds Synthchems to world reagent spawners
+      - Mechazine # Dusk Change - Dusk Change - adds Synthchems to world reagent spawners
     - quantity: 10
       weight: 5
       reagents:
@@ -32,11 +32,11 @@
       - Vitamin
       - PolypyryliumOligomers
       - Charcoal
-# Box Change Start - adds Synthchems to world reagent spawners
+# Dusk Change Start - adds Synthchems to world reagent spawners
       - SmartMetal
       - RoutineMaintenance
       - Nanoweldite
-# Box Change End - adds Synthchems to world reagent spawners
+# Dusk Change End - adds Synthchems to world reagent spawners
   # Neutral - weight: 20
     - quantity: 20
       weight: 17.5
@@ -54,7 +54,7 @@
       - MindbreakerToxin
       - Mustard
       - HorseradishSauce
- #Box Change Start - adds Synthchems to world reagent spawners
+ #Dusk Change Start - adds Synthchems to world reagent spawners
       - WeedDotExe
       - SOISapphire
       - ECCMemory
@@ -63,7 +63,7 @@
       - ThermalPaste
       - ComputerCoolant
       - Bitflipper
- #Box Change End - adds Synthchems to world reagent spawners
+ #Dusk Change End - adds Synthchems to world reagent spawners
     - quantity: 5
       weight: 2.5
       reagents:
@@ -84,12 +84,12 @@
       - Razorium
       - Potassium
       - Phlogiston
-      - Bootloop  #Box Change - adds Synthchems to world reagent spawners
+      - Bootloop  #Dusk Change - adds Synthchems to world reagent spawners
     - quantity: 5
       weight: 4
       reagents:
       - Toxin
-      - CIH #Box Change - adds Synthchems to world reagent spawners
+      - CIH #Dusk Change - adds Synthchems to world reagent spawners
   # Very Bad - weight: 15
     - quantity: 20
       weight: 2.5
@@ -103,7 +103,7 @@
       - BuzzochloricBees
       - Amatoxin
       - Tazinide
-      - ZipBomb #Box Change - adds Synthchems to world reagent spawners
+      - ZipBomb #Dusk Change - adds Synthchems to world reagent spawners
     - quantity: 5
       weight: 2.5
       reagents:

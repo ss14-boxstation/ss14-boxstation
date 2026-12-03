@@ -1,4 +1,4 @@
-﻿// Box Change Start - Comments out, needs other Imp PR & doesn't seem fun (it looks to be permanent?)
+﻿// Dusk Change Start - Comments out, needs other Imp PR & doesn't seem fun (it looks to be permanent?)
 /*
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Components;
 
@@ -21,4 +21,4 @@ public sealed partial class ScrambleDNAArtifactComponent : Component
     public int Count = 1;
 }
 */
-// Box Change End
+// Dusk Change End

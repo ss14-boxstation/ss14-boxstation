@@ -64,7 +64,7 @@
   components:
     - type: TileFrictionModifier
       modifier: 0.4
-    # Start Box Change: Pull wheeled objects behind you instead of facing towards them
+    # Start Dusk Change: Pull wheeled objects behind you instead of facing towards them
     - type: Pullable
       faceTowards: false
-    # End Box Change
+    # End Dusk Change

@@ -33,10 +33,10 @@
             - MachineMask
           layer:
             - MachineLayer
-    # Start Box Change: Face toward generators when pulled (overrides StructureWheeled)
+    # Start Dusk Change: Face toward generators when pulled (overrides StructureWheeled)
     - type: Pullable
       faceTowards: true
-    # End Box Change
+    # End Dusk Change
 
     # Visuals
     - type: Appearance

@@ -39,22 +39,22 @@
     Bloodstream:
       effects:
       - !type:HealthChange
-#Box Change Start - Imp - Make thaven immune to carpotoxin, its in their bodies
+#Dusk Change Start - Imp - Make thaven immune to carpotoxin, its in their bodies
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
           inverted: true
-#Box Change End - Imp - Make thaven immune to carpotoxin, its in their bodies
+#Dusk Change End - Imp - Make thaven immune to carpotoxin, its in their bodies
         damage:
           types:
             Poison: 4
       - !type:PopupMessage
-#Box Change Start - Imp - Make thaven immune to carpotoxin, its in their bodies
+#Dusk Change Start - Imp - Make thaven immune to carpotoxin, its in their bodies
         conditions:
         - !type:MetabolizerTypeCondition
           type: [ Thaven ]
           inverted: true
-#Box Change End - Imp - Make thaven immune to carpotoxin, its in their bodies
+#Dusk Change End - Imp - Make thaven immune to carpotoxin, its in their bodies
         type: Local
         visualType: MediumCaution
         messages: [ "generic-reagent-effect-burning-insides" ]
@@ -143,7 +143,7 @@
   color: "#a1000b"
   boilingPoint: 78.2 # This isn't a real chemical...
   meltingPoint: -19.4
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   plantMetabolism:
   - !type:PlantAdjustToxins
     amount: 20
@@ -161,12 +161,12 @@
           types:
             Caustic: 0.5
       - !type:Emote
-        # Box Change Start - IPCs
+        # Dusk Change Start - IPCs
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Robotic]
           inverted: true
-        # Box Change End
+        # Dusk Change End
         emote: Scream
         probability: 0.3
   metabolisms:
@@ -183,12 +183,12 @@
         messages: [ "generic-reagent-effect-burning-insides" ]
         probability: 0.33
       - !type:Emote
-        # Box Change Start - IPCs
+        # Dusk Change Start - IPCs
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Robotic]
           inverted: true
-        # Box Change End
+        # Dusk Change End
         emote: Scream
         probability: 0.3
 
@@ -223,7 +223,7 @@
   color: "#5050ff"
   boilingPoint: 165
   meltingPoint: -87
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   reactiveEffects:
     Acidic:
       methods: [ Touch ]
@@ -234,12 +234,12 @@
           types:
             Caustic: 0.3
       - !type:Emote
-        # Box Change Start - IPCs
+        # Dusk Change Start - IPCs
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Robotic]
           inverted: true
-        # Box Change End
+        # Dusk Change End
         emote: Scream
         probability: 0.2
   metabolisms:
@@ -256,12 +256,12 @@
         messages: [ "generic-reagent-effect-burning-insides" ]
         probability: 0.33
       - !type:Emote
-        # Box Change Start - IPCs
+        # Dusk Change Start - IPCs
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Robotic]
           inverted: true
-        # Box Change End
+        # Dusk Change End
         emote: Scream
         probability: 0.25
 
@@ -278,7 +278,7 @@
   recognizable: true
   boilingPoint: 337.0
   meltingPoint: 10.31
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   plantMetabolism:
   - !type:PlantAdjustToxins
     amount: 10
@@ -296,12 +296,12 @@
           types:
             Caustic: 0.1
       - !type:Emote
-        # Box Change Start - IPCs
+        # Dusk Change Start - IPCs
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Robotic]
           inverted: true
-        # Box Change End
+        # Dusk Change End
         emote: Scream
         probability: 0.1
   metabolisms:
@@ -318,12 +318,12 @@
         messages: [ "generic-reagent-effect-burning-insides" ]
         probability: 0.33
       - !type:Emote
-        # Box Change Start - IPCs
+        # Dusk Change Start - IPCs
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Robotic]
           inverted: true
-        # Box Change End
+        # Dusk Change End
         emote: Scream
         probability: 0.2
 
@@ -458,7 +458,7 @@
   boilingPoint: 554 # I'm not a chemist, but it boils at 295, lower than melting point, idk how it works so I gave it higher value
   metabolisms:
     Bloodstream:
-      metabolismRate: 0.045 # Box Change: changed on impstation so that it can build up slightly
+      metabolismRate: 0.045 # Dusk Change: changed on impstation so that it can build up slightly
       effects:
       - !type:HealthChange
         conditions:
@@ -475,7 +475,7 @@
         conditions:
           - !type:MetabolizerTypeCondition
             type: [Animal]
-      # Start Box Change: Imp changes. Make theobromine only cause vomiting if enough is present, and give a "you feel sick" popup when vomiting is possible
+      # Start Dusk Change: Imp changes. Make theobromine only cause vomiting if enough is present, and give a "you feel sick" popup when vomiting is possible
           - !type:ReagentCondition #imp
             reagent: Theobromine
             min: 0.12
@@ -490,7 +490,7 @@
         visualType: MediumCaution
         messages: [ "generic-reagent-effect-sick" ]
         probability: 0.2
-      # End Box Change
+      # End Dusk Change
 
 - type: reagent
   id: Amatoxin
@@ -535,7 +535,7 @@
   flavor: bitter
   color: "#7e916e"
   worksOnTheDead: true
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem - IPCs can now be affected by romerol injection
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem - IPCs can now be affected by romerol injection
   metabolisms:
     Bloodstream:
       effects:
@@ -632,7 +632,7 @@
   - Security
   - Medical
   color: "#AAAAAA"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem - This should probably be its own Pax-derived Software chem, but fuck it.
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem - This should probably be its own Pax-derived Software chem, but fuck it.
   metabolisms:
     Bloodstream:
       effects:
@@ -744,7 +744,7 @@
   contrabandSeverity: Syndicate
   flavor: shocking
   color: "#FDD023"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   metabolisms:
     Bloodstream:
       metabolismRate: 2.0
@@ -752,7 +752,7 @@
       - !type:Electrocute
         electrocuteTime: 1
         probability: 0.5
-      # Box Change Start - SynthChem
+      # Dusk Change Start - SynthChem
       - !type:HealthChange
         conditions:
         - !type:MetabolizerTypeCondition
@@ -760,7 +760,7 @@
         damage:
           types:
             Shock: 1
-      # Box Change End
+      # Dusk Change End
 
 - type: reagent
   id: Lipolicide
@@ -835,7 +835,7 @@
   desc: reagent-desc-toxintrash
   flavor: trashy
   physicalDesc: reagent-physical-desc-nondescript
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   metabolisms:
     Digestion:
       effects:
@@ -844,7 +844,7 @@
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Vox]
-      # Box Change Start - SynthChem
+      # Dusk Change Start - SynthChem
       - !type:HealthChange
         conditions:
         - !type:MetabolizerTypeCondition
@@ -858,7 +858,7 @@
         - !type:MetabolizerTypeCondition
           type: [ Vox ]
         amount: 0.25 # 1/4 of Protein
-      # Box Change End
+      # Dusk Change End
 
 - type: reagent
   id: Hemorrhinol

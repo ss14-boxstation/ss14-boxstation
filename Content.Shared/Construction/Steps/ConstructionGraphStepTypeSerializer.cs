@@ -1,4 +1,4 @@
-using Content.Shared._Impstation.Construction.Steps; // Box Change: Imp floor lights
+using Content.Shared._Impstation.Construction.Steps; // Dusk Change: Imp floor lights
 using Robust.Shared.Serialization;
 using Robust.Shared.Serialization.Manager;
 using Robust.Shared.Serialization.Markdown.Mapping;
@@ -47,12 +47,12 @@ namespace Content.Shared.Construction.Steps
                 return typeof(PartAssemblyConstructionGraphStep);
             }
 
-            // Start Box Change: Imp floor lights
+            // Start Dusk Change: Imp floor lights
             if (node.Has("remove")) // imp
             {
                 return typeof(EntityRemoveConstructionGraphStep);
             }
-            // End Box Change
+            // End Dusk Change
 
             return null;
         }

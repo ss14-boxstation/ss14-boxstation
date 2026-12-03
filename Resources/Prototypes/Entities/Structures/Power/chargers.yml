@@ -256,7 +256,7 @@
     whitelist:
       components:
       - BorgChassis
-      - Silicon # Box Change - EE IPCs
+      - Silicon # Dusk Change - EE IPCs
   - type: Construction
     containers:
     - machine_parts
@@ -300,7 +300,7 @@
     whitelist:
       components:
       - BorgChassis
-      - Silicon # Box Change, fixes bug of IPC can't enter recharger
+      - Silicon # Dusk Change, fixes bug of IPC can't enter recharger
   - type: ContainerContainer
     containers:
       entity_storage: !type:Container

@@ -14,7 +14,7 @@
         layer:
         - Opaque
         - BulletImpassable
-      # Start Box Change: Harmony bonfire improvements
+      # Start Dusk Change: Harmony bonfire improvements
       ignition:
         shape:
           !type:PhysShapeAabb
@@ -24,7 +24,7 @@
         - ItemMask
         layer:
         - SlipLayer
-      # End Box Change
+      # End Dusk Change
   - type: Sprite
     noRot: true
     sprite: Structures/Decoration/bonfire.rsi
@@ -52,11 +52,11 @@
     sound:
       path: /Audio/Ambience/Objects/fireplace.ogg
   - type: AlwaysHot
-  # Start Box Change: Fire particles
+  # Start Dusk Change: Fire particles
   - type: FireParticles
     fireIntensity: 1.5
     smokeIntensity: 1.5
-  # End Box Change
+  # End Dusk Change
   - type: IgnitionSource
     temperature: 700
     ignited: true

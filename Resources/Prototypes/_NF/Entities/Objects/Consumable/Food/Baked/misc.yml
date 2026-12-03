@@ -29,10 +29,10 @@
           Quantity: 6
         - ReagentId: Honey
           Quantity: 2
-        # Start Box Change: Kill flavorol
+        # Start Dusk Change: Kill flavorol
         #- ReagentId: Flavorol
         #  Quantity: 2
-        # End Box Change
+        # End Dusk Change
   - type: Tag
     tags:
     - Fruit

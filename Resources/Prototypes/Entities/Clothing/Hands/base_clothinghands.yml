@@ -19,10 +19,10 @@
         reagents:
         - ReagentId: Fiber
           Quantity: 10
-      # Start Box Change: Forky clothing stains
+      # Start Dusk Change: Forky clothing stains
       stain:
         maxVol: 5
-      # End Box Change
+      # End Dusk Change
   - type: Tag
     tags:
     - ClothMade
@@ -31,7 +31,7 @@
     damageProtection:
       flatReductions:
         Heat: 5 # the average lightbulb only does around four damage!
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Appearance
   - type: Stainable
     clothingVisuals:
@@ -41,7 +41,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: glovebloodicon
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true

@@ -6,7 +6,7 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Science
-      time: 5h # 2.5h -> 0 # Box Change - 0h > 5h
+      time: 5h # 2.5h -> 0 # Dusk Change - 0h > 5h
   startingGear: ScientistGear
   icon: "JobIconScientist"
   supervisors: job-supervisors-rd
@@ -16,13 +16,13 @@
 
 - type: startingGear
   id: ScientistGear
-# Start Box Change - Null startingGear for Scientist - Wrist Comms
+# Start Dusk Change - Null startingGear for Scientist - Wrist Comms
 #  equipment:
     # ears: ClothingHeadsetScience
   #storage:
     #back:
     #- Stuff
-# End Box Change
+# End Dusk Change
 
 - type: chameleonOutfit
   id: ScientistChameleonOutfit

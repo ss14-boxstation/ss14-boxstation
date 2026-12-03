@@ -1,8 +1,8 @@
-using System.Globalization; // Box Change - For CD records
+using System.Globalization; // Dusk Change - For CD records
 using System.IO;
 using System.Linq;
 using System.Numerics;
-using Content.Client._Floof.Lobby.UI; // Box Change: Floof item metadata
+using Content.Client._Floof.Lobby.UI; // Dusk Change: Floof item metadata
 using Content.Client.Humanoid;
 using Content.Client.Lobby.UI.Loadouts;
 using Content.Client.Lobby.UI.Roles;
@@ -38,11 +38,11 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 using Direction = Robust.Shared.Maths.Direction;
 
-// Start Box Change - CD: Records editor imports
+// Start Dusk Change - CD: Records editor imports
 using Content.Client._CD.Records.UI;
 using Content.Shared._CD.Records;
-//End Box Change
-using Content.Shared._DV.Traits; // Box Change: DV - Traits
+//End Dusk Change
+using Content.Shared._DV.Traits; // Dusk Change: DV - Traits
 
 namespace Content.Client.Lobby.UI
 {
@@ -71,7 +71,7 @@ namespace Content.Client.Lobby.UI
 
         // One at a time.
         private LoadoutWindow? _loadoutWindow;
-        private LoadoutMetadataEditorDialog? _loadoutMetadataEditorDialog; // Box Change: For Floof item metadata. One at a time.
+        private LoadoutMetadataEditorDialog? _loadoutMetadataEditorDialog; // Dusk Change: For Floof item metadata. One at a time.
 
         private bool _exporting;
         private bool _imaging;
@@ -108,7 +108,7 @@ namespace Content.Client.Lobby.UI
 
         private bool _isDirty;
 
-        private readonly RecordEditorGui _recordsTab; // Box Change - For CD records
+        private readonly RecordEditorGui _recordsTab; // Dusk Change - For CD records
 
         private static readonly ProtoId<GuideEntryPrototype> DefaultSpeciesGuidebook = "Species";
 
@@ -179,7 +179,7 @@ namespace Content.Client.Lobby.UI
                 Save?.Invoke();
             };
 
-            Traits.OnTraitsChanged += OnTraitsSelectionChanged; // Box Change: DeltaV traits menu
+            Traits.OnTraitsChanged += OnTraitsSelectionChanged; // Dusk Change: DeltaV traits menu
 
             #region Left
 
@@ -318,7 +318,7 @@ namespace Content.Client.Lobby.UI
 
             TabContainer.SetTabTitle(2, Loc.GetString("humanoid-profile-editor-antags-tab"));
 
-            // RefreshTraits(); // Box Change: DeltaV systems handle this
+            // RefreshTraits(); // Dusk Change: DeltaV systems handle this
 
             #region Markings
 
@@ -329,7 +329,7 @@ namespace Content.Client.Lobby.UI
 
             #endregion Markings
 
-            // Start Box Change: CD records
+            // Start Dusk Change: CD records
             #region CosmaticRecords
 
             _recordsTab = new RecordEditorGui(UpdateProfileRecords);
@@ -337,7 +337,7 @@ namespace Content.Client.Lobby.UI
             TabContainer.SetTabTitle(TabContainer.ChildCount - 1, Loc.GetString("humanoid-profile-editor-cd-records-tab"));
 
             #endregion CosmaticRecords
-            //End Box Change
+            //End Dusk Change
 
             RefreshFlavorText();
 
@@ -369,7 +369,7 @@ namespace Content.Client.Lobby.UI
             IsDirty = false;
         }
 
-        // Start Box Change: DeltaV - Traits menu
+        // Start Dusk Change: DeltaV - Traits menu
         /// <summary>
         /// Called when trait selection changes in the TraitsTab.
         /// Updates the profile with the new trait selection.
@@ -416,14 +416,14 @@ namespace Content.Client.Lobby.UI
                 }
             }
 
-            Traits.ForcePassAllConditions(); // Box Change:
+            Traits.ForcePassAllConditions(); // Dusk Change:
             // Force all traits to be selectable before setting them, to avoid weirdness with outdated restrictions.
             // e.g. when switching from a human to a non-human with the red blood trait, the red blood trait would be de-selected since it's still considered locked.
             // Traits that are actually invalid after setup is done will be disabled by UpdateConditions().
             Traits.SetSelectedTraits(selectedTraits);
             Traits.UpdateConditions(Profile);
         }
-        // End Box Change
+        // End Dusk Change
 
         /// <summary>
         /// Refreshes the flavor text editor status.
@@ -459,7 +459,7 @@ namespace Content.Client.Lobby.UI
         /// <summary>
         /// Refreshes traits selector
         /// </summary>
-        // Start Box Change: DeltaV's trait menu's systems handle this now
+        // Start Dusk Change: DeltaV's trait menu's systems handle this now
         // public void RefreshTraits()
         // {
         //     TraitsList.RemoveAllChildren();
@@ -576,7 +576,7 @@ namespace Content.Client.Lobby.UI
         //         }
         //     }
         // }
-        // End Box Change
+        // End Dusk Change
 
         /// <summary>
         /// Refreshes the species selector.
@@ -625,10 +625,10 @@ namespace Content.Client.Lobby.UI
                 if (!antag.SetPreference)
                     continue;
 
-                // Box Change Start - Admin Controlled Antags
+                // Dusk Change Start - Admin Controlled Antags
                 if (!antag.VisiblePreference) // CD change
                     continue;
-                // Box Change End
+                // Dusk Change End
 
                 var antagContainer = new BoxContainer()
                 {
@@ -749,15 +749,15 @@ namespace Content.Client.Lobby.UI
             UpdateSaveButton();
             UpdateMarkings();
 
-            _recordsTab.Update(profile); //Box Change: CD records
+            _recordsTab.Update(profile); //Dusk Change: CD records
 
-            UpdateTraitsSelection(); // Box Change: DeltaV - Traits
+            UpdateTraitsSelection(); // Dusk Change: DeltaV - Traits
 
             RefreshAntags();
             RefreshJobs();
             RefreshLoadouts();
             RefreshSpecies();
-            // RefreshTraits(); // Box Change: DeltaV's systems handle this
+            // RefreshTraits(); // Dusk Change: DeltaV's systems handle this
             RefreshFlavorText();
             ReloadPreview();
 
@@ -993,10 +993,10 @@ namespace Content.Client.Lobby.UI
         {
             _loadoutWindow?.Dispose();
             _loadoutWindow = null;
-            // Start Box Change: Close Floof item metadata dialog when loadouts are changed
+            // Start Dusk Change: Close Floof item metadata dialog when loadouts are changed
             _loadoutMetadataEditorDialog?.Dispose();
             _loadoutMetadataEditorDialog = null;
-            // End Box Change
+            // End Dusk Change
             var collection = IoCManager.Instance;
 
             if (collection == null || _playerManager.LocalSession == null || Profile == null)
@@ -1026,7 +1026,7 @@ namespace Content.Client.Lobby.UI
                 roleLoadout.AddLoadout(loadoutGroup, loadoutProto, _prototypeManager);
                 _loadoutWindow.RefreshLoadouts(roleLoadout, session, collection);
                 Profile = Profile?.WithLoadout(roleLoadout);
-                _loadoutMetadataEditorDialog?.Dispose(); // Box Change: Close Floof item metadata dialog when loadouts selected to prevent issues
+                _loadoutMetadataEditorDialog?.Dispose(); // Dusk Change: Close Floof item metadata dialog when loadouts selected to prevent issues
                 ReloadPreview();
             };
 
@@ -1035,11 +1035,11 @@ namespace Content.Client.Lobby.UI
                 roleLoadout.RemoveLoadout(loadoutGroup, loadoutProto, _prototypeManager);
                 _loadoutWindow.RefreshLoadouts(roleLoadout, session, collection);
                 Profile = Profile?.WithLoadout(roleLoadout);
-                _loadoutMetadataEditorDialog?.Dispose(); // Box Change: Close Floof item metadata dialog when loadouts deselected to prevent issues
+                _loadoutMetadataEditorDialog?.Dispose(); // Dusk Change: Close Floof item metadata dialog when loadouts deselected to prevent issues
                 ReloadPreview();
             };
 
-            OpenLoadoutFloof(jobProto, roleLoadout, roleLoadoutProto, session, collection); // Box Change: Floofstation item metadata
+            OpenLoadoutFloof(jobProto, roleLoadout, roleLoadoutProto, session, collection); // Dusk Change: Floofstation item metadata
 
             JobOverride = jobProto;
             ReloadPreview();
@@ -1048,7 +1048,7 @@ namespace Content.Client.Lobby.UI
             {
                 JobOverride = null;
                 ReloadPreview();
-                _loadoutMetadataEditorDialog?.Dispose(); // Box Change: Close the Floof item metadata dialog when the loadout window is closed
+                _loadoutMetadataEditorDialog?.Dispose(); // Dusk Change: Close the Floof item metadata dialog when the loadout window is closed
             };
 
             if (Profile is null)
@@ -1057,7 +1057,7 @@ namespace Content.Client.Lobby.UI
             UpdateJobPriorities();
         }
 
-        // Start Box Change - CD: Records editor
+        // Start Dusk Change - CD: Records editor
         private void UpdateProfileRecords(PlayerProvidedCharacterRecords records)
         {
             if (Profile is null)
@@ -1065,7 +1065,7 @@ namespace Content.Client.Lobby.UI
             Profile = Profile.WithCDCharacterRecords(records);
             IsDirty = true;
         }
-        //End Box Change
+        //End Dusk Change
 
         private void OnFlavorTextChange(string content)
         {
@@ -1138,10 +1138,10 @@ namespace Content.Client.Lobby.UI
 
             _loadoutWindow?.Dispose();
             _loadoutWindow = null;
-            // Start Box Change: Close and null the Floof item metadata dialog when the profile editor is closed
+            // Start Dusk Change: Close and null the Floof item metadata dialog when the profile editor is closed
             _loadoutMetadataEditorDialog?.Dispose();
             _loadoutMetadataEditorDialog = null;
-            // End Box Change
+            // End Dusk Change
         }
 
         protected override void EnteredTree()
@@ -1417,7 +1417,7 @@ namespace Content.Client.Lobby.UI
             SetName(name);
             UpdateNameEdit();
 
-            _recordsTab.Update(Profile); // Box Change - Update CD record editor
+            _recordsTab.Update(Profile); // Dusk Change - Update CD record editor
         }
 
         private async void ExportImage()

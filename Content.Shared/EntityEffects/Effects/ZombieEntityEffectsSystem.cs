@@ -1,10 +1,10 @@
 ﻿using Content.Shared.Mobs.Components;
 using Content.Shared.Zombies;
 using Robust.Shared.Prototypes;
-// Box Change starts - IPC Zed interaction
+// Dusk Change starts - IPC Zed interaction
 using Content.Shared._EE.Silicon.Components;
-using Content.Shared._Box.Silicons;
-// Box Change ends
+using Content.Shared._Dusk.Silicons;
+// Dusk Change ends
 
 namespace Content.Shared.EntityEffects.Effects;
 
@@ -21,13 +21,13 @@ public sealed partial class CauseZombieInfectionEntityEffectsSystem : EntityEffe
         {
             return;
         }
-        // Box Change Start - IPC Zeds)
+        // Dusk Change Start - IPC Zeds)
         if (!HasComp<ZombieImmuneComponent>(entity) && HasComp<SiliconComponent>(entity))
         {
             EnsureComp<InfectedIPCComponent>(entity);
         }
         else
-        // Box Change End
+        // Dusk Change End
         {
             EnsureComp<ZombifyOnDeathComponent>(entity);
             EnsureComp<PendingZombieComponent>(entity);
@@ -52,7 +52,7 @@ public sealed partial class CureZombieInfectionEntityEffectsSystem : EntityEffec
 
         if (args.Effect.Innoculate)
             EnsureComp<ZombieImmuneComponent>(entity);
-        // Box Change starts - IPC Zed interaction
+        // Dusk Change starts - IPC Zed interaction
         if (HasComp<SiliconComponent>(entity))
         {
             RemComp<InfectedIPCComponent>(entity);
@@ -61,7 +61,7 @@ public sealed partial class CureZombieInfectionEntityEffectsSystem : EntityEffec
                 EnsureComp<ZombieImmuneComponent>(entity);
             }
         }
-        // Box Change ends
+        // Dusk Change ends
     }
 
 }

@@ -3,7 +3,7 @@ using Content.Shared.FixedPoint;
 using Content.Shared.Damage;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Audio;
-using Content.Shared._Starfall.Particles; // Box Change: Spawn particles when acid spray triggers
+using Content.Shared._Starfall.Particles; // Dusk Change: Spawn particles when acid spray triggers
 
 namespace Content.Server._RMC14.Xenonids.AcidBloodSplash;
 
@@ -15,7 +15,7 @@ public sealed partial class AcidBloodSplashComponent : Component
     public DamageSpecifier Damage = new();
 
     [DataField]
-    public FixedPoint2 MinimalTriggerDamage = 8; // Box Change: 12 -> 8 to accomodate for weapon balance differences. 12 would exclude things like 4g buckshot, which should obviously be able to trigger the splash.
+    public FixedPoint2 MinimalTriggerDamage = 8; // Dusk Change: 12 -> 8 to accomodate for weapon balance differences. 12 would exclude things like 4g buckshot, which should obviously be able to trigger the splash.
 
     [DataField]
     public bool WorksWhileDead = true;
@@ -76,8 +76,8 @@ public sealed partial class AcidBloodSplashComponent : Component
 
     [DataField]
     public SoundSpecifier AcidSplashSound = new SoundCollectionSpecifier("XenoAcidSizzle");
-    // Start Box Change: Particle effect to spawn when acid spray triggers
+    // Start Dusk Change: Particle effect to spawn when acid spray triggers
     [DataField]
-    public ProtoId<ParticleEffectPrototype> Effect = "BoxAcidSpray";
-    // End Box Change
+    public ProtoId<ParticleEffectPrototype> Effect = "DuskAcidSpray";
+    // End Dusk Change
 }

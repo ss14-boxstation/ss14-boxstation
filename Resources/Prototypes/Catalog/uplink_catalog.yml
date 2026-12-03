@@ -1177,18 +1177,18 @@
   cost:
     Telecrystal: 14
   categories:
-  - UplinkObjective #Box Change - Changed from UplinkDisruption to UplinkObjective
+  - UplinkObjective #Dusk Change - Changed from UplinkDisruption to UplinkObjective
   conditions:
   - !type:StoreWhitelistCondition
      blacklist:
        tags:
        - NukeOpsUplink
-  # Box Change Start - Make Antimov DAGD-only
+  # Dusk Change Start - Make Antimov DAGD-only
   - !type:BuyerObjectiveWhitelistCondition
     whitelist:
       components:
         - DieCondition
-  # Box Change End
+  # Dusk Change End
 
 - type: listing
   id: UplinkNukieAntimovCircuitBoard
@@ -1277,7 +1277,7 @@
   cost:
     Telecrystal: 12
   categories:
-  - UplinkObjective #Box Change - Changed from UplinkDisruption to UplinkObjective
+  - UplinkObjective #Dusk Change - Changed from UplinkDisruption to UplinkObjective
   #Start of Harmony change
   conditions:
   - !type:BuyerWhitelistCondition
@@ -1285,12 +1285,12 @@
       components:
       - SurplusBundle
   #End of Harmony change
-  # Box Change Start - Make Singulo Beacon DAGD-only
+  # Dusk Change Start - Make Singulo Beacon DAGD-only
   - !type:BuyerObjectiveWhitelistCondition
     whitelist:
       components:
         - DieCondition
-  # Box Change End
+  # Dusk Change End
 
 - type: listing
   id: UplinkCameraBug
@@ -1652,8 +1652,8 @@
 
 - type: listing
   id: UplinkFakeMindshield
-  name: uplink-fake-mindshield-name-box # Box Change - Kill Mindshields
-  description: uplink-fake-mindshield-desc-box # Box Change - Kill Mindshields
+  name: uplink-fake-mindshield-name-box # Dusk Change - Kill Mindshields
+  description: uplink-fake-mindshield-desc-box # Dusk Change - Kill Mindshields
   icon: { sprite: Interface/Actions/actions_fakemindshield.rsi, state: icon-on }
   productEntity: FakeMindShieldImplanter
   discountDownTo:
@@ -2149,17 +2149,17 @@
   cost:
     Telecrystal: 20
   categories:
-  - UplinkObjective #Box Change - Changed from UplinkJob to UplinkObjective
+  - UplinkObjective #Dusk Change - Changed from UplinkJob to UplinkObjective
   conditions:
   - !type:BuyerJobCondition
     whitelist:
     - Chaplain
-  # Box Change Start - Make HHG DAGD-only
+  # Dusk Change Start - Make HHG DAGD-only
   - !type:BuyerObjectiveWhitelistCondition
     whitelist:
       components:
         - DieCondition
-  # Box Change End
+  # Dusk Change End
 
 - type: listing
   id: uplinkRevolverCapGunFake

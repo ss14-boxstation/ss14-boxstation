@@ -59,12 +59,12 @@
       amount: 1
     Hydrogen:
       amount: 1
-  # Box Change Start - Add Fluorosurfactant - The foaming chemical and the foaming chemical should be linked!
+  # Dusk Change Start - Add Fluorosurfactant - The foaming chemical and the foaming chemical should be linked!
     Fluorosurfactant:
       amount: 1
-  # Box Change End
+  # Dusk Change End
   products:
-    FoamingAgent: 3 # Box Change - 2 > 3 - Recipe Tweak
+    FoamingAgent: 3 # Dusk Change - 2 > 3 - Recipe Tweak
 
 - type: reaction
   id: PolytrinicAcid

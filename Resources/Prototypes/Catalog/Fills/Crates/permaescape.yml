@@ -221,10 +221,10 @@
             weight: 0.20
           - id: SyndicateSponge
             weight: 0.20
-        # Box Change Start - Kill Mindshields
+        # Dusk Change Start - Kill Mindshields
         # - id: MindShieldImplanter
         #   prob: 0.20
-        # Box Change End
+        # Dusk Change End
         - id: ClothingHandsGlovesConducting # funny
           prob: 0.30
         - id: CigPackSyndicate

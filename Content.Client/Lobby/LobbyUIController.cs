@@ -121,12 +121,12 @@ public sealed class LobbyUIController : UIController, IOnStateEntered<LobbyState
                 _profileEditor.RefreshSpecies();
             }
 
-            // Start Box Change: DeltaV - Refreshed in TraitsTab
-            // if (obj.WasModified<TraitPrototype>()) 
+            // Start Dusk Change: DeltaV - Refreshed in TraitsTab
+            // if (obj.WasModified<TraitPrototype>())
             // {
             //     _profileEditor.RefreshTraits();
             // }
-            // End Box Change
+            // End Dusk Change
         }
     }
 

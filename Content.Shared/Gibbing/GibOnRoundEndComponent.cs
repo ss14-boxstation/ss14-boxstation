@@ -20,11 +20,11 @@ public sealed partial class GibOnRoundEndComponent : Component
     [DataField]
     public EntProtoId? SpawnProto;
 
-    // Start Box Change
+    // Start Dusk Change
     /// <summary>
     /// Chance that the entity will not be gibbed, even if their objectives haven't been completed.
     /// </summary>
     [DataField]
     public float SafetyChance = 0f;
-    // End Box Change}
+    // End Dusk Change}
 }

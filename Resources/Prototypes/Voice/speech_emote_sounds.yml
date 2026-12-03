@@ -563,12 +563,12 @@
         volume: -6
     Salute:
       collection: Salutes
-    # Start Imp/Box Change
-    Blink: 
-      collection: Blinks 
+    # Start Imp/Dusk Change
+    Blink:
+      collection: Blinks
       params:
         variation: 0.1
-    # End Imp/Box Change
+    # End Imp/Dusk Change
 
 - type: emoteSounds
   id: DionaBodyEmotes
@@ -586,12 +586,12 @@
       path: /Audio/Voice/Diona/diona_salute.ogg
       params:
        volume: -5
-    # Start Imp/Box Change
-    Blink: 
-      collection: Blinks 
+    # Start Imp/Dusk Change
+    Blink:
+      collection: Blinks
       params:
         variation: 0.1
-    # End Imp/Box Change
+    # End Imp/Dusk Change
 
 
 - type: emoteSounds
@@ -611,12 +611,12 @@
         volume: -6
     Salute:
       collection: Salutes
-    # Start Imp/Box Change
-    Blink: 
-      collection: Blinks 
+    # Start Imp/Dusk Change
+    Blink:
+      collection: Blinks
       params:
         variation: 0.1
-    # End Imp/Box Change
+    # End Imp/Dusk Change
 
 
 # mobs

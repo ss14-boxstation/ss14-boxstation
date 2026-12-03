@@ -15,8 +15,8 @@
   equipment:
     shoes: ClothingShoesColorWhite
     id: ReporterPDA
-    # ears: ClothingHeadsetService # Box Change: Headset moved to loadout option
-    belt: DigiboardMassMedia # Box Change - Add news digiboard
+    # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
+    belt: DigiboardMassMedia # Dusk Change - Add news digiboard
   storage: # DeltaV: Give reporters tape recording equipment
     back:
     - TapeRecorder

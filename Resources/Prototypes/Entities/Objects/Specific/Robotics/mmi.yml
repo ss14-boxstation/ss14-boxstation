@@ -39,7 +39,7 @@
     proto: robot
   - type: Speech
     speechSounds: Pai
-    # Box Change Start - Allows use of borg emotes
+    # Dusk Change Start - Allows use of borg emotes
     allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr']
   - type: Emoting
   - type: Vocal
@@ -48,7 +48,7 @@
   - type: Tag
     tags:
     - SiliconEmotes
-    # Box Change End
+    # Dusk Change End
   - type: ItemSlots
   - type: ContainerContainer
     containers:
@@ -120,17 +120,17 @@
       group: PositronicBrain
     - type: DoAfter
     - type: Actions
-    # Box Change Start - Allows use of borg emotes
+    # Dusk Change Start - Allows use of borg emotes
     - type: Emoting
     - type: Vocal
       sounds:
         Unsexed: UnisexSilicon
-    # Box Change End
+    # Dusk Change End
     - type: TypingIndicator
       proto: robot
     - type: Speech
       speechSounds: Pai
-      allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr'] # Box Change: Silicon emote refactor
+      allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr'] # Dusk Change: Silicon emote refactor
     - type: Alerts
     - type: MobState
       allowedStates:
@@ -140,7 +140,7 @@
     - type: Tag
       tags:
       - CannotSuicide
-      - SiliconEmotes # Box - Allows use of borg emotes
+      - SiliconEmotes # Dusk Change - Allows use of borg emotes
     - type: GenericVisualizer
       visuals:
         enum.ToggleableGhostRoleVisuals.Status:

@@ -13,18 +13,18 @@ public sealed partial class TriggerSystem
     [Dependency] private readonly SharedContainerSystem _container = default!;
     private void NFInitialize()
     {
-        // Start Box Change: Comment out unused triggers
+        // Start Dusk Change: Comment out unused triggers
         //SubscribeLocalEvent<TriggerOnBeingGibbedComponent, BeforeGibbedEvent>(OnBeingGibbed);
         //SubscribeLocalEvent<TriggerOnBeingGibbedComponent, ImplantRelayEvent<BeforeGibbedEvent>>(OnBeingGibbedRelay);
-        // End Box Change
+        // End Dusk Change
         SubscribeLocalEvent<TriggerOnInteractionPopupUseComponent, InteractionPopupOnUseFailureEvent>(OnPopupInteractionFailure);
         SubscribeLocalEvent<TriggerOnInteractionPopupUseComponent, InteractionPopupOnUseSuccessEvent>(OnPopupInteractionSuccess);
 
         SubscribeLocalEvent<ReplaceOnTriggerComponent, TriggerEvent>(OnReplaceTrigger);
-        //SubscribeLocalEvent<TriggerOnProjectileHitComponent, ProjectileHitEvent>(OnProjectileHitEvent); // Box Change: Comment out unused triggers
+        //SubscribeLocalEvent<TriggerOnProjectileHitComponent, ProjectileHitEvent>(OnProjectileHitEvent); // Dusk Change: Comment out unused triggers
     }
 
-    // Start Box Change: Comment out unused triggers
+    // Start Dusk Change: Comment out unused triggers
     //private void OnBeingGibbed(EntityUid uid, TriggerOnBeingGibbedComponent component, BeforeGibbedEvent args)
     //{
     //    Trigger(uid);
@@ -34,7 +34,7 @@ public sealed partial class TriggerSystem
     //{
     //    Trigger(uid);
     //}
-    // End Box Change
+    // End Dusk Change
 
     private void OnPopupInteractionFailure(EntityUid uid, TriggerOnInteractionPopupUseComponent component, InteractionPopupOnUseFailureEvent args)
     {
@@ -64,10 +64,10 @@ public sealed partial class TriggerSystem
         PredictedQueueDel(ent);
     }
 
-    // Start Box Change: Comment out unused triggers
+    // Start Dusk Change: Comment out unused triggers
     //private void OnProjectileHitEvent(EntityUid uid, TriggerOnProjectileHitComponent component, ref ProjectileHitEvent args)
     //{
     //    Trigger(uid, args.Target);
     //}
-    // End Box Change
+    // End Dusk Change
 }

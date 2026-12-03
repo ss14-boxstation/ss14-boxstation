@@ -1,5 +1,5 @@
 - type: constructionGraph
-  id: OldArtifact # Box Change - Artifact > OldArtifact
+  id: OldArtifact # Dusk Change - Artifact > OldArtifact
   start: start
   graph:
   - node: start
@@ -10,4 +10,4 @@
         amount: 4
         doAfter: 5
   - node: done
-    entity: ComplexOldXenoArtifactItem # Box Change - XenoArtifact > OldXenoArtifact
+    entity: ComplexOldXenoArtifactItem # Dusk Change - XenoArtifact > OldXenoArtifact
