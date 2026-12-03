@@ -148,11 +148,11 @@ namespace Content.Server.Preferences.Managers
                 markings = _marking.ConvertMarkings(markingsList, species);
             }
 
-            // Dusk Change Start - CD: get character records or create default records
+            // Start Dusk Change - CD: get character records or create default records
             var cdRecords = profile.CDProfile?.CharacterRecords != null
                 ? RecordsSerialization.Deserialize(profile.CDProfile.CharacterRecords, profile.CDProfile.CharacterRecordEntries)
                 : PlayerProvidedCharacterRecords.DefaultRecords();
-            // End Box
+            // End Dusk Change
 
             var loadouts = new Dictionary<string, RoleLoadout>();
 

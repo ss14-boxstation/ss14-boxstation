@@ -338,7 +338,7 @@ public abstract class SharedBloodstreamSystem : EntitySystem
             args.BloodReferenceFactor = ent.Comp.BloodReferenceFactor;
         }
     }
-    //End Box Changes
+    //End Dusk Change
 
     /// <summary>
     /// This returns the minimum amount of *usable* blood.
