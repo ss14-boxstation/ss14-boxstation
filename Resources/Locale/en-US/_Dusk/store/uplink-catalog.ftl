@@ -15,5 +15,5 @@ uplink-tea-powder-desc = A powder for brewing a highly caffeinated synthetic bev
 uplink-gorlex-matchbox-name = Gorlex Matchbox
 uplink-gorlex-matchbox-desc = A bulk box of long-lasting matches. Perfect for burning the station down.
 
-uplink-fake-mindshield-name-box = Fake CentComm IFF
-uplink-fake-mindshield-desc-box = A togglable implant capable of mimicking the same transmissions a real CentComm IFF implant puts out when on, tricking capable Heads-up displays into thinking you are an authentic employee of Central Command.
+uplink-fake-mindshield-name-dusk = Fake CentComm IFF
+uplink-fake-mindshield-desc-dusk = A togglable implant capable of mimicking the same transmissions a real CentComm IFF implant puts out when on, tricking capable Heads-up displays into thinking you are an authentic employee of Central Command.
