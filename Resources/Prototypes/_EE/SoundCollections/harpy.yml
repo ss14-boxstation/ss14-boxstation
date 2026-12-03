@@ -280,7 +280,7 @@
     # Start Dusk Change: Harpy sound additions
     - /Audio/Voice/Vox/vox_click.ogg
     - /Audio/Voice/Arachnid/arachnid_click.ogg
-    # End Dusk Change    
+    # End Dusk Change
 
 - type: soundCollection
   id: HarpyChitter

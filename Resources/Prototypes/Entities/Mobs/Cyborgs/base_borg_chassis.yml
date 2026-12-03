@@ -482,7 +482,7 @@
     speechVerb: Robotic
     speechSounds: Xenoborg
     # Start Dusk Change: Silicon emote refactor
-    allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr'] 
+    allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr']
     #allowedEmotes:
     #- Laugh
     # End Dusk Change

@@ -127,7 +127,7 @@
   - type: Speech
     speechVerb: LargeMob
   - type: ProtectedFromStepTriggers # Dusk Change: Don't get damaged by walking over glass shards
-  # Start Dusk Change: RMC acid blood splash 
+  # Start Dusk Change: RMC acid blood splash
   - type: AcidBloodSplash
     damage:
       types:

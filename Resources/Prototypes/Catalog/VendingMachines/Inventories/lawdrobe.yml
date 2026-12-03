@@ -22,7 +22,7 @@
     BookSpaceLaw: 3
     LuxuryPen: 2
     HandLabeler: 2
-    BoxTapeRecorder: 1 #Dusk Change - Lawyer doesn't have a closet prototype, so this is unfortunately the most elegant way to give them 
+    BoxTapeRecorder: 1 #Dusk Change - Lawyer doesn't have a closet prototype, so this is unfortunately the most elegant way to give them
   contrabandInventory:
     ClothingOuterRobesJudge: 1
     ClothingHeadHatPwig: 1

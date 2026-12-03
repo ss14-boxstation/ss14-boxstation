@@ -123,7 +123,7 @@
   name: Urist McHarpy
   components:
   - type: HarpySinger
-  - type: Flight # EE - Flight 
+  - type: Flight # EE - Flight
     # Start Dusk Change: Don't use buggy flap shader
     #isLayerAnimated: true
     #layer: "/Textures/_EE/Mobs/Customization/Harpy/harpy_wings.rsi"
