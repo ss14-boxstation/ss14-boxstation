@@ -28,7 +28,7 @@ namespace Content.Shared.Fluids.Components
         [ViewVariables]
         public Entity<SolutionComponent>? Solution;
 
-        // Start Box Change: starcup/CorvaxNext footprints
+        // Start Dusk Change: starcup/CorvaxNext footprints
         /// <summary>
         /// Whether or not the contents of this puddle can slow you down.
         /// Used to prevent footprints from slowing movers down, as this causes
@@ -36,6 +36,6 @@ namespace Content.Shared.Fluids.Components
         /// </summary>
         [DataField]
         public bool AffectsMovement = true;
-        // End Box Change
+        // End Dusk Change
     }
 }

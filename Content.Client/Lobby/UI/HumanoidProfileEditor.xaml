@@ -5,7 +5,7 @@
          xmlns:ui="clr-namespace:Content.Client.Lobby.UI"
          xmlns:traits="clr-namespace:Content.Client._DV.Traits.UI"
          xmlns:profile="clr-namespace:Content.Client.Lobby.UI.ProfileEditorControls"
-         HorizontalExpand="True"> <!-- Box Change: Added "xmlns:traits="clr-namespace:Content.Client._DV.Traits.UI" for DV traits UI-->
+         HorizontalExpand="True"> <!-- Dusk Change: Added "xmlns:traits="clr-namespace:Content.Client._DV.Traits.UI" for DV traits UI-->
         <!-- Left side -->
         <BoxContainer Orientation="Vertical" Margin="10 10 10 10" HorizontalExpand="True">
             <!-- Middle container -->
@@ -121,7 +121,7 @@
                         <BoxContainer Name="AntagList" Orientation="Vertical" />
                     </ScrollContainer>
                 </BoxContainer>
-                <!-- Start Box Change: DV - Traits -->
+                <!-- Start Dusk Change: DV - Traits -->
                 <!-- <BoxContainer Orientation="Vertical" Margin="10"> -->
                 <!--     ~1~ Traits @1@ -->
                 <!--     <ScrollContainer VerticalExpand="True"> -->
@@ -129,7 +129,7 @@
                 <!--     </ScrollContainer> -->
                 <!-- </BoxContainer> -->
                 <traits:TraitsTab Name="Traits"/>
-                <!-- End Box Change -->
+                <!-- End Dusk Change -->
                 <BoxContainer Name="MarkingsTab" Orientation="Vertical" Margin="10">
                     <!-- Markings -->
                     <humanoid:MarkingPicker Name="Markings" HorizontalExpand="True" VerticalExpand="True" />

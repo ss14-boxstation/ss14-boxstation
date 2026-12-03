@@ -19,16 +19,31 @@
         reagents:
         - ReagentId: Fiber
           Quantity: 10
+      # Start Dusk Change: Forky clothing stains
+      stain:
+        maxVol: 5
+      # End Dusk Change
   - type: Tag
     tags:
     - ClothMade
     - Recyclable
     - WhitelistChameleon
   - type: ProtectedFromStepTriggers
-  # Start Box Change: starcup footprints
+  # Start Dusk Change: starcup footprints
   - type: FootprintModifier
     footprint: baseFootprint
-  # End Box Change
+  # End Dusk Change
+  # Start Dusk Change: Forky clothing stains
+  - type: Appearance
+  - type: Stainable
+    clothingVisuals:
+      shoes:
+      - sprite: _Funkystation/Effects/blood.rsi
+        state: shoeblood
+    iconVisuals:
+    - sprite: _Funkystation/Effects/blood.rsi
+      state: shoebloodicon
+  # End Dusk Change
 
 - type: entity
   abstract: true

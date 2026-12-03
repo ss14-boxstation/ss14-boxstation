@@ -85,7 +85,7 @@
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
   - BasicRoundstartVariation
- #- ExtendedHarmonyAnnouncement # harmony - Box Change, comments out extended announcement.
+ #- ExtendedHarmonyAnnouncement # harmony - Dusk Change, comments out extended announcement.
 
 - type: gamePreset
   id: Greenshift
@@ -110,7 +110,7 @@
   description: dynamic-description
   rules:
   - DynamicRule
-  # - DummyNonAntag # Box Change - Remove Dummy Antag
+  # - DummyNonAntag # Dusk Change - Remove Dummy Antag
   - DynamicStationEventScheduler
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
@@ -121,13 +121,13 @@
   alias:
     - secret
     - sekrit
-  # Box Change Start - Antag Votes
+  # Dusk Change Start - Antag Votes
     - Antags
     - antags
-  # Box Change End
+  # Dusk Change End
   name: secret-title
   showInVote: true
-  description: dynamic-description # Box Change - secret- > dynamic- - Antag Votes
+  description: dynamic-description # Dusk Change - secret- > dynamic- - Antag Votes
   rules:
     - Secret
 
@@ -151,11 +151,11 @@
   description: traitor-description
   showInVote: false
   rules:
-  # - DummyNonAntagChance # Box Change - Remove Dummy Antag
+  # - DummyNonAntagChance # Dusk Change - Remove Dummy Antag
   - Traitor
   # Harmony Start - reenableds midround
   #- SubGamemodesRuleNoWizard
-  # - SubGamemodesRule # Box Change - Remove Sub Gamemodes
+  # - SubGamemodesRule # Dusk Change - Remove Sub Gamemodes
   # Harmony end
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
@@ -170,7 +170,7 @@
   name: death-match-title
   description: death-match-description
   maxPlayers: 15
-  showInVote: false # Box Change - true > false - Antag Votes
+  showInVote: false # Dusk Change - true > false - Antag Votes
   supportedMaps: DeathMatchMapPool
   rules:
     - DeathMatch31
@@ -184,10 +184,10 @@
   showInVote: false
   rules:
   - Nukeops
-  # - DummyNonAntagChance # Box Change - Remove Dummy Antag
+  # - DummyNonAntagChance # Dusk Change - Remove Dummy Antag
   # Harmony start - reactivates wizard midround
   #- SubGamemodesRuleNoWizard
-  # - SubGamemodesRule # Box Change - Remove Sub Gamemodes
+  # - SubGamemodesRule # Dusk Change - Remove Sub Gamemodes
   # Harmony End
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
@@ -204,11 +204,11 @@
   description: rev-description
   showInVote: false
   rules:
-  # - DummyNonAntagChance # Box Change - Remove Dummy Antag
+  # - DummyNonAntagChance # Dusk Change - Remove Dummy Antag
   - Revolutionary
   # Harmony start - reactivates wizard midround even if revs are bye bye
   #- SubGamemodesRuleNoWizard
-  # - SubGamemodesRule # Box Change - Remove Sub Gamemodes
+  # - SubGamemodesRule # Dusk Change - Remove Sub Gamemodes
   # Harmony end
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
@@ -224,8 +224,8 @@
   showInVote: false
   rules:
   - Wizard
-  # - DummyNonAntagChance # Box Change - Remove Dummy Antag
-  # - SubGamemodesRuleNoWizard #No Dual Wizards at the start, midround is fine # Box Change - Remove Sub Gamemodes
+  # - DummyNonAntagChance # Dusk Change - Remove Dummy Antag
+  # - SubGamemodesRuleNoWizard #No Dual Wizards at the start, midround is fine # Dusk Change - Remove Sub Gamemodes
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler
@@ -240,8 +240,8 @@
   showInVote: false
   rules:
   - Xenoborgs
-  # - DummyNonAntagChance # Box Change - Remove Dummy Antag
-  # - SubGamemodesRuleNoWizardNoXenoborg # no two motherships # Box Change - Remove Sub Gamemodes
+  # - DummyNonAntagChance # Dusk Change - Remove Dummy Antag
+  # - SubGamemodesRuleNoWizardNoXenoborg # no two motherships # Dusk Change - Remove Sub Gamemodes
   - BasicStationEventScheduler
   - MeteorSwarmScheduler
   - SpaceTrafficControlEventScheduler

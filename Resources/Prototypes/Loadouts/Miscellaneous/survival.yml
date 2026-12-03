@@ -20,10 +20,10 @@
     - Reptilian
     - Vulpkanin
     - Avali # Latestation
-    - Rodentia # Box Change - Adds Rodentia
-    - Thaven #Box Change - Add Thaven
-    - Allulalo # Box Change - Add Allulalo
-    - Harpy # Box Change - Add Harpies
+    - Rodentia # Dusk Change - Adds Rodentia
+    - Thaven #Dusk Change - Add Thaven
+    - Allulalo # Dusk Change - Add Allulalo
+    - Harpy # Dusk Change - Add Harpies
 
 - type: loadoutEffectGroup
   id: EffectSpeciesVox
@@ -82,11 +82,11 @@
     - Human
     - Reptilian
     - Vulpkanin
-    - Avali # Box Change - Add Avali
-    - Rodentia # Box Change - Add Rodentia
-    - Thaven #Box Change - Add Thaven
-    - Allulalo # Box Change - Add Allulalo
-    - Harpy # Box Change - Add Harpies
+    - Avali # Dusk Change - Add Avali
+    - Rodentia # Dusk Change - Add Rodentia
+    - Thaven #Dusk Change - Add Thaven
+    - Allulalo # Dusk Change - Add Allulalo
+    - Harpy # Dusk Change - Add Harpies
 
 - type: loadoutEffectGroup
   id: OxygenBreatherMimeMoth

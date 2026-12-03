@@ -151,15 +151,15 @@
     priority: 1
   - type: StaticPrice
     price: 500
-  # Box Change Start, IPC Sippy Cup
+  # Dusk Change Start, IPC Sippy Cup
   - type: BatteryDrinkerSource # EE IPCs
     maxAmount: 10000
-  # Box Change End
+  # Dusk Change End
   - type: GuideHelp
     guides:
     - VoltageNetworks
     - Power
-  - type: TooShortForUiBlacklist # Box Change: Allulalo blacklist
+  - type: TooShortForUiBlacklist # Dusk Change: Allulalo blacklist
 
 # APC under construction
 - type: entity
@@ -218,10 +218,10 @@
   - type: Battery
     maxCharge: 50000
     startingCharge: 50000
-  # Box Change Start, IPC Sippy Cup
+  # Dusk Change Start, IPC Sippy Cup
   - type: BatteryDrinkerSource # EE IPCs
     maxAmount: 5000
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseAPC
@@ -231,10 +231,10 @@
   - type: Battery
     maxCharge: 100000
     startingCharge: 100000
-  # Box Change Start, IPC Sippy Cup
+  # Dusk Change Start, IPC Sippy Cup
   - type: BatteryDrinkerSource # EE IPCs
     maxAmount: 12000
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseAPC
@@ -244,10 +244,10 @@
   - type: Battery
     maxCharge: 150000
     startingCharge: 150000
-  # Box Change Start, IPC Sippy Cup
+  # Dusk Change Start, IPC Sippy Cup
   - type: BatteryDrinkerSource # EE IPCs
     maxAmount: 18000
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseAPC
@@ -257,10 +257,10 @@
   - type: Battery
     maxCharge: 200000
     startingCharge: 200000
-  # Box Change Start, IPC Sippy Cup
+  # Dusk Change Start, IPC Sippy Cup
   - type: BatteryDrinkerSource # EE IPCs
     maxAmount: 26000
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseAPC

@@ -20,5 +20,5 @@ public record struct GunRefreshModifiersEvent(
     int ShotsPerBurst,
     float FireRate,
     float ProjectileSpeed,
-    float ModkitRateMult = 1f // Box Change - Modkit Overhaul - Stores the Modkit firerate multiplier
+    float ModkitRateMult = 1f // Dusk Change - Modkit Overhaul - Stores the Modkit firerate multiplier
 );

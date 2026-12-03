@@ -24,9 +24,9 @@ namespace Content.Shared.Electrocution
         public readonly EntityUid TargetUid;
         public readonly EntityUid? SourceUid;
         public readonly float SiemensCoefficient;
-        public readonly float? ShockDamage = null; // Box Change - Goobstation - IPCs
+        public readonly float? ShockDamage = null; // Dusk Change - Goobstation - IPCs
 
-        public ElectrocutedEvent(EntityUid targetUid, EntityUid? sourceUid, float siemensCoefficient, float shockDamage) // Box Change - Goobstation - IPCs
+        public ElectrocutedEvent(EntityUid targetUid, EntityUid? sourceUid, float siemensCoefficient, float shockDamage) // Dusk Change - Goobstation - IPCs
         {
             TargetUid = targetUid;
             SourceUid = sourceUid;

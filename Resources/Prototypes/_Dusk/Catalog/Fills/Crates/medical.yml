@@ -1,0 +1,41 @@
+- type: entity
+  parent: CrateMedical
+  id: CrateIPCRepairBasic
+  name: basic IPC repair crate
+  description: The barebone basics of IPC repair
+  components:
+  - type: StorageFill
+    contents:
+    - id: MedkitIPCFilled
+
+- type: entity
+  parent: CrateMedical
+  id: CrateIPCRepairAdvanced
+  name: advanced IPC repair crate
+  description: Most of what you need to repair any IPC
+  components:
+  - type: StorageFill
+    contents:
+    - id: MedkitIPCAdvancedFilled
+
+- type: entity
+  parent: CrateMedical
+  id: CrateIPCRepairBloodloss
+  name: emergency IPC bloodloss kit
+  description: A crate filled with emergency supplies for bleeding IPCs
+  components:
+  - type: StorageFill
+    contents:
+    - id: ChassisPatch
+    - id: IPCOilPack
+
+- type: entity
+  parent: CrateMedical
+  id: CrateIPCBlood
+  name: IPC oil packs
+  description: A crate filled with oil packs for IPCs
+  components:
+  - type: StorageFill
+    contents:
+    - id: IPCOilPack
+      amount: 3

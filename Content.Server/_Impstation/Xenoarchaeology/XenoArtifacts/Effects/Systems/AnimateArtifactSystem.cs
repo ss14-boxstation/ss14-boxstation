@@ -1,4 +1,4 @@
-// Box Change Start - Commenting this out, needs an Imp revenant system
+// Dusk Change Start - Commenting this out, needs an Imp revenant system
 /*
 using Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Components;
 using Content.Server.Xenoarchaeology.XenoArtifacts.Events;
@@ -54,4 +54,4 @@ public sealed class AnimateArtifactSystem : EntitySystem
     }
 }
 */
-// Box Change End
+// Dusk Change End

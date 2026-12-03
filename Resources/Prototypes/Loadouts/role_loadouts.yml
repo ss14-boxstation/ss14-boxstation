@@ -3,14 +3,14 @@
   id: JobCaptain
   groups:
   - CaptainHead
-  - HeadsetsCaptain # Box Change - Headsets
+  - HeadsetsCaptain # Dusk Change - Headsets
   - CaptainNeck
   - CaptainJumpsuit
   - CaptainBackpack
   - CaptainOuterClothing
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - CaptainJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -19,7 +19,7 @@
   groups:
   - GroupTankHarness
   - HoPHead
-  - HeadsetsHoP # Box Change - Headsets
+  - HeadsetsHoP # Dusk Change - Headsets
   - HoPNeck
   - HoPJumpsuit
   - HoPBackpack
@@ -28,7 +28,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - HoPJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -48,7 +48,7 @@
   id: JobPassenger
   groups:
   - GroupTankHarness
-  - HeadsetsPassenger # Box Change - Headsets
+  - HeadsetsPassenger # Dusk Change - Headsets
   - PassengerJumpsuit
   - CommonBackpack
   - PassengerNeck
@@ -59,7 +59,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - PassengerJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -68,14 +68,14 @@
   groups:
   - GroupTankHarness
   - BartenderHead
-  - HeadsetsService # Box Change - Headsets
+  - HeadsetsService # Dusk Change - Headsets
   - BartenderJumpsuit
   - CommonBackpack
   - BartenderOuterClothing
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - BartenderJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -83,13 +83,13 @@
   id: JobServiceWorker
   groups:
   - GroupTankHarness
-  - HeadsetsService # Box Change - Headsets
+  - HeadsetsService # Dusk Change - Headsets
   - BartenderJumpsuit
   - CommonBackpack
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ServiceWorkerJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -98,7 +98,7 @@
   groups:
   - GroupTankHarness
   - ChefHead
-  - HeadsetsService # Box Change - Headsets
+  - HeadsetsService # Dusk Change - Headsets
   - ChefMask
   - ChefJumpsuit
   - CommonBackpack
@@ -106,7 +106,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ChefJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -114,7 +114,7 @@
   id: JobLibrarian
   groups:
   - GroupTankHarness
-  - HeadsetsService # Box Change - Headsets
+  - HeadsetsService # Dusk Change - Headsets
   - LibrarianJumpsuit
   - LibrarianOuterClothingHarmony #Harmony Change: Librarian clothing addition -- Curator Coat
   - LibrarianNeckHarmony #Harmony Change: Librarian clothing addition -- Curator Mantle
@@ -122,7 +122,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - LibrarianJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -130,14 +130,14 @@
   id: JobLawyer
   groups:
   - GroupTankHarness
-  - HeadsetsSecurity # Box Change - Headsets
+  - HeadsetsSecurity # Dusk Change - Headsets
   - LawyerNeck
   - LawyerJumpsuit
   - CommonBackpack
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - LawyerJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -146,7 +146,7 @@
   groups:
   - GroupTankHarness
   - ChaplainHead
-  - HeadsetsService # Box Change - Headsets
+  - HeadsetsService # Dusk Change - Headsets
   - ChaplainMask
   - ChaplainNeck
   - ChaplainJumpsuit
@@ -156,7 +156,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ChaplainJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -165,7 +165,7 @@
   groups:
   - GroupTankHarness
   - JanitorHead
-  - HeadsetsJanitor # Box Change - Headsets
+  - HeadsetsJanitor # Dusk Change - Headsets
   - JanitorJumpsuit
   - JanitorGloves
   - CommonBackpack
@@ -173,7 +173,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - JanitorJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -182,14 +182,14 @@
   groups:
   - GroupTankHarness
   - BotanistHead
-  - HeadsetsBotanist # Box Change - Headsets
+  - HeadsetsBotanist # Dusk Change - Headsets
   - BotanistJumpsuit
   - BotanistBackpack
   - BotanistOuterClothing
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - BotanistJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -199,7 +199,7 @@
   groups:
   - GroupTankHarness
   - ClownHead
-  - HeadsetsClown # Box Change - Headsets
+  - HeadsetsClown # Dusk Change - Headsets
   - ClownJumpsuit
   - ClownBackpack
   - ClownOuterClothing
@@ -207,7 +207,7 @@
   - Glasses
   - SurvivalClown
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ClownJobTrinkets
 
 - type: roleLoadout
@@ -217,7 +217,7 @@
   - GroupTankHarness
   - MimeHead
   - MimeMask
-  - HeadsetsMime # Box Change - Headsets
+  - HeadsetsMime # Dusk Change - Headsets
   - MimeJumpsuit
   - MimeBackpack
   - MimeOuterClothing
@@ -225,7 +225,7 @@
   - Glasses
   - SurvivalMime
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - MimeJobTrinkets
 
 - type: roleLoadout
@@ -233,14 +233,14 @@
   canCustomizeName: true
   groups:
   - GroupTankHarness
-  - HeadsetsService # Box Change - Headsets
+  - HeadsetsService # Dusk Change - Headsets
   - MusicianJumpsuit
   - CommonBackpack
   - MusicianOuterClothing
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - MusicianJobTrinkets
   - Instruments
   - GroupSpeciesBreathTool
@@ -251,7 +251,7 @@
   groups:
   - GroupTankHarness
   - QuartermasterHead
-  - HeadsetsQM # Box Change - Headsets
+  - HeadsetsQM # Dusk Change - Headsets
   - QuartermasterNeck
   - QuartermasterJumpsuit
   - CargoTechnicianBackpack
@@ -260,7 +260,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - QuartermasterJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -269,7 +269,7 @@
   groups:
   - GroupTankHarness
   - CargoTechnicianHead
-  - HeadsetsCargo # Box Change - Headsets
+  - HeadsetsCargo # Dusk Change - Headsets
   - CargoTechnicianJumpsuit
   - CargoTechnicianBackpack
   - CargoTechnicianOuterClothing
@@ -278,7 +278,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - CargoTechnicianJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -286,7 +286,7 @@
   id: JobSalvageSpecialist
   groups:
   - GroupTankHarness
-  - HeadsetsSalvage # Box Change - Headsets
+  - HeadsetsSalvage # Dusk Change - Headsets
   - SalvageSpecialistNeck # Harmony Change
   - SalvageSpecialistBackpack
   - SalvageSpecialistOuterClothing
@@ -295,7 +295,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - SalvageSpecialistJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -305,7 +305,7 @@
   groups:
   - GroupTankHarness
   - ChiefEngineerHead
-  - HeadsetsCE # Box Change - Headsets
+  - HeadsetsCE # Dusk Change - Headsets
   - ChiefEngineerJumpsuit
   - StationEngineerBackpack
   - ChiefEngineerNeck
@@ -313,7 +313,7 @@
   - ChiefEngineerShoes
   - SurvivalExtended
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ChiefEngineerJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -321,12 +321,12 @@
   id: JobTechnicalAssistant
   groups:
   - GroupTankHarness
-  - HeadsetsEngineering # Box Change - Headsets
+  - HeadsetsEngineering # Dusk Change - Headsets
   - TechnicalAssistantJumpsuit
   - StationEngineerBackpack
   - SurvivalExtended
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - TechnicalAssistantJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -335,7 +335,7 @@
   groups:
   - GroupTankHarness
   - StationEngineerHead
-  - HeadsetsEngineering # Box Change - Headsets
+  - HeadsetsEngineering # Dusk Change - Headsets
   - StationEngineerJumpsuit
   - StationEngineerBackpack
   - StationEngineerOuterClothing
@@ -343,7 +343,7 @@
   - StationEngineerID
   - SurvivalExtended
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - StationEngineerJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -351,14 +351,14 @@
   id: JobAtmosphericTechnician
   groups:
   - GroupTankHarness
-  - HeadsetsAtmos # Box Change - Headsets
+  - HeadsetsAtmos # Dusk Change - Headsets
   - AtmosphericTechnicianJumpsuit
   - AtmosphericTechnicianBackpack
   - AtmosphericTechnicianOuterClothing
   - AtmosphericTechnicianShoes
   - SurvivalExtended
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - AtmosphericTechnicianJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -368,7 +368,7 @@
   groups:
   - GroupTankHarness
   - ResearchDirectorHead
-  - HeadsetsRD # Box Change - Headsets
+  - HeadsetsRD # Dusk Change - Headsets
   - ResearchDirectorNeck
   - ResearchDirectorJumpsuit
   - ScientistBackpack
@@ -378,7 +378,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ResearchDirectorJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -387,7 +387,7 @@
   groups:
   - GroupTankHarness
   - ScientistHead
-  - HeadsetsScience # Box Change - Headsets
+  - HeadsetsScience # Dusk Change - Headsets
   - ScientistNeck
   - ScientistJumpsuit
   - ScientistBackpack
@@ -398,7 +398,7 @@
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ScientistJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -406,13 +406,13 @@
   id: JobResearchAssistant
   groups:
   - GroupTankHarness
-  - HeadsetsScience # Box Change - Headsets
+  - HeadsetsScience # Dusk Change - Headsets
   - ResearchAssistantJumpsuit
   - ScientistBackpack
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ResearchAssistantJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -421,7 +421,7 @@
   id: JobHeadOfSecurity
   groups:
   - HeadofSecurityHead
-  - HeadsetsHoS # Box Change - Headsets
+  - HeadsetsHoS # Dusk Change - Headsets
   - HeadofSecurityNeck
   - HeadofSecurityJumpsuit
   - SecurityBackpack
@@ -430,7 +430,7 @@
   - SecurityShoes
   - SurvivalSecurity
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - HeadofSecurityJobTrinkets
   - GroupSpeciesBreathToolSecurity
 
@@ -438,7 +438,7 @@
   id: JobWarden
   groups:
   - WardenHead
-  - HeadsetsWarden # Box Change - Headsets
+  - HeadsetsWarden # Dusk Change - Headsets
   - WardenJumpsuit
   - SecurityBackpack
   - SecurityBelt
@@ -446,7 +446,7 @@
   - SecurityShoes
   - SurvivalSecurity
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - WardenJobTrinkets
   - GroupSpeciesBreathToolSecurity
 
@@ -454,7 +454,7 @@
   id: JobSecurityOfficer
   groups:
   - SecurityHead
-  - HeadsetsSecurity # Box Change - Headsets
+  - HeadsetsSecurity # Dusk Change - Headsets
   - SecurityJumpsuit
   - SecurityBackpack
   - SecurityOuterClothing
@@ -463,7 +463,7 @@
   - SecurityBelt
   - SurvivalSecurity
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - SecurityJobTrinkets
   - GroupSpeciesBreathToolSecurity
 
@@ -471,7 +471,7 @@
   id: JobDetective
   groups:
   - DetectiveHead
-  - HeadsetsSecurity # Box Change - Headsets
+  - HeadsetsSecurity # Dusk Change - Headsets
   - DetectiveNeck
   - DetectiveJumpsuit
   - SecurityBackpack
@@ -479,19 +479,19 @@
   - SecurityShoes
   - SurvivalSecurity
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - DetectiveJobTrinkets
   - GroupSpeciesBreathToolSecurity
 
 - type: roleLoadout
   id: JobSecurityCadet
   groups:
-  - HeadsetsSecurity # Box Change - Headsets
+  - HeadsetsSecurity # Dusk Change - Headsets
   - SecurityCadetJumpsuit
   - SecurityBackpack
   - SurvivalSecurity
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - SecurityCadetJobTrinkets
   - GroupSpeciesBreathToolSecurity
 
@@ -502,7 +502,7 @@
   - GroupTankHarness
   - ChiefMedicalOfficerHead
   - MedicalMask
-  - HeadsetsCMO # Box Change - Headsets
+  - HeadsetsCMO # Dusk Change - Headsets
   - ChiefMedicalOfficerJumpsuit
   - MedicalGloves
   - MedicalBackpack
@@ -512,7 +512,7 @@
   - MedicalEyewear
   - SurvivalMedical
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ChiefMedicalOfficerJobTrinkets
   - GroupSpeciesBreathToolMedical
 
@@ -522,7 +522,7 @@
   - GroupTankHarness
   - MedicalDoctorHead
   - MedicalMask
-  - HeadsetsDoctor # Box Change - Headsets
+  - HeadsetsDoctor # Dusk Change - Headsets
   - MedicalDoctorNeck # Harmony
   - MedicalDoctorJumpsuit
   - MedicalGloves
@@ -533,7 +533,7 @@
   - MedicalEyewear
   - SurvivalMedical
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - MedicalDoctorJobTrinkets
   - GroupSpeciesBreathToolMedical
 
@@ -541,13 +541,13 @@
   id: JobMedicalIntern
   groups:
   - GroupTankHarness
-  - HeadsetsDoctor # Box Change - Headsets
+  - HeadsetsDoctor # Dusk Change - Headsets
   - MedicalInternJumpsuit
   - MedicalBackpack
   - MedicalEyewear
   - SurvivalMedical
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - MedicalInternJobTrinkets
   - GroupSpeciesBreathToolMedical
 
@@ -556,7 +556,7 @@
   groups:
   - GroupTankHarness
   - MedicalMask
-  - HeadsetsChemist # Box Change - Headsets
+  - HeadsetsChemist # Dusk Change - Headsets
   - ChemistJumpsuit
   - MedicalGloves
   - ChemistBackpack
@@ -564,7 +564,7 @@
   - MedicalShoes
   - SurvivalMedical
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ChemistJobTrinkets
   - GroupSpeciesBreathToolMedical
 
@@ -574,7 +574,7 @@
   - GroupTankHarness
   - ParamedicHead
   - MedicalMask
-  - HeadsetsParamedic # Box Change - Headsets
+  - HeadsetsParamedic # Dusk Change - Headsets
   - ParamedicJumpsuit
   - MedicalGloves
   - MedicalBackpack
@@ -583,7 +583,7 @@
   - MedicalEyewear
   - SurvivalMedical
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ParamedicJobTrinkets
   - GroupSpeciesBreathToolMedical
 
@@ -592,13 +592,13 @@
   id: JobReporter
   groups:
   - GroupTankHarness
-  - HeadsetsService # Box Change - Headsets
+  - HeadsetsService # Dusk Change - Headsets
   - ReporterJumpsuit
   - CommonBackpack
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - ReporterJobTrinkets
   - GroupSpeciesBreathTool
 
@@ -606,13 +606,13 @@
   id: JobPsychologist
   groups:
   - GroupTankHarness
-  - HeadsetsDoctor # Box Change - Headsets
+  - HeadsetsDoctor # Dusk Change - Headsets
   - PsychologistJumpsuit
   - MedicalBackpack
   - Glasses
   - Survival
   - Trinkets
-  - Accessibility # Box Change - Add accessibility tab
+  - Accessibility # Dusk Change - Add accessibility tab
   - PsychologistJobTrinkets
   - GroupSpeciesBreathTool
 

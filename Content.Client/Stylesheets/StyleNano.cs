@@ -1226,12 +1226,12 @@ namespace Content.Client.Stylesheets
                     .Prop("font", notoSansItalic10)
                     .Prop("font-color", ItemStatusNotHeldColor),
 
-                // Delta-V Start - Box - add style for pronouns on the crew manifest
+                // Start Dusk Change: Delta-V - add style for pronouns on the crew manifest
                 Element<RichTextLabel>()
                     .Class(StyleClassCrewManifestGender)
                     .Prop("font", notoSansItalic10)
                     .Prop("font-style", "italic"),
-                // Delta-V End - Box - add style for pronouns on the crew manifest
+                // End Dusk Change
 
                 Element<RichTextLabel>()
                     .Class(StyleClassItemStatus)

@@ -1,7 +1,7 @@
 - type: species
   id: Allulalo
   name: species-name-allulalo
-  roundStart: true # Box Change: Free the birds
+  roundStart: true # Dusk Change: Free the birds
   #randomViable: true
   prototype: MobAllulalo
   defaultSkinTone: "#385878"

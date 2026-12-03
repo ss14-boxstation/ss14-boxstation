@@ -1,6 +1,6 @@
 using Content.Server.Electrocution;
 using Content.Server.Popups;
-using Content.Shared.Power.Components; // Box Change - BatteryComponent was moved to Shared
+using Content.Shared.Power.Components; // Dusk Change - BatteryComponent was moved to Shared
 using Content.Server.Power.EntitySystems;
 using Content.Shared.Electrocution;
 using Robust.Shared.Random;
@@ -10,10 +10,10 @@ using Content.Server._EE.Power.Components;
 namespace Content.Server._EE.Power.Systems;
 
 public sealed class BatteryElectrocuteChargeSystem : EntitySystem
-{ 
+{
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly PopupSystem _popup = default!;
-    [Dependency] private readonly BatterySystem _battery = default!; // Box Change: Battery system got refactored
+    [Dependency] private readonly BatterySystem _battery = default!; // Dusk Change: Battery system got refactored
 
     // Yes, this is absurdly small for a reason.
     public const float ElectrifiedDamagePerWatt = 0.0015f;
@@ -35,8 +35,8 @@ public sealed class BatteryElectrocuteChargeSystem : EntitySystem
                 battery.MaxCharge * 0.25f)
             * _random.NextFloat(0.75f, 1.25f);
 
-        _battery.SetCharge(uid, _battery.GetCharge(uid) + charge); // Box Change: Battery system got refactored
+        _battery.SetCharge(uid, _battery.GetCharge(uid) + charge); // Dusk Change: Battery system got refactored
 
         _popup.PopupEntity(Loc.GetString("battery-electrocute-charge"), uid, uid);
-    }   
+    }
 }

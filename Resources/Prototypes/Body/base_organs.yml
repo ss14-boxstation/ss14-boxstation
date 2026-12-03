@@ -26,15 +26,15 @@
   id: OrganBaseOrganic
   name: organ
   abstract: true
-  parent: [ OrganBase ] # Box Change - Re-refactor solutions back to old solutions
+  parent: [ OrganBase ] # Dusk Change - Re-refactor solutions back to old solutions
   components:
   - type: FlavorProfile
     flavors:
-    - people # INTRODUCING OUR NEW EVERY-MEAT BURRITO, IT'S GOT EVERY MEAT! # Box Change - Re-refactor solutions back to old solutions - chicken > people
+    - people # INTRODUCING OUR NEW EVERY-MEAT BURRITO, IT'S GOT EVERY MEAT! # Dusk Change - Re-refactor solutions back to old solutions - chicken > people
   - type: Edible
-  - type: Extractable # Box Change - Re-refactor solutions back to old solutions
+  - type: Extractable # Dusk Change - Re-refactor solutions back to old solutions
     grindableSolutionName: organ
-  - type: SolutionContainerManager # Box Change - Re-refactor solutions back to old solutions
+  - type: SolutionContainerManager # Dusk Change - Re-refactor solutions back to old solutions
     solutions:
       organ:
         reagents:
@@ -284,7 +284,7 @@
   - type: Examiner
   - type: BlockMovement
   - type: BadFood
-  - type: SolutionContainerManager # Box Change - Re-refactor solutions back to old solutions
+  - type: SolutionContainerManager # Dusk Change - Re-refactor solutions back to old solutions
     solutions:
       organ:
         reagents:

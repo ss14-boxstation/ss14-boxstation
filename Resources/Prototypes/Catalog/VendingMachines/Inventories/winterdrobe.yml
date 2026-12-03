@@ -11,7 +11,7 @@
     ClothingNeckScarfStripedPurple: 3
     ClothingOuterCoatTrench: 6
     ClothingOuterWinterCoat: 6
-    # Start Box Change: Colored winter coats
+    # Start Dusk Change: Colored winter coats
     ClothingOuterWinterColorBlack: 3
     ClothingOuterWinterColorGray: 3
     ClothingOuterWinterColorWhite: 3
@@ -23,9 +23,9 @@
     ClothingOuterWinterColorGreen: 3
     ClothingOuterWinterColorBlue: 3
     ClothingOuterWinterColorPurple: 3
-    # End Box Change
+    # End Dusk Change
     ClothingShoesBootsWinter: 6
-    # Start Box Change: Colored winter boots
+    # Start Dusk Change: Colored winter boots
     ClothingShoesBootsWinterColorBlack: 3
     ClothingShoesBootsWinterColorGray: 3
     ClothingShoesBootsWinterColorWhite: 3
@@ -37,7 +37,7 @@
     ClothingShoesBootsWinterColorGreen: 3
     ClothingShoesBootsWinterColorBlue: 3
     ClothingShoesBootsWinterColorPurple: 3
-    # End Box Change
+    # End Dusk Change
     ClothingOuterFlannelRed: 2
     ClothingOuterFlannelBlue: 2
     ClothingOuterFlannelGreen: 2
@@ -45,15 +45,15 @@
     ClothingHeadHatCanadaBeanie: 4
     ClothingHeadHatSantahat: 2
     ClothingHeadHatXmasCrown: 2
-    #Box Change Start - longcoats
+    #Dusk Change Start - longcoats
     ClothingLongcoatBlack: 2
     ClothingLongcoatBrown: 2
     ClothingLongcoatNanoTrasen: 2
-    #Box Change End - Longcoats
-    #Box Change Start - Imp Bomber Jackets
+    #Dusk Change End - Longcoats
+    #Dusk Change Start - Imp Bomber Jackets
     ClothingOuterCoatBomberBlack: 2
     ClothingOuterCoatBomberWhite: 2
-    #Box Change End - Imp Bomber Jackets
+    #Dusk Change End - Imp Bomber Jackets
     #Harmony change start
     ClothingUniformTurtleneckColorWhite: 2
     ClothingUniformTurtleneckColorGrey: 2

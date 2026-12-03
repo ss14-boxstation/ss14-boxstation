@@ -1,4 +1,4 @@
-// Box Change Start - Remove WizDen Content Freeze Tests
+// Dusk Change Start - Remove WizDen Content Freeze Tests
 /* using Content.IntegrationTests.Fixtures;
 using Content.Shared.Kitchen;
 
@@ -40,4 +40,4 @@ public sealed class WizdenContentFreeze : GameTest
     }
 }
 */
-// Box Change End
+// Dusk Change End

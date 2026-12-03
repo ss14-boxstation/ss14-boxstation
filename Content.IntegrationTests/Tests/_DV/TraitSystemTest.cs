@@ -4,12 +4,12 @@ using Content.Server._DV.Traits;
 using Content.Shared._DV.Traits;
 using Content.Shared._DV.Traits.Conditions;
 using Content.Shared._DV.Traits.Effects;
-using Content.Shared.Body.Systems; // Box Change: Blood swap traits
+using Content.Shared.Body.Systems; // Dusk Change: Blood swap traits
 using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Nutrition.Components;
 using Content.Shared.StatusEffectNew;
-using Content.Shared.Whitelist; // Box Change: Whitelist system
+using Content.Shared.Whitelist; // Dusk Change: Whitelist system
 using Robust.Shared.GameObjects;
 using Robust.Shared.IoC;
 using Robust.Shared.Log;
@@ -779,8 +779,8 @@ public sealed partial class TraitSystemTest : GameTest
             LogMan = IoCManager.Resolve<ILogManager>(),
             Transform = entMan.GetComponent<TransformComponent>(player),
             StatusEffects = entMan.System<StatusEffectsSystem>(),
-            Bloodstream = entMan.System<SharedBloodstreamSystem>(), // Box Change: Blood swap traits
-            Whitelist = entMan.System<EntityWhitelistSystem>() // Box Change: Whitelist system
+            Bloodstream = entMan.System<SharedBloodstreamSystem>(), // Dusk Change: Blood swap traits
+            Whitelist = entMan.System<EntityWhitelistSystem>() // Dusk Change: Whitelist system
         };
     }
 

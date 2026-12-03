@@ -1,7 +1,7 @@
 using Content.Shared.Item;
 using Content.Shared.Xenoarchaeology.Artifact;
 using Content.Shared.Xenoarchaeology.XenoArtifacts;
-using Content.Server.Xenoarchaeology.XenoArtifacts.Events; // Box Change - #IMP - Duo XenoArch
+using Content.Server.Xenoarchaeology.XenoArtifacts.Events; // Dusk Change - #IMP - Duo XenoArch
 using Robust.Server.GameObjects;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
@@ -23,7 +23,7 @@ public sealed class RandomArtifactSpriteSystem : EntitySystem
         SubscribeLocalEvent<RandomArtifactSpriteComponent, ArtifactUnlockingStartedEvent>(UnlockingStageStarted);
         SubscribeLocalEvent<RandomArtifactSpriteComponent, ArtifactUnlockingFinishedEvent>(UnlockingStageFinished);
         SubscribeLocalEvent<RandomArtifactSpriteComponent, XenoArtifactActivatedEvent>(ArtifactActivated);
-        SubscribeLocalEvent<RandomArtifactSpriteComponent, ArtifactActivatedEvent>(OldArtifactActivated); // Box Change - #IMP - Duo XenoArch
+        SubscribeLocalEvent<RandomArtifactSpriteComponent, ArtifactActivatedEvent>(OldArtifactActivated); // Dusk Change - #IMP - Duo XenoArch
     }
 
     public override void Update(float frameTime)
@@ -68,11 +68,11 @@ public sealed class RandomArtifactSpriteSystem : EntitySystem
         ent.Comp.ActivationStart = _time.CurTime;
     }
 
-    // Box Change Start - Imp Duo XenoArchaeology
+    // Dusk Change Start - Imp Duo XenoArchaeology
     private void OldArtifactActivated(Entity<RandomArtifactSpriteComponent> ent, ref ArtifactActivatedEvent args)
     {
         _appearance.SetData(ent, SharedArtifactsVisuals.IsActivated, true);
         ent.Comp.ActivationStart = _time.CurTime;
     }
-    // Box Change End
+    // Dusk Change End
 }

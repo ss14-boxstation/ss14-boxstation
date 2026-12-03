@@ -56,12 +56,12 @@ public sealed partial class ParticleSystem
                 var attachedCoords = _transform.GetMapCoordinates(attachedEnt);
                 if (attachedCoords.MapId == MapId.Nullspace)
                 {
-                    // Start Box Change: Do not exhaust nullspace emitters
+                    // Start Dusk Change: Do not exhaust nullspace emitters
                     // Entities outside of PVS range get sent to nullspace,
                     // so this code was causing persistent emitters to be Deleted Forever once they went off-screen.
                     //emitter.Exhausted = true;
                     //emitter.AttachedEntity = null;
-                    // End Box Change
+                    // End Dusk Change
                     return;
                 }
 
@@ -405,7 +405,7 @@ public sealed partial class ParticleSystem
         long burstCount = 0;
         foreach (var burst in prototype.Bursts)
             burstCount += Math.Max(burst.Count, 0);
-        
+
         return (int)Math.Clamp(continuousCount + burstCount, 1L, AutomaticMaxCount);
     }
 

@@ -68,7 +68,7 @@ public sealed partial class AtmosphereSystem
     /// <remarks>Please be responsible with this method. Used only by tests and fixgridatmos.</remarks>
     public void RebuildGridAtmosphere(Entity<GridAtmosphereComponent, MapGridComponent> ent)
     {
-        var mixtures = new GasMixture[10]; // Box Change: Increase by one for water vapor fix marker
+        var mixtures = new GasMixture[10]; // Dusk Change: Increase by one for water vapor fix marker
         for (var i = 0; i < mixtures.Length; i++)
         {
             mixtures[i] = new GasMixture(Atmospherics.CellVolume) { Temperature = Atmospherics.T20C };
@@ -106,10 +106,10 @@ public sealed partial class AtmosphereSystem
         mixtures[8].AdjustMoles(Gas.Oxygen, Atmospherics.OxygenMolesGasMiner);
         mixtures[8].AdjustMoles(Gas.Nitrogen, Atmospherics.NitrogenMolesGasMiner);
 
-        // Start Box Change: Imp water vapor fix marker
+        // Start Dusk Change: Imp water vapor fix marker
         // 9: Water Vapor (GM)
         mixtures[9].AdjustMoles(Gas.WaterVapor, Atmospherics.MolesCellGasMiner);
-        // End Box Change
+        // End Dusk Change
 
 
         // Force Invalidate & update air on all tiles

@@ -29,8 +29,10 @@
   - Brig
   - Cryogenics
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Dusk Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  # Dusk Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
@@ -39,7 +41,7 @@
   id: ResearchDirectorGear
   equipment:
     id: RnDPDA
-    # ears: ClothingHeadsetRD # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetRD # Dusk Change: Headset moved to loadout option
   storage:
     back:
     - Flash

@@ -85,7 +85,7 @@
   color: "#ba85cc"
   boilingPoint: -188.11
   meltingPoint: -219.67
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   plantMetabolism:
     - !type:PlantAdjustWater
       amount: -0.5
@@ -123,6 +123,7 @@
   physicalDesc: reagent-physical-desc-gaseous
   flavor: bitter
   color: "#cccccc"
+  flammability: 3 # Dusk Change: Forky reagent fires
   boilingPoint: -253.0
   meltingPoint: -259.2
 
@@ -293,7 +294,7 @@
   color: "#fff385"
   boilingPoint: 445.0
   meltingPoint: 120.0
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   metabolisms:
     Bloodstream:
       effects:
@@ -323,7 +324,7 @@
   color: "#8fa191"
   meltingPoint: 1133.0
   boilingPoint: 4131.0
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem
   plantMetabolism:
   - !type:PlantAdjustMutationLevel
     amount: 0.6

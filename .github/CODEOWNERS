@@ -21,12 +21,12 @@
 
 # Lobby art and music
 /Resources/Audio/Lobby/                             @CollectionOfBones128
-/Resources/Audio/_Box/Lobby/                    	@CollectionOfBones128
+/Resources/Audio/_Dusk/Lobby/                    	@CollectionOfBones128
 /Resources/Textures/LobbyScreens/                   @CollectionOfBones128
-/Resources/Textures/_Box/LobbyScreens/          	@CollectionOfBones128
+/Resources/Textures/_Dusk/LobbyScreens/          	@CollectionOfBones128
 
 # Maps
 /Resources/Maps/                                    @CollectionOfBones128 @BlueMoon059
 /Resources/Prototypes/Maps/                         @CollectionOfBones128 @BlueMoon059
-/Resources/Prototypes/_Box/Maps/                    @CollectionOfBones128 @BlueMoon059
+/Resources/Prototypes/_Dusk/Maps/                    @CollectionOfBones128 @BlueMoon059
 /Content.IntegrationTests/Tests/PostMapInitTest.cs  @CollectionOfBones128 @BlueMoon059

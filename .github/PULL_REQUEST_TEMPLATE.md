@@ -1,4 +1,4 @@
-<!-- If you are new to the BoxStation repository, please read the [Contributing Guidelines](https://github.com/ss14-boxstation/ss14-boxstation/blob/master/CONTRIBUTING.md). We follow BoxStation guidelines, so please keep your comments tidy! -->
+<!-- If you are new to the DuskStation repository, please read the [Contributing Guidelines](https://github.com/ss14-boxstation/ss14-boxstation/blob/master/CONTRIBUTING.md). We follow DuskStation guidelines, so please keep your comments tidy! -->
 ## About the PR
 <!-- What did you change? -->
 
@@ -21,7 +21,7 @@ Incorrect: [ ] [X ] [ X] -->
 - [ ] I confirm there are No AI assets or code.
 <!-- You should understand that not following the above may get your PR closed at maintainer’s discretion -->
 
-<!-- THIS IS OPTIONAL. BoxStation is licensed under AGPLv3 by default. Check this box if you wish to allow other users to relicense your work to MIT. -->
+<!-- THIS IS OPTIONAL. DuskStation is licensed under AGPLv3 by default. Check this box if you wish to allow other users to relicense your work to MIT. -->
 <!-- This is for the benefit of other forks wishing to port features from Box
 Our repository is AGPL, meaning projects using the MIT license would have to ask for permission from the PR author (ideally that's you, reading this) before being allowed to port it over
 This just saves them the trouble. Note that AGPL or MIT licensing is only applicable to SOFTWARE, and that assets such as textures and audio have their own licensing scheme that is defined in the codebase itself. -->

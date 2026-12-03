@@ -11,7 +11,7 @@
   id: VendingMachineBarista
   name: Barista Vendor
   description: Sells a variety of coffees, teas, and pastries.
-  #suffix: POI # Box Change: Remove suffix
+  #suffix: POI # Dusk Change: Remove suffix
   components:
   - type: VendingMachine
     pack: BaristaVendInventory
@@ -24,12 +24,12 @@
     # denyState: deny-unshaded
     ejectDelay: 1.9
     initialStockQuality: 1
-  # Start Box Change: Remove frontier component
+  # Start Dusk Change: Remove frontier component
   #- type: MarketModifier
   #  mod: 8
-  # End Box Change
-  - type: DatasetVocalizer # Box Change: Advertise -> DatasetVocalizer
-    dataset: BaristaAds # Box Change: pack -> dataset
+  # End Dusk Change
+  - type: DatasetVocalizer # Dusk Change: Advertise -> DatasetVocalizer
+    dataset: BaristaAds # Dusk Change: pack -> dataset
   - type: SpeakOnUIClosed
     pack: BaristaGoodbyes
   - type: Sprite

@@ -5,7 +5,7 @@
   playTimeTracker: JobHeadOfPersonnel
   requirements:
     # Harmony start
-      # Box Change Start - Uncomment, set to 2hr
+      # Dusk Change Start - Uncomment, set to 2hr
     - !type:DepartmentTimeRequirement
       department: Engineering
       time: 2h
@@ -18,15 +18,15 @@
     - !type:DepartmentTimeRequirement
       department: Security
       time: 2h
-      # Box Change End
+      # Dusk Change End
     - !type:DepartmentTimeRequirement
       department: Civilian
-      time: 8h # Box Change - 4h -> 8h
+      time: 8h # Dusk Change - 4h -> 8h
   # Harmony end
     - !type:DepartmentTimeRequirement
       department: Command
-      time: 2h # Harmony: 2.5h -> 4h # Box - 4h -> 2h
-    # Box Change Start
+      time: 2h # Harmony: 2.5h -> 4h # Dusk Change - 4h -> 2h
+    # Dusk Change Start
     - !type:DepartmentTimeRequirement
       department: Cargo
       time: 2h
@@ -35,7 +35,7 @@
       time: 2h
     - !type:OverallPlaytimeRequirement
       time: 12h
-    # Box Change End
+    # Dusk Change End
   weight: 20
   startingGear: HoPGear
   icon: "JobIconHeadOfPersonnel"
@@ -69,8 +69,10 @@
   - Atmospherics
   - Medical
   special:
-  - !type:AddImplantSpecial
-    implants: [ MindShieldImplant ]
+  # Dusk Change Start - Mindshield Tweaks
+  # - !type:AddImplantSpecial
+  #   implants: [ MindShieldImplant ]
+  # Dusk Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
@@ -81,7 +83,7 @@
   # shoes: ClothingShoesColorBrown # Harmony uses a custom loadout group
     id: HoPPDA
     gloves: ClothingHandsGlovesHop
-    # ears: ClothingHeadsetAltCommand # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetAltCommand # Dusk Change: Headset moved to loadout option
     belt: BoxFolderClipboardThreePapers
     eyes: ClothingEyesHudCommand
     pocket1: BookSOP #Harmony Change

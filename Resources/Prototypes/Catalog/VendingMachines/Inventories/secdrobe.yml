@@ -20,14 +20,14 @@
     ClothingHeadHatSecSoftBlueHarmony: 3 # Harmony
     ClothingHeadsetSecurity: 3
     ClothingOuterWinterSec: 2
-    ClothingLongcoatSecurity: 2 # Box
+    ClothingLongcoatSecurity: 2 # Dusk Change - Add DV longcoats
     ClothingOuterArmorBasic: 2
     ClothingNeckScarfStripedRed: 3
     ClothingOuterArmorBasicSlim: 2
     ClothingEyesBlindfold: 1
     ClothingShoesBootsCombat: 1
     ClothingShoesBootsWinterSec: 2
-    ClothingOuterCoatBomberSecurity: 2 # Box - Adds Imp Bomber Jackets
+    ClothingOuterCoatBomberSecurity: 2 # Dusk Change - Adds Imp Bomber Jackets
     ClothingHeadHelmetJustice: 1
   contrabandInventory:
     ClothingMaskClownSecurity: 1

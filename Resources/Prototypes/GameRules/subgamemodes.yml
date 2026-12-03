@@ -73,6 +73,7 @@
         - NamesWizardFirst
         - NamesWizardLast
         nameFormat: name-format-wizard
+      - type: NoAntagTarget # Dusk Change - Wizards can't be targets
       mindRoles:
       - MindRoleWizard
 
@@ -83,7 +84,7 @@
   - type: XenoborgsRule
   - type: RuleGrids
   - type: GameRule
-    minPlayers: 40 # Box Change: 30 -> 40 so they can never roll
+    minPlayers: 40 # Dusk Change: 30 -> 40 so they can never roll
   - type: LoadMapRule
     gridPath: /Maps/Shuttles/mothership.yml
   - type: AntagMultipleRoleSpawner

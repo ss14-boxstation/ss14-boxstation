@@ -1,6 +1,6 @@
 ﻿cm-ui-rmc14 = RMC14
 
-# Box Change Start: Fix pluralization, update to reflect certain changes from the refactor
+# Dusk Change Start: Fix pluralization, update to reflect certain changes from the refactor
 # HARMONY CHANGE START - Voielines > Speech Sounds, species changes
 rmc-ui-voicelines = Speech Sounds
 rmc-ui-options-tab-voicelines = Speech Sounds
@@ -37,4 +37,4 @@ rmc-ui-audio-emotes-rodentia = Play emotes for rodentia
 # rmc-ui-audio-emotes-skrell = Play emotes for skrells
 rmc-ui-audio-emotes-vox = Play emotes for vox
 # HARMONY CHANGE END
-# Box Change End
+# Dusk Change End

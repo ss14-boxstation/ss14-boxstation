@@ -43,7 +43,7 @@ namespace Content.Server.Atmos.Piping.Trinary.EntitySystems
             SubscribeLocalEvent<GasFilterComponent, GasFilterSelectGasMessage>(OnSelectGasMessage);
             SubscribeLocalEvent<GasFilterComponent, GasFilterToggleStatusMessage>(OnToggleStatusMessage);
 
-            SubscribeLocalEvent<GasFilterComponent, MapInitEvent>(OnMapInit); // Box Change: Pre-enabled atmos devices
+            SubscribeLocalEvent<GasFilterComponent, MapInitEvent>(OnMapInit); // Dusk Change: Pre-enabled atmos devices
 
         }
 
@@ -213,7 +213,7 @@ namespace Content.Server.Atmos.Piping.Trinary.EntitySystems
             args.DeviceFlipped = inlet != null && filterNode != null && inlet.CurrentPipeDirection.ToDirection() == filterNode.CurrentPipeDirection.ToDirection().GetClockwise90Degrees();
         }
 
-        // Start Box Change: Frontier - Enable on map init
+        // Start Dusk Change: Frontier - Enable on map init
         private void OnMapInit(EntityUid uid, GasFilterComponent filter, ref MapInitEvent args)
         {
             if (!filter.StartEnabled)
@@ -223,6 +223,6 @@ namespace Content.Server.Atmos.Piping.Trinary.EntitySystems
             DirtyUI(uid, filter);
             _userInterfaceSystem.CloseUi(uid, GasFilterUiKey.Key);
         }
-        // End Box Change
+        // End Dusk Change
     }
 }

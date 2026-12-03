@@ -26,12 +26,12 @@
   - type: KeepAliveCondition
   - type: Objective
     icon:
-    # Box Change Start - Replace with Sprites we do have
+    # Dusk Change Start - Replace with Sprites we do have
       # sprite: _Goobstation/Heretic/abilities_heretic.rsi
       # state: void_phase # seems as good a "paradox"-y sprite as any
       sprite: Structures/Specific/anomaly.rsi
       state: anom4
-    # Box Change End
+    # Dusk Change End
   - type: ObjectiveBlacklistRequirement
     blacklist:
       components:

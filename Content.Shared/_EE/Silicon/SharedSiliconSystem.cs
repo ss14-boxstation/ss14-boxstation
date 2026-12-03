@@ -21,14 +21,14 @@ public sealed class SharedSiliconChargeSystem : EntitySystem
         SubscribeLocalEvent<SiliconComponent, ComponentInit>(OnSiliconInit);
         SubscribeLocalEvent<SiliconComponent, SiliconChargeStateUpdateEvent>(OnSiliconChargeStateUpdate);
         SubscribeLocalEvent<SiliconComponent, RefreshMovementSpeedModifiersEvent>(OnRefreshMovespeed);
-// Box change, Unscubscribes from events that don't exist in this context anymore
+// Dusk Change, Unscubscribes from events that don't exist in this context anymore
         // SubscribeLocalEvent<SiliconComponent, ItemSlotInsertAttemptEvent>(OnItemSlotInsertAttempt);
         // SubscribeLocalEvent<SiliconComponent, ItemSlotEjectAttemptEvent>(OnItemSlotEjectAttempt);
-// Box change ends
+// Dusk Change ends
         SubscribeLocalEvent<SiliconComponent, TryingToSleepEvent>(OnTryingToSleep);
     }
 
-// Box change starts: lets IPCs remove and insert their own power cells
+// Dusk Change starts: lets IPCs remove and insert their own power cells
     // private void OnItemSlotInsertAttempt(EntityUid uid, SiliconComponent component, ref ItemSlotInsertAttemptEvent args)
     // {
     //     if (args.Cancelled
@@ -50,7 +50,7 @@ public sealed class SharedSiliconChargeSystem : EntitySystem
 
     //     args.Cancelled = true;
     // }
-// Box change ends
+// Dusk Change ends
 
     private void OnSiliconInit(EntityUid uid, SiliconComponent component, ComponentInit args)
     {

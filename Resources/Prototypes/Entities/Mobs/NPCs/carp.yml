@@ -86,7 +86,7 @@
       interactFailureString: petting-failure-carp
       interactFailureSound:
         path: /Audio/Effects/bite.ogg
-    # Start Box Change: Give fish shimmering blood and unique organs
+    # Start Dusk Change: Give fish shimmering blood and unique organs
     - type: Bloodstream
       bloodReferenceSolution:
         reagents:
@@ -101,7 +101,7 @@
           - id: OrganCarpStomach
           - id: OrganCarpLiver
           - id: OrganCarpKidneys
-    # End Box Change
+    # End Dusk Change
 
 - type: entity
   parent: BaseMobCarp
@@ -279,7 +279,7 @@
         types:
           Slash: 10
           Bloodloss: 5
-    # Start Box Change: Unique organs
+    # Start Dusk Change: Unique organs
     - type: EntityTableContainerFill
       containers:
         body_organs: !type:AllSelector
@@ -289,7 +289,7 @@
           - id: OrganSharkminnowStomach
           - id: OrganSharkminnowLiver
           - id: OrganCarpKidneys
-    # End Box Change
+    # End Dusk Change
 
 - type: entity
   id: MobSharkSalvage

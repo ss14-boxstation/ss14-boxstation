@@ -10,24 +10,27 @@ using Content.Shared.Damage.Systems;
 using Content.Shared.EntityEffects.Effects.Solution;
 using Content.Shared.FixedPoint;
 using Content.Shared.Fluids;
-using Content.Shared.Forensics; // Box Change: DNA regeneration helper for use in blood swap traits
+using Content.Shared.Forensics; // Dusk Change: DNA regeneration helper for use in blood swap traits
 using Content.Shared.Forensics.Components;
 using Content.Shared.Gibbing;
 using Content.Shared.HealthExaminable;
+using Content.Shared.Inventory; // Dusk Change: Forky clothing stains
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Popups;
 using Content.Shared.Random.Helpers;
 using Content.Shared.Rejuvenate;
 using Content.Shared.StatusEffectNew;
+using Content.Shared._Funkystation.Fluids; // Dusk Change: Forky clothing stains
+using Content.Shared._Funkystation.WallStains; // Dusk Change: Forky Wall Stains
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Containers;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
-// Start Box Change - For blood deficiency
-using Content.Shared._Box.Traits.Assorted;
-using Content.Shared._Box.Body.Events;
-// End Box Change
+// Start Dusk Change - For blood deficiency
+using Content.Shared._Dusk.Traits.Assorted;
+using Content.Shared._Dusk.Body.Events;
+// End Dusk Change
 
 namespace Content.Shared.Body.Systems;
 
@@ -45,6 +48,7 @@ public abstract class SharedBloodstreamSystem : EntitySystem
     [Dependency] private readonly AlertsSystem _alertsSystem = default!;
     [Dependency] private readonly MobStateSystem _mobStateSystem = default!;
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;
+    [Dependency] private readonly EntityLookupSystem _lookup = default!; // Dusk Change: Forky clothing stains
 
     public override void Initialize()
     {
@@ -60,7 +64,7 @@ public abstract class SharedBloodstreamSystem : EntitySystem
         SubscribeLocalEvent<BloodstreamComponent, ApplyMetabolicMultiplierEvent>(OnApplyMetabolicMultiplier);
         SubscribeLocalEvent<BloodstreamComponent, RejuvenateEvent>(OnRejuvenate);
         SubscribeLocalEvent<BloodstreamComponent, MetabolismExclusionEvent>(OnMetabolismExclusion);
-        SubscribeLocalEvent<BloodDeficiencyComponent, NaturalBloodRegenerationEvent>(OnNaturalBloodRegeneration); // Box Change: Event subscription for blood deficiency
+        SubscribeLocalEvent<BloodDeficiencyComponent, NaturalBloodRegenerationEvent>(OnNaturalBloodRegeneration); // Dusk Change: Event subscription for blood deficiency
     }
 
     public override void Update(float frameTime)
@@ -83,12 +87,12 @@ public abstract class SharedBloodstreamSystem : EntitySystem
             // Blood level regulation. Must be alive.
             if (!_mobStateSystem.IsDead(uid))
             {
-                //Start Box Change - Event for blood deficiency traits
+                //Start Dusk Change - Event for blood deficiency traits
                 //TryRegulateBloodLevel(uid, bloodstream.BloodRefreshAmount);
                 var ev = new NaturalBloodRegenerationEvent(bloodstream.BloodRefreshAmount, 1.0f); //Raise event before natural blood regen tick, for anything that might want to modify it
                 RaiseLocalEvent(uid, ref ev);
                 TryRegulateBloodLevel(uid, ev.BloodRefreshAmount, ev.BloodReferenceFactor);
-                //End Box Change
+                //End Dusk Change
 
                 TickBleed((uid, bloodstream));
 
@@ -208,6 +212,21 @@ public abstract class SharedBloodstreamSystem : EntitySystem
         var totalFloat = total.Float();
         TryModifyBleedAmount(ent.AsNullable(), totalFloat);
 
+        // Start Dusk Change: Funky Wall Stains
+        if (totalFloat >= 2f
+            && SolutionContainer.ResolveSolution(ent.Owner, ent.Comp.BloodSolutionName, ref ent.Comp.BloodSolution, out var bloodForSplatter)
+            && bloodForSplatter.Volume > 0)
+        {
+            var splatterAmount = FixedPoint2.Min(FixedPoint2.New(totalFloat * 0.15f), bloodForSplatter.Volume);
+            if (splatterAmount > 0)
+            {
+                var splatterSolution = SolutionContainer.SplitSolution(ent.Comp.BloodSolution.Value, splatterAmount);
+                var splashEv = new SplashOnWallEvent(Transform(ent.Owner).Coordinates, splatterSolution);
+                RaiseLocalEvent(ref splashEv);
+            }
+        }
+        // End Dusk Change
+
         // Critical hit. Causes target to lose blood, using the bleed rate modifier of the weapon, currently divided by 5
         // The crit chance is currently the bleed rate modifier divided by 25.
         // Higher damage weapons have a higher chance to crit!
@@ -302,7 +321,7 @@ public abstract class SharedBloodstreamSystem : EntitySystem
         }
     }
 
-    // Start Box Change: Blood deficiency value modifications
+    // Start Dusk Change: Blood deficiency value modifications
     /// <summary>
     /// Modify blood regen amount for blood deficiency traits
     /// </summary>
@@ -319,7 +338,7 @@ public abstract class SharedBloodstreamSystem : EntitySystem
             args.BloodReferenceFactor = ent.Comp.BloodReferenceFactor;
         }
     }
-    //End Box Changes
+    //End Dusk Change
 
     /// <summary>
     /// This returns the minimum amount of *usable* blood.
@@ -494,6 +513,23 @@ public abstract class SharedBloodstreamSystem : EntitySystem
 
         if (tempSolution.Volume > ent.Comp.BleedPuddleThreshold)
         {
+            // Start Dusk Change: Forky clothing and wall stains
+            var stainEv = new SpilledOnEvent(ent.Owner, tempSolution);
+            RaiseLocalEvent(ent.Owner, stainEv);
+
+            var xform = Transform(ent.Owner);
+            foreach (var neighbor in _lookup.GetEntitiesInRange(xform.Coordinates, 1.5f))
+            {
+                if (neighbor == ent.Owner || !HasComp<InventoryComponent>(neighbor))
+                    continue;
+
+                RaiseLocalEvent(neighbor, new SpilledOnEvent(ent.Owner, tempSolution));
+
+                if (tempSolution.Volume <= 0)
+                    break;
+            }
+            // End Dusk Change
+
             _puddle.TrySpillAt(ent.Owner, tempSolution, out _, sound: false);
 
             tempSolution.RemoveAllSolution();
@@ -552,6 +588,26 @@ public abstract class SharedBloodstreamSystem : EntitySystem
             tempSol.AddSolution(tempSolution, PrototypeManager);
             SolutionContainer.RemoveAllSolution(ent.Comp.TemporarySolution.Value);
         }
+
+        // Start Dusk Change: Forky clothing and wall stains
+        var stainEv = new SpilledOnEvent(ent.Owner, tempSol);
+        RaiseLocalEvent(ent.Owner, stainEv);
+
+        var xform = Transform(ent.Owner);
+        foreach (var neighbor in _lookup.GetEntitiesInRange(xform.Coordinates, 1.5f))
+        {
+            if (neighbor == ent.Owner || !HasComp<InventoryComponent>(neighbor))
+                continue;
+
+            RaiseLocalEvent(neighbor, new SpilledOnEvent(ent.Owner, tempSol));
+
+            if (tempSol.Volume <= 0)
+                break;
+        }
+
+        var splashEv = new SplashOnWallEvent(xform.Coordinates, tempSol.Clone());
+        RaiseLocalEvent(ref splashEv);
+        // End Dusk Change
 
         _puddle.TrySpillAt(ent, tempSol, out _);
     }
@@ -627,7 +683,7 @@ public abstract class SharedBloodstreamSystem : EntitySystem
         return bloodData;
     }
 
-    // Start Box Change: DNA change helper for blood swap traits
+    // Start Dusk Change: DNA change helper for blood swap traits
     public void RegenerateDNA(EntityUid uid)
     {
         if (!TryComp<DnaComponent>(uid, out var dna) || dna.DNA == null)
@@ -636,5 +692,5 @@ public abstract class SharedBloodstreamSystem : EntitySystem
         var ev = new GenerateDnaEvent { Owner = uid, DNA = dna.DNA };
         RaiseLocalEvent(uid, ref ev);
     }
-    // End Box Change
+    // End Dusk Change
 }

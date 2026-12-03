@@ -303,10 +303,11 @@
       - id: DrinkMopwataBottleRandom
       - id: SpectralLocator
       - id: WehpetInstrument  # Harmony change to add weh-pet to rare maints loot
-      # Start Box Change: Remove Salami Lid
+      - id: WehpetImplanter # Dusk Change: Add wehpet harpy implanter
+      # Start Dusk Change: Remove Salami Lid
       #- id: LidSalami
       #  weight: 0.05
-      # End Box Change
+      # End Dusk Change
 
 - type: entity
   name: Maint Loot Spawner

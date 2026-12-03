@@ -1,4 +1,4 @@
-# Box Change Start - Remove Glass and Steel from the buy menu (Plastic Can Stay)
+# Dusk Change Start - Remove Glass and Steel from the buy menu (Plastic Can Stay)
 # - type: cargoProduct
 #   id: MaterialGlass
 #   icon:
@@ -18,7 +18,7 @@
 #   cost: 1500
 #   category: cargoproduct-category-name-materials
 #   group: market
-# Box Change End
+# Dusk Change End
 
 - type: cargoProduct
   id: MaterialPlastic
@@ -50,7 +50,7 @@
   category: cargoproduct-category-name-materials
   group: market
 
-# Box Change Start - Removes Gold and Silver as Purchaseable
+# Dusk Change Start - Removes Gold and Silver as Purchaseable
 # - type: cargoProduct
 #   id: MaterialGold
 #   icon:
@@ -70,7 +70,7 @@
 #   cost: 2580
 #   category: cargoproduct-category-name-materials
 #   group: market
-# Box Change End
+# Dusk Change End
 
 - type: cargoProduct
   id: MaterialTextiles
@@ -88,7 +88,7 @@
     sprite: Objects/Materials/Sheets/other.rsi
     state: plasma_3
   product: CrateMaterialPlasma
-  cost: 1890 # Box Change - 1500 > 1890 - Change markup from 1.43x to 1.8x to discourage bypassing Salvage
+  cost: 1890 # Dusk Change - 1500 > 1890 - Change markup from 1.43x to 1.8x to discourage bypassing Salvage
   category: cargoproduct-category-name-materials
   group: market
 
@@ -118,7 +118,7 @@
     sprite: Objects/Materials/Sheets/other.rsi
     state: generic_materials
   product: CrateMaterialBasicResource
-  cost: 2700 # Box Change - 1660 > 2700 - More expensive to discourage bypassing Salvage, using the "expensive material" 1.8x markup
+  cost: 2700 # Dusk Change - 1660 > 2700 - More expensive to discourage bypassing Salvage, using the "expensive material" 1.8x markup
   category: cargoproduct-category-name-materials
   group: market
 

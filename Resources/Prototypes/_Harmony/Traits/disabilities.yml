@@ -3,7 +3,7 @@
   name: trait-hypophonia-name
   description: trait-hypophonia-desc
   category: Disabilities
-  # Start Box Change: Update for DV trait system
+  # Start Dusk Change: Update for DV trait system
   conditions:
   - !type:HasCompCondition
     component: BorgChassis
@@ -13,16 +13,16 @@
   - !type:AddCompsEffect
     components:
     - type: Hypophonia
-  # End Box Change
+  # End Dusk Change
 
 - type: trait
   id: Uncloneable
   name: trait-uncloneable-name
   description: trait-uncloneable-desc
-  # Start Box Change: Update for DV trait system; move to Medical category
+  # Start Dusk Change: Update for DV trait system; move to Medical category
   category: Medical
   effects:
   - !type:AddCompsEffect
     components:
     - type: Uncloneable
-  # End Box Change
+  # End Dusk Change

@@ -66,7 +66,7 @@
     solutions:
       smokable:
         maxVol: 30
-  - type: Tag # Box Change - Let IPCs smoke
+  - type: Tag # Dusk Change - Let IPCs smoke
     tags:
     - IPCMaskWearable
 

@@ -48,11 +48,15 @@
     - RadioImplant
     - ChameleonControllerImplant
     - VoiceMaskImplant
+    # Start Dusk Change: Instrument implants
+    - WehpetImplant
+    - LyrebirdImplant
+    # End Dusk Change
     deimplantFailureDamage:
       types:
         Cellular: 50
         Heat: 10
-        Data: 50 # Box Change
+        Data: 50 # Dusk Change
   - type: Sprite
     sprite: Objects/Specific/Medical/implanter.rsi
     state: implanter0
@@ -302,7 +306,7 @@
 
 - type: entity
   id: FakeMindShieldImplanter
-  name: fake mindshield implanter
+  name: fake centcomm IFF implanter # Dusk Change - mindshield > centcomm IFF - Kill Mindshields
   parent: BaseImplantOnlyImplanterSyndi
   components:
   - type: Implanter
@@ -312,7 +316,7 @@
 
 - type: entity
   id: MindShieldImplanter
-  name: mindshield implanter
+  name: centcomm IFF implanter # Dusk Change - mindshield > centcomm IFF - Kill Mindshields
   parent: BaseImplantOnlyImplanter
   components:
   - type: Implanter

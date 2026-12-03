@@ -1,5 +1,5 @@
 
-// Start Box Change: Removed in favor of DV's trait system - Content.Server/_DV/Traits/TraitSystem.cs
+// Start Dusk Change: Removed in favor of DV's trait system - Content.Server/_DV/Traits/TraitSystem.cs
 /*
 using Content.Shared.GameTicking;
 using Content.Shared.Hands.Components;
@@ -75,4 +75,4 @@ public sealed class TraitSystem : EntitySystem
 //    }
 //}
 */
-// End Box Change
+// End Dusk Change
