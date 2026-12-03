@@ -1,7 +1,6 @@
 - type: entity
   id: HardlightWindow
   name: hardlight window
-  suffix: Box
   description: A barrier of hard light that blocks air, but nothing else. Lasts indefinitely unlike its cousin the holofan, but is not rated for pressure differences greater than 150kPa. Can be repaired with a welder.
   placement:
     mode: SnapgridCenter
@@ -75,7 +74,6 @@
   id: HardlightWindowAssembly
   parent: BaseItem
   name: hardlight projector
-  suffix: Box
   description: A stationary device used to project a hardlight window. Great for space-facing doors, saunas, or keeping your eccentric botanist's tritium from escaping.
   components:
   - type: Tag
@@ -83,7 +81,7 @@
     - HardlightWindowAssembly
   - type: Sprite
     sprite: _Dusk/Structures/hardlightwindow.rsi
-    layers: 
+    layers:
     - state: loose
     - state: loose-unlit
       shader: unshaded
@@ -95,7 +93,6 @@
   parent: BaseItem
   id: ShardHardlight
   name: hardlight shard
-  suffix: Box
   description: A small shard of hard light. It will fade before long.
   components:
   - type: Sharp

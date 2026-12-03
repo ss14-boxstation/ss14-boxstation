@@ -222,7 +222,6 @@
   parent: BoxBase
   id: BoxReamClassic
   name: Papermoon classic color paper ream
-  suffix: Box # Dusk Change: Suffix
   description: Brighten up your records and more with Papermoon colored paper, in the six classic colors you've come to know and love. Dyed throughout for maximum colorfastness.
   components:
   - type: Sprite
@@ -266,7 +265,6 @@
   parent: BoxReamClassic
   id: BoxReamBright
   name: Papermoon happy color paper ream
-  suffix: Box # Dusk Change: Suffix
   description: Make getting a pink slip a joyous occassion with Papermoon colored paper, in six cheerful and vibrant colors. Dyed throughout for maximum colorfastness.
   components:
   - type: Sprite
@@ -287,13 +285,12 @@
       amount: 4
     - id: PaperDyedPurple
       amount: 4
-      
+
 - type: entity
   parent: BoxReamClassic
   id: BoxReamWhite
   # Start Dusk Change: Remove Epistemics references
   name: Papermoon white paper ream
-  suffix: Box # Dusk Change: Suffix
   description: Create reports that are sure to get noticed with Papermoon white paper. Bleached throughout for maximum desaturation.
   # End Dusk Change
   components:

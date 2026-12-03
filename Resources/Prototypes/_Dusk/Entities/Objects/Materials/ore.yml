@@ -34,7 +34,6 @@
   parent: BaseItem
   id: BuriedCache
   name: buried cache
-  suffix: Box
   description: A buried tube, filled with lost treasure. It has been aged by time.
   components:
   - type: Sprite

@@ -2,7 +2,6 @@
   parent: BriefcaseBase
   id: BriefcaseSecure
   name: secure briefcase
-  suffix: Box
   description: A robust metal briefcase for storing important documents. Lock can be edited with an Access Configurator.
   components:
   - type: Sprite
@@ -94,7 +93,7 @@
         quality: Prying
         doAfter: 15
         usageVerb: verb-force-lock
-      
+
 # Detective variant, spawns in their locker, thief steal objective
 - type: entity
   parent: BriefcaseSecure
@@ -153,7 +152,7 @@
 - type: entity
   parent: BriefcaseSecure
   id: BriefcaseSyndieSniperBundleFilled
-  suffix: Box, Hristov
+  suffix: Hristov
   components:
   - type: Storage
     maxItemSize: Huge

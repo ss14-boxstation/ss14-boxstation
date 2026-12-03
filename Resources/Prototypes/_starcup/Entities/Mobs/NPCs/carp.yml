@@ -8,7 +8,6 @@
 
 - type: entity
   name: pirate carp
-  suffix: Box
   parent: MobCarp
   id: MobCarpPirate
   description: A carp that has had obedience savagely beaten into it.
@@ -28,7 +27,6 @@
 
 - type: entity
   name: vampire carp
-  suffix: Box
   parent: MobCarp
   id: MobCarpVampire
   description: A ravenous space fish with long fangs and a thirst for blood.
@@ -47,7 +45,6 @@
 
 - type: entity
   name: queen carp
-  suffix: Box
   parent: MobCarp
   id: MobCarpQueen
   description: Carps well fed on grim debris are sometimes called 'queens' for their portly appearance.
@@ -89,7 +86,6 @@
 
 - type: entity
   name: shellminnow
-  suffix: Box
   parent: MobShark
   id: MobSharkShelled
   description: A dangerous shark from the blackness of endless space, protected by thick bony plates.
@@ -136,7 +132,6 @@
 
 - type: entity
   name: engorged sharkminnow
-  suffix: Box
   parent: MobSharkShelled
   id: MobSharkFat
   description: A dangerous shark from the blackness of endless space, well fed on the remains of unfortunate spacers.
@@ -150,7 +145,6 @@
 
 - type: entity
   name: vampire sharkminnow
-  suffix: Box
   parent: MobShark
   id: MobSharkVampire
   description: A terrifying shark from the blackness of endless space, with wicked long fangs.
@@ -175,7 +169,6 @@
 
 - type: entity
   name: abyssal sharkminnow
-  suffix: Box
   parent: MobShark
   id: MobSharkAbyssal
   description: An extra dangerous shark from the blackness of endless space, more vicious and durable.
@@ -200,7 +193,6 @@
 
 - type: entity
   name: laser sharkminnow
-  suffix: Box
   parent: MobShark
   id: MobSharkLaser
   description: The execution method of choice for the sophisticated space villain.
@@ -231,7 +223,6 @@
 
 - type: entity
   name: dire sharkminnow
-  suffix: Box
   parent: MobShark
   id: MobSharkDire
   description: A terrifying shark from the blackness of endless space, with wicked long fangs.

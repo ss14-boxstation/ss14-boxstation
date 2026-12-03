@@ -2,7 +2,7 @@
   parent: SatchelThief
   id: TroublemakerSmugglingCase
   name: undetermined smuggled satchel
-  suffix: Box
+  suffix: Troublemaker
   description: Tools, trinkets, and gadgets you've brought with you to make your anger known.
   components:
   - type: ThiefUndeterminedBackpack

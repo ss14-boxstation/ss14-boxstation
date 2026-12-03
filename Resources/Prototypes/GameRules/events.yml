@@ -38,7 +38,7 @@
     - id: RevenantSpawn
     - !type:NestedSelector
       tableId: DerelictBorgEventTable
-    - id: SyndicateDeadDrop #Box Start - Moffstation
+    - id: SyndicateDeadDrop # Dusk Change Start - Moffstation
 
 - type: entityTable
   id: ModerateAntagEventsTable

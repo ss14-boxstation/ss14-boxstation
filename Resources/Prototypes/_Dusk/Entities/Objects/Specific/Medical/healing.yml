@@ -151,7 +151,6 @@
   parent: BaseHealingItem
   id: ReplacementLenses
   name: replacement lenses
-  suffix: Box
   description: a pair of replacement lenses for repairing robot vision.
   components:
   - type: Sprite

@@ -2,7 +2,6 @@
   parent: SpawnPointJobBase
   id: SpawnPointSupplyAssistant
   name: supply assistant
-  suffix: BoxStation
   components:
   - type: SpawnPoint
     job_id: SupplyAssistant

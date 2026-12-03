@@ -6,7 +6,7 @@
   parent: ChemicalMedipen
   id: Silipen
   name: Silipen
-  suffix: BoxStation
+  suffix: Nanoweldite, Routine Maintenance
   description: A mixture of chemicals designed to treat IPC injuries, comes with two mini lasers to boot!
   components:
   - type: Sprite
@@ -32,7 +32,7 @@
   parent: ChemicalMedipen
   id: EmergencySilipen
   name: Emergency Silipen
-  suffix: BoxStation
+  suffix: Polydim, Overclocker
   description: A mixture of chemicals designed to rapidly stabilize severely injured IPCs.
   components:
   - type: Sprite
@@ -59,7 +59,6 @@
   parent: ChemicalMedipen
   id: MechazineSilipen
   name: Mechazine Silipen
-  suffix: BoxStation
   description: A collaboratory Silipen that provides synthetic agents with effects similar to hyperzine.
   components:
   - type: Sprite

@@ -72,7 +72,7 @@
     - type: RandomSpawner
       rarePrototypes:
       - MobSharkSalvage
-      # Box Start - Starcup - Adds new sharkminnows to mob spawners
+      # Dusk Change Start - Starcup - Adds new sharkminnows to mob spawners
       - MobSharkSalvageBlue
       - MobSharkSalvageBrown
       - MobSharkSalvageGreen
@@ -82,7 +82,7 @@
       - MobSharkSalvageShelledGreen
       - MobSharkSalvageAbyssal
       - MobSharkSalvageVampire
-      # Box End - Starcup - Adds new sharkminnows to mob spawners
+      # Dusk Change End - Starcup - Adds new sharkminnows to mob spawners
       rareChance: 0.2
       prototypes:
         - MobCarpSalvage
@@ -152,7 +152,7 @@
   - type: RandomSpawner
     rarePrototypes:
     - MobSharkSalvage
-    # Box Start - Starcup - Adds sharkminnow variants to spawners
+    # Dusk Change Start - Starcup - Adds sharkminnow variants to spawners
     - MobSharkSalvageBlue
     - MobSharkSalvageBrown
     - MobSharkSalvageGreen
@@ -162,7 +162,7 @@
     - MobSharkSalvageShelledGreen
     - MobSharkSalvageAbyssal
     - MobSharkSalvageVampire
-    # Box End - Starcup - Adds sharkminnow variants to spawners
+    # Dusk Change End - Starcup - Adds sharkminnow variants to spawners
     rareChance: 0.2
     prototypes:
     - MobCarpSalvage
@@ -170,7 +170,7 @@
     - MobCarpSalvage
     - MobCarpSalvage
     - MobCarpSalvage
-    # Box Start - Starcup - Adds carp variants to spawners
+    # Dusk Change Start - Starcup - Adds carp variants to spawners
     - MobCarpSalvageSplitfin
     - MobCarpSalvageSplitfin
     - MobCarpSalvageSplitfin
@@ -186,7 +186,7 @@
     - MobCarpSalvageQueen
     - MobCarpSalvageQueen
     - MobCarpSalvageQueen
-    # Box End - Starcup - Adds carp variants to spawners
+    # Dusk Change End - Starcup - Adds carp variants to spawners
     - MobTickSalvage
     - MobTickSalvage
     - MobTickSalvage

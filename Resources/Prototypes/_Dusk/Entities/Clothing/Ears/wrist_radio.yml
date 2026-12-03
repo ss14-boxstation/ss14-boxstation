@@ -5,7 +5,6 @@
   parent: ClothingHeadset
   id: BaseClothingWristset
   name: wristset
-  suffix: Box
   description: An updated, modular intercom worn on the wrist. It accepts encryption keys.
   components:
   - type: Sprite
@@ -16,7 +15,7 @@
     containers:
       key_slots:
       - EncryptionKeyCommon
-      
+
 #passenger
 - type: entity
   parent: BaseClothingWristset
@@ -68,7 +67,7 @@
     containers:
       key_slots:
       - EncryptionKeyStationMaster
-      
+
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetCommand]
   id: ClothingWristsetHoP
@@ -96,7 +95,7 @@
     containers:
       key_slots:
       - EncryptionKeyStationMaster
-      
+
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetCE]
   id: ClothingWristsetCE
@@ -126,7 +125,7 @@
       - EncryptionKeyEngineering
       - EncryptionKeyCommand
       - EncryptionKeyCommon
-      
+
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetAltSecurity]
   id: ClothingWristsetHoS
@@ -186,7 +185,7 @@
       - EncryptionKeySecurity
       - EncryptionKeyCommand
       - EncryptionKeyCommon
-      
+
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetCMO]
   id: ClothingWristsetCMO
@@ -280,7 +279,7 @@
       - EncryptionKeyScience
       - EncryptionKeyCommand
       - EncryptionKeyCommon
-      
+
 # cargo
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetCargo]
@@ -337,7 +336,7 @@
       key_slots:
       - EncryptionKeySalvageCargo
       - EncryptionKeyCommon
-      
+
 # engineering
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetEngineering]
@@ -424,7 +423,7 @@
       key_slots:
       - EncryptionKeyMedical
       - EncryptionKeyCommon
-      
+
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetMedical]
   id: ClothingWristsetParamedic
@@ -453,7 +452,7 @@
       key_slots:
       - EncryptionKeyMedical
       - EncryptionKeyCommon
-      
+
 - type: entity
   parent: [BaseClothingWristset, ClothingHeadsetMedical]
   id: ClothingWristsetChemist

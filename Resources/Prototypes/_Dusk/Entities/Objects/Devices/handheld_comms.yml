@@ -3,7 +3,6 @@
   id: HandheldComms
   categories: [ DoNotMap ] # Captain-only
   name: co's handheld communications computer
-  suffix: Box
   description: A hand-held communications computer capable of creating station wide announcements, setting alert levels, and calling the shuttle.
   components:
   - type: Item

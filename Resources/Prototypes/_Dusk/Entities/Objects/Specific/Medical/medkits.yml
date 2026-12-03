@@ -2,7 +2,6 @@
   parent: Medkit
   id: MedkitIPC
   name: Basic IPC Repair Kit
-  suffix: BoxStation
   description: It's an emergency repair kit for IPC chassis damage.
   components:
   - type: Sprite

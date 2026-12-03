@@ -26,10 +26,10 @@
   id: CargoTechGear
   equipment:
     # ears: ClothingHeadsetCargo # Dusk Change: Headset moved to loadout option
-#Box change start - comments out appraisal tool and places it into the belt
+# Dusk Change change start - comments out appraisal tool and places it into the belt
     #pocket1: AppraisalTool
     belt: ClothingBeltUtilityCargo
-#Box change end - comments out appraisal tool and places it into the belt
+# Dusk Change change end - comments out appraisal tool and places it into the belt
   #storage:
     #back:
     #- Stuff
