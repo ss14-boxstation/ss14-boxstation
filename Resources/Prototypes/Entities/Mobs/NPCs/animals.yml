@@ -2803,7 +2803,7 @@
   components:
   - type: Sprite
     drawdepth: Mobs
-    sprite: _starcup/Mobs/Animals/Procyons/raccoon_gray.rsi # Box Change: starcup sprite
+    sprite: _starcup/Mobs/Animals/Procyons/raccoon_gray.rsi # Dusk Change: starcup sprite
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
       state: raccoon
