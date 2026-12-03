@@ -1719,7 +1719,7 @@ entities:
     - type: GridFill
       addComponents:
       - type: NukeOpsShuttle
-      path: /Maps/_Box/Shuttles/infiltrator.yml
+      path: /Maps/_Dusk/Shuttles/infiltrator.yml
   - uid: 2481
     components:
     - type: Transform

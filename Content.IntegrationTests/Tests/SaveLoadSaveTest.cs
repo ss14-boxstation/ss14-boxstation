@@ -88,7 +88,7 @@ namespace Content.IntegrationTests.Tests
             testSystem.Enabled = false;
         }
 
-        private new const string TestMap = "Maps/_Box/omega.yml"; // Dusk Change - bagel > Omega - Hardfork Maps
+        private new const string TestMap = "Maps/_Dusk/omega.yml"; // Dusk Change - bagel > Omega - Hardfork Maps
 
         /// <summary>
         ///     Loads the default map, runs it for 5 ticks, then assert that it did not change.
