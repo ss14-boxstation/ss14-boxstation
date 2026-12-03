@@ -1,1 +1,1 @@
-changelog-tab-title-Box = Box
+changelog-tab-title-Box = Dusk
