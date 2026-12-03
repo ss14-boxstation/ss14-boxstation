@@ -14,10 +14,12 @@ public sealed partial class XenoArtifactSystem
     private void GenerateArtifactStructure(Entity<XenoArtifactComponent> ent)
     {
         var nodeCount = ent.Comp.NodeCount.Next(RobustRandom);
+        // Box Change Start - Imp - Xenoarch Unification
         // var triggerPool = CreateTriggerPool(ent, nodeCount); imp edit
         var triggerPool = new Dictionary<string, float>(PrototypeManager.Index(ent.Comp.TriggerWeights).Weights); // imp edit
+        // Box Change End
         // trigger pool could be smaller, then requested node count
-        // nodeCount = triggerPool.Count; imp edit, nuh uh
+        // nodeCount = triggerPool.Count; // Box Change Start - Imp - Xenoarch Unification - imp edit, nuh uh
         ResizeNodeGraph(ent, nodeCount);
         while (nodeCount > 0)
         {
@@ -69,7 +71,7 @@ public sealed partial class XenoArtifactSystem
     /// </summary>
     private void GenerateArtifactSegment(
         Entity<XenoArtifactComponent> ent,
-        Dictionary<string, float> triggerPool, // imp edit, changed from List<XenoArchTriggerPrototype>
+        Dictionary<string, float> triggerPool, // Box Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
         ref int nodeCount
     )
     {
@@ -140,10 +142,10 @@ public sealed partial class XenoArtifactSystem
     /// </summary>
     private List<Entity<XenoArtifactNodeComponent>> PopulateArtifactSegmentRecursive(
         Entity<XenoArtifactComponent> ent,
-        Dictionary<string, float> triggerPool, // imp edit, changed from List<XenoArchTriggerPrototype>
+        Dictionary<string, float> triggerPool, // Box Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
         ref int segmentSize,
         int iteration = 0,
-        int prevNodeCount = 0 // imp edit
+        int prevNodeCount = 0 // Box Change - Imp - Xenoarch Unification
     )
     {
         if (segmentSize == 0)
@@ -160,7 +162,7 @@ public sealed partial class XenoArtifactSystem
         if (layerMax >= layerMin)
             nodeCount = RobustRandom.Next(layerMin, layerMax + 1); // account for non-inclusive max
 
-        // imp edit start
+        // Box Change Start - Imp - Xenoarch Unification
         if (ent.Comp.Natural && nodeCount > prevNodeCount * 2)
             nodeCount = prevNodeCount * 2;
 
@@ -180,16 +182,16 @@ public sealed partial class XenoArtifactSystem
                 !_entityWhitelist.IsWhitelistFail(PrototypeManager.Index<XenoArchTriggerPrototype>(x.Key).Whitelist,
                     ent))
             .ToList());
-        // imp edit end
+        // Box Change End
 
         segmentSize -= nodeCount;
         var nodes = new List<Entity<XenoArtifactNodeComponent>>();
         for (var i = 0; i < nodeCount; i++)
         {
+            // Box Change Start - Imp - Xenoarch Unification
             // var trigger = RobustRandom.PickAndTake(triggerPool); imp edit
             // nodes.Add(CreateNode(ent, trigger, iteration)); imp edit
 
-            // imp edit start
             Log.Debug($"Valid triggers for depth {depth}: {depthTriggers.Count}");
 
             if (depthTriggers.Count == 0)
@@ -215,7 +217,7 @@ public sealed partial class XenoArtifactSystem
                 SetCurrentNode(ent, node);
 
             nodes.Add(node);
-            // imp edit end
+            // Box Change End
         }
 
         var successors = PopulateArtifactSegmentRecursive(
@@ -223,7 +225,7 @@ public sealed partial class XenoArtifactSystem
             triggerPool,
             ref segmentSize,
             iteration: iteration + 1,
-            prevNodeCount: nodeCount // imp edit
+            prevNodeCount: nodeCount // Box Change - Imp - Xenoarch Unification
         );
 
         if (successors.Count == 0)
@@ -257,10 +259,10 @@ public sealed partial class XenoArtifactSystem
         var segmentMin = ent.Comp.SegmentSize.Min;
         var segmentMax = Math.Min(ent.Comp.SegmentSize.Max, Math.Max(nodeCount / 2, segmentMin));
 
-        // imp edit start, let them have just one segment, if they want
+        // Box Change Start - Imp - Xenoarch Unification - let them have just one segment, if they want
         if (!ent.Comp.EnforceMultipleSegments)
             segmentMax = ent.Comp.SegmentSize.Max;
-        // imp edit end
+        // Box Change End
 
         var segmentSize = RobustRandom.Next(segmentMin, segmentMax + 1); // account for non-inclusive max
         var remainder = nodeCount - segmentSize;

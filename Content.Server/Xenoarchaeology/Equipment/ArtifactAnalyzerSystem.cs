@@ -21,8 +21,10 @@ public sealed class ArtifactAnalyzerSystem : SharedArtifactAnalyzerSystem
         base.Initialize();
 
         SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleExtractButtonPressedMessage>(OnExtractButtonPressed);
+        // Box Change Start - Imp - Xenoarch Unification
         SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleUpBiasButtonPressedMessage>(OnUpBiasButtonPressed); // imp edit
         SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleDownBiasButtonPressedMessage>(OnDownBiasButtonPressed); // imp edit
+        // Box Change End
     }
 
     private void OnExtractButtonPressed(Entity<AnalysisConsoleComponent> ent, ref AnalysisConsoleExtractButtonPressedMessage args)
@@ -50,7 +52,7 @@ public sealed class ArtifactAnalyzerSystem : SharedArtifactAnalyzerSystem
         _popup.PopupEntity(Loc.GetString("analyzer-artifact-extract-popup"), artifact.Value, PopupType.Large);
     }
 
-    // imp edit start
+    // Box Change Start - Imp - Xenoarch Unification
     private void OnUpBiasButtonPressed(Entity<AnalysisConsoleComponent> ent,
         ref AnalysisConsoleUpBiasButtonPressedMessage args)
     {
@@ -62,6 +64,6 @@ public sealed class ArtifactAnalyzerSystem : SharedArtifactAnalyzerSystem
     {
         ent.Comp.BiasDirection = BiasDirection.Down;
     }
-    // imp edit end
+    // Box Change End
 }
 

@@ -192,6 +192,7 @@ public sealed partial class XenoArtifactComponent : Component
         }
     };
 
+    // Box Change Start - Imp - Xenoarch Unification
     /// <summary>
     /// Imp edit. Whether nodes require their predecessors' triggers.
     /// </summary>
@@ -229,6 +230,7 @@ public sealed partial class XenoArtifactComponent : Component
     /// </summary>
     [DataField, ViewVariables]
     public bool Natural;
+    // Box Change End
 }
 
 /// <summary>
