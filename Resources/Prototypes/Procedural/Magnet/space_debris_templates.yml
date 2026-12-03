@@ -97,7 +97,7 @@
     - SalvageSpawnerTreasure
     - SalvageSpawnerTreasure
     - SalvageSpawnerTreasureValuable
-    # Begin Box Changes - adds equipment Back to lootpool.
+    # Start Dusk Change - adds equipment Back to lootpool.
     - SalvageSpawnerEquipment
     - SalvageSpawnerEquipment
     - SalvageSpawnerEquipmentValuable

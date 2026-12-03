@@ -4,7 +4,7 @@
   parent: ClothingOuterWinterCoat
   id: ClothingLongcoatArashiLabs
   name: chief medical officer's light longcoat # Dusk Change - renames to be a CMO alternate coat
-  description: A double-breasted longcoat sporting the colors of the medical department. Longcoats are fairly robust, offering some protection from the elements. # box - edits to be an alterate cmo coat
+  description: A double-breasted longcoat sporting the colors of the medical department. Longcoats are fairly robust, offering some protection from the elements. # Dusk Change - edits to be an alterate cmo coat
   components:
   - type: Sprite
     sprite: _Floof/Clothing/OuterClothing/Longcoats/arashi-laboratories.rsi

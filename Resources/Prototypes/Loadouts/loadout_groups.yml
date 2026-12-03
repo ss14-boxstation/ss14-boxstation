@@ -306,7 +306,7 @@
   minLimit: 0
   loadouts:
   - HoPWintercoat
-  - HoPLongcoat # Box
+  - HoPLongcoat # Dusk Change: Add DV longcoats
 
 - type: loadoutGroup
   id: HoPJobTrinkets
@@ -873,7 +873,7 @@
   minLimit: 0
   loadouts:
   - QuartermasterWintercoat
-  - QuartermasterLongcoat # Box
+  - QuartermasterLongcoat # Dusk Change: Add DV longcoats
 
 - type: loadoutGroup
   id: QuartermasterShoes
@@ -1017,7 +1017,7 @@
   minLimit: 0
   loadouts:
   - ChiefEngineerWintercoat
-  - ChiefEngineerLongcoat # Box
+  - ChiefEngineerLongcoat # Dusk Change: Add DV longcoats
 
 - type: loadoutGroup
   id: ChiefEngineerShoes
@@ -1194,7 +1194,7 @@
   loadouts:
   - ResearchDirectorLabCoat
   - ResearchDirectorWintercoat
-  - ResearchDirectorLongcoat # Box
+  - ResearchDirectorLongcoat # Dusk Change: Add DV longcoats
 
 - type: loadoutGroup
   id: ResearchDirectorShoes
@@ -1348,7 +1348,7 @@
   loadouts:
   - HeadofSecurityCoat
   - HeadofSecurityWinterCoat
-  - HeadofSecurityLongcoat # Box
+  - HeadofSecurityLongcoat # Dusk Change: Add DV longcoats
   - HeadofSecurityBomberJacket # Dusk Change - Imp Bomber Jacket
 
 - type: loadoutGroup
@@ -1382,7 +1382,7 @@
   loadouts:
   - WardenCoat
   - WardenArmoredWinterCoat
-  - WardenLongcoat # Box
+  - WardenLongcoat # Dusk Change: Add DV longcoats
   - WardenBomberJacket # Dusk Change - Imp Bomber Jackets
 
 - type: loadoutGroup
@@ -1443,7 +1443,7 @@
   - ArmorVest
   - ArmorVestSlim
   - SecurityOfficerWintercoat
-  - LongcoatSecurity # Box
+  - LongcoatSecurity # Dusk Change - Add DV longcoats
   - BomberSecurity # Dusk Change - adds imp bomber jackets
 
 - type: loadoutGroup
@@ -1567,8 +1567,8 @@
   loadouts:
   - ChiefMedicalOfficerLabCoat
   - ChiefMedicalOfficerWintercoat
-  - ChiefMedicalOfficerArashiLongcoat # Box
-  - ChiefMedicalOfficerLongcoat # Box
+  - ChiefMedicalOfficerArashiLongcoat # Dusk Change: Add DV longcoats
+  - ChiefMedicalOfficerLongcoat # Dusk Change: Add DV longcoats
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerNeck
@@ -1743,7 +1743,7 @@
   loadouts:
   - ParamedicWindbreaker
   - ParamedicWintercoat
-  - ParamedicsLongcoat # Box
+  - ParamedicsLongcoat # Dusk Change: Add DV longcoats
 
 - type: loadoutGroup
   id: ParamedicShoes

@@ -10,7 +10,7 @@
 # Recipes
 
 # recipes should generally cost 1.5x to 2x of the biomass output of their mob
-# Box Note: We do not follow the above. Cows were reduced to 80 (their biomass output), and other meat-yielding mobs have been rebalanced to match the resulting 16 biomass to 1 meat ratio.
+# Dusk Note: We do not follow the above. Cows were reduced to 80 (their biomass output), and other meat-yielding mobs have been rebalanced to match the resulting 16 biomass to 1 meat ratio.
 - type: latheRecipe
   parent: BaseCubeRecipe
   id: MonkeyCube

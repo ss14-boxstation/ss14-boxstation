@@ -161,10 +161,10 @@
       Male: UnisexArachnid
       Female: UnisexArachnid
       Unsexed: UnisexArachnid
-  # Start Box/Imp Change - Species-specific body emotes for Impstation blink emote
+  # Start Dusk/Imp Change - Species-specific body emotes for Impstation blink emote
   - type: BodyEmotes
     soundsId: ArachnidBodyEmotes
-  # End Box/Imp Change
+  # End Dusk/Imp Change
   - type: TypingIndicator
     proto: spider
   - type: CreamPied

@@ -1,6 +1,6 @@
 - type: marking
   id: CatEars
-  bodyPart: HeadTop # Box
+  bodyPart: HeadTop # Dusk Change: Special -> HeadTop
   groupWhitelist: [Human]
   coloring:
     default:

@@ -83,14 +83,14 @@
           - /Maps/Ruins/wrecklaimer.yml
           - /Maps/Ruins/displaced_telescience.yml
           - /Maps/_Harmony/Ruins/whiteship_heavysalvage.yml # Harmony Change - Ports NT Heavy Salvage Vessel Whiteship from SS13
-          # Start of Box Ruins
+          # Start of Dusk Ruins
           - /Maps/_Dusk/Ruins/ship_railgun.yml
           - /Maps/_Dusk/Ruins/shipbayruin.yml
           - /Maps/_Dusk/Ruins/strandedsyndicatecargo.yml
           - /Maps/_Dusk/Ruins/chunked_relay.yml
           - /Maps/_Dusk/Ruins/old_syndicate_satellite.yml
           - /Maps/_Dusk/Ruins/whiteship_ghost.yml
-          # End of Box Ruins
+          # End of Dusk Ruins
         wrecks: !type:DungeonSpawnGroup
           minimumDistance: 150
           maximumDistance: 300

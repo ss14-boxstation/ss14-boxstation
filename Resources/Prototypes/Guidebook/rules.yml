@@ -6,8 +6,8 @@
   name: guide-entry-rules
   ruleEntry: true
   # priority: 50
-# Dusk Change Start - Box Rules
-  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/BoxRules.xml"
+# Dusk Change Start - Dusk Rules
+  text: "/ServerInfo/_Dusk/Guidebook/ServerRules/DuskRules.xml"
   children:
   - CommunityRules
   - GameRules

@@ -41,7 +41,7 @@
     sprite: _RMC14/Xenonids/Burrower/burrower.rsi # Dusk Change: RMC Xeno sprites
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: alive # Box Channge: RMC Xeno sprites
+      state: alive # Dusk Change: RMC Xeno sprites
   - type: Fixtures
     fixtures:
       fix1:
@@ -87,7 +87,7 @@
   - type: DamageStateVisuals
     states:
       Alive:
-        Base: alive # Box Channge: RMC Xeno sprites
+        Base: alive # Dusk Change: RMC Xeno sprites
       Critical:
         Base: crit
       Dead:
@@ -145,7 +145,7 @@
     offset: 0,0 # Dusk Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: alive # Box Channge: RMC Xeno sprites
+      state: alive # Dusk Change: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -178,7 +178,7 @@
     offset: 0,0 # Dusk Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: alive # Box Channge: RMC Xeno sprites
+      state: alive # Dusk Change: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -219,7 +219,7 @@
     offset: 0,0 # Dusk Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: alive # Box Channge: RMC Xeno sprites
+      state: alive # Dusk Change: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -271,7 +271,7 @@
     offset: 0,0 # Dusk Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: alive # Box Channge: RMC Xeno sprites
+      state: alive # Dusk Change: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive
@@ -312,7 +312,7 @@
     offset: 0,0 # Dusk Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: alive # Box Channge: RMC Xeno sprites
+      state: alive # Dusk Change: RMC Xeno sprites
   - type: MovementSpeedModifier
     baseSprintSpeed: 6.0
   - type: MeleeWeapon
@@ -361,7 +361,7 @@
     offset: 0,0 # Dusk Change: Remove offset
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      state: alive # Box Channge: RMC Xeno sprites
+      state: alive # Dusk Change: RMC Xeno sprites
   - type: MobThresholds
     thresholds:
       0: Alive

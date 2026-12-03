@@ -237,7 +237,7 @@
     # Roundstart PKAs
     - id: WeaponSalvageAcceleratorSidearm
       weight: 0.5
-  # Box Chanege End
+  # Dusk Change End
 
 - type: entityTable
   id: SalvageEquipmentRare

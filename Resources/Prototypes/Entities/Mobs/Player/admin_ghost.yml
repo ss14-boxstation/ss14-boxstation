@@ -77,12 +77,12 @@
         toggleAction: ActionAGhostShowCargo
       enum.CrewMonitoringUIKey.Key:
         toggleAction: ActionAGhostShowCrewMonitoring
-      #Start Box/CD Change - Disable wizden records, add CD records
+      #Start Dusk/CD Change - Disable wizden records, add CD records
       #enum.GeneralStationRecordConsoleKey.Key:
       #  toggleAction: ActionAGhostShowStationRecords
       enum.CharacterRecordConsoleKey.Key:
         toggleAction: ActionAGhostShowCharacterRecords
-      # End Box/CD Change
+      # End Dusk/CD Change
   - type: SolarControlConsole # look ma i AM the computer!
   - type: CommunicationsConsole
     title: comms-console-announcement-title-centcom
@@ -210,7 +210,7 @@
   - type: InstantAction
     event: !type:ToggleIntrinsicUIEvent { key: enum.GeneralStationRecordConsoleKey.Key }
 
-# Begin Box/CD Change - CD Records button
+# Begin Dusk/CD Change - CD Records button
 - type: entity
   id: ActionAGhostShowCharacterRecords
   name: Character Records Interface
@@ -224,4 +224,4 @@
     priority: -10
   - type: InstantAction
     event: !type:ToggleIntrinsicUIEvent { key: enum.CharacterRecordConsoleKey.Key }
-# End Box/CD Change
+# End Dusk/CD Change

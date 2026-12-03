@@ -15,11 +15,11 @@
 ## LoneOp
 #- type: antag
 #  id: DummyNukeOps
-#  name: roles-antag-box-lone-operative-name
+#  name: roles-antag-dusk-lone-operative-name
 #  antagonist: true
 #  setPreference: true
 #  visiblePreference: true
-#  objective: roles-antag-box-lone-operative-objective
+#  objective: roles-antag-dusk-lone-operative-objective
 #  guides: [NuclearOperatives]
 #  requirements:
 #  - !type:OverallPlaytimeRequirement
@@ -63,7 +63,7 @@
   - !type:OverallPlaytimeRequirement
     time: 3600 # 1h
 
-# Box Antags
+# Dusk Antags
 - type: antag
   id: DummyTroublemaker
   name: roles-antag-troublemaker-name

@@ -511,7 +511,7 @@
   - !type:JobRequirementLoadoutEffect
     requirement:
       !type:OverallPlaytimeRequirement
-      time: 50h # Box Chnage: 500h -> 50h
+      time: 50h # Dusk Change: 500h -> 50h
   storage:
     back:
     - TowelColorSilver

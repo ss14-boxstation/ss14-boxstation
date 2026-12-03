@@ -167,7 +167,7 @@
   # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: humanFootprint
-  # End Box change
+  # End Dusk Change
 
 - type: entity
   abstract: true
