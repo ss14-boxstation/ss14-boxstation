@@ -39,10 +39,10 @@
     - id: PlushieArachind
     - id: PlushiePenguin
     - id: PlushieVulp
-    # Start Box Change: Den teddy bears
+    # Start Dusk Change: Den teddy bears
     - id: PlushieTeddyBear
     - id: PlushieTeddyBearRecolorableRandom
-    # End Box Change
+    # End Dusk Change
     - !type:GroupSelector
       children:
       - id: PlushieBee

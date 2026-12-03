@@ -22,10 +22,10 @@
           Quantity: 12
         - ReagentId: Vitamin
           Quantity: 8
-        # Start Box Change: Kill flavorol
+        # Start Dusk Change: Kill flavorol
         #- ReagentId: Flavorol
         #  Quantity: 5
-        # End Box Change
+        # End Dusk Change
 
 - type: entity
   name: challah slice
@@ -46,10 +46,10 @@
           Quantity: 2.4
         - ReagentId: Vitamin
           Quantity: 1.6
-        # Start Box Change: Kill flavorol
+        # Start Dusk Change: Kill flavorol
         #- ReagentId: Flavorol
         #  Quantity: 1
-        #End Box Change
+        #End Dusk Change
   - type: Sprite
     sprite: _NF/Objects/Consumable/Food/Baked/bread.rsi
     state: challahslice

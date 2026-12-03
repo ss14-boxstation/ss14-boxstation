@@ -1,0 +1,20 @@
+## IPC Repair
+- type: latheRecipePack
+  id: DuskIPCRepairStatic # Need to re-evaluate this...
+  recipes:
+  - CablePack
+  - ComponentPack
+  - RobotStructPack
+
+- type: latheRecipePack
+  id: DuskIPCMedicalStatic # Allows these two to also be made in the MediFab
+  recipes:
+  - ReplacementLenses
+  - ChassisPatch
+  - CablePack
+  - RobotStructPack
+
+- type: latheRecipePack
+  id: BriefcaseSecureStatic
+  recipes:
+  - BriefcaseSecure

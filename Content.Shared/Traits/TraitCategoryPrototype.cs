@@ -1,4 +1,4 @@
-// Start Box Change: Removed in favor of DV's trait system - Content.Shared/_DV/Traits/TraitCategoryPrototype.cs
+// Start Dusk Change: Removed in favor of DV's trait system - Content.Shared/_DV/Traits/TraitCategoryPrototype.cs
 //using Robust.Shared.Prototypes;
 
 //namespace Content.Shared.Traits;
@@ -27,4 +27,4 @@
 //    [DataField]
 //    public int? MaxTraitPoints;
 //}
-//End Box Change
+//End Dusk Change

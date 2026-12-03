@@ -40,12 +40,12 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Borg
-    allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr'] # Box Change: Allow use of silicon emotes
+    allowedEmotes: ['Beep', 'Boop', 'Buzz-Two', 'Chime', 'Honk', 'Ping', 'Whirr'] # Dusk Change: Allow use of silicon emotes
   - type: TypingIndicator
     proto: robot
   - type: Vocal
     sounds:
-      Unsexed: UnisexIPC #Box Change - starcup: silicon emotes
+      Unsexed: UnisexIPC #Dusk Change - starcup: silicon emotes
   - type: Emoting
   - type: ZombieImmune
   - type: ProtectedFromStepTriggers
@@ -130,13 +130,13 @@
       spray:
         maxVol: 10
         reagents:
-        - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam
+        - ReagentId: FirefightersFoam # Dusk Change: Water -> FirefightersFoam
           Quantity: 10
   - type: SolutionRegeneration
     solution: spray
     generated:
       reagents:
-        - ReagentId: FirefightersFoam # Box Change: Water -> FirefightersFoam
+        - ReagentId: FirefightersFoam # Dusk Change: Water -> FirefightersFoam
           Quantity: 10
   - type: Spray
     transferAmount: 10

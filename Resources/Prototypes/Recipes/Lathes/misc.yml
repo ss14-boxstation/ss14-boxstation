@@ -151,7 +151,7 @@
   materials:
     Steel: 600
 
-# Begin Box Change - Kill speed boots with hammers
+# Begin Dusk Change - Kill speed boots with hammers
 #- type: latheRecipe
 #  id: ClothingShoesBootsSpeed
 #  result: ClothingShoesBootsSpeed
@@ -160,7 +160,7 @@
 #    Steel: 1500
 #    Plastic: 1000
 #    Silver: 500
-# End Box Change
+# End Dusk Change
 
 - type: latheRecipe
   id: ClothingShoesBootsJump

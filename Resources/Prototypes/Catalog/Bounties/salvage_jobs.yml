@@ -18,7 +18,7 @@
       tags:
       - ToothSpaceCarp
 
-# Box Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
+# Dusk Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
 # - type: cargoBounty
 #   id: BountySalvageScrap
 #   reward: 7500
@@ -33,9 +33,9 @@
 #     whitelist:
 #       tags:
 #       - SalvageScrap
-# Box Change End
+# Dusk Change End
 
-# Box Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
+# Dusk Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
 # - type: cargoBounty
 #   id: BountySalvageOreGold
 #   reward: 7500
@@ -50,9 +50,9 @@
 #     whitelist:
 #       tags:
 #       - OreGold
-# Box Change End
+# Dusk Change End
 
-# Box Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
+# Dusk Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
 # - type: cargoBounty
 #   id: BountySalvageOreSilver
 #   reward: 7500
@@ -67,7 +67,7 @@
 #     whitelist:
 #       tags:
 #       - OreSilver
-# Box Change End
+# Dusk Change End
 
 # Tier 2
 
@@ -86,7 +86,7 @@
       tags:
       - ToothSharkminnow
 
-# Box Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
+# Dusk Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
 # - type: cargoBounty
 #   id: BountySalvageOrePlasma
 #   reward: 12500
@@ -101,9 +101,9 @@
 #     whitelist:
 #       tags:
 #       - OrePlasma
-# Box Change End
+# Dusk Change End
 
-# Box Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
+# Dusk Change Start - Comments out, Minor job board tweaks for material purchasing overhaul
 # - type: cargoBounty
 #   id: BountySalvageOreUranium
 #   reward: 12500
@@ -118,7 +118,7 @@
 #     whitelist:
 #       tags:
 #       - OreUranium
-# Box Change End
+# Dusk Change End
 
 - type: cargoBounty
   id: BountySalvageOreBananium
@@ -140,17 +140,17 @@
 - type: cargoBounty
   id: BountyGoliathPlates
   reward: 20000
-  description: bounty-description-goliathmeat # Box Change - plates > goliathmeat - Minor job board tweaks for material purchasing overhaul
+  description: bounty-description-goliathmeat # Dusk Change - plates > goliathmeat - Minor job board tweaks for material purchasing overhaul
   group: SalvageJobTier3
   sprite:
     sprite: Mobs/Aliens/Asteroid/goliath.rsi
     state: goliath
   entries:
-  - name: bounty-item-goliathmeat # Box Change - plates > goliathmeat - Minor job board tweaks for material purchasing overhaul
+  - name: bounty-item-goliathmeat # Dusk Change - plates > goliathmeat - Minor job board tweaks for material purchasing overhaul
     amount: 3 #Harmony Change: Changes the amount needed to 3
     whitelist:
       tags:
-      - GoliathMeat # Box Change - GoliathPlate > GoliathMeat - Minor job board tweaks for material purchasing overhaul
+      - GoliathMeat # Dusk Change - GoliathPlate > GoliathMeat - Minor job board tweaks for material purchasing overhaul
 
 - type: cargoBounty
   id: BountyHivelordRemains

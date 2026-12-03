@@ -1,5 +1,5 @@
 - type: entity
-  parent: [ClothingEyesBase, BaseLensSlot] # Box Change: BaseLensSlot from imp
+  parent: [ClothingEyesBase, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesHudBase
   abstract: true
   categories: [ HideSpawnMenu ]
@@ -23,7 +23,7 @@
   categories: [ HideSpawnMenu ]
   components:
   - type: ShowHealthBars
-    damageContainers: # Box Change - Make IPCs show up on MedHUDs
+    damageContainers: # Dusk Change - Make IPCs show up on MedHUDs
     - Biological
     - HumanoidSilicon
   - type: ShowHealthIcons
@@ -42,11 +42,11 @@
     damageContainers:
     - Inorganic
     - Silicon
-    - HumanoidSilicon # Box Change, IPCs show up on Robotics HUD
+    - HumanoidSilicon # Dusk Change, IPCs show up on Robotics HUD
   - type: ShowAccessReaderSettings
 
 - type: entity
-  parent: [ClothingEyesBase, ShowMedicalIcons, BaseLensSlot] # Box Change: BaseLensSlot from imp
+  parent: [ClothingEyesBase, ShowMedicalIcons, BaseLensSlot] # Dusk Change: BaseLensSlot from imp
   id: ClothingEyesHudMedical
   name: medical hud
   description: A heads-up display that scans the humanoids in view and provides accurate data about their health status.

@@ -35,9 +35,9 @@ roles-antag-space-ninja-name = Space Ninja
 roles-antag-space-ninja-objective = Use your stealth to sabotage the station, nom on electrical wires.
 
 roles-antag-paradox-clone-name = Paradox Clone
-# Box Change Start - imp - objective rephrase to account for saviors
+# Dusk Change Start - imp - objective rephrase to account for saviors
 roles-antag-paradox-clone-objective = A freak space-time anomaly has teleported you into another reality! Confront your counterpart, and protect your own existence.
-# Box Change End
+# Dusk Change End
 
 roles-antag-pirate-name = Pirate
 

@@ -26,13 +26,13 @@
   - type: ItemSlots
     slots:
       ribbon:
-        # Start Box Change: Change to verbs instead of a slot name, give it more fitting sounds
+        # Start Dusk Change: Change to verbs instead of a slot name, give it more fitting sounds
         #name: ribbon
         insertVerbText: teddy-insert-verb
         ejectVerbText: teddy-eject-verb
         insertSound: /Audio/Items/Medical/brutepack_end.ogg
         ejectSound: /Audio/Items/Medical/brutepack_begin.ogg
-        # End Box Change
+        # End Dusk Change
         startingItem: ClothingNeckTeddyRibbon
         whitelist:
           tags:
@@ -190,7 +190,7 @@
   - type: FoodSequenceElement
     entries:
       CottonBurger: HeartInsertPlushie
-  - type: Edible # we ball # Box Change: Food -> Edible because EE is a million billion years out of date
+  - type: Edible # we ball # Dusk Change: Food -> Edible because EE is a million billion years out of date
     requiresSpecialDigestion: true
     useSound:
       collection: ToySqueak

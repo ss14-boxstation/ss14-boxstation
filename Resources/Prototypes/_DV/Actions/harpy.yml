@@ -14,7 +14,7 @@
 - type: entity
   id: ActionToggleFlight
   name: Fly
-  description: Make use of your wings to fly. Beat the flightless allegations. # Box Change: Remove "flightless bird" since moths get the ability, too.
+  description: Make use of your wings to fly. Beat the flightless allegations. # Dusk Change: Remove "flightless bird" since moths get the ability, too.
   components:
   - type: Action
     itemIconStyle: BigAction

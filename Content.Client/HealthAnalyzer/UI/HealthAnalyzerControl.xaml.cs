@@ -18,11 +18,11 @@ using Robust.Client.UserInterface.Controls;
 using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
-using Content.Shared._Box.Traits; // Box Change - Misfit - Add synth prefix to species
-// Box Change Start for IPCs to display unquie Unrevivable text
+using Content.Shared._Dusk.Traits; // Dusk Change - Misfit - Add synth prefix to species
+// Dusk Change Start for IPCs to display unquie Unrevivable text
 using Content.Shared._EE.Silicon.Components;
-using Content.Shared._Box.Silicons;
-// Box Change End
+using Content.Shared._Dusk.Silicons;
+// Dusk Change End
 namespace Content.Client.HealthAnalyzer.UI;
 
 // Health analyzer UI is split from its window because it's used by both the
@@ -82,24 +82,24 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
             : Loc.GetString("health-analyzer-window-entity-unknown-text"));
         NameLabel.SetMessage(name);
 
-    // Box Change Start - Misfit - Synth prefix
+    // Dusk Change Start - Misfit - Synth prefix
         // SpeciesLabel.Text =
         var species =
-    // Box Change End
+    // Dusk Change End
             _entityManager.TryGetComponent<HumanoidProfileComponent>(target.Value,
                 out var humanoidComponent)
                 ? Loc.GetString(_prototypes.Index(humanoidComponent.Species).Name)
                 : Loc.GetString("health-analyzer-window-entity-unknown-species-text");
 
-    // Box Change Start - Mistfit - Synth Prefix
-        var speciesText = _entityManager.TryGetComponent<SpeciesAffixComponent>(target.Value, out var speciesAffix) // Box Change - Refactor to take custom strings
+    // Dusk Change Start - Mistfit - Synth Prefix
+        var speciesText = _entityManager.TryGetComponent<SpeciesAffixComponent>(target.Value, out var speciesAffix) // Dusk Change - Refactor to take custom strings
             ? Loc.GetString(speciesAffix.Affix, ("species", species))
             : species;
 
         SpeciesLabel.Text = speciesText;
-    // Box Change End
+    // Dusk Change End
 
-        // Box Change Start - Check Metabolism
+        // Dusk Change Start - Check Metabolism
         var bloodstream = state.MetabolismTypes.TryGetValue("Bloodstream", out var bloodstreamList);
         var metabolites = state.MetabolismTypes.TryGetValue("Metabolites", out var metabolitesList);
         var digestion = state.MetabolismTypes.TryGetValue("Digestion", out var digestionList);
@@ -123,7 +123,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
 
         OrganCategoryLabel.Visible = state.MetabolismCategories.Count > 0;
         OrganCategoryLabel.Text = Loc.GetString("health-analyzer-window-metabolism-categories", ("categories", string.Join(", ", state.MetabolismCategories)));
-        // Box Change End
+        // Dusk Change End
 
         // Basic Diagnostic
 
@@ -154,7 +154,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
         if (showAlerts)
             AlertsContainer.RemoveAllChildren();
 
-        // Start Box Change to give IPCs unique medical scanner text for unrevivable
+        // Start Dusk Change to give IPCs unique medical scanner text for unrevivable
         // if (state.Unrevivable == true)
         if (state.Unrevivable == true && _entityManager.HasComponent<SiliconComponent>(target))
             AlertsContainer.AddChild(new RichTextLabel
@@ -165,7 +165,7 @@ public sealed partial class HealthAnalyzerControl : BoxContainer
             });
 
         else if (state.Unrevivable == true)
-        // End Box Change
+        // End Dusk Change
             AlertsContainer.AddChild(new RichTextLabel
             {
                 Text = Loc.GetString("health-analyzer-window-entity-unrevivable-text"),

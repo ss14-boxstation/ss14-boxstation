@@ -1,4 +1,4 @@
-# Start Box Change: Removed in favor of DV's categories - Resources/Prototypes/_DV/Traits/trait_categories.yml
+# Start Dusk Change: Removed in favor of DV's categories - Resources/Prototypes/_DV/Traits/trait_categories.yml
 # - type: traitCategory
 #   id: Disabilities
 #   name: trait-category-disabilities

@@ -17,7 +17,7 @@ using Robust.Shared.Serialization;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array;
 using Robust.Shared.Serialization.TypeSerializers.Implementations.Generic;
 using Robust.Shared.Utility;
-using Content.Shared._Box.Metabolism; // Box Change - SynthChem Metabolism
+using Content.Shared._Dusk.Metabolism; // Dusk Change - SynthChem Metabolism
 
 namespace Content.Shared.Chemistry.Reagent
 {
@@ -170,16 +170,16 @@ namespace Content.Shared.Chemistry.Reagent
         [DataField]
         public bool WorksOnTheDead;
 
-        // Box Change Start - SynthMetabolism
+        // Dusk Change Start - SynthMetabolism
         /// <summary>
         /// List of Metabolizer Categories this Reagent falls under
         /// Defaults to Organic
         /// </summary>
         [DataField]
         public HashSet<ProtoId<MetabolismCategoryPrototype>> MetabolismCategories = ["Organic"];
-        // Box Change End
+        // Dusk Change End
 
-        // Start Box Change: Forky reagent fires
+        // Start Dusk Change: Forky reagent fires
         /// <summary>
         /// Funky - How flammable this reagent is. Higher values make it catch fire more easily and burn hotter.
         /// </summary>
@@ -191,7 +191,7 @@ namespace Content.Shared.Chemistry.Reagent
         /// </summary>
         [DataField]
         public bool SelfOxidizing;
-        // End Box Change
+        // End Dusk Change
 
         [DataField, AlwaysPushInheritance]
         public ReagentMetabolisms? Metabolisms;
@@ -271,7 +271,7 @@ namespace Content.Shared.Chemistry.Reagent
 
         public List<string>? PlantMetabolisms = null;
 
-        public List<ProtoId<MetabolismCategoryPrototype>> MetabolismCategories; // Box Change - SyntChem metabolism categories
+        public List<ProtoId<MetabolismCategoryPrototype>> MetabolismCategories; // Dusk Change - SyntChem metabolism categories
 
         public ReagentGuideEntry(ReagentPrototype proto, IPrototypeManager prototype, IEntitySystemManager entSys)
         {
@@ -284,7 +284,7 @@ namespace Content.Shared.Chemistry.Reagent
                 PlantMetabolisms =
                     new List<string>(proto.GuidebookReagentEffectsDescription(prototype, entSys, proto.PlantMetabolisms, FixedPoint2.New(1f)));
             }
-            MetabolismCategories = proto.MetabolismCategories.ToList(); // Box Change - SyntChem metabolism categories
+            MetabolismCategories = proto.MetabolismCategories.ToList(); // Dusk Change - SyntChem metabolism categories
         }
     }
 

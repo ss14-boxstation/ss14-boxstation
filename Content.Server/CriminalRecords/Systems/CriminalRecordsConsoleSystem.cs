@@ -18,10 +18,10 @@ using Content.Shared.Administration.Logs;
 using Content.Shared.Database;
 using Content.Shared.Roles.Jobs;
 
-// Start Box Change - CD: imports
+// Start Dusk Change - CD: imports
 using Content.Server._CD.Records;
 using Content.Shared._CD.Records;
-// End Box Change
+// End Dusk Change
 
 
 namespace Content.Server.CriminalRecords.Systems;
@@ -57,7 +57,7 @@ public sealed class CriminalRecordsConsoleSystem : SharedCriminalRecordsConsoleS
             subs.Event<CriminalRecordSetStatusFilter>(OnStatusFilterPressed);
         }); */
 
-        // Start Box Change - CD: also subscribe to status changes from the CD records console
+        // Start Dusk Change - CD: also subscribe to status changes from the CD records console
         Subs.BuiEvents<CriminalRecordsConsoleComponent>(CharacterRecordConsoleKey.Key, subs =>
         {
             subs.Event<SelectStationRecord>(OnKeySelected);
@@ -67,7 +67,7 @@ public sealed class CriminalRecordsConsoleSystem : SharedCriminalRecordsConsoleS
                 RaiseLocalEvent(ent, new CharacterRecordsModifiedEvent());
             });
         });
-        // End Box Change
+        // End Dusk Change
     }
 
     private void UpdateUserInterface<T>(Entity<CriminalRecordsConsoleComponent> ent, ref T args)

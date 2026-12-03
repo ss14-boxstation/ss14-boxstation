@@ -140,7 +140,7 @@
     - ElectronicsStatic
     - HarmonyCargoStatic # Harmony
     - HarmonyServiceStatic # Harmony
-    - BriefcaseSecureStatic # Box Change - Add secure briefcase recipe
+    - BriefcaseSecureStatic # Dusk Change - Add secure briefcase recipe
   - type: EmagLatheRecipes
     emagStaticPacks:
     - SecurityAmmoStatic
@@ -314,7 +314,7 @@
     - RoboticsStatic
     - BorgModulesStatic
     - BorgLimbsStatic
-    - BoxIPCMedicalStatic # Box Change, Adds IPC repair items to the Exosuit Fab, Re-evaluate?
+    - DuskIPCMedicalStatic # Dusk Change, Adds IPC repair items to the Exosuit Fab, Re-evaluate?
     dynamicPacks:
     - Robotics
     - BorgModules
@@ -480,9 +480,9 @@
     - EmptyMedkitsStatic
     - SurgeryStatic
     - HarmonyMedicalStatic # Harmony
-    - BoxIPCMedicalStatic # Box Change, allows ipc gauze and ipc oculine to be made here
-    - AACTabletStatic # Box Change, AAC tablet can be made here
-    - ImpMedStatic # Box Change: Imp medical pack: Prescription lenses
+    - DuskIPCMedicalStatic # Dusk Change, allows ipc gauze and ipc oculine to be made here
+    - AACTabletStatic # Dusk Change, AAC tablet can be made here
+    - ImpMedStatic # Dusk Change: Imp medical pack: Prescription lenses
     dynamicPacks:
     - Chemistry
   - type: Machine

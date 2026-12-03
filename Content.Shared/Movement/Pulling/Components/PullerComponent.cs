@@ -44,13 +44,13 @@ public sealed partial class PullerComponent : Component
     [DataField]
     public ProtoId<AlertPrototype> PullingAlert = "Pulling";
 
-    // Start Box Change: Face towards/away from pulled entity
+    // Start Dusk Change: Face towards/away from pulled entity
     /// <summary>
     /// If the puller should face towards the pulled entity while moving.
     /// </summary>
     [AutoNetworkedField, DataField]
     public bool FaceTowards = true;
-    // End Box Change
+    // End Dusk Change
 }
 
 public sealed partial class StopPullingAlertEvent : BaseAlertEvent;

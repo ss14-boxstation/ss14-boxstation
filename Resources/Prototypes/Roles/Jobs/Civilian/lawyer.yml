@@ -6,11 +6,11 @@
   requirements:
     - !type:OverallPlaytimeRequirement
       time: 0 # Harmony: 2.5h -> 0
-    # Box Change Start
+    # Dusk Change Start
     - !type:DepartmentTimeRequirement
       department: Security
       time: 2h
-    # Box Change End
+    # Dusk Change End
   startingGear: LawyerGear
   icon: "JobIconLawyer"
   supervisors: job-supervisors-hop
@@ -25,12 +25,12 @@
   equipment:
     shoes: ClothingShoesBootsLaceup
     id: LawyerPDA
-    # ears: ClothingHeadsetSecurity # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetSecurity # Dusk Change: Headset moved to loadout option
   inhand:
-    # Start Box Change - Replace generic briefcase with lawyer's own personal briefcase
+    # Start Dusk Change - Replace generic briefcase with lawyer's own personal briefcase
     # - BriefcaseBrownFilled
     - BriefcaseLawyer
-    # End Box Change
+    # End Dusk Change
   storage:
     back:
     - RubberStampLawyer

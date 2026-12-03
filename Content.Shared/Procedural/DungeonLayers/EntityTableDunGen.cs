@@ -25,7 +25,7 @@ public sealed partial class EntityTableDunGen : IDunGenLayer
     [DataField]
     public bool PerDungeon;
 
-// Box Change Start - Earlymerge VGRoid Loot Fix
+// Dusk Change Start - Earlymerge VGRoid Loot Fix
 
     /// <summary>
     /// Should the spawner ignore reserved tiles.
@@ -33,5 +33,5 @@ public sealed partial class EntityTableDunGen : IDunGenLayer
     [DataField]
     public bool IgnoreReserved;
 
-// Box Change End
+// Dusk Change End
 }

@@ -9,8 +9,8 @@
       state: brigmedic
     - type: RandomHumanoidSpawner
       settings: VisitorBrigmedicHarmony
-  # Box Change Start - Mindshield Tweaks
+  # Dusk Change Start - Mindshield Tweaks
     # - type: AutoImplant
     #   implants:
     #   - MindShieldImplant
-  # Box Change End
+  # Dusk Change End

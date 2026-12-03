@@ -15,7 +15,7 @@ public sealed partial class VoicelinesTab : Control
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesYourself, RMCEmotesYourself);
 
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesArachnid, RMCVoicelinesArachnid);
-        //Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesDiona, RMCVoicelinesDiona); // Box Change: Dionae use human voice sounds
+        //Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesDiona, RMCVoicelinesDiona); // Dusk Change: Dionae use human voice sounds
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesDwarf, RMCVoicelinesDwarf);
         // Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesFelinid, RMCVoicelinesFelinid); // Harmony - We don't have this
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesHuman, RMCVoicelinesHuman);
@@ -30,11 +30,11 @@ public sealed partial class VoicelinesTab : Control
         // Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesSkrell, RMCVoicelinesSkrell);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesVox, RMCVoicelinesVox);
         // Harmony Change end
-        // Start Box Change: Scurret, IPC, Allulalo 
+        // Start Dusk Change: Scurret, IPC, Allulalo
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesScurret, RMCVoicelinesScurret);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesIPC, RMCVoicelinesIPC);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayVoicelinesAllulalo, RMCVoicelinesAllulalo);
-        // End Box Change
+        // End Dusk Change
 
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesArachnid, RMCEmotesArachnid);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesDiona, RMCEmotesDiona);
@@ -52,12 +52,12 @@ public sealed partial class VoicelinesTab : Control
         // Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesSkrell, RMCEmotesSkrell);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesVox, RMCEmotesVox);
         // Harmony Change end
-        // Start Box Change: Scurret, IPC, Thaven, Allulalo 
+        // Start Dusk Change: Scurret, IPC, Thaven, Allulalo
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesScurret, RMCEmotesScurret);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesIPC, RMCEmotesIPC);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesThaven, RMCEmotesThaven);
         Control.AddOptionCheckBox(RMCCVars.RMCPlayEmotesAllulalo, RMCEmotesAllulalo);
-        // End Box Change
+        // End Dusk Change
 
         Control.Initialize(); // Harmony
     }

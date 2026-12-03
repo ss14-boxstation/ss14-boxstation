@@ -9,24 +9,24 @@
   name: chat-emote-name-boop
   icon: _DV/Interface/Emotes/ecg.png # DeltaV - Added icon
   category: Vocal
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  tags: # DeltaV - let bots use it too
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   chatMessages: [ boops ]
   chatTriggers:
     - boops
 
 - type: emote
   id: Whirr # uncategorized as it is generic
-  # Start Box Change: Silicon emote refactor
+  # Start Dusk Change: Silicon emote refactor
   available: false
   #whitelist:
   #  tags: # DeltaV - let bots use it too
   #  - SiliconEmotes
-  # End Box Change
+  # End Dusk Change
   name: chat-emote-name-whirr
   chatMessages: [ whirrs ]
   chatTriggers:

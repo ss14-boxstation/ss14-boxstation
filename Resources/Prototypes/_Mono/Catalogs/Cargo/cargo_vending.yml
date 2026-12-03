@@ -5,11 +5,11 @@
 
 - type: cargoProduct
   id: CrateVendingMachineRestockBarista
-  #abstract: true # Box: Deabstract
+  #abstract: true # Dusk Change - Deabstract
   icon:
     sprite: Objects/Specific/Service/vending_machine_restock.rsi
     state: base
   product: CrateVendingMachineRestockBaristaFilled
-  cost: 1100 # Box: Up price
+  cost: 1100 # Dusk Change - Up price
   category: cargoproduct-category-name-service
   group: market

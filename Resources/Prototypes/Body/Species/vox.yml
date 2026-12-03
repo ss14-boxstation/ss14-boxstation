@@ -11,7 +11,7 @@
       onlyGroupWhitelisted: true
       required: false
     enum.HumanoidVisualLayers.Head:
-      limit: 6 # Box Change - 4 > 6
+      limit: 6 # Dusk Change - 4 > 6
       required: false
     # Imp start
     enum.HumanoidVisualLayers.HeadSide:
@@ -34,11 +34,11 @@
       required: false
       # Imp: default: [ VoxRArmScales ]
     enum.HumanoidVisualLayers.LHand:
-      limit: 2 # Box - 1 -> 2
+      limit: 2 # Dusk Change - 1 -> 2
       required: true
       # Imp: default: [ VoxLHandScales ]
     enum.HumanoidVisualLayers.RHand:
-      limit: 2 # Box - 1 -> 2
+      limit: 2 # Dusk Change - 1 -> 2
       required: true
       # Imp: default: [ VoxRHandScales ]
     enum.HumanoidVisualLayers.LLeg:
@@ -58,7 +58,7 @@
       required: true
       # Imp: default: [ VoxRFootScales ]
     enum.HumanoidVisualLayers.Chest:
-      limit: 4 # Box Change - 2 > 4
+      limit: 4 # Dusk Change - 2 > 4
       required: false
     enum.HumanoidVisualLayers.Tail:
       limit: 1
@@ -80,11 +80,11 @@
       limit: 1
       required: false
     # Imp end
-  # Box Change Start - Eyes Limits
+  # Dusk Change Start - Eyes Limits
     enum.HumanoidVisualLayers.Eyes:
       limit: 4
       required: false
-  # Box Change End
+  # Dusk Change End
 
 - type: entity
   parent: BaseSpeciesAppearance
@@ -270,10 +270,10 @@
     damage:
       types:
         Slash: 5 # Reduce?
-  # Start Box Change: starcup footprints
+  # Start Dusk Change: starcup footprints
   - type: FootprintOwner
     footprint: lizardFootprint
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: OrganBaseOrganic
@@ -286,8 +286,8 @@
   abstract: true
   components:
   - type: Metabolizer
-    metabolismCategories: [Organic, Artificial] # Box Change - SynthChem
-    metabolizerTypes: [ Bionic, Vox ] # Box Change - Add Synthetic metab type - SynthChem
+    metabolismCategories: [Organic, Artificial] # Dusk Change - SynthChem
+    metabolizerTypes: [ Bionic, Vox ] # Dusk Change - Add Synthetic metab type - SynthChem
 
 - type: entity
   parent: OrganVox
@@ -379,7 +379,7 @@
 - type: entity
   parent: [ OrganBaseBrain, OrganSpriteHumanInternal, OrganVoxInternal ]
   id: OrganVoxBrain
-  name: cortical stack # Box Change - Cortical stack
+  name: cortical stack # Dusk Change - Cortical stack
 
 - type: entity
   parent: [ OrganVoxVisual, OrganBaseEyes, OrganVoxInternal ]

@@ -23,7 +23,7 @@ public sealed class StationPowerTests : GameTest
 
     private static readonly string[] GameMaps =
     [
-    // Box Change Start - Mapping Hardfork
+    // Dusk Change Start - Mapping Hardfork
         // "Bagel",
         // "Box",
         // "Elkridge",
@@ -112,7 +112,7 @@ public sealed class StationPowerTests : GameTest
         });
     }
 
-    // Box Change Start - Reverts APC Breaker Tripping
+    // Dusk Change Start - Reverts APC Breaker Tripping
     /* [Test, TestCaseSource(nameof(GameMaps))]
     public async Task TestApcLoad(string mapProtoId)
     {
@@ -157,5 +157,5 @@ public sealed class StationPowerTests : GameTest
         });
         await pair.CleanReturnAsync();
     } */
-    // Box Change End
+    // Dusk Change End
 }

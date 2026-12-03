@@ -88,13 +88,13 @@ namespace Content.IntegrationTests.Tests
             testSystem.Enabled = false;
         }
 
-        private new const string TestMap = "Maps/_Box/omega.yml"; // Box Change - bagel > Omega - Hardfork Maps
+        private new const string TestMap = "Maps/_Dusk/omega.yml"; // Dusk Change - bagel > Omega - Hardfork Maps
 
         /// <summary>
         ///     Loads the default map, runs it for 5 ticks, then assert that it did not change.
         /// </summary>
         [Test]
-        public async Task LoadSaveTicksSaveOmega() // Box Change - bagel > Omega - Hardfork Maps
+        public async Task LoadSaveTicksSaveOmega() // Dusk Change - bagel > Omega - Hardfork Maps
         {
             var pair = Pair;
             var server = pair.Server;
@@ -110,7 +110,7 @@ namespace Content.IntegrationTests.Tests
             var cfg = server.ResolveDependency<IConfigurationManager>();
             Assert.That(cfg.GetCVar(CCVars.GridFill), Is.False);
 
-            // Load omega.yml as uninitialized map, and save it to ensure it's up to date. // Box Change - bagel > Omega - Hardfork Maps
+            // Load omega.yml as uninitialized map, and save it to ensure it's up to date. // Dusk Change - bagel > Omega - Hardfork Maps
             server.Post(() =>
             {
                 var path = new ResPath(TestMap);
@@ -180,7 +180,7 @@ namespace Content.IntegrationTests.Tests
         ///     caught the mentioned bug.
         /// </remarks>
         [Test]
-        public async Task LoadTickLoadOmega() // Box Change - bagel > Omega - Hardfork Maps
+        public async Task LoadTickLoadOmega() // Dusk Change - bagel > Omega - Hardfork Maps
         {
             var pair = Pair;
             var server = pair.Server;

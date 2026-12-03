@@ -246,10 +246,10 @@ namespace Content.IntegrationTests.Tests
 
                 // makes an announcement on mapInit.
                 "AnnounceOnSpawn",
-                // Start Box Change: These entities are effects that are not intended to exist without a wall underneath them, and cause issues when spawned independently.
+                // Start Dusk Change: These entities are effects that are not intended to exist without a wall underneath them, and cause issues when spawned independently.
                 "WallStain",
                 "WallStainFireVisuals",
-                // End Box Change
+                // End Dusk Change
             };
 
             Assert.That(server.CfgMan.GetCVar(CVars.NetPVS), Is.False);

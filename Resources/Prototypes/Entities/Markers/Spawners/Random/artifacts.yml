@@ -1,23 +1,23 @@
 ﻿- type: entityTable
-  id: RandomXAEArtifactTable # Box Change: XAE in name
+  id: RandomXAEArtifactTable # Dusk Change: XAE in name
   table: !type:GroupSelector
     children:
-    # Box Change Start - Imp Duo Xenoarch
+    # Dusk Change Start - Imp Duo Xenoarch
     # - id: ComplexXenoArtifact
     #   weight: 2
     # - id: ComplexXenoArtifactItem
     - id: ComplexXAEXenoArtifact
       weight: 2
     - id: ComplexXAEXenoArtifactItem
-    # Box Change End
+    # Dusk Change End
 
 - type: entity
   parent: MarkerBase
-  # Box Change Start - Imp Duo XenoAch
+  # Dusk Change Start - Imp Duo XenoAch
   id: RandomXAEArtifactSpawner #IMP XAE in name
   name: random reticulated artifact spawner # add "reticulated" to name
   suffix: Imp
-  # Box Change End
+  # Dusk Change End
   components:
   - type: Sprite
     layers:
@@ -26,16 +26,16 @@
       state: ano01
   - type: EntityTableSpawner
     table: !type:NestedSelector
-      tableId: RandomXAEArtifactTable # Box Change: XAE in name
+      tableId: RandomXAEArtifactTable # Dusk Change: XAE in name
 
 - type: entity
-  # Box Change Start - Imp Duo XenoArch
+  # Dusk Change Start - Imp Duo XenoArch
   id: RandomXAEArtifactSpawner20 #IMP XAE in name
   name: random reticulated artifact spawner [20] # add "reticulated" to name
   parent: RandomXAEArtifactSpawner # RandomArtifact > RandomXAEArtifact
-  # Box Change End
+  # Dusk Change End
   components:
   - type: EntityTableSpawner
     table: !type:NestedSelector
-      tableId: RandomXAEArtifactTable # Box Change: XAE in name
+      tableId: RandomXAEArtifactTable # Dusk Change: XAE in name
       prob: 0.2

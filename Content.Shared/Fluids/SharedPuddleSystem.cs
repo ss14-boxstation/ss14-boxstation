@@ -112,7 +112,7 @@ public abstract partial class SharedPuddleSystem : EntitySystem
         _standoutReagents = [.. _prototypeManager.EnumeratePrototypes<ReagentPrototype>().Where(x => x.Standsout).Select(x => x.ID)];
     }
 
-    protected virtual void OnSolutionUpdate(Entity<PuddleComponent> entity, ref SolutionContainerChangedEvent args) // Box Change: Change from private to protected virtual for Forky reagent fires
+    protected virtual void OnSolutionUpdate(Entity<PuddleComponent> entity, ref SolutionContainerChangedEvent args) // Dusk Change: Change from private to protected virtual for Forky reagent fires
     {
         // The changes are already networked as part of the same game state.
         if (_timing.ApplyingState)
@@ -129,7 +129,7 @@ public abstract partial class SharedPuddleSystem : EntitySystem
 
         _deletionQueue.Remove(entity);
         UpdateSlip((entity, entity.Comp), args.Solution);
-        UpdateSlow(entity, args.Solution, entity.Comp); // // Box Change: starcup/CorvaxNext footprints
+        UpdateSlow(entity, args.Solution, entity.Comp); // // Dusk Change: starcup/CorvaxNext footprints
         UpdateEvaporation(entity, args.Solution);
         UpdateAppearance((entity, entity.Comp));
     }
@@ -322,12 +322,12 @@ public abstract partial class SharedPuddleSystem : EntitySystem
         Dirty(entity, slipComp);
     }
 
-    private void UpdateSlow(EntityUid uid, Solution solution, PuddleComponent component) // // Box Change: CorvaxNext: add component parameter
+    private void UpdateSlow(EntityUid uid, Solution solution, PuddleComponent component) // // Dusk Change: CorvaxNext: add component parameter
     {
-        // Box Change: starcup/CorvaxNext footprints
+        // Dusk Change: starcup/CorvaxNext footprints
         if (!component.AffectsMovement)
             return;
-        // End Box Change
+        // End Dusk Change
         var maxViscosity = 0f;
         foreach (var (reagent, _) in solution.Contents)
         {

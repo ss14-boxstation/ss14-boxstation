@@ -42,9 +42,9 @@ job-name-reporter = Reporter
 job-name-research-assistant = Research Assistant
 job-name-salvagespec = Salvage Specialist
 job-name-scientist = Scientist
-# Box Change Start - SecOff > SecGuard
+# Dusk Change Start - SecOff > SecGuard
 job-name-security = Security Guard
-# Box Change End
+# Dusk Change End
 job-name-serviceworker = Service Worker
 job-name-station-ai = Station AI
 job-name-technical-assistant = Technical Assistant
@@ -67,7 +67,7 @@ job-name-zookeeper = Zookeeper
 job-name-ninja = Ninja
 job-name-syndicate = Syndicate
 job-name-syndicate-commander = Syndicate Commander
-# Box Change: Corpsman -> Medic
+# Dusk Change: Corpsman -> Medic
 job-name-syndicate-corpsman = Syndicate Medic
 job-name-syndicate-operative = Syndicate Operative
 job-name-pirate = Pirate
@@ -120,9 +120,9 @@ JobResearchDirector = Research Director
 JobSalvageSpecialist = Salvage Specialist
 JobScientist = Scientist
 JobSecurityCadet = Security Cadet
-# Box Change Start - SecOff > SecGuard
+# Dusk Change Start - SecOff > SecGuard
 JobSecurityOfficer = Security Guard
-# Box Change End
+# Dusk Change End
 JobServiceWorker = Service Worker
 JobStationAi = Station AI
 JobStationEngineer = Station Engineer

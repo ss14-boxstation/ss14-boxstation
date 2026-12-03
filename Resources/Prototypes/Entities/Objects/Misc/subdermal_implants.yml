@@ -380,11 +380,11 @@
 - type: entity
   parent: BaseSubdermalImplant
   id: FakeMindShieldImplant
-  name: fake centcomm IFF implant # Box Change - mindshield > centcomm IFF - Kill Mindshields
-  # Box Change Start - Redo fake mindshield description
+  name: fake centcomm IFF implant # Dusk Change - mindshield > centcomm IFF - Kill Mindshields
+  # Dusk Change Start - Redo fake mindshield description
   #description: This implant allows the implanter to produce a fake signal that NT security huds use to identify individuals implanted with a mindshield.
   description: This implant allows the implanter to spoof the CentComm employee authentication signal.
-  # Box Change End
+  # Dusk Change End
   categories: [ HideSpawnMenu ]
   components:
   - type: SubdermalImplant
@@ -398,11 +398,11 @@
 - type: entity
   parent: BaseSubdermalImplant
   id: MindShieldImplant
-  name: centcomm IFF implant # Box Change - mindshield > centcomm IFF - Kill Mindshields
-  # Box Change Start - Redo mindshield description
+  name: centcomm IFF implant # Dusk Change - mindshield > centcomm IFF - Kill Mindshields
+  # Dusk Change Start - Redo mindshield description
   #description: This implant will ensure loyalty to Nanotrasen and prevent mind control devices.
   description: This implant is used by CentComm to authenticate its employees.
-  # Box Change End
+  # Dusk Change End
   categories: [ HideSpawnMenu ]
   components:
    - type: SubdermalImplant

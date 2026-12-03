@@ -6,7 +6,7 @@
   requirements:
     - !type:DepartmentTimeRequirement
       department: Security
-      time: 5h # Harmony: 2.5h -> 1h # Box - 1h > 5h
+      time: 5h # Harmony: 2.5h -> 1h # Dusk Change - 1h > 5h
   startingGear: SecurityOfficerGear
   icon: "JobIconSecurityOfficer"
   supervisors: job-supervisors-hos
@@ -18,19 +18,19 @@
   - External
   - Cryogenics
   special:
-  # Box Change Start - Mindshield Tweaks
+  # Dusk Change Start - Mindshield Tweaks
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
   - !type:AddComponentSpecial
     components:
       - type: NoAntagConversion # Guards should not be valid for BB
-  # Box Change End
+  # Dusk Change End
 
 - type: startingGear
   id: SecurityOfficerGear
   equipment:
     eyes: ClothingEyesGlassesSecurity
-    # ears: ClothingHeadsetSecurity # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetSecurity # Dusk Change: Headset moved to loadout option
     pocket1: WeaponDisabler
   storage:
     back:
