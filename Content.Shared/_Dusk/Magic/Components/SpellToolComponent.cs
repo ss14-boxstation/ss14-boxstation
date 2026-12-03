@@ -8,7 +8,7 @@ using Content.Shared.Popups;
 using Content.Shared.Timing;
 using Content.Shared.Charges.Components;
 
-namespace Content.Shared._Box.Magic.Components;
+namespace Content.Shared._Dusk.Magic.Components;
 
 /// <summary>
 /// Base component for spell tools (i.e. spellbooks). Contains data shared between the different types. Not to be used.

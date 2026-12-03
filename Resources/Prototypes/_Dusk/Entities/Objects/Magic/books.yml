@@ -3,9 +3,9 @@
 - type: entity
   abstract: true
   parent: [ BaseItem, BaseMagicalContraband ]
-  id: BoxBaseSpellbook
+  id: DuskBaseSpellbook
   name: spellbook
-  suffix: Box
+  suffix: Dusk
   components:
     - type: Sprite
       sprite: Objects/Misc/books.rsi
@@ -26,10 +26,10 @@
 # On-use
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxKnockSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskKnockSpellbook
   name: knock spellbook
-  suffix: On Use, Box
+  suffix: On Use, Dusk
   description: Casts the spell Knock, which opens all nearby doors. This does not disrupt the normal function of airlocks, so they will still close on their own after a few moments.
   components:
     - type: Sprite
@@ -59,10 +59,10 @@
       rechargeDuration: 90
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxForceWallSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskForceWallSpellbook
   name: force wall spellbook
-  suffix: On Use, Box
+  suffix: On Use, Dusk
   description: Summons a row of three magical barriers which are intangible to the the caster, but solid for anyone else. They are also solid to any projectiles, including your own, so be mindful that you don't blow yourself up.
   components:
     - type: Sprite
@@ -94,10 +94,10 @@
       rechargeDuration: 90
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxCatPolymorphSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskCatPolymorphSpellbook
   name: cat polymorph spellbook
-  suffix: Box
+  suffix: Dusk
   description: Transforms you into a cat.
   components:   
     - type: SpellOnUse
@@ -105,10 +105,10 @@
         protoId: LibrarianCat
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxCancerMousePolymorphSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskCancerMousePolymorphSpellbook
   name: cancer mouse polymorph spellbook
-  suffix: Box
+  suffix: Dusk
   description: Transforms you into a cancerous mouse. While moving, you will leave a constant trail of glowing radium footprints.
   components:   
     - type: SpellOnUse
@@ -117,10 +117,10 @@
       castTime: 1
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxSharkminnowPolymorphSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskSharkminnowPolymorphSpellbook
   name: sharkminnow polymorph spellbook
-  suffix: Box
+  suffix: Dusk
   description: Transforms you into a sharkminnow.
   components:   
     - type: SpellOnUse
@@ -131,8 +131,8 @@
 # On-click
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxMundaneMissileSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskMundaneMissileSpellbook
   name: mundane missile spellbook
   suffix: Admeme
   description: The most powerful spell of all.
@@ -165,10 +165,10 @@
       delay: 10
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxBlinkSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskBlinkSpellbook
   name: blink spellbook
-  suffix: On Click, Box
+  suffix: On Click, Dusk
   description: Teleports the caster to the chosen location. Requires line of sight, but can go through transparent structures like windows.
   components:
     - type: Sprite
@@ -196,10 +196,10 @@
       delay: 5
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxFireballSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskFireballSpellbook
   name: fireball spellbook
-  suffix: On Click, Box
+  suffix: On Click, Dusk
   description: Launches an explosive fireball at the chosen location. Remember that fire is incapable of distinguishing friend from foe.
   components:
     - type: Sprite
@@ -231,10 +231,10 @@
       delay: 30
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxSpawnSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskSpawnSpellbook
   name: summon magicarp spellbook
-  suffix: On Click, Box
+  suffix: On Click, Dusk
   description: Summons a single magical carp at the chosen location, which will immediately begin to attack anything in the area. Has no cooldown between casts.
   components:
     - type: SpellOnClick
@@ -252,10 +252,10 @@
 # Touch
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxSmiteSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskSmiteSpellbook
   name: smite spellbook
-  suffix: On Click, Box
+  suffix: On Click, Dusk
   description: Casts the spell Smite, which renders the target into a pile of blood and organs. Requires an extended period of physical contact between caster and target.
   components:
     - type: Sprite
@@ -289,10 +289,10 @@
       maxCharges: 1
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxCluwneSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskCluwneSpellbook
   name: cluwne curse spellbook
-  suffix: Box
+  suffix: Dusk
   description: Curses the target with a fate worse than death. Has a fairly long range, but requires that the target remain within that range for its entire lengthy cast period.
   components:
     - type: SpellOnTouch
@@ -313,10 +313,10 @@
       castTime: 10
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxRGBSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskRGBSpellbook
   name: rgb spellbook
-  suffix: Box
+  suffix: Dusk
   description: Enchants a targeted light source to slowly cycle through the rainbow of colour. 
   components:
     - type: SpellOnTouch
@@ -340,10 +340,10 @@
       delay: 1    
 
 - type: entity
-  parent: BoxBaseSpellbook
-  id: BoxEntranceSpellbook
+  parent: DuskBaseSpellbook
+  id: DuskEntranceSpellbook
   name: entrance spellbook
-  suffix: Box
+  suffix: Dusk
   description: Transforms the targeted wall or airlock into a low-tech metal door. Very short range.
   components:   
     - type: SpellOnTouch

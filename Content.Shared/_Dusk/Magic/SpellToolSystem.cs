@@ -1,4 +1,4 @@
-using Content.Shared._Box.Magic.Components;
+using Content.Shared._Dusk.Magic.Components;
 using Content.Shared.Charges.Systems;
 using Content.Shared.Chat;
 using Content.Shared.Chat.Prototypes;
@@ -18,7 +18,7 @@ using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization;
 
-namespace Content.Shared._Box.Magic;
+namespace Content.Shared._Dusk.Magic;
 
 /// <summary>
 /// System for handling spell usage by <see cref="SpellOnUseComponent"/>, <see cref="SpellOnClickComponent"/>, and <see cref="SpellOnTouchComponent"/>.
