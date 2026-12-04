@@ -51,7 +51,7 @@
     TriggerDrinkLongIslandIcedTea: 0.05
     TriggerDrinkCogChamp: 0.05
     TriggerDrinkSuiDream: 0.05
-    TriggerDrinkDrink: 0.05
+    # TriggerDrinkDrink: 0.05 # Dusk Change - Imp - Xenoarch Unification - We don't have this
     # Dusk Change - Remove inappropriate trigger
     TriggerDrinkThreeMileIsland: 0.01
     TriggerDrinkHippiesDelight: 0.01
