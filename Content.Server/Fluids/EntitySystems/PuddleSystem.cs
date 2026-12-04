@@ -12,6 +12,7 @@ using Content.Shared.Effects;
 using Content.Shared.FixedPoint;
 using Content.Shared.Fluids;
 using Content.Shared.Fluids.Components;
+using Content.Server.Gravity; // Dusk Change: Forky clothing stains
 using Content.Shared.IdentityManagement;
 using Content.Shared.Maps;
 using Content.Shared.Popups;
@@ -43,6 +44,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
     [Dependency] private readonly TurfSystem _turf = default!;
     [Dependency] private readonly InventorySystem _inventory = default!; // Dusk Change: Forky clothing stains
     [Dependency] private ReagentFireSystem _fireSystem = default!; // Dusk Change: Forky reagent fires
+    [Dependency] private GravitySystem _gravity = default!; // Dusk Change: Forky clothing stains
 
 
     private EntityQuery<PuddleComponent> _puddleQuery;
@@ -76,6 +78,14 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
             _map.CoordinatesToTile(gridUid.Value, grid, args.OldPosition) == _map.CoordinatesToTile(gridUid.Value, grid, args.NewPosition))
             return;
 
+        // Dusk - Skip early if weightless
+        if (_gravity.IsWeightless(ent.Owner))
+            return;
+
+        // Funky - skip early if they don't have shoes
+        if (!_inventory.TryGetSlotEntity(ent.Owner, "shoes", out var shoes))
+            return;
+
         var tile = _map.GetTileRef(gridUid.Value, grid, args.NewPosition);
 
         if (!TryGetPuddle(tile, out var puddleUid) || !_puddleQuery.TryGetComponent(puddleUid, out var puddleComp))
@@ -90,11 +100,14 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
         var transferAmount = FixedPoint2.Min(FixedPoint2.New(1), solution.Volume);
         var splitSol = _solutionContainerSystem.SplitSolution(puddleComp.Solution.Value, transferAmount);
 
-        if (_inventory.TryGetSlotEntity(ent.Owner, "shoes", out var shoes))
+        var spilledEvent = new SpilledOnEvent(puddleUid, splitSol);
+        var relayedEvent = new InventoryRelayedEvent<SpilledOnEvent>(spilledEvent);
+        RaiseLocalEvent(shoes.Value, relayedEvent);
+
+        // Funky - return any leftover reagent the shoes didn't absorb back into the puddle
+        if (splitSol.Volume > FixedPoint2.Zero)
         {
-            var spilledEvent = new SpilledOnEvent(puddleUid, splitSol);
-            var relayedEvent = new InventoryRelayedEvent<SpilledOnEvent>(spilledEvent);
-            RaiseLocalEvent(shoes.Value, relayedEvent);
+            _solutionContainerSystem.TryAddSolution(puddleComp.Solution.Value, splitSol);
         }
         // End Dusk Change
     }
