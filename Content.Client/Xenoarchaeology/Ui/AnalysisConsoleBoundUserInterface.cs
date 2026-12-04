@@ -34,6 +34,16 @@ public sealed class AnalysisConsoleBoundUserInterface(EntityUid owner, Enum uiKe
         {
             SendMessage(new AnalysisConsoleExtractButtonPressedMessage());
         };
+        // Dusk Change Start - Imp - Xenoarch Unification - keb buttons
+        _consoleMenu.OnUpBiasButtonPressed += () =>
+        {
+            SendMessage(new AnalysisConsoleUpBiasButtonPressedMessage());
+        };
+        _consoleMenu.OnDownBiasButtonPressed += () =>
+        {
+            SendMessage(new AnalysisConsoleDownBiasButtonPressedMessage());
+        };
+        // Dusk Change End
     }
 
     /// <summary>

@@ -1,19 +1,19 @@
 - type: cargoProduct
-  id: RandomArtifact # Dusk Change - OldNewArtifact > Artifact
+  id: RandomReticulatedArtifact
   icon:
     sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
-    state: ano12
-  product: RandomArtifactSpawner # Dusk Change - OldNewArtifact > Artifact
-  cost: 1900
+    state: ano13
+  product: RandomReticulatedArtifactSpawner
+  cost: 2000
   category: cargoproduct-category-name-science
   group: market
 
 - type: cargoProduct
-  id: RandomOldArtifact # Dusk Change - Artifact > OldArtifact
+  id: RandomNaturalArtifact
   icon:
     sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
-    state: ano10
-  product: RandomOldArtifactSpawner # Dusk Change - Artifact > OldArtifact
+    state: ano13
+  product: RandomNaturalArtifactSpawner
   cost: 2000
   category: cargoproduct-category-name-science
   group: market

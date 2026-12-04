@@ -7,126 +7,504 @@
     #  weight: 10.0
     - id: XenoArtifactSolutionStorage
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2]
+      # Dusk Change End
     - id: XenoArtifactPhasing
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactWandering
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2]
+      # Dusk Change End
     - id: XenoArtifactSpeedUp
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactGhost
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactEffectBadFeeling
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2]
+      # Dusk Change End
     - id: XenoArtifactEffectGoodFeeling
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2]
+      # Dusk Change End
     - id: XenoArtifactEffectJunkSpawn
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2]
+      # Dusk Change End
     - id: XenoArtifactEffectLightFlicker
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2]
+      # Dusk Change End
     - id: XenoArtifactPotassiumWave
-      weight: 7.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 7.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactFloraSpawn
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactChemicalPuddle
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactThrowThingsAround
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactColdWave
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactHeatWave
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactFoamMild
-      weight: 8.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 8.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactRandomInstrumentSpawn
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactMonkeySpawn
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactRadioactive
-      weight: 8.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 8.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactChargeBattery
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactKnock
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactMagnet
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactMagnetNegative
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactStealth
-      weight: 1.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 1.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactRareMaterialSpawnSilver
-      weight: 1.8 # amount is laughable
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 1.8 > 10.0 # amount is laughable
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactRareMaterialSpawnPlasma
-      weight: 2.0 # amount is laughable
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0 # amount is laughable
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactRareMaterialSpawnGold
-      weight: 1.8 # amount is laughable
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 1.8 > 10.0 # amount is laughable
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactRareMaterialSpawnUranium
-      weight: 1.0 # amount is laughable
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 1.0 > 10.0 # amount is laughable
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactAngryCarpSpawn
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactFaunaSpawn
       weight: 10.0
-    - id: XenoArtifactHostileFaunaSpawn
-      weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
+    # Dusk Change Start - Imp deleted this so that might be an upcoming WizDen stuff
+    # - id: XenoArtifactHostileFaunaSpawn
+    #   weight: 10.0
+    # Dusk Change End
     - id: XenoArtifactCashSpawn
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactShatterWindows
-      weight: 8.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 8.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactFoamGood
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactFoamDangerous
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactPuddleRare
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactAnomalySpawn
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [3, 4, 5]
+      # Dusk Change End
     - id: XenoArtifactIgnite
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactTeleport
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactEmp
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactPolyMonkey
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactPolyLuminous
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactPolyLizard
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactRadioactiveStrong
-      weight: 3.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 3.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactMaterialSpawnGlass
-      weight: 3.3
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 3.3 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactMaterialSpawnSteel
-      weight: 3.3
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 3.3 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactMaterialSpawnPlastic
-      weight: 3.3
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 3.3 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactPortal
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactArtifactSpawn
-      weight: 0.5
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 0.5 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [3, 4, 5]
+      # Dusk Change End
     - id: XenoArtifactShuffle
-      weight: 3.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 3.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactHealAll
-      weight: 1.0
-    #- id: XenoArtifactTesla
-    #  weight: 10.0
-    #- id: XenoArtifactSingularity
-    #  weight: 10.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 1.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [3, 4, 5]
+      # Dusk Change End
+    - id: XenoArtifactTesla # Dusk Change - Imp - Xenoarch Unification - uncommented you need to activate it NOW
+      weight: 1.0 # Dusk Change - Imp - Xenoarch Unification - 10.0 > 1.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [4, 5]
+      # Dusk Change End
+    - id: XenoArtifactSingularity # Dusk Change - Imp - Xenoarch Unification - uncommented you need to activate it NOW
+      weight: 1.0 # Dusk Change - Imp - Xenoarch Unification - 10.0 > 1.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [4, 5]
+      # Dusk Change End
     - id: XenoArtifactExplosionScary
-      weight: 1.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 1.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [4, 5]
+      # Dusk Change End
     - id: XenoArtifactBoom
-      weight: 5.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 5.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [3, 4, 5]
+      # Dusk Change End
     - id: XenoArtifactEffectCreationGasPlasma
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactEffectCreationGasTritium
-      weight: 2.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [3, 4, 5]
+      # Dusk Change End
     - id: XenoArtifactEffectCreationGasAmmonia
-      weight: 3.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 3.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactEffectCreationGasFrezon
-      weight: 1.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 1.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [3, 4, 5]
+      # Dusk Change End
     - id: XenoArtifactEffectCreationGasNitrousOxide
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [2, 3, 4]
+      # Dusk Change End
     - id: XenoArtifactEffectCreationGasCarbonDioxide
-      weight: 4.0
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
+# Dusk Change Start - Imp - Xenoarch Unification - Imp Additions
+    - id: XenoArtifactPolyBee
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 2, 3, 4 ]
+    - id: XenoArtifactPolyClownSpider
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 2, 3, 4 ]
+    - id: XenoArtifactPointLight
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 0, 1, 2 ]
+    - id: XenoArtifactVeryLocalKnockdown
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 0, 1, 2 ]
+    - id: XenoArtifactLocalKnockdown
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 1, 2, 3 ]
+    - id: XenoArtifactDangerousFaunaSpawn
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 2, 3, 4 ]
+    - id: XenoArtifactFoamVeryDangerous
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 2, 3, 4 ]
+    - id: XenoArtifactShatterStructure
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 1, 2, 3 ]
+    - id: XenoArtifactMundaneBook
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 0, 1, 2 ]
+    # Dusk Change Start - Comment out
+    # - id: XenoArtifactMagicBook
+    #   weight: 10.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 2, 3, 4 ]
+    # Dusk Change End
+    - id: XenoArtifactGridKnockdown
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 2, 3, 4 ]
+    # Dusk Change Start - Comment Out
+    # - id: XenoArtifactSupermatter
+    #   weight: 1.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 4, 5 ]
+    # Dusk Change End
+    - id: XenoArtifactInjectCryptobiolin
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 0, 1, 2 ]
+    - id: XenoArtifactInjectDrunkHigh
+      weight: 10.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 0, 1, 2 ]
+# Dusk Change End
 
 - type: entityTable
   id: XenoArtifactEffectsHandheldOnlyTable
@@ -138,8 +516,18 @@
     #  weight 4.0 #it conflicts with default interaction - it should activate artifact nodes
     - id: XenoArtifactOmnitool
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
     - id: XenoArtifactDrill
       weight: 10.0
+      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [1, 2, 3]
+      # Dusk Change End
 
 - type: entity
   id: BaseXenoArtifactEffect
@@ -601,7 +989,7 @@
 - type: entity
   id: XenoArtifactHeatWave
   parent: BaseXenoArtifactEffect
-  description: Heats up surrounding gas greatly
+  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAETemperature
     targetTemp: 500
@@ -672,7 +1060,7 @@
 - type: entity
   id: XenoArtifactRadioactive
   parent: BaseOneTimeXenoArtifactEffect
-  description: Becomes mildly radioactive
+  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1011,7 +1399,7 @@
 - type: entity
   id: XenoArtifactFoamGood
   parent: BaseXenoArtifactEffect
-  description: Creates wave of helpful foam
+  description: Creates wave of foam # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XenoArtifactNode
     maxDurability: 7
@@ -1032,7 +1420,7 @@
 - type: entity
   id: XenoArtifactFoamDangerous
   parent: BaseXenoArtifactEffect
-  description: Creates wave of harmful foam
+  description: Creates wave of foam # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEFoam
     minFoamAmount: 20
@@ -1060,7 +1448,7 @@
 - type: entity
   id: XenoArtifactPuddleRare
   parent: BaseXenoArtifactEffect
-  description: Creates puddle of helpful chemicals
+  description: Creates puddle of chemicals # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreatePuddle
     chemAmount:
@@ -1113,7 +1501,7 @@
 - type: entity
   id: XenoArtifactIgnite
   parent: BaseXenoArtifactEffect
-  description: Pyrokinesis
+  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEIgnite
     range: 7
@@ -1131,7 +1519,7 @@
 - type: entity
   id: XenoArtifactEmp
   parent: BaseXenoArtifactEffect
-  description: Dangerous electromagnetic interference
+  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XenoArtifactNode
     maxDurability: 5
@@ -1143,14 +1531,14 @@
 - type: entity
   id: XenoArtifactPolyMonkey
   parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh to fur
+  description: Temporarily reshape flesh # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEPolymorph
 
 - type: entity
   id: XenoArtifactPolyLizard
   parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh to scale
+  description: Temporarily reshape flesh # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactLizard
@@ -1158,7 +1546,7 @@
 - type: entity
   id: XenoArtifactPolyLuminous
   parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh to light
+  description: Temporarily reshape flesh # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactLuminous
@@ -1166,7 +1554,7 @@
 - type: entity
   id: XenoArtifactRadioactiveStrong
   parent: BaseOneTimeXenoArtifactEffect
-  description: Becomes highly radioactive
+  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1276,9 +1664,9 @@
         Burn: -300
 
 - type: entity
-  id: XenoArtifactTesla
+  id: XenoArtifactSingularity # Dusk Change - Imp - XenoArtifactTesla > XenoArtifactSingularity - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
-  description: Mass destruction
+  description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1291,9 +1679,9 @@
         - id: Singularity
 
 - type: entity
-  id: XenoArtifactSingularity
+  id: XenoArtifactTesla # Dusk Change - Imp - XenoArtifactSingularity > XenoArtifactTesla - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
-  description: Imminent doom
+  description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1337,7 +1725,7 @@
 - type: entity
   id: XenoArtifactEffectCreationGasPlasma
   parent: BaseXenoArtifactEffect
-  description: Expels plasma
+  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreateGas
     gases:
@@ -1346,7 +1734,7 @@
 - type: entity
   id: XenoArtifactEffectCreationGasTritium
   parent: BaseXenoArtifactEffect
-  description: Expels tritium
+  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreateGas
     gases:
@@ -1355,7 +1743,7 @@
 - type: entity
   id: XenoArtifactEffectCreationGasAmmonia
   parent: BaseXenoArtifactEffect
-  description: Expels ammonia
+  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreateGas
     gases:
@@ -1364,7 +1752,7 @@
 - type: entity
   id: XenoArtifactEffectCreationGasFrezon
   parent: BaseXenoArtifactEffect
-  description: Expels frezon
+  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreateGas
     gases:
@@ -1373,7 +1761,7 @@
 - type: entity
   id: XenoArtifactEffectCreationGasNitrousOxide
   parent: BaseXenoArtifactEffect
-  description: Expels nitrous oxide
+  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreateGas
     gases:
@@ -1382,7 +1770,7 @@
 - type: entity
   id: XenoArtifactEffectCreationGasCarbonDioxide
   parent: BaseXenoArtifactEffect
-  description: Expels carbon dioxide
+  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreateGas
     gases:

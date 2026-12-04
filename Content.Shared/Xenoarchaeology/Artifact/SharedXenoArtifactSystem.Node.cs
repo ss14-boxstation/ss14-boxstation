@@ -5,12 +5,17 @@ using Content.Shared.Xenoarchaeology.Artifact.Components;
 using Content.Shared.Xenoarchaeology.Artifact.Prototypes;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
+using Content.Shared._Impstation.Xenoarchaeology.Artifact.Components; // Dusk Change - Imp - Xenoarch Unification
+using Content.Shared.Power.EntitySystems; // Dusk Change - Imp - Xenoarch Unification
+using Content.Shared.Xenoarchaeology.Equipment.Components; // Dusk Change - Imp - Xenoarch Unification
+using Robust.Shared.Random; // Dusk Change - Imp - Xenoarch Unification
 
 namespace Content.Shared.Xenoarchaeology.Artifact;
 
 public abstract partial class SharedXenoArtifactSystem
 {
     [Dependency] private readonly EntityTableSystem _entityTable =  default!;
+    [Dependency] private readonly SharedPowerReceiverSystem _powerReceiver = default!; // Dusk Change - Imp - Xenoarch Unification
 
     private EntityQuery<XenoArtifactComponent> _xenoArtifactQuery;
     private EntityQuery<XenoArtifactNodeComponent> _nodeQuery;
@@ -95,8 +100,28 @@ public abstract partial class SharedXenoArtifactSystem
     /// </summary>
     public Entity<XenoArtifactNodeComponent> CreateNode(Entity<XenoArtifactComponent> ent, XenoArchTriggerPrototype trigger, int depth = 0)
     {
-        var entProtoId = _entityTable.GetSpawns(ent.Comp.EffectsTable)
-                                     .First();
+        // Dusk Change Start - Imp - Xenoarch Unification -
+        //var entProtoId = _entityTable.GetSpawns(ent.Comp.EffectsTable) imp comment out
+        //    .First();
+
+        // imp edit start
+        var ctx = new EntityTableContext(new Dictionary<string, object>
+        {
+            { "Depth", depth },
+        });
+
+        var entProtoId = new EntProtoId();
+
+        var entTable = _entityTable.GetSpawns(ent.Comp.EffectsTable, ctx: ctx).ToList();
+
+        if (entTable.Count < 1)
+            entProtoId = new EntProtoId("XenoArtifactEffectBadFeeling");
+        else
+            entProtoId = entTable.First();
+
+        Log.Debug($"{entProtoId} chosen for depth {depth}");
+        // imp edit end
+        // Dusk Change End
 
         AddNode((ent, ent), entProtoId, out var nodeEnt, dirty: false);
         DebugTools.Assert(nodeEnt.HasValue, "Failed to create node on artifact.");
@@ -266,6 +291,22 @@ public abstract partial class SharedXenoArtifactSystem
         var allNodes = GetAllNodes((ent, ent.Comp));
         foreach (var node in allNodes)
         {
+            // Dusk Change Start - Imp - Xenoarch Unification - if the artifact's natural the current node should be the only active node
+            if (ent.Comp.Natural)
+            {
+                if (!_net.IsServer)
+                    return;
+
+                if (ent.Comp.CurrentNode != null && ent.Comp.CurrentNode.Value.Equals(node))
+                {
+                    ent.Comp.CachedActiveNodes.Add(GetNetEntity(node));
+                    Dirty(ent);
+                    return;
+                }
+                continue;
+            }
+            // Dusk Change End
+
             // Locked nodes cannot be active.
             if (node.Comp.Locked)
                 continue;
@@ -389,7 +430,71 @@ public abstract partial class SharedXenoArtifactSystem
             ? 1f - durabilityEffect
             : 1f + durabilityEffect;
 
+        // Dusk Change Start - Imp - Xenoarch Unification - if they dont activate on interaction, durability doesn't matter
+        if (!artifact.Comp.ActivateOnInteraction)
+            durabilityMultiplier = 1;
+        // Dusk Change End
+
         var predecessorNodes = GetPredecessorNodes((artifact, artifact), node);
         nodeComponent.ResearchValue = (int)(Math.Pow(1.25, Math.Pow(predecessorNodes.Count, 1.5f)) * nodeComponent.BasePointValue * durabilityMultiplier);
     }
+
+    // Dusk Change Start - Imp - Xenoarch Unification
+    /// <summary>
+    /// Imp edit, set the current node to the given node, rebuild the cache of active nodes.
+    /// </summary>
+    public void SetCurrentNode(Entity<XenoArtifactComponent> artifact, Entity<XenoArtifactNodeComponent> node)
+    {
+        artifact.Comp.CurrentNode = node;
+        RebuildCachedActiveNodes((artifact, artifact));
+        Dirty(node);
+    }
+
+    /// <summary>
+    /// Imp edit, set a new current node depending on the set bias and the connected locked nodes
+    /// </summary>
+    public void GetNewCurrentNode(Entity<XenoArtifactComponent> ent)
+    {
+        if (ent.Comp.CurrentNode == null)
+            return;
+
+        var predecessorNodes = GetDirectPredecessorNodes((ent, ent), ent.Comp.CurrentNode.Value).ToList();
+        var successorNodes = GetDirectSuccessorNodes((ent, ent), ent.Comp.CurrentNode.Value).ToList();
+        var directNodes = predecessorNodes.Union(successorNodes).ToList();
+
+        Entity<XenoArtifactNodeComponent> newNode;
+
+        // check if the console's powered
+        if (TryComp<XenoArtifactBiasedComponent>(ent, out var biasComp) &&
+            _powerReceiver.IsPowered(biasComp.Provider) &&
+            HasComp<AnalysisConsoleComponent>(biasComp.Provider) &&
+            GetEntity(GetNetEntity(Comp<AnalysisConsoleComponent>(biasComp.Provider).AnalyzerEntity)) != null &&
+            _powerReceiver.IsPowered(GetEntity(GetNetEntity(Comp<AnalysisConsoleComponent>(biasComp.Provider).AnalyzerEntity)!.Value)))
+        {
+            switch (Comp<AnalysisConsoleComponent>(biasComp.Provider).BiasDirection)
+            {
+                case BiasDirection.Up:
+                    if (predecessorNodes.Count > 0)
+                        directNodes = predecessorNodes;
+                    break;
+                case BiasDirection.Down:
+                    if (successorNodes.Count > 0)
+                        directNodes = successorNodes;
+                    break;
+            }
+        }
+
+        if (directNodes.Count > 0)
+            newNode = RobustRandom.Pick(directNodes);
+        else
+            return;
+
+        // 75% chance to be a locked node (if they exist)
+        var lockedNodes = directNodes.Where(x => x.Comp.Locked).ToList();
+        if (lockedNodes.Count > 0 && RobustRandom.Prob(0.75f))
+            newNode = RobustRandom.Pick(lockedNodes);
+
+        SetCurrentNode(ent, newNode);
+    }
+    // Dusk Change End
 }

@@ -14,9 +14,12 @@ public sealed partial class XenoArtifactSystem
     private void GenerateArtifactStructure(Entity<XenoArtifactComponent> ent)
     {
         var nodeCount = ent.Comp.NodeCount.Next(RobustRandom);
-        var triggerPool = CreateTriggerPool(ent, nodeCount);
+        // Dusk Change Start - Imp - Xenoarch Unification
+        // var triggerPool = CreateTriggerPool(ent, nodeCount); imp edit
+        var triggerPool = new Dictionary<string, float>(PrototypeManager.Index(ent.Comp.TriggerWeights).Weights); // imp edit
+        // Dusk Change End
         // trigger pool could be smaller, then requested node count
-        nodeCount = triggerPool.Count;
+        // nodeCount = triggerPool.Count; // Dusk Change Start - Imp - Xenoarch Unification - imp edit, nuh uh
         ResizeNodeGraph(ent, nodeCount);
         while (nodeCount > 0)
         {
@@ -68,7 +71,7 @@ public sealed partial class XenoArtifactSystem
     /// </summary>
     private void GenerateArtifactSegment(
         Entity<XenoArtifactComponent> ent,
-        List<XenoArchTriggerPrototype> triggerPool,
+        Dictionary<string, float> triggerPool, // Dusk Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
         ref int nodeCount
     )
     {
@@ -139,9 +142,10 @@ public sealed partial class XenoArtifactSystem
     /// </summary>
     private List<Entity<XenoArtifactNodeComponent>> PopulateArtifactSegmentRecursive(
         Entity<XenoArtifactComponent> ent,
-        List<XenoArchTriggerPrototype> triggerPool,
+        Dictionary<string, float> triggerPool, // Dusk Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
         ref int segmentSize,
-        int iteration = 0
+        int iteration = 0,
+        int prevNodeCount = 0 // Dusk Change - Imp - Xenoarch Unification
     )
     {
         if (segmentSize == 0)
@@ -158,19 +162,70 @@ public sealed partial class XenoArtifactSystem
         if (layerMax >= layerMin)
             nodeCount = RobustRandom.Next(layerMin, layerMax + 1); // account for non-inclusive max
 
+        // Dusk Change Start - Imp - Xenoarch Unification
+        if (ent.Comp.Natural && nodeCount > prevNodeCount * 2)
+            nodeCount = prevNodeCount * 2;
+
+        // make it have one node in the first layer
+        if (ent.Comp.OneStartNode && iteration == 0)
+            nodeCount = 1;
+
+        var depth = iteration;
+
+        if (depth > 5)
+            depth = 5;
+
+        // Okay so basically we're finding each trigger with a valid depth for the iteration and that doesn't fail the whitelist,
+        // passing each valid one into a new dictionary so it preserves the weighting
+        var depthTriggers = new Dictionary<string, float>(triggerPool.Where(x =>
+                PrototypeManager.Index<XenoArchTriggerPrototype>(x.Key).TargetDepths.Any(y => y == depth) &&
+                !_entityWhitelist.IsWhitelistFail(PrototypeManager.Index<XenoArchTriggerPrototype>(x.Key).Whitelist,
+                    ent))
+            .ToList());
+        // Dusk Change End
+
         segmentSize -= nodeCount;
         var nodes = new List<Entity<XenoArtifactNodeComponent>>();
         for (var i = 0; i < nodeCount; i++)
         {
-            var trigger = RobustRandom.PickAndTake(triggerPool);
-            nodes.Add(CreateNode(ent, trigger, iteration));
+            // Dusk Change Start - Imp - Xenoarch Unification
+            // var trigger = RobustRandom.PickAndTake(triggerPool); imp edit
+            // nodes.Add(CreateNode(ent, trigger, iteration)); imp edit
+
+            Log.Debug($"Valid triggers for depth {depth}: {depthTriggers.Count}");
+
+            if (depthTriggers.Count == 0)
+            {
+                Log.Error($"No more valid triggers for depth {depth}");
+                return new();
+            }
+
+            var triggerId = RobustRandom.Pick(depthTriggers);
+            var trigger = PrototypeManager.Index<XenoArchTriggerPrototype>(triggerId);
+
+            Log.Debug($"Trigger {triggerId} chosen for depth {depth}");
+
+            if (ent.Comp.RequirePredecessorTriggers)
+            {
+                depthTriggers.Remove(triggerId);
+                triggerPool.Remove(triggerId);
+            }
+
+            var node = CreateNode(ent, trigger, iteration);
+            // make the first node the current node if the artifact's natural
+            if (ent.Comp.Natural && iteration == 0 && i == 0)
+                SetCurrentNode(ent, node);
+
+            nodes.Add(node);
+            // Dusk Change End
         }
 
         var successors = PopulateArtifactSegmentRecursive(
             ent,
             triggerPool,
             ref segmentSize,
-            iteration: iteration + 1
+            iteration: iteration + 1,
+            prevNodeCount: nodeCount // Dusk Change - Imp - Xenoarch Unification
         );
 
         if (successors.Count == 0)
@@ -203,6 +258,11 @@ public sealed partial class XenoArtifactSystem
         // We always want to have at least 2 segments. For variety.
         var segmentMin = ent.Comp.SegmentSize.Min;
         var segmentMax = Math.Min(ent.Comp.SegmentSize.Max, Math.Max(nodeCount / 2, segmentMin));
+
+        // Dusk Change Start - Imp - Xenoarch Unification - let them have just one segment, if they want
+        if (!ent.Comp.EnforceMultipleSegments)
+            segmentMax = ent.Comp.SegmentSize.Max;
+        // Dusk Change End
 
         var segmentSize = RobustRandom.Next(segmentMin, segmentMax + 1); // account for non-inclusive max
         var remainder = nodeCount - segmentSize;
