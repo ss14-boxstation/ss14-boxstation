@@ -217,7 +217,7 @@
 
 # Snout
 
-- type: marking # Box - Fixed for Nubody - Prevents Linter fails
+- type: marking # Dusk Change - Fixed for Nubody - Prevents Linter fails
   id: VoxBeakColor
   bodyPart: Snout
   groupWhitelist: [ Vox ]
@@ -644,7 +644,7 @@
 
 - type: marking
   id: FriendsOfAFeather
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -654,7 +654,7 @@
 
 - type: marking
   id: SpotsTail
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -662,7 +662,7 @@
 
 - type: marking
   id: TailBloom
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -674,7 +674,7 @@
 
 - type: marking
   id: VoxChains
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -696,13 +696,13 @@
 
 - type: marking
   id: VoxFootSpines
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
     state: footspines
 
-- type: marking # Box - Fixed for Nubody - Prevents Linter fails
+- type: marking # Dusk Change - Fixed for Nubody - Prevents Linter fails
   id: VoxTailBack
   bodyPart: Tail
   groupWhitelist: [ Vox ]
@@ -726,7 +726,7 @@
 
 - type: marking
   id: VoxTailBell
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -736,7 +736,7 @@
 
 - type: marking
   id: VoxTailLantern
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -744,7 +744,7 @@
 
 - type: marking
   id: VoxTailSmallPlume
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -752,7 +752,7 @@
 
 - type: marking
   id: VoxTailSpines
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
@@ -760,7 +760,7 @@
 
 - type: marking
   id: VoxSunAndMoon
-  bodyPart: TailOverlay # Box Change: Tail -> TailOverlay
+  bodyPart: TailOverlay # Dusk Change: Tail -> TailOverlay
   groupWhitelist: [ Vox ]
   sprites:
   - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi

@@ -3,12 +3,12 @@
   name: job-name-psychologist
   description: job-description-psychologist
   playTimeTracker: JobPsychologist
-  # Box Change Start
+  # Dusk Change Start
   requirements:
     - !type:DepartmentTimeRequirement
       department: Medical
       time: 7200 # 2 hrs
-  # Box Change End
+  # Dusk Change End
   startingGear: PsychologistGear
   icon: "JobIconPsychologist"
   supervisors: job-supervisors-cmo
@@ -23,7 +23,7 @@
   equipment:
     shoes: ClothingShoesLeather
     id: PsychologistPDA
-    # ears: ClothingHeadsetMedical # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetMedical # Dusk Change: Headset moved to loadout option
   storage:
     back:
     - RubberStampPsychologist

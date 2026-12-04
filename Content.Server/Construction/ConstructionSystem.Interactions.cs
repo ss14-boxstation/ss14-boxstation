@@ -2,7 +2,7 @@ using System.Linq;
 using Content.Server.Administration.Logs;
 using Content.Server.Construction.Components;
 using Content.Server.Temperature.Components;
-using Content.Shared._Impstation.Construction.Steps; // Box Change: Imp floor lights
+using Content.Shared._Impstation.Construction.Steps; // Dusk Change: Imp floor lights
 using Content.Shared.Construction;
 using Content.Shared.Construction.Components;
 using Content.Shared.Construction.EntitySystems;
@@ -45,7 +45,7 @@ namespace Content.Server.Construction
                 new []{typeof(EncryptionKeySystem)});
             SubscribeLocalEvent<ConstructionComponent, OnTemperatureChangeEvent>(EnqueueEvent);
             SubscribeLocalEvent<ConstructionComponent, PartAssemblyPartInsertedEvent>(EnqueueEvent);
-            SubscribeLocalEvent<ConstructionComponent, EntRemovedFromContainerMessage>(EnqueueEvent); // Box Change: imp floor lights
+            SubscribeLocalEvent<ConstructionComponent, EntRemovedFromContainerMessage>(EnqueueEvent); // Dusk Change: imp floor lights
         }
 
         /// <summary>
@@ -428,7 +428,7 @@ namespace Content.Server.Construction
                     return HandleResult.False;
                 }
 
-                // Start Box Change: Imp floor lights
+                // Start Dusk Change: Imp floor lights
                 case EntityRemoveConstructionGraphStep removeStep: //imp
                 {
                     if (ev is not EntRemovedFromContainerMessage entRemoved)
@@ -442,7 +442,7 @@ namespace Content.Server.Construction
 
                     return validation ? HandleResult.Validated : HandleResult.True;
                 }
-                // End Box Change
+                // End Dusk Change
 
                 #endregion
                 // --- CONSTRUCTION STEP EVENT HANDLING FINISH ---

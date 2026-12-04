@@ -7,7 +7,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Humanoid;
 
-public sealed partial class HumanoidProfileSystem : EntitySystem // Box Change - Made Partial
+public sealed partial class HumanoidProfileSystem : EntitySystem // Dusk Change - Made Partial
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly GrammarSystem _grammar = default!;
@@ -44,9 +44,9 @@ public sealed partial class HumanoidProfileSystem : EntitySystem // Box Change -
         var identity = Identity.Entity(ent, EntityManager);
         var species = GetSpeciesRepresentation(ent.Comp.Species).ToLower();
         var age = GetAgeRepresentation(ent.Comp.Species, ent.Comp.Age);
-        var speciesText = GetAffixRepresentation(ent, species); // Box Change - Misfit - Species Prefix (Synths) // Box Change - Custom Species Affixes
+        var speciesText = GetAffixRepresentation(ent, species); // Dusk Change - Misfit - Species Prefix (Synths) // Dusk Change - Custom Species Affixes
 
-        args.PushText(Loc.GetString("humanoid-appearance-component-examine", ("user", identity), ("age", age), ("species", speciesText))); // Box Change - Misfit - Species Prefix (Synths) // Box Change - Custom Species Affixes
+        args.PushText(Loc.GetString("humanoid-appearance-component-examine", ("user", identity), ("age", age), ("species", speciesText))); // Dusk Change - Misfit - Species Prefix (Synths) // Dusk Change - Custom Species Affixes
     }
 
     /// <summary>

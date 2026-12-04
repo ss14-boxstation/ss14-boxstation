@@ -37,7 +37,7 @@ namespace Content.Client.Power.APC.UI
 
             if (PowerLabel != null)
             {
-            // Box Change Start - Reverts APC Breaker Tripping
+            // Dusk Change Start - Reverts APC Breaker Tripping
                 /* if (castState.Tripped)
                 {
                     PowerLabel.Text = Loc.GetString("apc-menu-power-state-label-tripped");
@@ -47,7 +47,7 @@ namespace Content.Client.Power.APC.UI
                     PowerLabel.Text = Loc.GetString("apc-menu-power-state-label-text", ("power", castState.Power), ("maxLoad", castState.MaxLoad));
                 } */
                 PowerLabel.Text = Loc.GetString("apc-menu-power-state-label-text", ("power", castState.Power));
-            // Box Change End
+            // Dusk Change End
             }
 
             if (ExternalPowerStateLabel != null)

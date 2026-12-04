@@ -306,15 +306,15 @@
   table: !type:GroupSelector
     children:
     - id: RandomSpawner100
-      weight: 66 # Box Change - Rodentia Rummaging - 66 > 70
+      weight: 66 # Dusk Change - Rodentia Rummaging - 66 > 70
     - id: FoodCheese
       weight: 28
-    # Box Change Start - Rodentia Rummaging
+    # Dusk Change Start - Rodentia Rummaging
     #- id: IngotGold1
     #  weight: 5
     - id: RandomSnacks
       weight: 6
-    # Box Change End
+    # Dusk Change End
 
 - type: entity
   parent: BaseAction

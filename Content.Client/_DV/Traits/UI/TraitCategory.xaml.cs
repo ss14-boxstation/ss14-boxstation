@@ -231,7 +231,7 @@ public sealed partial class TraitCategory : BoxContainer
         Visible = hasVisibleTraits;
     }
 
-    // Start Box Change: Force all traits to be unlocked so we can set them properly when switching profiles
+    // Start Dusk Change: Force all traits to be unlocked so we can set them properly when switching profiles
     public void ForcePassAllConditions()
     {
         foreach (var (_, entry) in _traitEntries)
@@ -240,7 +240,7 @@ public sealed partial class TraitCategory : BoxContainer
         }
 
     }
-    // End Box Change
+    // End Dusk Change
 
     /// <summary>
     /// Updates condition states for all trait entries based on current job/species.

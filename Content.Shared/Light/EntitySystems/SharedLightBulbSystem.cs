@@ -1,10 +1,10 @@
-// Box TODO: revert this shit the milisecond floorlights get refactored this sucks
+// Dusk Change TODO: revert this shit the milisecond floorlights get refactored this sucks
 using Content.Shared.Destructible;
 using Content.Shared.Light.Components;
-using Content.Shared.Tag; // Box Change: imp floorlights
+using Content.Shared.Tag; // Dusk Change: imp floorlights
 using Content.Shared.Throwing;
 using Robust.Shared.Audio.Systems;
-using Robust.Shared.Prototypes; // Box Change: imp floorlights
+using Robust.Shared.Prototypes; // Dusk Change: imp floorlights
 
 namespace Content.Shared.Light.EntitySystems;
 
@@ -12,7 +12,7 @@ public abstract class SharedLightBulbSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
-    // Start Box Change: prevent imp floorlights from infinitely recycling broken lights
+    // Start Dusk Change: prevent imp floorlights from infinitely recycling broken lights
     [Dependency] private readonly TagSystem _tags = default!;
 	private ProtoId<TagPrototype> _brokenTag = "Broken";
     private HashSet<ProtoId<TagPrototype>> _tagsToRemove = [ // I fucjing hate this
@@ -34,7 +34,7 @@ public abstract class SharedLightBulbSystem : EntitySystem
         "LightWarm",
         "LightYellow"
         ];
-    // End Box Change
+    // End Dusk Change
 
     public override void Initialize()
     {
@@ -55,13 +55,13 @@ public abstract class SharedLightBulbSystem : EntitySystem
     {
         PlayBreakSound(uid, bulb);
         SetState(uid, LightBulbState.Broken, bulb);
-        SetBrokenTags(uid); // Box Change: imp floorlights
+        SetBrokenTags(uid); // Dusk Change: imp floorlights
     }
 
     private void OnBreak(EntityUid uid, LightBulbComponent component, BreakageEventArgs args)
     {
         SetState(uid, LightBulbState.Broken, component);
-        SetBrokenTags(uid); // Box Change: imp floorlights
+        SetBrokenTags(uid); // Dusk Change: imp floorlights
     }
 
     /// <summary>
@@ -88,10 +88,10 @@ public abstract class SharedLightBulbSystem : EntitySystem
         bulb.State = state;
         Dirty(uid, bulb);
         UpdateAppearance(uid, bulb);
-        // Start Box Change: imp floorlights
+        // Start Dusk Change: imp floorlights
         if (state != LightBulbState.Normal)
             SetBrokenTags(uid);
-        // End Box Change
+        // End Dusk Change
     }
 
     public void PlayBreakSound(EntityUid uid, LightBulbComponent? bulb = null, EntityUid? user = null)
@@ -113,7 +113,7 @@ public abstract class SharedLightBulbSystem : EntitySystem
         _appearance.SetData(uid, LightBulbVisuals.Color, bulb.Color, appearance);
     }
 
-    //Start Box Change: prevent imp floorlights from infinitely recycling broken lights
+    //Start Dusk Change: prevent imp floorlights from infinitely recycling broken lights
     private void SetBrokenTags(EntityUid uid)
     {
         if (!TryComp<TagComponent>(uid, out var tags))
@@ -121,5 +121,5 @@ public abstract class SharedLightBulbSystem : EntitySystem
         _tags.RemoveTags(uid, _tagsToRemove);
         _tags.AddTag(uid, _brokenTag);
     }
-    //End Box Change
+    //End Dusk Change
 }

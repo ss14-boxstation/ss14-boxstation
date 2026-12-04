@@ -249,7 +249,7 @@
   id: NotebookSpiralNanotrasen
   parent: NotebookSpiralBase
   name: nanotrasen spiral notebook
-  description: A spiral-bound notebook, covered in NanoTrasen branding. # Box Change - Adjusted desc for perspective switch
+  description: A spiral-bound notebook, covered in NanoTrasen branding. # Dusk Change - Adjusted desc for perspective switch
   components:
   - type: Sprite
     state: spiral-nanotrasen

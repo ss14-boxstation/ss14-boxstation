@@ -106,23 +106,23 @@
     title: objective-condition-maroon-person-title
   - type: PickRandomPerson
     filters:
-    # Start Box Change: Marked for Removal/Automatic RR consent check
+    # Start Dusk Change: Marked for Removal/Automatic RR consent check
     - !type:BodyMindFilter
       whitelist:
         components:
         - RoundRemoveConsent
-    # End Box Change
+    # End Dusk Change
     # Can't have multiple objectives to kill the same person.
     - !type:TargetObjectiveMindFilter
       blacklist:
         components:
         - KillPersonCondition
-    # Box Change Start - No Target System
+    # Dusk Change Start - No Target System
     - !type:BodyMindBlacklistFilter
       blacklist:
         components:
         - NoAntagTarget
-    # Box Change End
+    # Dusk Change End
   - type: KillPersonCondition
     requireMaroon: true
 
@@ -144,21 +144,21 @@
       whitelist:
         components:
         - CommandStaff
-        # Start Box Change: Marked for Removal/Automatic RR consent check
+        # Start Dusk Change: Marked for Removal/Automatic RR consent check
         - RoundRemoveConsent
         requireAll: true
-        # End Box Change
+        # End Dusk Change
     # Can't have multiple objectives to kill the same person.
     - !type:TargetObjectiveMindFilter
       blacklist:
         components:
         - KillPersonCondition
-    # Box Change Start - No Target System
+    # Dusk Change Start - No Target System
     - !type:BodyMindBlacklistFilter
       blacklist:
         components:
         - NoAntagTarget
-    # Box Change End
+    # Dusk Change End
   - type: KillPersonCondition
     # don't count missing evac as killing as heads are higher profile, so you really need to do the dirty work
     # if ce flies a shittle to centcom you better find a way onto it
@@ -239,14 +239,14 @@
   - type: StealCondition
     stealGroup: Hypospray
 
-#Box Change Start - Removes handheld crew monitor objective
+#Dusk Change Start - Removes handheld crew monitor objective
 # - type: entity
 #   parent: BaseCMOStealObjective
 #   id: CMOCrewMonitorStealObjective
 #   components:
 #   - type: StealCondition
 #     stealGroup: HandheldCrewMonitor
-# Box Change End - Removes handheld crew monitor objective
+# Dusk Change End - Removes handheld crew monitor objective
 
 ## rd
 
@@ -361,7 +361,7 @@
     stealGroup: CaptainIDCard
 
 - type: entity
-  abstract: true # Box Change - Swap jetpack obj for handheld comms obj
+  abstract: true # Dusk Change - Swap jetpack obj for handheld comms obj
   parent: BaseCaptainObjective
   id: CaptainJetpackStealObjective
   components:

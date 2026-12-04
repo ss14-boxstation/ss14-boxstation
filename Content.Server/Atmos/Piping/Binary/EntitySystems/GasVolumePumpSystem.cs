@@ -34,7 +34,7 @@ namespace Content.Server.Atmos.Piping.Binary.EntitySystems
             SubscribeLocalEvent<GasVolumePumpComponent, AtmosDeviceDisabledEvent>(OnVolumePumpLeaveAtmosphere);
 
             SubscribeLocalEvent<GasVolumePumpComponent, DeviceNetworkPacketEvent>(OnPacketRecv);
-            SubscribeLocalEvent<GasVolumePumpComponent, MapInitEvent>(OnMapInit); // Box Change: Pre-enabled atmos devices
+            SubscribeLocalEvent<GasVolumePumpComponent, MapInitEvent>(OnMapInit); // Dusk Change: Pre-enabled atmos devices
         }
 
         private void OnVolumePumpUpdated(EntityUid uid, GasVolumePumpComponent pump, ref AtmosDeviceUpdateEvent args)
@@ -120,7 +120,7 @@ namespace Content.Server.Atmos.Piping.Binary.EntitySystems
             }
         }
 
-        // Start Box Change: Frontier - Enable on map init
+        // Start Dusk Change: Frontier - Enable on map init
         private void OnMapInit(EntityUid uid, GasVolumePumpComponent pump, MapInitEvent args)
         {
             if (!pump.StartEnabled)
@@ -129,6 +129,6 @@ namespace Content.Server.Atmos.Piping.Binary.EntitySystems
             UpdateAppearance(uid, pump);
             _userInterfaceSystem.CloseUi(uid, GasVolumePumpUiKey.Key);
         }
-        // End Box Change
+        // End Dusk Change
     }
 }

@@ -82,13 +82,13 @@
               amount: 1
               doAfter: 1
 
-        # Start Box Change: Imp uranium tables
+        # Start Dusk Change: Imp uranium tables
         - to: TableUraniumGlass # imp edit
           steps:
             - material: UraniumGlass
               amount: 1
               doAfter: 1
-        # End Box Change
+        # End Dusk Change
         
         - to: TableBrass
           steps:
@@ -212,7 +212,7 @@
             - tool: Anchoring
               doAfter: 1
 
-    # Start Box Change: Imp uranium tables
+    # Start Dusk Change: Imp uranium tables
     - node: TableUraniumGlass # imp edit
       entity: TableUraniumGlass
       edges:
@@ -224,7 +224,7 @@
           steps:
             - tool: Anchoring
               doAfter: 1
-    # End Box Change
+    # End Dusk Change
 
     - node: TableBrass
       entity: TableBrass

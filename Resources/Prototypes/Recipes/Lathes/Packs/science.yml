@@ -30,12 +30,12 @@
   recipes:
   - ClothingShoesBootsMagSci
   - ClothingShoesBootsMoon
-  # - ClothingShoesBootsSpeed # Box Change - Kill speed boots with hammers
+  # - ClothingShoesBootsSpeed # Dusk Change - Kill speed boots with hammers
   - ClothingShoesBootsJump
   - ClothingBackpackHolding
   - ClothingBackpackSatchelHolding
   - ClothingBackpackDuffelHolding
-  - ClothingNeckMantleMoon # Box change - Moonmantle recipe
+  - ClothingNeckMantleMoon # Dusk Change - Moonmantle recipe
 
 - type: latheRecipePack
   id: PowerCells
@@ -50,7 +50,7 @@
   - WeaponPistolCHIMP
   - WeaponForceGun
   - WeaponProtoKineticAccelerator
-  - WeaponSalvageAcceleratorSidearm # Box Change - PKA Expansion
+  - WeaponSalvageAcceleratorSidearm # Dusk Change - PKA Expansion
   - PKAUpgradeDamage
   - PKAUpgradeRange
   - PKAUpgradeFireRate

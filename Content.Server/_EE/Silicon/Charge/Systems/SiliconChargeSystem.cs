@@ -1,6 +1,6 @@
 using Robust.Shared.Random;
 using Content.Shared._EE.Silicon.Components;
-using Content.Shared.Power.Components; // Box Change - BatteryComponent was moved to Shared
+using Content.Shared.Power.Components; // Dusk Change - BatteryComponent was moved to Shared
 using Content.Shared.Mobs.Systems;
 using Content.Server.Temperature.Components;
 using Content.Shared.Atmos.Components;
@@ -49,7 +49,7 @@ public sealed class SiliconChargeSystem : EntitySystem
         SubscribeLocalEvent<SiliconComponent, ComponentStartup>(OnSiliconStartup);
     }
 
-    public bool TryGetSiliconBattery(EntityUid silicon, [NotNullWhen(true)] out Entity<BatteryComponent>? batteryComp) // Box Change: Battery system got refactored
+    public bool TryGetSiliconBattery(EntityUid silicon, [NotNullWhen(true)] out Entity<BatteryComponent>? batteryComp) // Dusk Change: Battery system got refactored
     {
         batteryComp = null;
         if (!HasComp<SiliconComponent>(silicon))
@@ -185,7 +185,7 @@ public sealed class SiliconChargeSystem : EntitySystem
 
             if (!EntityManager.TryGetComponent<FlammableComponent>(silicon, out var flamComp)
                 || flamComp is { OnFire: true }
-                || !(temperComp.CurrentTemperature > upperThresh)) // box change: swapped out temperComp.HeatDamageThreshold for upperThresh, shouldnt break anything i think?
+                || !(temperComp.CurrentTemperature > upperThresh)) // Dusk Change: swapped out temperComp.HeatDamageThreshold for upperThresh, shouldnt break anything i think?
                 return hotTempMulti;
 
             _popup.PopupEntity(Loc.GetString("silicon-overheating"), silicon, silicon, PopupType.MediumCaution);
@@ -224,5 +224,5 @@ public sealed class SiliconChargeSystem : EntitySystem
             siliconComp.DrainPerSecond * siliconComp.IdleDrainReduction * (-1), // Should be a maximum of the idle drain reduction (negative)
             0f); // Minimum reduction is no change to power draw
     }
-    // TheDen End - IPC Dynamic Power draw 
+    // TheDen End - IPC Dynamic Power draw
 }

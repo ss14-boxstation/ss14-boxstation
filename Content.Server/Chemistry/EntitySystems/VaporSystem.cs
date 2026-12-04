@@ -16,7 +16,7 @@ using Robust.Shared.Physics.Systems;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Spawners;
 using System.Numerics;
-using Content.Shared._Funkystation.WallStains; // Box Change: Forky wall stains
+using Content.Shared._Funkystation.WallStains; // Dusk Change: Forky wall stains
 
 namespace Content.Server.Chemistry.EntitySystems
 {
@@ -40,7 +40,7 @@ namespace Content.Server.Chemistry.EntitySystems
 
         private void HandleCollide(Entity<VaporComponent> entity, ref StartCollideEvent args)
         {
-            // Start Box Change: Forky wall stains
+            // Start Dusk Change: Forky wall stains
             //if (!TryComp(entity.Owner, out SolutionContainerManagerComponent? contents)) return;
 
             //foreach (var (_, soln) in _solutionContainerSystem.EnumerateSolutions((entity.Owner, contents)))
@@ -63,7 +63,7 @@ namespace Content.Server.Chemistry.EntitySystems
                     RaiseLocalEvent(ref splashEv);
                 }
             }
-            // End Box Change
+            // End Dusk Change
 
             // Check for collision with a impassable object (e.g. wall) and stop
             if ((args.OtherFixture.CollisionLayer & (int)CollisionGroup.Impassable) != 0 && args.OtherFixture.Hard)

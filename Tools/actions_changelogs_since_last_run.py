@@ -22,9 +22,9 @@ GITHUB_API_URL = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 # https://discord.com/developers/docs/resources/webhook
 DISCORD_SPLIT_LIMIT = 2000
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
-DISCORD_ROLE_ID = os.environ.get("DISCORD_ROLE_ID") # Box Change - Ping in Changelog
+DISCORD_ROLE_ID = os.environ.get("DISCORD_ROLE_ID") # Dusk Change - Ping in Changelog
 
-CHANGELOG_FILE = "Resources/Changelog/Box.yml"
+CHANGELOG_FILE = "Resources/Changelog/Dusk.yml"
 
 TYPES_TO_EMOJI = {"Fix": "🐛", "Add": "🆕", "Remove": "❌", "Tweak": "⚒️"}
 

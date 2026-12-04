@@ -8,7 +8,7 @@
     - outerClothing
   - type: Sprite
     state: icon
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Appearance
   - type: Stainable
     clothingVisuals:
@@ -29,7 +29,7 @@
         maxVol: 5
   - type: StainBlocker
     slots: [INNERCLOTHING]
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true
@@ -45,7 +45,7 @@
     walkModifier: 0.9
     sprintModifier: 0.9
   - type: HeldSpeedModifier
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Stainable
     clothingVisuals:
       outerClothing:
@@ -56,7 +56,7 @@
       state: suitbloodicon
   - type: StainBlocker
     slots: [INNERCLOTHING, FEET, GLOVES]
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true
@@ -76,7 +76,7 @@
         type: StorageBoundUserInterface
   - type: StaticPrice
     price: 70
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Stainable
     clothingVisuals:
       outerClothing:
@@ -85,7 +85,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: coatbloodicon
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true
@@ -107,7 +107,7 @@
     - state: icon-open
       map: ["foldedLayer"]
       visible: false
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: Stainable
     clothingVisuals:
       outerClothing:
@@ -116,7 +116,7 @@
     iconVisuals:
     - sprite: _Funkystation/Effects/blood.rsi
       state: outerclothing
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true
@@ -204,10 +204,10 @@
 #    slots:
 #    - Tail
 # Harmony change ends
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: StainBlocker
     slots: [INNERCLOTHING, FEET, GLOVES]
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   abstract: true
@@ -242,10 +242,10 @@
 #    slots:
 #    - Tail
 # Harmony change ends
-  # Start Box Change: Forky clothing stains
+  # Start Dusk Change: Forky clothing stains
   - type: StainBlocker
     slots: [INNERCLOTHING, FEET, GLOVES]
-  # End Box Change
+  # End Dusk Change
 
 - type: entity
   parent: ClothingOuterBase

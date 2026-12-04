@@ -341,7 +341,7 @@ public sealed partial class CarryingSystem : EntitySystem
 
     private bool CanCarry(EntityUid carrier, Entity<CarriableComponent> carried)
     {
-        // Start Box Change: Imp rewrite
+        // Start Dusk Change: Imp rewrite
         /*
         return
             carrier != carried.Owner &&
@@ -396,7 +396,7 @@ public sealed partial class CarryingSystem : EntitySystem
         }
 
         return true;
-        // End Box Change
+        // End Dusk Change
     }
 
     public override void Update(float frameTime)

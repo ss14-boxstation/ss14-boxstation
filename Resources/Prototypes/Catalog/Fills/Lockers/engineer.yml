@@ -160,7 +160,7 @@
     - id: RCDAmmo
     - id: RPD # Harmony
     - id: AirGrenade
-    - id: AtmosFireExtinguisher # Box Change: Special atmos fire extinguisher
+    - id: AtmosFireExtinguisher # Dusk Change: Special atmos fire extinguisher
 
 - type: entityTable
   id: FillAtmosphericsHardsuit

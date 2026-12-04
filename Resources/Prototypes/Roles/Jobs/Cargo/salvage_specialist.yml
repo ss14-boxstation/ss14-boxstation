@@ -4,11 +4,11 @@
   description: job-description-salvagespec
   playTimeTracker: JobSalvageSpecialist
   requirements:
-# Box Change Start
+# Dusk Change Start
     - !type:RoleTimeRequirement
       role: JobCargoTechnician
       time: 18000 #5 hrs
-# Box Change End
+# Dusk Change End
     - !type:DepartmentTimeRequirement
       department: Cargo
       time: 0
@@ -30,7 +30,7 @@
     # Harmony Change Start
     # id: SalvagePDA - Harmony change
     # ears: ClothingHeadsetCargo
-    # ears: ClothingHeadsetMining # Salvage Channel # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetMining # Salvage Channel # Dusk Change: Headset moved to loadout option
     # Harmony Change End
   #storage:
     #back:

@@ -2,7 +2,6 @@
   parent: [ClothingOuterArmorCaptainCarapace, BaseCommandContraband]
   id: ClothingLongcoatCaptainArmored
   name: captain's armored longcoat
-  suffix: BoxStation #Box - Add Suffix
   description: A navy blue double-breasted longcoat with gold embelleshments, specifically designed for the captain. It's been reinforced with a special alloy for some added protection.
   components:
   - type: Sprite
@@ -16,21 +15,19 @@
 - type: entity
   parent: [ClothingOuterWinterCoat, BaseCommandContraband]
   id: ClothingLongcoatQM
-  name: quartermaster's longcoat # Box Change - changes name/description LO --> QM
-  suffix: BoxStation #Box - Add Suffix
-  description: A saturated brown double-breasted longcoat with mossy trim, specifically designed for the Quartermaster. Longcoats are fairly robust, offering some protection from the elements. #Box Change - LO --> QM
+  name: quartermaster's longcoat # Dusk Change - changes name/description LO --> QM
+  description: A saturated brown double-breasted longcoat with mossy trim, specifically designed for the Quartermaster. Longcoats are fairly robust, offering some protection from the elements. #Dusk Change - LO --> QM
   components:
   - type: Sprite
-    sprite: _Box/Clothing/OuterClothing/Longcoats/quartermaster.rsi
+    sprite: _Dusk/Clothing/OuterClothing/Longcoats/quartermaster.rsi
   - type: Clothing
-    sprite: _Box/Clothing/OuterClothing/Longcoats/quartermaster.rsi
+    sprite: _Dusk/Clothing/OuterClothing/Longcoats/quartermaster.rsi
 
 - type: entity
   parent: [ClothingOuterWinterCoat, ClothingUniformFoldableBase, BaseCommandContraband]
   id: ClothingLongcoatRD
-  name: research director's longcoat # Box Change - Mystagogue --> RD
-  suffix: BoxStation #Box - Add Suffix
-  description: A pure white double-breasted longcoat with a purple stripe, specifically designed for the research director. Longcoats are fairly robust, offering some protection from the elements. # Box Change - Mystagogue --> RD
+  name: research director's longcoat # Dusk Change - Mystagogue --> RD
+  description: A pure white double-breasted longcoat with a purple stripe, specifically designed for the research director. Longcoats are fairly robust, offering some protection from the elements. # Dusk Change - Mystagogue --> RD
   components:
   - type: Sprite
     sprite: _Floof/Clothing/OuterClothing/Longcoats/mystagogue.rsi
@@ -41,7 +38,6 @@
   parent: [ClothingOuterWinterCoat, BaseCommandContraband]
   id: ClothingLongcoatCMO
   name: chief medical officer's longcoat
-  suffix: BoxStation #Box - Add Suffix
   description: A double-breasted longcoat with a green cross, specifically designed for the chief medical officer. Longcoats are fairly robust, offering some protection from the elements.
   components:
   - type: Sprite
@@ -59,7 +55,6 @@
   parent: [ClothingOuterWinterCoat, BaseCommandContraband]
   id: ClothingLongcoatCE
   name: chief engineer's longcoat
-  suffix: BoxStation #Box - Add Suffix
   description: A dark green double-breasted with LED strip trim, specifically designed for the chief engineer. Longcoats are fairly robust, offering some protection from the elements.
   components:
   - type: Sprite
@@ -71,7 +66,6 @@
   parent: [ClothingOuterWinterCoat, BaseCommandContraband]
   id: ClothingLongcoatHoP
   name: head of personnel's longcoat
-  suffix: BoxStation #Box - Add Suffix
   description: A navy blue double-breasted longcoat with red shoulderpads, specifically designed for the head of personnel. Longcoats are fairly robust, offering some protection from the elements.
   components:
   - type: Sprite
@@ -83,7 +77,6 @@
   parent: [ClothingOuterWinterCoat,AllowSuitStorageClothing, BaseSecurityCommandContraband]
   id: ClothingLongcoatHoS
   name: head of security's armored longcoat
-  suffix: BoxStation #Box - Add Suffix
   description: A black double-breasted longcoat with gold buttons and gray sleeves with velvet trim along the whole outfit, specifically designed for the head of security. Security longcoats sport protective plates underneath, but are fairly heavy.
   components:
   - type: Sprite
@@ -104,7 +97,6 @@
   id: ClothingLongcoatCentCommArmored
   categories: [ DoNotMap ]
   name: central command armored longcoat
-  suffix: BoxStation #Box - Add Suffix
   description: A royal green double-breasted longcoat with gold embellishments, specifically designed for a central command agent. Longcoats are fairly robust, offering some protection from the elements. It's been reinforced with a special alloy for some added protection.
   components:
   - type: Sprite

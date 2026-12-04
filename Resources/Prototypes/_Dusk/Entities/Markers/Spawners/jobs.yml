@@ -1,0 +1,12 @@
+- type: entity
+  parent: SpawnPointJobBase
+  id: SpawnPointSupplyAssistant
+  name: supply assistant
+  components:
+  - type: SpawnPoint
+    job_id: SupplyAssistant
+  - type: Sprite
+    layers:
+      - state: green
+      - state: supplyassistant
+        sprite: _Dusk/Markers/job.rsi

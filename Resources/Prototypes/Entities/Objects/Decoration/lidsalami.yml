@@ -1,4 +1,4 @@
-# Start Box Change: Remove Salami Lid
+# Start Dusk Change: Remove Salami Lid
 #- type: entity
 #  id: LidSalami
 #  parent: BaseItem
@@ -13,4 +13,4 @@
 #    size: Ginormous
 #  - type: StaticPrice
 #    price: 0
-# End Box Change
+# End Dusk Change

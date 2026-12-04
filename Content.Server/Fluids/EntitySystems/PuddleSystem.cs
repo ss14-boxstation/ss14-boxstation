@@ -1,7 +1,7 @@
-using Content.Server._Funkystation.ReagentFires.Systems; // Box Change: Forky reagent fires
+using Content.Server._Funkystation.ReagentFires.Systems; // Dusk Change: Forky reagent fires
 using Content.Server.Fluids.Components;
 using Content.Server.Spreader;
-using Content.Shared._starcup.Footprints; // Box Change: starcup footprints
+using Content.Shared._starcup.Footprints; // Dusk Change: starcup footprints
 using Content.Shared.Chemistry;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.Components.SolutionManager;
@@ -16,9 +16,9 @@ using Content.Shared.IdentityManagement;
 using Content.Shared.Maps;
 using Content.Shared.Popups;
 using Content.Shared.Slippery;
-using Content.Shared.Inventory; // Box Change: Forky clothing stains
-using Content.Shared._Funkystation.Fluids; // Box Change: Forky clothing stains
-using Content.Shared._Funkystation.WallStains; // Box Change: Forky wall stains
+using Content.Shared.Inventory; // Dusk Change: Forky clothing stains
+using Content.Shared._Funkystation.Fluids; // Dusk Change: Forky clothing stains
+using Content.Shared._Funkystation.WallStains; // Dusk Change: Forky wall stains
 using Robust.Shared.Collections;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
@@ -41,8 +41,8 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainerSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly TurfSystem _turf = default!;
-    [Dependency] private readonly InventorySystem _inventory = default!; // Box Change: Forky clothing stains
-    [Dependency] private ReagentFireSystem _fireSystem = default!; // Box Change: Forky reagent fires
+    [Dependency] private readonly InventorySystem _inventory = default!; // Dusk Change: Forky clothing stains
+    [Dependency] private ReagentFireSystem _fireSystem = default!; // Dusk Change: Forky reagent fires
 
 
     private EntityQuery<PuddleComponent> _puddleQuery;
@@ -62,7 +62,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
         SubscribeLocalEvent<PuddleComponent, SpreadNeighborsEvent>(OnPuddleSpread);
         SubscribeLocalEvent<PuddleComponent, SlipEvent>(OnPuddleSlip);
 
-        // Start Box Change: Forky clothing stains
+        // Start Dusk Change: Forky clothing stains
         SubscribeLocalEvent<InventoryComponent, MoveEvent>(OnStepInPuddle);
     }
 
@@ -96,7 +96,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
             var relayedEvent = new InventoryRelayedEvent<SpilledOnEvent>(spilledEvent);
             RaiseLocalEvent(shoes.Value, relayedEvent);
         }
-        // End Box Change
+        // End Dusk Change
     }
 
     // TODO: This can be predicted once https://github.com/space-wizards/RobustToolbox/pull/5849 is merged
@@ -310,7 +310,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
         var splitSol = _solutionContainerSystem.SplitSolution(entity.Comp.Solution.Value, solution.Volume * 0.15f);
         Reactive.DoEntityReaction(args.Slipped, splitSol, ReactionMethod.Touch);
 
-        // Start Box Change: Forky clothing and wall stains
+        // Start Dusk Change: Forky clothing and wall stains
         if (splitSol.Volume > 0)
         {
             var stainEv = new SpilledOnEvent(entity.Owner, splitSol.Clone());
@@ -320,7 +320,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
             var splashEv = new SplashOnWallEvent(Transform(entity.Owner).Coordinates, splitSol.Clone());
             RaiseLocalEvent(ref splashEv);
         }
-        // End Box Change
+        // End Dusk Change
     }
 
     /// <summary>
@@ -494,10 +494,10 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
             targets.Add(owner);
             Reactive.DoEntityReaction(owner, splitSolution, ReactionMethod.Touch);
 
-            // Start Box Change: Forky clothing stains
+            // Start Dusk Change: Forky clothing stains
             if (splitSolution.Volume > 0)
                 RaiseLocalEvent(owner, new SpilledOnEvent(entity, splitSolution.Clone()));
-            // End Box Change
+            // End Dusk Change
 
             Popups.PopupEntity(Loc.GetString("spill-land-spilled-on-other",
                     ("spillable", entity),
@@ -592,7 +592,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
         var anchored = _map.GetAnchoredEntitiesEnumerator(gridId, mapGrid, tileRef.GridIndices);
         var puddleQuery = GetEntityQuery<PuddleComponent>();
         var sparklesQuery = GetEntityQuery<EvaporationSparkleComponent>();
-        var footprintQuery = GetEntityQuery<FootprintComponent>(); // Box Change: starcup footprints
+        var footprintQuery = GetEntityQuery<FootprintComponent>(); // Dusk Change: starcup footprints
 
         while (anchored.MoveNext(out var ent))
         {
@@ -606,10 +606,10 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
             if (!puddleQuery.TryGetComponent(ent, out var puddle))
                 continue;
 
-            // Start Box Change: starcup footprints
+            // Start Dusk Change: starcup footprints
             if (footprintQuery.HasComp(ent))
                 continue;
-            // End Box Change
+            // End Dusk Change
 
             if (TryAddSolution(ent.Value, solution, sound, puddleComponent: puddle))
             {
@@ -636,7 +636,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
     /// <summary>
     /// Tries to get the relevant puddle entity for a tile.
     /// </summary>
-    public bool TryGetPuddle(TileRef tile, out EntityUid puddleUid, bool ignoreFootprints = true) // Box Change: Bool for ignoring footprints; allows fire extinguishers to affect footprints
+    public bool TryGetPuddle(TileRef tile, out EntityUid puddleUid, bool ignoreFootprints = true) // Dusk Change: Bool for ignoring footprints; allows fire extinguishers to affect footprints
     {
         puddleUid = EntityUid.Invalid;
 
@@ -645,17 +645,17 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
 
         var anc = _map.GetAnchoredEntitiesEnumerator(tile.GridUid, grid, tile.GridIndices);
         var puddleQuery = GetEntityQuery<PuddleComponent>();
-        var footprintQuery = GetEntityQuery<FootprintComponent>(); // Box Change: starcup footprints
+        var footprintQuery = GetEntityQuery<FootprintComponent>(); // Dusk Change: starcup footprints
 
         while (anc.MoveNext(out var ent))
         {
             if (!puddleQuery.HasComponent(ent.Value))
                 continue;
 
-            // Start Box Change: starcup footprints
+            // Start Dusk Change: starcup footprints
             if (footprintQuery.HasComponent(ent.Value) && ignoreFootprints)
                 continue;
-            // End Box Change
+            // End Dusk Change
 
             puddleUid = ent.Value;
             return true;
@@ -664,12 +664,12 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
         return false;
     }
 
-    // Start Box Change: Forky reagent stains - handle reagent fire
+    // Start Dusk Change: Forky reagent stains - handle reagent fire
     //protected override void OnSolutionUpdate(Entity<PuddleComponent> entity, ref SolutionChangedEvent args) // Post-solution refactor code
     protected override void OnSolutionUpdate(Entity<PuddleComponent> entity, ref SolutionContainerChangedEvent args)
     {
         base.OnSolutionUpdate(entity, ref args);
         _fireSystem.UpdateFire(entity);
     }
-    // End Box Change
+    // End Dusk Change
 }

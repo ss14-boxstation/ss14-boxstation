@@ -108,7 +108,7 @@
   category: cargoproduct-category-name-medical
   group: market
 
-# Box Change Start - Kill Mindshields
+# Dusk Change Start - Kill Mindshields
 # - type: cargoProduct
 #   id: MedicalMindShieldImplants
 #   icon:
@@ -118,7 +118,7 @@
 #   cost: 3000
 #   category: cargoproduct-category-name-medical
 #   group: market
-# Box Change End
+# Dusk Change End
 
 - type: cargoProduct
   id: ChemistryP

@@ -46,6 +46,6 @@ hitman-tracker-kit-description =
     Provides a station master encryption key, universal pinpointer,
     And a camera bug.
 
-# Box Change - Hitman > Contract Killer
+# Dusk Change - Hitman > Contract Killer
 hitman-briefcase-window-title = contract killer briefcase
 hitman-briefcase-window-description = what did you bring?

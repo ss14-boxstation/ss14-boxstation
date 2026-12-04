@@ -1,4 +1,4 @@
-// Start Box Change: Removed because it's broken; DV trait system means we can blacklist traits from jobs instead of the other way around.
+// Start Dusk Change: Removed because it's broken; DV trait system means we can blacklist traits from jobs instead of the other way around.
 //using System.Diagnostics.CodeAnalysis;
 //using System.Text;
 //using Content.Shared.Humanoid.Prototypes;
@@ -66,4 +66,4 @@
 //        return true;
 //    }
 //}
-// End Box Change
+// End Dusk Change

@@ -16,10 +16,10 @@ public sealed partial class BoardNodeEntity : IGraphNodeEntity
     [DataField]
     public string Container { get; private set; } = string.Empty;
 
-    // Start Box Change: Frontier tabletop computers
+    // Start Dusk Change: Frontier tabletop computers
     [DataField] // Frontier
     public ComputerType Computer { get; private set; } = ComputerType.Default; // Frontier
-    // End Box Change
+    // End Dusk Change
 
     public string? GetId(EntityUid? uid, EntityUid? userUid, GraphNodeEntityArgs args)
     {
@@ -34,7 +34,7 @@ public sealed partial class BoardNodeEntity : IGraphNodeEntity
 
         var board = container.ContainedEntities[0];
 
-        // Start Box Change: Frontier - alternative computer variants
+        // Start Dusk Change: Frontier - alternative computer variants
         switch (Computer)
         {
             case ComputerType.Tabletop:
@@ -45,7 +45,7 @@ public sealed partial class BoardNodeEntity : IGraphNodeEntity
             default:
                 break;
         }
-        // End Box Change
+        // End Dusk Change
 
         // There should not be a case where more than one of these components exist on the same entity
         if (args.EntityManager.TryGetComponent(board, out MachineBoardComponent? machine))
@@ -60,11 +60,11 @@ public sealed partial class BoardNodeEntity : IGraphNodeEntity
         return null;
     }
 
-    // Start Box Change: Frontier: support for multiple computer types
+    // Start Dusk Change: Frontier: support for multiple computer types
     public enum ComputerType : byte
     {
         Default, // Default machines
         Tabletop
     }
-    // End Box Change
+    // End Dusk Change
 }

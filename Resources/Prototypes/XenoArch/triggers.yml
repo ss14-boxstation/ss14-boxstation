@@ -25,7 +25,7 @@
     TriggerTimer: 0.25
     TriggerBlood: 1
     TriggerThrow: 1
-    #TriggerDeath: 1 # Box Change - IMP This one is commented out because you have to kill so many things and time their deaths perfectly - Duo XenoArch
+    #TriggerDeath: 1 # Dusk Change - IMP This one is commented out because you have to kill so many things and time their deaths perfectly - Duo XenoArch
     TriggerMagnet: 1
     # imp edit start
     #TriggerResurrection: 1 # imp addition
@@ -188,7 +188,7 @@
   - type: XATDamageThresholdReached
     typesNeeded:
       Radiation: 20
-  - type: XATReactive # Box Change - IMP Allow radioactive reagents to trigger - Duo XenoArch
+  - type: XATReactive # Dusk Change - IMP Allow radioactive reagents to trigger - Duo XenoArch
     reagents:
     - Uranium
     - Tritium

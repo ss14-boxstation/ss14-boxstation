@@ -1,4 +1,4 @@
-// Start Box Change: Removed in favor of DV's trait system - Content.Shared/_DV/Traits/TraitPrototype.cs
+// Start Dusk Change: Removed in favor of DV's trait system - Content.Shared/_DV/Traits/TraitPrototype.cs
 //using Content.Shared.Roles;
 //using Content.Shared.Whitelist;
 //using Robust.Shared.Prototypes;
@@ -77,4 +77,4 @@
 //    [DataField]
 //    public bool ReplaceComponents = false;
 //}
-// End Box Change
+// End Dusk Change

@@ -1,7 +1,7 @@
 - type: traitCategory
   id: Disabilities
   name: trait-category-disabilities
-  priority: 10 # Box Change: 10 so other things can be put before it
+  priority: 10 # Dusk Change: 10 so other things can be put before it
   accentColor: "#64748b"  # Slate / muted gray
 
 - type: traitCategory
@@ -28,5 +28,5 @@
   id: Meta
   name: trait-category-meta
   priority: 50
-  #maxTraits: 1 # Box Change: No limit (why was there one in the first place?)
+  #maxTraits: 1 # Dusk Change: No limit (why was there one in the first place?)
   accentColor: "#eab308"  # Yellow

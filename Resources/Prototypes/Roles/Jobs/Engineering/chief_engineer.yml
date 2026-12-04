@@ -5,11 +5,11 @@
   playTimeTracker: JobChiefEngineer
   requirements:
     # Harmony start
-      # Box Change Start - Uncomment, set to 4h
+      # Dusk Change Start - Uncomment, set to 4h
     - !type:RoleTimeRequirement
       role: JobAtmosphericTechnician
       time: 4h
-      # Box Change End
+      # Dusk Change End
     # - !type:RoleTimeRequirement
     #   role: JobStationEngineer
     #   time: 5h
@@ -36,10 +36,10 @@
   - Brig
   - Cryogenics
   special:
-  # Box Change Start - Mindshield Tweaks
+  # Dusk Change Start - Mindshield Tweaks
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
-  # Box Change End
+  # Dusk Change End
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
@@ -49,7 +49,7 @@
   equipment:
     id: CEPDA
     eyes: ClothingEyesGlassesMeson
-    # ears: ClothingHeadsetCE # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetCE # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltUtilityEngineering
   storage:
     back:

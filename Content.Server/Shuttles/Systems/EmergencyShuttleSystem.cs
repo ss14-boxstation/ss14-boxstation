@@ -244,7 +244,7 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
 
             // by popular request
             // https://discord.com/channels/310555209753690112/770682801607278632/1189989482234126356
-            // Start of Box change to make it so screens no longer say KILL
+            // Start Dusk Change: make it so screens no longer say KILL
             /*
             if (_random.Next(1000) == 0)
             {
@@ -255,7 +255,7 @@ public sealed partial class EmergencyShuttleSystem : SharedEmergencyShuttleSyste
                 payload.Add(ScreenMasks.Text, ShuttleTimerMasks.Bye);
             */
             payload.Add(ScreenMasks.Text, ShuttleTimerMasks.Bye);
-            // End of Box change
+            // End Dusk Change
 
             _deviceNetworkSystem.QueuePacket(shuttle, null, payload, net.TransmitFrequency);
         }

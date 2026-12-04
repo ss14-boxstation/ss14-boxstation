@@ -178,7 +178,7 @@
     - id: ClothingBeltMilitaryWebbing
     - id: ClothingShoesBootsCombatFilled
     - id: ToolboxSyndicateFilled
-    # Begin Box Change - Add Syndicate notebooks to maints loot
+    # Begin Dusk Change - Add Syndicate notebooks to maints loot
     # Rolls alongside the balloon so as not to reduce the chances of finding more functional items
     #- id: BalloonSyn
     - !type:GroupSelector
@@ -186,15 +186,15 @@
         - id: NotebookSpiralCybersun
         - id: NotebookSpiralInterdyne
         - id: BalloonSyn
-    # End Box Change
+    # End Dusk Change
     - id: WeaponSniperMosin
       weight: 2
-    # Start Box Change: More silly syndicate items, grouped for probability purposes
+    # Start Dusk Change: More silly syndicate items, grouped for probability purposes
     - !type:GroupSelector
       children:
-        - id: CigPackMixedRejects # Box Change: Impstation Soaked Smokes Rejects
+        - id: CigPackMixedRejects # Dusk Change: Impstation Soaked Smokes Rejects
         - id: ReagentContainerSyndicateTeaPouch # Syndicate tea powder
-    # End Box Change
+    # End Dusk Change
     - id: ClothingHandsKnuckleDustersSyndicate
 
 - type: entityTable

@@ -60,7 +60,7 @@
 - type: quickPhrase
   parent: BaseCommandJobPhrase
   id: CentralCommandOfficialPhrase
-  text: job-name-centcommoff # Box Change: centcomoff -> centcommoff
+  text: job-name-centcommoff # Dusk Change: centcomoff -> centcommoff
 
 - type: quickPhrase
   parent: BaseCommandJobPhrase
@@ -133,17 +133,17 @@
   id: SalvageSpecialistPhrase
   text: job-name-salvagespec
 
-# Start Box Change: We don't have courier
+# Start Dusk Change: We don't have courier
 #- type: quickPhrase
 #  parent: BaseLogisticsJobPhrase
 #  id: CourierPhrase
 #  text: job-name-courier
-# End Box Change
+# End Dusk Change
 
 - type: quickPhrase
   parent: BaseLogisticsJobPhrase
   id: CargoAssistantPhrase
-  text: job-name-supply-assistant # Box Change: cargo-assistant > supply-assistant
+  text: job-name-supply-assistant # Dusk Change: cargo-assistant > supply-assistant
 
 # Medical
 

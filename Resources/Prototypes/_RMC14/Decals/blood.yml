@@ -1,6 +1,6 @@
 - type: decal
   abstract: true
-  #parent: CMDecalBase # Box Change: All this does is set an "isCM" var to true
+  #parent: CMDecalBase # Dusk Change: All this does is set an "isCM" var to true
   id: RMCDecalBloodBase
   tags: ["station", "markings"]
 

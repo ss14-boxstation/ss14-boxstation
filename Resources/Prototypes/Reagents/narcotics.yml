@@ -31,12 +31,12 @@
 
       # Main effects
       - !type:MovementSpeedModifier
-        # Start Box Change: Exclude Allulalo due to their innate speed bonus
+        # Start Dusk Change: Exclude Allulalo due to their innate speed bonus
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Allulalo]
           inverted: true
-        # End Box Change
+        # End Dusk Change
         walkSpeedModifier: 1.20
         sprintSpeedModifier: 1.20
       - !type:ModifyStatusEffect
@@ -86,12 +86,12 @@
       effects:
       # Main effects
       - !type:MovementSpeedModifier
-        # Start Box Change: Exclude Allulalo due to their innate speed bonus
+        # Start Dusk Change: Exclude Allulalo due to their innate speed bonus
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Allulalo]
           inverted: true
-        # End Box Change
+        # End Dusk Change
         walkSpeedModifier: 1.15
         sprintSpeedModifier: 1.15
       - !type:ModifyStatusEffect
@@ -150,12 +150,12 @@
       effects:
       # Main effects
       - !type:MovementSpeedModifier
-        # Start Box Change: Exclude Allulalo due to their innate speed bonus
+        # Start Dusk Change: Exclude Allulalo due to their innate speed bonus
         conditions:
         - !type:MetabolizerTypeCondition
           type: [Allulalo]
           inverted: true
-        # End Box Change
+        # End Dusk Change
         walkSpeedModifier: 1.25
         sprintSpeedModifier: 1.25
       - !type:ModifyStatusEffect
@@ -314,7 +314,7 @@
   physicalDesc: reagent-physical-desc-powdery
   flavor: bitter
   color: "#ffff00"
-  metabolismCategories: [ Organic, Artificial ] # Box Change - SynthChem - Sure, clown weed works for IPCs. Why not.
+  metabolismCategories: [ Organic, Artificial ] # Dusk Change - SynthChem - Sure, clown weed works for IPCs. Why not.
   metabolisms:
     Bloodstream:
       effects:

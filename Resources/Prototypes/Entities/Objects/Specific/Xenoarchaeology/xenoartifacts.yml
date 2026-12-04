@@ -49,7 +49,7 @@
       Flammable: [Touch]
       Extinguish: [Touch]
       Acidic: [Touch]
-#Start Box Change - Imp Port - Teleport list Xenoarch
+#Start Dusk Change - Imp Port - Teleport list Xenoarch
   - type: WarpPoint
     blacklist:
       tags:
@@ -59,7 +59,7 @@
     - GhostOnlyWarp
   - type: NameIdentifier
     group: Artifact
-#End Box Change - Imp Port - Teleport list Xenoarch
+#End Dusk Change - Imp Port - Teleport list Xenoarch
 
 - type: entity
   parent: BaseAction

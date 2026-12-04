@@ -1,6 +1,6 @@
 using Content.Server.Medical.Components;
-using Content.Shared._Box.Metabolism; // Box Change: Metabolism info
-using Content.Shared.Body; // Box Change: Metabolism info
+using Content.Shared._Dusk.Metabolism; // Dusk Change: Metabolism info
+using Content.Shared.Body; // Dusk Change: Metabolism info
 using Content.Shared.Body.Components;
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Damage.Components;
@@ -11,7 +11,7 @@ using Content.Shared.Interaction.Events;
 using Content.Shared.Item.ItemToggle;
 using Content.Shared.Item.ItemToggle.Components;
 using Content.Shared.MedicalScanner;
-using Content.Shared.Metabolism; // Box Change: Metabolism info
+using Content.Shared.Metabolism; // Dusk Change: Metabolism info
 using Content.Shared.Mobs.Components;
 using Content.Shared.Popups;
 using Content.Shared.PowerCell;
@@ -20,10 +20,10 @@ using Content.Shared.Traits.Assorted;
 using Robust.Server.GameObjects;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Containers;
-using Robust.Shared.Prototypes; // Box Change: Metabolism info
+using Robust.Shared.Prototypes; // Dusk Change: Metabolism info
 using Robust.Shared.Timing;
 using Content.Server.Body.Systems;
-using System.Linq; // Box Change: Metabolism info
+using System.Linq; // Dusk Change: Metabolism info
 
 namespace Content.Server.Medical;
 
@@ -39,10 +39,10 @@ public sealed class HealthAnalyzerSystem : EntitySystem
     [Dependency] private readonly TransformSystem _transformSystem = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
     [Dependency] private readonly BloodstreamSystem _bloodstreamSystem = default!;
-    // Start Box Change: Entityqueries for metabolism info
+    // Start Dusk Change: Entityqueries for metabolism info
     private EntityQuery<BodyComponent> _bodyQuery;
     private EntityQuery<MetabolizerComponent> _metabolizerQuery;
-    // End Box Change
+    // End Dusk Change
 
     public override void Initialize()
     {
@@ -51,10 +51,10 @@ public sealed class HealthAnalyzerSystem : EntitySystem
         SubscribeLocalEvent<HealthAnalyzerComponent, EntGotInsertedIntoContainerMessage>(OnInsertedIntoContainer);
         SubscribeLocalEvent<HealthAnalyzerComponent, ItemToggledEvent>(OnToggled);
         SubscribeLocalEvent<HealthAnalyzerComponent, DroppedEvent>(OnDropped);
-        // Start Box Change: Entityqueries for metabolism info
+        // Start Dusk Change: Entityqueries for metabolism info
         _bodyQuery = GetEntityQuery<BodyComponent>();
         _metabolizerQuery = GetEntityQuery<MetabolizerComponent>();
-        // End Box Change
+        // End Dusk Change
     }
 
     public override void Update(float frameTime)
@@ -261,7 +261,7 @@ public sealed class HealthAnalyzerSystem : EntitySystem
         if (TryComp<UnrevivableComponent>(entity, out var unrevivableComp) && unrevivableComp.Analyzable)
             unrevivable = true;
 
-        // Start Box Change: Check for metabolism info
+        // Start Dusk Change: Check for metabolism info
         HashSet<ProtoId<MetabolismCategoryPrototype>> metabolismCategories = [];
         //Dictionary that stores info as [MetabolimStage, [MetabolizerType, MetabolizerType, ...]]
         Dictionary<ProtoId<MetabolismStagePrototype>, HashSet<ProtoId<MetabolizerTypePrototype>>> metabolismTypes = [];
@@ -291,7 +291,7 @@ public sealed class HealthAnalyzerSystem : EntitySystem
                 }
             }
         }
-        // End Box Change
+        // End Dusk Change
 
         return new HealthAnalyzerUiState(
             GetNetEntity(entity),
@@ -300,10 +300,10 @@ public sealed class HealthAnalyzerSystem : EntitySystem
             null,
             bleeding,
             unrevivable,
-            // Start Box Change: Send metabolism info
+            // Start Dusk Change: Send metabolism info
             metabolismCategories,
             metabolismTypes
-            // End Box Change
+            // End Dusk Change
         );
     }
 }

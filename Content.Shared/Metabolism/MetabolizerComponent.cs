@@ -1,7 +1,7 @@
-// Start Box Change - SynthChem Metabolism
-using Content.Shared._Box.Metabolism;
-using Content.Shared._Box.Traits.Effects;
-// End Box Change
+// Start Dusk Change - SynthChem Metabolism
+using Content.Shared._Dusk.Metabolism;
+using Content.Shared._Dusk.Traits.Effects;
+// End Dusk Change
 using Content.Shared.Body.Components;
 using Content.Shared.FixedPoint;
 using Robust.Shared.GameStates;
@@ -84,7 +84,7 @@ public sealed partial class MetabolizerComponent : Component
     [DataField]
     public bool SolutionOnBody = true;
 
-    // Box Change Start - SynthMetabolism
+    // Dusk Change Start - SynthMetabolism
     /// <summary>
     ///    List of Metabolizer Categories that this organ can process (ex. Organic, Artificial)
     ///    Defaults to Organic
@@ -92,12 +92,12 @@ public sealed partial class MetabolizerComponent : Component
     [DataField, AutoNetworkedField]
     [Access(typeof(MetabolizerSystem), typeof(AddMetabolismCategoryEffect), typeof(RemMetabolismCategoryEffect))]
     public HashSet<ProtoId<MetabolismCategoryPrototype>> MetabolismCategories = ["Organic"];
-    // Box Change End
+    // Dusk Change End
 
     /// <summary>
     ///     List of metabolizer types that this organ is. ex. Human, Slime, Felinid, w/e.
     /// </summary>
-    [DataField, AutoNetworkedField] // Box Change: Autonetwork to fix mispredicts
+    [DataField, AutoNetworkedField] // Dusk Change: Autonetwork to fix mispredicts
     [Access(typeof(MetabolizerSystem), Other = AccessPermissions.ReadExecute)] // FIXME Friends
     public HashSet<ProtoId<MetabolizerTypePrototype>>? MetabolizerTypes;
 
@@ -150,7 +150,7 @@ public sealed partial class MetabolismSolutionEntry
     /// Reagents transferred by this metabolizer will transfer at this rate if they don't have a metabolism
     /// </summary>
     [DataField]
-    public FixedPoint2 TransferRate = 10; // Box Change - 0.25 > 10 - Fix Pill ODs
+    public FixedPoint2 TransferRate = 10; // Dusk Change - 0.25 > 10 - Fix Pill ODs
 
     /// <summary>
     /// The percentage of transferred reagents that actually make it to the next step in metabolism if they don't have explicit metabolites

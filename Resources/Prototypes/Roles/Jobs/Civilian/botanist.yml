@@ -23,7 +23,7 @@
   equipment:
     shoes: ClothingShoesColorBrown
     id: BotanistPDA
-    # ears: ClothingHeadsetService # Box Change: Headset moved to loadout option
+    # ears: ClothingHeadsetService # Dusk Change: Headset moved to loadout option
     belt: ClothingBeltPlantFilled
   #storage:
     #back:

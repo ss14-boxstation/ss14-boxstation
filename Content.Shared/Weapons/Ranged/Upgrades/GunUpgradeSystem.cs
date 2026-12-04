@@ -1,6 +1,6 @@
 using System.Linq;
 using Content.Shared._DV.Weapons.Ranged.Upgrades; // DeltaV
-using Robust.Shared.Spawners; // Box Change - Modkit Coefficient Rework
+using Robust.Shared.Spawners; // Dusk Change - Modkit Coefficient Rework
 using Content.Shared.Administration.Logs;
 using Content.Shared.Database;
 using Content.Shared.Examine;
@@ -34,15 +34,15 @@ public sealed partial class GunUpgradeSystem : EntitySystem // DeltaV - made par
         SubscribeLocalEvent<UpgradeableGunComponent, AfterInteractUsingEvent>(OnAfterInteractUsing);
         SubscribeLocalEvent<UpgradeableGunComponent, ExaminedEvent>(OnExamine);
 
-        SubscribeLocalEvent<UpgradeableGunComponent, GunRefreshModifiersEvent>(RelayRefresh); // Box Change - RelayEvent > RelayRefresh - Modkit Coefficient Rework
-        SubscribeLocalEvent<UpgradeableGunComponent, GunShotEvent>(RelayShot); // Box Change - RelayEvent > RelayShot - Modkit Coefficient Rework
+        SubscribeLocalEvent<UpgradeableGunComponent, GunRefreshModifiersEvent>(RelayRefresh); // Dusk Change - RelayEvent > RelayRefresh - Modkit Coefficient Rework
+        SubscribeLocalEvent<UpgradeableGunComponent, GunShotEvent>(RelayShot); // Dusk Change - RelayEvent > RelayShot - Modkit Coefficient Rework
 
         SubscribeLocalEvent<GunUpgradeFireRateComponent, GunRefreshModifiersEvent>(OnFireRateRefresh);
-        SubscribeLocalEvent<GunUpgradeSpeedComponent, GunShotEvent>(OnSpeedRefresh); // Box Change - GunRefreshModifiersEvent > GunShotEvent - Modkit Coefficient Rework
+        SubscribeLocalEvent<GunUpgradeSpeedComponent, GunShotEvent>(OnSpeedRefresh); // Dusk Change - GunRefreshModifiersEvent > GunShotEvent - Modkit Coefficient Rework
         SubscribeLocalEvent<GunUpgradeDamageComponent, GunShotEvent>(OnDamageGunShot);
     }
 
-    // Box Change Start - Modkit Coefficient Overhaul
+    // Dusk Change Start - Modkit Coefficient Overhaul
     /*
     private void RelayEvent<T>(Entity<UpgradeableGunComponent> ent, ref T args) where T : notnull
     {
@@ -74,7 +74,7 @@ public sealed partial class GunUpgradeSystem : EntitySystem // DeltaV - made par
         }
         args.FireRate *= args.ModkitRateMult;
     }
-    // Box Change End
+    // Dusk Change End
 
     private void OnExamine(Entity<UpgradeableGunComponent> ent, ref ExaminedEvent args)
     {
@@ -133,10 +133,10 @@ public sealed partial class GunUpgradeSystem : EntitySystem // DeltaV - made par
 
     private void OnFireRateRefresh(Entity<GunUpgradeFireRateComponent> ent, ref GunRefreshModifiersEvent args)
     {
-        args.ModkitRateMult += ent.Comp.Coefficient; // Box Change - args.FireRate > args.ModkitRateMult - * > + - Modkit Coefficient Overhaul
+        args.ModkitRateMult += ent.Comp.Coefficient; // Dusk Change - args.FireRate > args.ModkitRateMult - * > + - Modkit Coefficient Overhaul
     }
 
-    // Box Change Start - Modkit Coefficient Rework
+    // Dusk Change Start - Modkit Coefficient Rework
     /*
     private void OnSpeedRefresh(Entity<GunUpgradeSpeedComponent> ent, ref GunRefreshModifiersEvent args)
     {
@@ -151,18 +151,18 @@ public sealed partial class GunUpgradeSystem : EntitySystem // DeltaV - made par
                 proj.Lifetime += ent.Comp.Coefficient;
         }
     }
-    // Box Change End
+    // Dusk Change End
 
     private void OnDamageGunShot(Entity<GunUpgradeDamageComponent> ent, ref GunShotEvent args)
     {
-    // Box Change Start - Modkit Overhaul
+    // Dusk Change Start - Modkit Overhaul
         args.ModkitDamageMult += ent.Comp.DamageCoefficient;
         // foreach (var (ammo, _) in args.Ammo)
         // {
         //     if (TryComp<ProjectileComponent>(ammo, out var proj))
         //         proj.Damage += ent.Comp.Damage;
         // }
-    // Box Change End
+    // Dusk Change End
     }
 
     /// <summary>
