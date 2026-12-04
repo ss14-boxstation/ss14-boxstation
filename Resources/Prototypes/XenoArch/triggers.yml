@@ -39,8 +39,10 @@
     TriggerDrinkLemonade: 0.05
     TriggerDrinkThavenBad: 0.05
     TriggerDrinkStarkist: 0.05
-    TriggerDrinkZombieSlushie: 0.05
-    TriggerDrinkVoxRocks: 0.05
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # TriggerDrinkZombieSlushie: 0.05
+    # TriggerDrinkVoxRocks: 0.05
+    # Dusk Change End
     TriggerDrinkDoctorsDelight: 0.05
     TriggerDrinkSyndicateBomb: 0.05
     TriggerDrinkArnoldPalmer: 0.05
@@ -49,11 +51,17 @@
     TriggerDrinkCogChamp: 0.05
     TriggerDrinkSuiDream: 0.05
     TriggerDrinkDrink: 0.05
-    TriggerDrinkTheeHorsepussy: 0.01
+    # Dusk Change - Remove inappropriate trigger
     TriggerDrinkThreeMileIsland: 0.01
     TriggerDrinkHippiesDelight: 0.01
-    TriggerDrinkSalvagersSoothe: 0.01
-    TriggerDrinkUAP: 0.01
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # TriggerDrinkSalvagersSoothe: 0.01
+    # TriggerDrinkUAP: 0.01
+    # Dusk Change End
+    # Dusk Change Start - Add new triggers
+    TriggerDrinkUplink: 0.05
+    TriggerDrinkThirstTrap: 0.01
+    # Dusk Change End
   # Dusk Change End
 
 - type: xenoArchTrigger

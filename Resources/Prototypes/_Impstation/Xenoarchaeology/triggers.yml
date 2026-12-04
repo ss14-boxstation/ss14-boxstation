@@ -59,6 +59,10 @@
     # TriggerDrinkSalvagersSoothe: 0.01
     # TriggerDrinkUAP: 0.01
     # Dusk Change End
+    # Dusk Change Start - Add new triggers
+    TriggerDrinkUplink: 0.05
+    TriggerDrinkThirstTrap: 0.01
+    # Dusk Change End
 
 - type: xenoArchTrigger
   id: TriggerResurrection
