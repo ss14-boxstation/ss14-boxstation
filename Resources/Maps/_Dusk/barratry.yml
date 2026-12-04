@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.7
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:11:34
-  entityCount: 23231
+  time: 12/04/2026 08:01:30
+  entityCount: 23241
 maps:
 - 1
 grids:
@@ -17547,6 +17547,11 @@ entities:
             31016: -83,43
             31017: -85,43
         - node:
+            color: '#FFFFFFFF'
+            id: burnt4
+          decals:
+            31463: -44,37
+        - node:
             cleanable: True
             color: '#FFFFFFFF'
             id: burnt4
@@ -19149,7 +19154,8 @@ entities:
             1: 4369
           -9,17:
             1: 32768
-            0: 816
+            0: 784
+            5: 32
           -8,19:
             1: 4369
           -9,19:
@@ -19284,7 +19290,7 @@ entities:
             0: 50380
           -21,14:
             2: 34944
-            5: 8736
+            6: 8736
           -20,15:
             0: 36812
           -21,15:
@@ -19688,7 +19694,7 @@ entities:
             1: 61440
             2: 128
           -23,14:
-            6: 8736
+            7: 8736
             2: 34944
           -22,13:
             0: 255
@@ -19698,7 +19704,7 @@ entities:
             0: 2048
           -22,14:
             2: 8736
-            7: 34944
+            8: 34944
           -22,16:
             1: 785
             0: 32904
@@ -19823,6 +19829,11 @@ entities:
             Nitrogen: 102.419266
         - volume: 2500
           temperature: 293.1495
+          moles:
+            Oxygen: 20.078888
+            Nitrogen: 75.53487
+        - volume: 2500
+          temperature: 293.14975
           moles:
             Oxygen: 20.078888
             Nitrogen: 75.53487
@@ -22879,7 +22890,7 @@ entities:
       pos: -80.5,5.5
       parent: 2
     - type: Door
-      secondsUntilStateChange: -142183.36
+      secondsUntilStateChange: -142487.44
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -58299,6 +58310,31 @@ entities:
     - type: Transform
       pos: 7.5,-5.5
       parent: 2
+  - uid: 7121
+    components:
+    - type: Transform
+      pos: -44.5,38.5
+      parent: 2
+  - uid: 7123
+    components:
+    - type: Transform
+      pos: -44.5,39.5
+      parent: 2
+  - uid: 7124
+    components:
+    - type: Transform
+      pos: -43.5,39.5
+      parent: 2
+  - uid: 7125
+    components:
+    - type: Transform
+      pos: -43.5,38.5
+      parent: 2
+  - uid: 8482
+    components:
+    - type: Transform
+      pos: -44.5,37.5
+      parent: 2
 - proto: CarpetPink
   entities:
   - uid: 7094
@@ -58432,36 +58468,6 @@ entities:
     components:
     - type: Transform
       pos: -40.5,35.5
-      parent: 2
-  - uid: 7120
-    components:
-    - type: Transform
-      pos: -43.5,37.5
-      parent: 2
-  - uid: 7121
-    components:
-    - type: Transform
-      pos: -43.5,39.5
-      parent: 2
-  - uid: 7122
-    components:
-    - type: Transform
-      pos: -44.5,37.5
-      parent: 2
-  - uid: 7123
-    components:
-    - type: Transform
-      pos: -44.5,38.5
-      parent: 2
-  - uid: 7124
-    components:
-    - type: Transform
-      pos: -43.5,38.5
-      parent: 2
-  - uid: 7125
-    components:
-    - type: Transform
-      pos: -44.5,39.5
       parent: 2
   - uid: 7126
     components:
@@ -62117,12 +62123,6 @@ entities:
       parent: 2
 - proto: Chair
   entities:
-  - uid: 7829
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -43.5,37.5
-      parent: 2
   - uid: 7830
     components:
     - type: Transform
@@ -65747,6 +65747,13 @@ entities:
     - type: Transform
       pos: -61.762146,39.626625
       parent: 2
+- proto: ClothingHeadHatSantahat
+  entities:
+  - uid: 23241
+    components:
+    - type: Transform
+      pos: -34.790676,70.331276
+      parent: 2
 - proto: ClothingHeadHatTrucker
   entities:
   - uid: 8408
@@ -66042,6 +66049,13 @@ entities:
     - type: Transform
       pos: -25.461794,43.57232
       parent: 2
+- proto: ClothingOuterHardsuitSanta
+  entities:
+  - uid: 23240
+    components:
+    - type: Transform
+      pos: -60.55605,2.5378318
+      parent: 2
 - proto: ClothingOuterHoodieBlack
   entities:
   - uid: 8445
@@ -66062,6 +66076,13 @@ entities:
     components:
     - type: Transform
       pos: -61.637146,39.251625
+      parent: 2
+- proto: ClothingOuterSanta
+  entities:
+  - uid: 7122
+    components:
+    - type: Transform
+      pos: -34.40526,70.15407
       parent: 2
 - proto: ClothingOuterVestHazard
   entities:
@@ -66163,6 +66184,20 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: -55.407124,84.42912
+      parent: 2
+- proto: Coal10
+  entities:
+  - uid: 23238
+    components:
+    - type: Transform
+      pos: -44.560806,37.832047
+      parent: 2
+- proto: Coal5
+  entities:
+  - uid: 23237
+    components:
+    - type: Transform
+      pos: -43.456642,38.895287
       parent: 2
 - proto: Cobweb1
   entities:
@@ -66270,22 +66305,6 @@ entities:
       parent: 2
 - proto: ComfyChair
   entities:
-  - uid: 8482
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: -44.5,37.5
-      parent: 2
-  - uid: 8483
-    components:
-    - type: Transform
-      pos: -44.5,39.5
-      parent: 2
-  - uid: 8484
-    components:
-    - type: Transform
-      pos: -43.5,39.5
-      parent: 2
   - uid: 8485
     components:
     - type: Transform
@@ -67318,11 +67337,6 @@ entities:
     - type: Transform
       pos: 4.5,11.5
       parent: 2
-  - uid: 8653
-    components:
-    - type: Transform
-      pos: -34.5,69.5
-      parent: 2
 - proto: CrateEngineeringAMEJar
   entities:
   - uid: 666
@@ -67600,6 +67614,42 @@ entities:
       parent: 2
 - proto: CratePlastic
   entities:
+  - uid: 8483
+    components:
+    - type: MetaData
+      desc: Spread joy through the station! They probably need it, here...
+      name: present crate
+    - type: Transform
+      pos: -34.5,69.5
+      parent: 2
+    - type: EntityStorage
+      air:
+        volume: 200
+        immutable: False
+        temperature: 293.14673
+        moles:
+          Oxygen: 1.7459903
+          Nitrogen: 6.568249
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          showEnts: False
+          occludes: True
+          ents:
+          - 23236
+          - 19730
+          - 19729
+          - 19728
+          - 19685
+          - 19683
+          - 17552
+          - 17354
+          - 8653
+          - 8484
+        paper_label: !type:ContainerSlot
+          showEnts: False
+          occludes: True
+          ent: null
   - uid: 8688
     components:
     - type: Transform
@@ -78063,6 +78113,14 @@ entities:
     - type: Transform
       pos: 11.436283,16.51458
       parent: 2
+- proto: FloorCarpetItemGreen
+  entities:
+  - uid: 7829
+    components:
+    - type: Transform
+      rot: 0.33161255787892263 rad
+      pos: -43.21161,37.166557
+      parent: 2
 - proto: FloorDrain
   entities:
   - uid: 10300
@@ -78407,6 +78465,13 @@ entities:
     components:
     - type: Transform
       pos: -13.010754,43.235687
+      parent: 2
+- proto: FloraTreeChristmas02
+  entities:
+  - uid: 23239
+    components:
+    - type: Transform
+      pos: -44.5,38.5
       parent: 2
 - proto: FloraTreeStump
   entities:
@@ -127356,6 +127421,95 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -42.5,77.5
       parent: 2
+- proto: PresentRandom
+  entities:
+  - uid: 7120
+    components:
+    - type: Transform
+      pos: -24.348413,53.978355
+      parent: 2
+  - uid: 8484
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 19685
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 19728
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 19729
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 19730
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 23236
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+- proto: PresentRandomCash
+  entities:
+  - uid: 8653
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 17354
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 17552
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
+  - uid: 19683
+    components:
+    - type: Transform
+      parent: 8483
+    - type: Physics
+      canCollide: False
+    - type: InsideEntityStorage
+      storage: 8483
 - proto: Protolathe
   entities:
   - uid: 17132
@@ -128571,11 +128725,6 @@ entities:
       parent: 2
 - proto: RandomFoodSingle
   entities:
-  - uid: 17354
-    components:
-    - type: Transform
-      pos: -43.5,38.5
-      parent: 2
   - uid: 17355
     components:
     - type: Transform
@@ -142872,20 +143021,10 @@ entities:
     - type: Transform
       pos: -28.5,35.5
       parent: 2
-  - uid: 19683
-    components:
-    - type: Transform
-      pos: -43.5,38.5
-      parent: 2
   - uid: 19684
     components:
     - type: Transform
       pos: -30.5,36.5
-      parent: 2
-  - uid: 19685
-    components:
-    - type: Transform
-      pos: -44.5,38.5
       parent: 2
   - uid: 19686
     components:
@@ -160044,7 +160183,7 @@ entities:
       lastSignals:
         DoorStatus: True
     - type: Door
-      secondsUntilStateChange: -55.388905
+      secondsUntilStateChange: -359.46762
       state: Opening
     - type: Airlock
       autoClose: False
