@@ -6,7 +6,7 @@ using Content.Shared.Trigger;
 
 namespace Content.Server._Impstation.Trigger.Systems;
 
-public sealed class StunGridOnTriggerSystem : EntitySystem
+public sealed class StunAreaOnTriggerSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly StunSystem _stuns = default!;
@@ -18,18 +18,18 @@ public sealed class StunGridOnTriggerSystem : EntitySystem
     /// <inheritdoc/>
     public override void Initialize()
     {
-        SubscribeLocalEvent<StunGridOnTriggerComponent, TriggerEvent>(OnActivated);
+        SubscribeLocalEvent<StunAreaOnTriggerComponent, TriggerEvent>(OnActivated);
         _buckleQuery = GetEntityQuery<BuckleComponent>();
         _statusQuery = GetEntityQuery<StatusEffectsComponent>();
-
     }
 
-    private void OnActivated(Entity<StunGridOnTriggerComponent> ent, ref TriggerEvent args)
+    private void OnActivated(Entity<StunAreaOnTriggerComponent> ent, ref TriggerEvent args)
     {
         var transform = Transform(ent);
         var gridUid = transform.GridUid;
         // knock over everyone on the same grid, fall back to range if not on a grid.
-        if (ent.Comp.EntireGrid && gridUid != null) {
+        if (ent.Comp.EntireGrid && gridUid != null)
+        {
             HashSet<Entity<StatusEffectsComponent>> targets = new();
             _lookup.GetGridEntities<StatusEffectsComponent>((EntityUid)gridUid, targets);
             foreach (var target in targets)
@@ -45,7 +45,6 @@ public sealed class StunGridOnTriggerSystem : EntitySystem
 
                 _stuns.TryUpdateParalyzeDuration(target, TimeSpan.FromSeconds(ent.Comp.KnockdownTime));
             }
-
         }
         else // knock over only people in range
         {
@@ -64,7 +63,6 @@ public sealed class StunGridOnTriggerSystem : EntitySystem
 
                 _stuns.TryUpdateParalyzeDuration(target, TimeSpan.FromSeconds(ent.Comp.KnockdownTime));
             }
-
         }
     }
 }
