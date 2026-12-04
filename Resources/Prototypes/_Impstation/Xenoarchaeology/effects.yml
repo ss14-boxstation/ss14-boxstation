@@ -70,16 +70,16 @@
     - chemical: Ethylredoxrazine
       amount: 30
 
-# Box Change Start - Comments out - Might need other Imp PRs, not parity with pre-unification. Also, seems to have broken with NuBody.
+# Dusk Change Start - Comments out - Might need other Imp PRs, not parity with pre-unification. Also, seems to have broken with NuBody.
 # - type: entity
 #   id: XenoArtifactScrambleDNA
 #   parent: BaseXenoArtifactEffect
 #   description: Permanently reshape flesh
 #   components:
 #   - type: XAEScrambleDNA
-# Box Change End
+# Dusk Change End
 
-# Box Change Start - Parity with pre-unification - no FinFin
+# Dusk Change Start - Parity with pre-unification - no FinFin
 # - type: entity
 #   id: XenoArtifactPolyFinfin
 #   parent: BaseXenoArtifactEffect
@@ -87,7 +87,7 @@
 #   components:
 #   - type: XAEPolymorph
 #     polymorphPrototypeName: ArtifactFinfin
-# Box Change End
+# Dusk Change End
 
 - type: entity
   id: XenoArtifactPolyClownSpider
@@ -97,7 +97,7 @@
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactClownSpider
 
-# Box Change Start - Parity with pre-unification - No Artifact Rod Polymorp
+# Dusk Change Start - Parity with pre-unification - No Artifact Rod Polymorp
 # - type: entity
 #   id: XenoArtifactPolyRod
 #   parent: BaseXenoArtifactEffect
@@ -105,7 +105,7 @@
 #   components:
 #   - type: XAEPolymorph
 #     polymorphPrototypeName: ArtifactRod
-# Box Change End
+# Dusk Change End
 
 - type: entity
   id: XenoArtifactPolyBee
@@ -136,7 +136,7 @@
   suffix: "Very local knockdown"
   parent: AdminInstantEffectBase
   components:
-  - type: StunOnTrigger
+  - type: StunAreaOnTrigger
     range: 4
     entireGrid: false
     knockdownTime: 1.5
@@ -169,7 +169,7 @@
   suffix: "Local knockdown"
   parent: AdminInstantEffectBase
   components:
-  - type: StunOnTrigger
+  - type: StunAreaOnTrigger
     range: 8
     entireGrid: false
     knockdownTime: 4
@@ -225,7 +225,7 @@
         - id: MobGrenadePenguin
           amount: !type:RangeNumberSelector
             range: 1, 2
-        # - id: DuckDuckGooseSpawner # Box Change - Parity with pre-unification - We don't have this
+        # - id: DuckDuckGooseSpawner # Dusk Change - Parity with pre-unification - We don't have this
         - id: MobPurpleSnake
         - id: MobSpiderSpace
         - id: MobTick
@@ -244,10 +244,10 @@
     replaceDescription: true
     reagents:
     - SpaceDrugs
-    # Box Change Start - Parity with pre-unification - We don't have these
+    # Dusk Change Start - Parity with pre-unification - We don't have these
     # - BrosochloricBros
     # - JuiceThatMakesYouUngh
-    # Box Change End
+    # Dusk Change End
     - Nocturine
     - MuteToxin
     - Phlogiston
@@ -256,12 +256,12 @@
     - BuzzochloricBees
     - JuiceThatMakesYouWeh
     - Lead
-    # Box Change Start - Parity with pre-unification - We don't have these
+    # Dusk Change Start - Parity with pre-unification - We don't have these
     # - ForeverWeed
     # - UAP
-    # Box Change End
+    # Dusk Change End
 
-# Box Change Start - Parity with pre-unification - We don't really do Zeds here.
+# Dusk Change Start - Parity with pre-unification - We don't really do Zeds here.
 # - type: entity
 #   id: XenoArtifactFoamRomerol
 #   parent: BaseXenoArtifactEffect
@@ -272,7 +272,7 @@
 #     reagents:
 #     - Romerol
 #     - Pilk
-# Box Change End
+# Dusk Change End
 
 - type: entity
   id: XenoArtifactShatterStructure
@@ -289,7 +289,7 @@
       types:
         Structural: 50
 
-# Box Change Start - Parity with pre-unification - Presents are. Dangerous.
+# Dusk Change Start - Parity with pre-unification - Presents are. Dangerous.
 # - type: entity
 #   id: XenoArtifactPresent
 #   parent: BaseXenoArtifactEffect
@@ -309,7 +309,7 @@
 #           prob: 0.2
 #         - id: PresentRandomInsane
 #           prob: 0.1
-# Box Change End
+# Dusk Change End
 
 - type: entity
   id: XenoArtifactMundaneBook
@@ -326,7 +326,7 @@
         children:
         - id: BookRandomStory
         - id: BookRandomStory
-        # Box Change Start - We don't have these prototypes
+        # Dusk Change Start - We don't have these prototypes
         # - id: BookKeelBayWorn
         # - id: BookKeelBay
         # - id: BookCosmicCult
@@ -335,7 +335,7 @@
         # - id: BookTEGtorial
         # - id: BookClownLaw
         # - id: BookAgony
-        # Box Change End
+        # Dusk Change End
         - id: BookJanitorTale
         - id: BookInspiration
         - id: BookJourney
@@ -368,7 +368,7 @@
         - id: BookTruth
         - id: BookNarsieLegend
 
-# Box Change Start - Parity with pre-unification - Don't want these in circulation outside admins. - Reinvestigate after potential Librarian changes?
+# Dusk Change Start - Parity with pre-unification - Don't want these in circulation outside admins. - Reinvestigate after potential Librarian changes?
 # - type: entity
 #   id: XenoArtifactMagicBook
 #   parent: BaseXenoArtifactEffect
@@ -391,14 +391,14 @@
 #         - id: FireballSpellbook
 #         - id: SpawnSpaceGreaseSpellbook
 #         - id: ScrollRunes
-# Box Change End
+# Dusk Change End
 
 - type: entity
   id: InstantEffectGridKnockdown
   suffix: "Gridwide knockdown"
   parent: AdminInstantEffectBase
   components:
-  - type: StunOnTrigger
+  - type: StunAreaOnTrigger
     range: 15
     entireGrid: true
     knockdownTime: 3
@@ -426,7 +426,7 @@
         children:
         - id: DelayedEffectGridKnockdown
 
-# Box Change Start - We don't have Supermatter yet :(
+# Dusk Change Start - We don't have Supermatter yet :(
 # - type: entity
 #   id: XenoArtifactSupermatter
 #   parent: BaseOneTimeXenoArtifactEffect
@@ -443,7 +443,7 @@
 #         - id: PortalSupermatter
 #         - id: SupermatterNoAnnouncementSpawner
 #         - id: ArtifactWeakInstantEffectGravityWell
-# Box Change End
+# Dusk Change End
 
 - type: entity
   id: XenoArtifactAltar

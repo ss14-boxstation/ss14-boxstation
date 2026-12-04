@@ -50,7 +50,7 @@
     sprite: Objects/Specific/Xenoarchaeology/item_artifacts.rsi
     heldPrefix: ano01
   - type: Construction
-    graph: XAEArtifact # Dusk Change - Artifact > XAEArtifact
+    graph: Artifact
     node: done
   - type: XenoArtifact
     effectsTable: !type:GroupSelector

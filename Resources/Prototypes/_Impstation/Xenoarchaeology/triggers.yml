@@ -40,8 +40,10 @@
     TriggerDrinkLemonade: 0.05
     TriggerDrinkThavenBad: 0.05
     TriggerDrinkStarkist: 0.05
-    TriggerDrinkZombieSlushie: 0.05
-    TriggerDrinkVoxRocks: 0.05
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # TriggerDrinkZombieSlushie: 0.05
+    # TriggerDrinkVoxRocks: 0.05
+    # Dusk Change End
     TriggerDrinkDoctorsDelight: 0.05
     TriggerDrinkSyndicateBomb: 0.05
     TriggerDrinkArnoldPalmer: 0.05
@@ -50,11 +52,13 @@
     TriggerDrinkCogChamp: 0.05
     TriggerDrinkSuiDream: 0.05
     TriggerDrinkDrink: 0.05
-    TriggerDrinkTheeHorsepussy: 0.01
+    # Dusk Change - Remove inappropriate trigger
     TriggerDrinkThreeMileIsland: 0.01
     TriggerDrinkHippiesDelight: 0.01
-    TriggerDrinkSalvagersSoothe: 0.01
-    TriggerDrinkUAP: 0.01
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # TriggerDrinkSalvagersSoothe: 0.01
+    # TriggerDrinkUAP: 0.01
+    # Dusk Change End
 
 - type: xenoArchTrigger
   id: TriggerResurrection
@@ -114,13 +118,17 @@
     - IrishBool
     - BudgetInsulsDrink
     - WatermelonWakeup
-    - KingSoda
-    - CottonBool
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # - KingSoda
+    # - CottonBool
+    # Dusk Change End
     - Rubberneck
     - IcedTea
     - ArnoldPalmer
-    - Raktaccino
-    - OrangeCoffee
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # - Raktaccino
+    # - OrangeCoffee
+    # Dusk Change End
     - CoffeeLiqueur
     - IrishCoffee
     - B52
@@ -203,23 +211,27 @@
     reagents:
     - Starkist
 
-- type: xenoArchTrigger
-  id: TriggerDrinkZombieSlushie
-  tip: xenoarch-trigger-hint-drink-zombie-slushie
-  targetDepths: [ 2, 3, 4 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - ZombieSlushie
+# Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+# - type: xenoArchTrigger
+#   id: TriggerDrinkZombieSlushie
+#   tip: xenoarch-trigger-hint-drink-zombie-slushie
+#   targetDepths: [ 2, 3, 4 ]
+#   components:
+#   - type: XATReactive
+#     reagents:
+#     - ZombieSlushie
+# Dusk Change End
 
-- type: xenoArchTrigger
-  id: TriggerDrinkVoxRocks
-  tip: xenoarch-trigger-hint-drink-vox-rocks
-  targetDepths: [ 2, 3, 4 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - VoxRocks
+# Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+# - type: xenoArchTrigger
+#   id: TriggerDrinkVoxRocks
+#   tip: xenoarch-trigger-hint-drink-vox-rocks
+#   targetDepths: [ 2, 3, 4 ]
+#   components:
+#   - type: XATReactive
+#     reagents:
+#     - VoxRocks
+# Dusk Change End
 
 - type: xenoArchTrigger
   id: TriggerDrinkDoctorsDelight
@@ -284,23 +296,18 @@
     reagents:
     - SuiDream
 
-- type: xenoArchTrigger
-  id: TriggerDrinkDrink
-  tip: xenoarch-trigger-hint-drink-drink
-  targetDepths: [ 2, 3, 4 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - TheDrink
+# Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+# - type: xenoArchTrigger
+#   id: TriggerDrinkDrink
+#   tip: xenoarch-trigger-hint-drink-drink
+#   targetDepths: [ 2, 3, 4 ]
+#   components:
+#   - type: XATReactive
+#     reagents:
+#     - TheDrink
+# Dusk Change End
 
-- type: xenoArchTrigger
-  id: TriggerDrinkTheeHorsepussy
-  tip: xenoarch-trigger-hint-drink-thee-horsepussy
-  targetDepths: [ 3, 4, 5 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - TheeHorsepussy
+# Dusk Change - There was a trigger here, but its not appropriate for our server. I've had to delete it.
 
 - type: xenoArchTrigger
   id: TriggerDrinkThreeMileIsland
@@ -320,20 +327,24 @@
     reagents:
     - HippiesDelight
 
-- type: xenoArchTrigger
-  id: TriggerDrinkSalvagersSoothe
-  tip: xenoarch-trigger-hint-drink-salvagers-soothe
-  targetDepths: [ 3, 4, 5 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - SalvagersSoothe
+# Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+# - type: xenoArchTrigger
+#   id: TriggerDrinkSalvagersSoothe
+#   tip: xenoarch-trigger-hint-drink-salvagers-soothe
+#   targetDepths: [ 3, 4, 5 ]
+#   components:
+#   - type: XATReactive
+#     reagents:
+#     - SalvagersSoothe
+# Dusk Change End
 
-- type: xenoArchTrigger
-  id: TriggerDrinkUAP
-  tip: xenoarch-trigger-hint-drink-uap
-  targetDepths: [ 3, 4, 5 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - UAP
+# Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+# - type: xenoArchTrigger
+#   id: TriggerDrinkUAP
+#   tip: xenoarch-trigger-hint-drink-uap
+#   targetDepths: [ 3, 4, 5 ]
+#   components:
+#   - type: XATReactive
+#     reagents:
+#     - UAP
+# Dusk Change End
