@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.7
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:13:11
-  entityCount: 16083
+  time: 12/04/2026 07:23:03
+  entityCount: 16082
 maps:
 - 1
 grids:
@@ -40977,13 +40977,6 @@ entities:
     components:
     - type: Transform
       pos: -30.5,16.5
-      parent: 2
-- proto: DefaultStationBeaconSecurityCheckpoint
-  entities:
-  - uid: 6491
-    components:
-    - type: Transform
-      pos: -2.5,-27.5
       parent: 2
 - proto: DefaultStationBeaconServerRoom
   entities:
