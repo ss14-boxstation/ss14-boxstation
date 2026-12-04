@@ -140,7 +140,7 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                     // Dusk Change End
 
                     var color = LockedNodeColor;
-                    if (_artifactSystem.IsNodeActive(artifact, node) && !node.Comp.Locked) // Box Change - Imp - Xenoarch Unification - we want locked activate nodes to be a different color
+                    if (_artifactSystem.IsNodeActive(artifact, node) && !node.Comp.Locked) // Dusk Change - Imp - Xenoarch Unification - we want locked activate nodes to be a different color
                     {
                         color = ActiveNodeColor;
                     }

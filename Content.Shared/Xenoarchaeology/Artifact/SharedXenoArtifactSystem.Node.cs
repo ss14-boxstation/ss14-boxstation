@@ -433,7 +433,7 @@ public abstract partial class SharedXenoArtifactSystem
         // Dusk Change Start - Imp - Xenoarch Unification - if they dont activate on interaction, durability doesn't matter
         if (!artifact.Comp.ActivateOnInteraction)
             durabilityMultiplier = 1;
-        // Box Change End
+        // Dusk Change End
 
         var predecessorNodes = GetPredecessorNodes((artifact, artifact), node);
         nodeComponent.ResearchValue = (int)(Math.Pow(1.25, Math.Pow(predecessorNodes.Count, 1.5f)) * nodeComponent.BasePointValue * durabilityMultiplier);

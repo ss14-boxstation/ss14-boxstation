@@ -24,7 +24,7 @@ xenoarch-trigger-hint-drink-long-island-iced-tea = Beverage "Alcoholic 'tea'"
 xenoarch-trigger-hint-drink-cogchamp = Orirentr
 xenoarch-trigger-hint-drink-sui-dream = Beverage "Sweet dreams"
 xenoarch-trigger-hint-drink-drink = Drink "Beverage"
-xenoarch-trigger-hint-drink-thee-horsepussy = Beverage "hopital"
+# Dusk Change - Removes a thing
 xenoarch-trigger-hint-drink-three-mile-island = Beverage "Radioactive 'tea'"
 xenoarch-trigger-hint-drink-hippies-delight = Beverage "Everybody knows you're high"
 xenoarch-trigger-hint-drink-salvagers-soothe = Beverage "Reclaim and be safe"
