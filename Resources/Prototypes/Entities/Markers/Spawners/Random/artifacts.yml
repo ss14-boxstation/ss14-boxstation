@@ -2,7 +2,7 @@
   id: RandomArtifactTable
   table: !type:GroupSelector
     children:
-    # imp edit start, use reticulated and natural artifact tables
+    # Dusk Change Start - Imp - Xenoarch Unification - use reticulated and natural artifact tables
     #- id: ComplexXenoArtifact
     #  weight: 2
     #- id: ComplexXenoArtifactItem
@@ -11,7 +11,7 @@
       tableId: RandomReticulatedArtifactTable
     - !type:NestedSelector
       tableId: RandomNaturalArtifactTable
-    # imp edit end
+    # Dusk Change End
 
 - type: entity
   parent: MarkerBase

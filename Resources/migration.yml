@@ -604,13 +604,13 @@ MailEvilLizardSpam: MailSpamLetter
 MailParentsNeedMoneySpam: MailSpamLetter
 
 # 2025-04-15
-# Box Change Start - XenoArtifact > XAE Xenoartifact - Duo XenoArch
+# Dusk Change Start - XenoArtifact > XAE Xenoartifact - Duo XenoArch
 # SimpleXenoArtifact: ComplexXAEXenoArtifact
 # MediumXenoArtifact: ComplexXAEXenoArtifact
 # SimpleXenoArtifactItem: ComplexXAEXenoArtifactItem
 # MediumXenoArtifactItem: ComplexXAEXenoArtifactItem
 # VariedXenoArtifactItem: ComplexXAEXenoArtifactItem
-# Box Change End
+# Dusk Change End
 
 # 2025-04-19
 ClothingOuterHardsuitSyndicate: ClothingOuterEVASuitSyndicate
@@ -829,10 +829,10 @@ PosterHarmonyMoney: RandomPosterLegit
 FatExtractorMachineCircuitboard: null
 FatExtractor: null
 
-# 2026-11-30 Box Station: Kill Mindshields
+# 2026-11-30 DuskStation: Kill Mindshields
 CrateMindShieldImplants: CrateMedical
 
-# 2026-12-02 BoxStation: Imp Duo XenoArch Unification
+# 2026-12-02 DuskStation: Imp Duo XenoArch Unification
 # old xenoarch revert
 RandomOldNewArtifactSpawner: RandomArtifactSpawner
 RandomOldNewArtifactSpawner20: RandomArtifactSpawner20
