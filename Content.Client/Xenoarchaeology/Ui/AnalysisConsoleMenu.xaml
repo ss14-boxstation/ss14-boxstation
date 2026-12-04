@@ -46,12 +46,12 @@
                                 <RichTextLabel Name="ClassLabel" HorizontalExpand="True" Text="{Loc 'analysis-console-info-class'}"/>
                                 <RichTextLabel Name="ClassValueLabel" HorizontalAlignment="Right"/>
                             </BoxContainer>
-                            <!-- Box Change Start - Imp - Xenoarch Unification -->
+                            <!-- Dusk Change Start - Imp - Xenoarch Unification -->
                             <BoxContainer HorizontalExpand="True">
                                 <RichTextLabel Name="CurrentLabel" HorizontalExpand="True" Text="{Loc 'analysis-console-info-natural-current'}"/>
                                 <RichTextLabel Name="CurrentValueLabel" HorizontalAlignment="Right"/>
                             </BoxContainer>
-                            <!-- Box Change End -->
+                            <!-- Dusk Change End -->
                             <BoxContainer HorizontalExpand="True">
                                 <RichTextLabel Name="LockedLabel" HorizontalExpand="True" Text="{Loc 'analysis-console-info-locked'}"/>
                                 <RichTextLabel Name="LockedValueLabel" HorizontalAlignment="Right"/>
@@ -69,7 +69,7 @@
                     </BoxContainer>
                 </ScrollContainer>
                 <Control MinHeight="5"/>
-                <!-- Box Change Start - Imp - Xenoarch Unification -  bias buttons :) -->
+                <!-- Dusk Change Start - Imp - Xenoarch Unification -  bias buttons :) -->
                 <BoxContainer Name="BiasBox" Orientation="Horizontal">
                     <Button Name="UpBiasButton"
                             Text="{Loc 'analysis-console-bias-up'}"
@@ -85,7 +85,7 @@
                     </Button>
                 </BoxContainer>
                 <Control Name="BiasDivider" MinHeight="5"/>
-                <!-- Box Change End -->
+                <!-- Dusk Change End -->
                 <BoxContainer Orientation="Horizontal" HorizontalExpand="True">
                     <Button Name="ServerButton" Text="{Loc 'analysis-console-server-list-button'}" StyleClasses="OpenRight" HorizontalExpand="True" MinHeight="35"/>
                     <Button Name="ExtractButton" Text="{Loc 'analysis-console-extract-button'}" StyleClasses="OpenLeft" HorizontalExpand="True" MinHeight="35"/>

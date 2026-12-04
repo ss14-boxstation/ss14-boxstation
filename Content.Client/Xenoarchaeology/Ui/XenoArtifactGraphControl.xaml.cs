@@ -50,7 +50,7 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
 
     public Color LockedNodeColor { get; set; } = Color.FromHex("#777777");
     public Color ActiveNodeColor { get; set; } = Color.Plum;
-    public Color ActiveLockedNodeColor { get; set; } = Color.PaleVioletRed; // imp edit
+    public Color ActiveLockedNodeColor { get; set; } = Color.PaleVioletRed; // Dusk Change - Imp - Xenoarch Unification
     public Color UnlockedNodeColor { get; set; } = Color.White;
     public Color HoveredNodeColor { get; set; } = Color.DimGray;
     public Color UnlockableNodeColor { get; set; } = Color.LightSlateGray;
@@ -117,7 +117,7 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
             // For each segment we draw nodes in order of depth. Method returns List of nodes for each depth level.
             var orderedNodes = _artifactSystem.GetDepthOrderedNodes(segment);
 
-            var hiddenNodes = new List<Entity<XenoArtifactNodeComponent>>(); // Box Change - Imp - Xenoarch Unification - list of hidden nodes (if we hide any)
+            var hiddenNodes = new List<Entity<XenoArtifactNodeComponent>>(); // Dusk Change - Imp - Xenoarch Unification - list of hidden nodes (if we hide any)
 
             foreach (var (_, nodes) in orderedNodes)
             {
@@ -126,7 +126,7 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                     // selecting color for node based on its state
                     var node = nodes[i];
 
-                    // Box Change Start - Xenoarch Unification
+                    // Dusk Change Start - Xenoarch Unification
                     // Imp edit: natural artifacts should have nodes hidden if you haven't at least seen their parent
                     if (artifact.Comp.Natural && node.Comp.Locked && !_artifactSystem.IsNodeActive(artifact, node)) //natural artifact with a locked, inactive node passes this
                     {
@@ -137,19 +137,19 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                             continue;
                         }
                     }
-                    // Box Change End
+                    // Dusk Change End
 
                     var color = LockedNodeColor;
                     if (_artifactSystem.IsNodeActive(artifact, node) && !node.Comp.Locked) // Box Change - Imp - Xenoarch Unification - we want locked activate nodes to be a different color
                     {
                         color = ActiveNodeColor;
                     }
-                    // Box Change Start - Imp - Xenoarch Unification - special color for active nodes that are locked
+                    // Dusk Change Start - Imp - Xenoarch Unification - special color for active nodes that are locked
                     else if (_artifactSystem.IsNodeActive(artifact, node) && node.Comp.Locked)
                     {
                         color = ActiveLockedNodeColor;
                     }
-                    // Box Change End
+                    // Dusk Change End
                     else if (!node.Comp.Locked)
                     {
                         color = UnlockedNodeColor;
@@ -161,12 +161,12 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                         {
                             color = UnlockableNodeColor;
                         }
-                        // Box Change Start - Imp - Xenoarch Unification - successor nodes of locked active nodes should also be the unlockable node color
+                        // Dusk Change Start - Imp - Xenoarch Unification - successor nodes of locked active nodes should also be the unlockable node color
                         else if (directPredecessorNodes.All(x => _artifactSystem.IsNodeActive(artifact, x)))
                         {
                             color = UnlockableNodeColor;
                         }
-                        // Box Change End
+                        // Dusk Change End
                     }
 
                     var pos = GetNodePos(node, ySpacing, segments, ref bottomLeft);
@@ -194,11 +194,11 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                 var successorNodes = _artifactSystem.GetDirectSuccessorNodes((artifact, artifact), node);
                 foreach (var successorNode in successorNodes)
                 {
-                    // Box Change Start - Imp - Xenoarch Unification
+                    // Dusk Change Start - Imp - Xenoarch Unification
                     // Imp edit: Don't draw a line to hidden nodes
                     if (hiddenNodes.Contains(successorNode))
                         continue;
-                    // Box Change End
+                    // Dusk Change End
                     var color = node.Comp.Locked
                         ? LockedNodeColor
                         : UnlockedNodeColor;

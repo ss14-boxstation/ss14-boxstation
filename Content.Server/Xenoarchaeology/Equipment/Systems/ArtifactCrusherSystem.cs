@@ -6,9 +6,9 @@ using Content.Shared.Xenoarchaeology.Equipment;
 using Content.Shared.Xenoarchaeology.Equipment.Components;
 using Robust.Shared.Collections;
 using Robust.Shared.Random;
-using Content.Server.Storage.Components; //Box Change - Imp - DuoXenoarch Unification
-using Content.Shared.Xenoarchaeology.Artifact.Components; //Box Change - Imp - DuoXenoarch Unification
-using Content.Server.Xenoarchaeology.Artifact; //Box Change - Imp - DuoXenoarch Unification
+using Content.Server.Storage.Components; // Dusk Change - Imp - DuoXenoarch Unification
+using Content.Shared.Xenoarchaeology.Artifact.Components; // Dusk Change - Imp - DuoXenoarch Unification
+using Content.Server.Xenoarchaeology.Artifact; // Dusk Change - Imp - DuoXenoarch Unification
 
 namespace Content.Server.Xenoarchaeology.Equipment.Systems;
 
@@ -19,7 +19,7 @@ public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
     [Dependency] private readonly GibbingSystem _gibbing = default!;
     [Dependency] private readonly StackSystem _stack = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
-    [Dependency] private readonly XenoArtifactSystem _artifact = default!; //Box Change - Imp - DuoXenoarch Unification
+    [Dependency] private readonly XenoArtifactSystem _artifact = default!; // Dusk Change - Imp - DuoXenoarch Unification
 
     // TODO: Move to shared once StackSystem spawning is in Shared and we have RandomPredicted
     public override void FinishCrushing(Entity<ArtifactCrusherComponent, EntityStorageComponent> ent)
@@ -44,14 +44,14 @@ public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
                 }
             }
 
-            // Box Change Start - Imp Duo XenoArch
+            // Dusk Change Start - Imp Duo XenoArch
             if (TryComp<XenoArtifactComponent>(contained, out var artifact) &&
                 artifact.Natural) //imp if statement and all code within
             {
                 var unlocking = EnsureComp<XenoArtifactUnlockingComponent>(contained);
                 _artifact.FinishUnlockingState((contained, unlocking, artifact));
             }
-            // Box Change End
+            // Dusk Change End
 
             var gibs = _gibbing.Gib(contained);
             foreach (var gib in gibs)

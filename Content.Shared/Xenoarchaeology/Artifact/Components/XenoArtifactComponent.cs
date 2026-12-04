@@ -167,6 +167,7 @@ public sealed partial class XenoArtifactComponent : Component
     [DataField]
     public EntProtoId<InstantActionComponent> SelfActivateAction = "ActionArtifactActivate";
 
+    // Dusk Change Start - Imp - Xenoarch Unification
     /// <summary>
     /// Imp edit. The sound that plays when an artifact finishes unlocking successfully (with node unlocked).
     /// </summary>
@@ -192,7 +193,6 @@ public sealed partial class XenoArtifactComponent : Component
         }
     };
 
-    // Box Change Start - Imp - Xenoarch Unification
     /// <summary>
     /// Imp edit. Whether nodes require their predecessors' triggers.
     /// </summary>
@@ -230,7 +230,7 @@ public sealed partial class XenoArtifactComponent : Component
     /// </summary>
     [DataField, ViewVariables]
     public bool Natural;
-    // Box Change End
+    // Dusk Change End
 }
 
 /// <summary>

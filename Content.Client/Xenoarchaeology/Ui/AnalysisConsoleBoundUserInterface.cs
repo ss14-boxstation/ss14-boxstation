@@ -34,7 +34,7 @@ public sealed class AnalysisConsoleBoundUserInterface(EntityUid owner, Enum uiKe
         {
             SendMessage(new AnalysisConsoleExtractButtonPressedMessage());
         };
-        // Box Change Start - Imp - Xenoarch Unification - keb buttons
+        // Dusk Change Start - Imp - Xenoarch Unification - keb buttons
         _consoleMenu.OnUpBiasButtonPressed += () =>
         {
             SendMessage(new AnalysisConsoleUpBiasButtonPressedMessage());
@@ -43,7 +43,7 @@ public sealed class AnalysisConsoleBoundUserInterface(EntityUid owner, Enum uiKe
         {
             SendMessage(new AnalysisConsoleDownBiasButtonPressedMessage());
         };
-        // Box Change End
+        // Dusk Change End
     }
 
     /// <summary>

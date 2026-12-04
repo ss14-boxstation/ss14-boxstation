@@ -41,10 +41,10 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
     public event Action? OnServerSelectionButtonPressed;
     public event Action? OnExtractButtonPressed;
 
-    // Box Change Start - Imp - Xenoarch Unification - thusd buttons
+    // Dusk Change Start - Imp - Xenoarch Unification - thusd buttons
     public event Action? OnUpBiasButtonPressed;
     public event Action? OnDownBiasButtonPressed;
-    // Box Change End
+    // Dusk Change End
 
     public AnalysisConsoleMenu()
     {
@@ -72,7 +72,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         ExtractButton.OnPressed += StartExtract;
 
-        // Box Change Start - Imp - Xenoarch Unification
+        // Dusk Change Start - Imp - Xenoarch Unification
         UpBiasButton.OnPressed += _ =>
         {
             OnUpBiasButtonPressed?.Invoke();
@@ -87,7 +87,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             UpBiasButton.Pressed = false;
             DownBiasButton.Pressed = true;
         };
-        // Box Change End
+        // Dusk Change End
     }
 
     /// <summary>
@@ -133,7 +133,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             var text = Loc.GetString("analysis-console-extract-value", ("id", nodeId), ("value", pointValue));
             extractionMessage.AddMarkupOrThrow(text);
             extractionMessage.PushNewline();
-            _extractionSum += pointValue; // Box Change Start - Imp - Xenoarch Unification - imp fix, they forgot to do this
+            _extractionSum += pointValue; // Dusk Change - Imp - Xenoarch Unification - imp fix, they forgot to do this
         }
 
         if (count == 0)
@@ -172,7 +172,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
         if (arti == null)
             NoneSelectedLabel.Visible = false;
 
-        // Box Change Start - Imp - Xenoarch Unification - don't show the bias stuff if it doesn't need it
+        // Dusk Change Start - Imp - Xenoarch Unification - don't show the bias stuff if it doesn't need it
         if (arti is { Comp.Natural: true })
         {
             BiasBox.Visible = true;
@@ -191,7 +191,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             else if (ent.Comp.BiasDirection == BiasDirection.Up)
                 UpBiasButton.Pressed = true;
         }
-        // Box Change End
+        // Dusk Change End
 
         NoArtiLabel.Visible = true;
         if (!_artifactAnalyzer.TryGetAnalyzer(ent, out _))
@@ -232,7 +232,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         LockedValueLabel.SetMarkup(Loc.GetString("analysis-console-info-locked-value", ("state", lockedState)));
 
-        // Box Change Start - Imp - Xenoarch Unification - if it's active and locked it's 3. hope this helps
+        // Dusk Change Start - Imp - Xenoarch Unification - if it's active and locked it's 3. hope this helps
         if (artifact.Value.Comp.Natural)
         {
             var currentState = _xenoArtifact.IsNodeActive(artifact.Value, node.Value) ? 1 : 0;
@@ -247,7 +247,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             CurrentLabel.Visible = false;
             CurrentValueLabel.Visible = false;
         }
-        // Box Change End
+        // Dusk Change End
 
         var percent = (float) node.Value.Comp.Durability / node.Value.Comp.MaxDurability;
         var color = percent switch
@@ -261,23 +261,23 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             ("current", node.Value.Comp.Durability),
             ("max", node.Value.Comp.MaxDurability)));
 
-        // Box Change Start - Imp - Xenoarch Unification - if the artifact doesn't activate on interaction then durability isn't used. Don't show it
+        // Dusk Change Start - Imp - Xenoarch Unification - if the artifact doesn't activate on interaction then durability isn't used. Don't show it
         if (!artifact.Value.Comp.ActivateOnInteraction)
         {
             DurabilityValueLabel.Visible = false;
             DurabilityLabel.Visible = false;
         }
-        // Box Change End
+        // Dusk Change End
 
         var hasInfo = _xenoArtifact.HasUnlockedPredecessor(artifact.Value, node.Value);
 
-        // Box Change Start - Imp - Xenoarch Unification - natural artifacts' nodes should only show their information if they're unlocked or active
+        // Dusk Change Start - Imp - Xenoarch Unification - natural artifacts' nodes should only show their information if they're unlocked or active
         if (artifact.Value.Comp.Natural)
         {
             if (!node.Value.Comp.Locked || _xenoArtifact.IsNodeActive(artifact.Value, node.Value))
                 hasInfo = true;
         }
-        // Box Change End
+        // Dusk Change End
 
         EffectValueLabel.SetMarkup(Loc.GetString("analysis-console-info-effect-value",
             ("state", hasInfo),
@@ -294,7 +294,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             triggerStr.Append("- ");
             triggerStr.Append(Loc.GetString(node.Value.Comp.TriggerTip!));
 
-            // Box Change Start - Imp - Xenoarch Unification
+            // Dusk Change Start - Imp - Xenoarch Unification
 
             // foreach (var predecessor in predecessorNodes)
             // {
@@ -312,7 +312,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
                     triggerStr.Append(Loc.GetString(predecessor.Comp.TriggerTip!));
                 }
             }
-            // Box Change End
+            // Dusk Change End
 
             TriggerValueLabel.SetMarkup(Loc.GetString("analysis-console-info-triggered-value", ("triggers", triggerStr.ToString())));
         }

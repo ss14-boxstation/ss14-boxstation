@@ -72,14 +72,14 @@ public sealed partial class NodeScannerDisplay : FancyWindow
         _triggeredNodeNames.Clear();
         ArtifactState artifactState;
 
-        // Box Change Start - Imp - Xenoarch Unification - add the current node to the triggered node names
+        // Dusk Change Start - Imp - Xenoarch Unification - add the current node to the triggered node names
         if (artifactComponent.Natural)
         {
             var currentNode = artifactComponent.CurrentNode;
             var currentNodeName = (_ent.GetComponentOrNull<NameIdentifierComponent>(currentNode)?.Identifier ?? 0).ToString("D3");
             _triggeredNodeNames.Add(currentNodeName);
         }
-        // Box Change End
+        // Dusk Change End
 
         if (unlockingComponent == null)
         {

@@ -14,12 +14,12 @@ public sealed partial class XenoArtifactSystem
     private void GenerateArtifactStructure(Entity<XenoArtifactComponent> ent)
     {
         var nodeCount = ent.Comp.NodeCount.Next(RobustRandom);
-        // Box Change Start - Imp - Xenoarch Unification
+        // Dusk Change Start - Imp - Xenoarch Unification
         // var triggerPool = CreateTriggerPool(ent, nodeCount); imp edit
         var triggerPool = new Dictionary<string, float>(PrototypeManager.Index(ent.Comp.TriggerWeights).Weights); // imp edit
-        // Box Change End
+        // Dusk Change End
         // trigger pool could be smaller, then requested node count
-        // nodeCount = triggerPool.Count; // Box Change Start - Imp - Xenoarch Unification - imp edit, nuh uh
+        // nodeCount = triggerPool.Count; // Dusk Change Start - Imp - Xenoarch Unification - imp edit, nuh uh
         ResizeNodeGraph(ent, nodeCount);
         while (nodeCount > 0)
         {
@@ -71,7 +71,7 @@ public sealed partial class XenoArtifactSystem
     /// </summary>
     private void GenerateArtifactSegment(
         Entity<XenoArtifactComponent> ent,
-        Dictionary<string, float> triggerPool, // Box Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
+        Dictionary<string, float> triggerPool, // Dusk Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
         ref int nodeCount
     )
     {
@@ -142,10 +142,10 @@ public sealed partial class XenoArtifactSystem
     /// </summary>
     private List<Entity<XenoArtifactNodeComponent>> PopulateArtifactSegmentRecursive(
         Entity<XenoArtifactComponent> ent,
-        Dictionary<string, float> triggerPool, // Box Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
+        Dictionary<string, float> triggerPool, // Dusk Change - Imp - Xenoarch Unification - List<XenoArchTriggerPrototype> > Dictionary<string, float>
         ref int segmentSize,
         int iteration = 0,
-        int prevNodeCount = 0 // Box Change - Imp - Xenoarch Unification
+        int prevNodeCount = 0 // Dusk Change - Imp - Xenoarch Unification
     )
     {
         if (segmentSize == 0)
@@ -162,7 +162,7 @@ public sealed partial class XenoArtifactSystem
         if (layerMax >= layerMin)
             nodeCount = RobustRandom.Next(layerMin, layerMax + 1); // account for non-inclusive max
 
-        // Box Change Start - Imp - Xenoarch Unification
+        // Dusk Change Start - Imp - Xenoarch Unification
         if (ent.Comp.Natural && nodeCount > prevNodeCount * 2)
             nodeCount = prevNodeCount * 2;
 
@@ -182,13 +182,13 @@ public sealed partial class XenoArtifactSystem
                 !_entityWhitelist.IsWhitelistFail(PrototypeManager.Index<XenoArchTriggerPrototype>(x.Key).Whitelist,
                     ent))
             .ToList());
-        // Box Change End
+        // Dusk Change End
 
         segmentSize -= nodeCount;
         var nodes = new List<Entity<XenoArtifactNodeComponent>>();
         for (var i = 0; i < nodeCount; i++)
         {
-            // Box Change Start - Imp - Xenoarch Unification
+            // Dusk Change Start - Imp - Xenoarch Unification
             // var trigger = RobustRandom.PickAndTake(triggerPool); imp edit
             // nodes.Add(CreateNode(ent, trigger, iteration)); imp edit
 
@@ -217,7 +217,7 @@ public sealed partial class XenoArtifactSystem
                 SetCurrentNode(ent, node);
 
             nodes.Add(node);
-            // Box Change End
+            // Dusk Change End
         }
 
         var successors = PopulateArtifactSegmentRecursive(
@@ -225,7 +225,7 @@ public sealed partial class XenoArtifactSystem
             triggerPool,
             ref segmentSize,
             iteration: iteration + 1,
-            prevNodeCount: nodeCount // Box Change - Imp - Xenoarch Unification
+            prevNodeCount: nodeCount // Dusk Change - Imp - Xenoarch Unification
         );
 
         if (successors.Count == 0)
@@ -259,10 +259,10 @@ public sealed partial class XenoArtifactSystem
         var segmentMin = ent.Comp.SegmentSize.Min;
         var segmentMax = Math.Min(ent.Comp.SegmentSize.Max, Math.Max(nodeCount / 2, segmentMin));
 
-        // Box Change Start - Imp - Xenoarch Unification - let them have just one segment, if they want
+        // Dusk Change Start - Imp - Xenoarch Unification - let them have just one segment, if they want
         if (!ent.Comp.EnforceMultipleSegments)
             segmentMax = ent.Comp.SegmentSize.Max;
-        // Box Change End
+        // Dusk Change End
 
         var segmentSize = RobustRandom.Next(segmentMin, segmentMax + 1); // account for non-inclusive max
         var remainder = nodeCount - segmentSize;
