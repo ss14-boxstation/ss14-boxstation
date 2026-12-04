@@ -359,14 +359,14 @@
       - !type:XenoArchDepthCondition # imp addition
         depths: [3, 4, 5]
       # Dusk Change End
-    - id: XenoArtifactTesla # imp edit, uncommented you need to activate it NOW
+    - id: XenoArtifactTesla # Dusk Change - Imp - Xenoarch Unification - uncommented you need to activate it NOW
       weight: 1.0 # Dusk Change - Imp - Xenoarch Unification - 10.0 > 1.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [4, 5]
       # Dusk Change End
-    - id: XenoArtifactSingularity # imp edit, uncommented you need to activate it NOW
+    - id: XenoArtifactSingularity # Dusk Change - Imp - Xenoarch Unification - uncommented you need to activate it NOW
       weight: 1.0 # Dusk Change - Imp - Xenoarch Unification - 10.0 > 1.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
@@ -1664,7 +1664,7 @@
         Burn: -300
 
 - type: entity
-  id: XenoArtifactSingularity #IMP swapped the id of this and the tesla because they were incorrect??
+  id: XenoArtifactSingularity # Dusk Change - Imp - XenoArtifactTesla > XenoArtifactSingularity - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
   description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
@@ -1679,7 +1679,7 @@
         - id: Singularity
 
 - type: entity
-  id: XenoArtifactTesla #IMP swapped the id of this and the singulo because they were incorrect??
+  id: XenoArtifactTesla # Dusk Change - Imp - XenoArtifactSingularity > XenoArtifactTesla - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
   description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
