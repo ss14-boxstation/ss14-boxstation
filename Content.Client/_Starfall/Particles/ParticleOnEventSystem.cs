@@ -13,7 +13,7 @@ namespace Content.Client._Starfall.Particles;
 /// although you should put this on the projectile entity itself as an emitter ideally.
 /// All other event particle needs should use <see cref="SpawnParticleEffect"/> in <c>EntityEffectOnTrigger</c> component instead of dedicated components here.
 /// </summary>
-public sealed class ParticleOnEventSystem : EntitySystem
+public sealed partial class ParticleOnEventSystem : EntitySystem // Dusk Change: Partial
 {
     [Dependency] private readonly ParticleSystem _particles = default!;
 
@@ -29,6 +29,8 @@ public sealed class ParticleOnEventSystem : EntitySystem
         SubscribeLocalEvent<ParticleOnThrownComponent, ComponentShutdown>(OnThrownShutdown);
 
         SubscribeLocalEvent<ParticleOnGunShotProjectileComponent, AmmoShotEvent>(OnGunShotProjectile);
+
+        DuskInit(); // Dusk Change: Dusk init
     }
 
     private void OnThrown(Entity<ParticleOnThrownComponent> ent, ref ThrownEvent args)

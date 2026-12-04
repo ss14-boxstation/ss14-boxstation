@@ -66,6 +66,15 @@
   - type: StaticPrice
     price: 75
   - type: RequireProjectileTarget
+  # Start Dusk Change: Emit particles on light break
+  - type: ParticleOnLightBreak
+    effects:
+    - DuskSparksShowerCenter
+    - DuskSparksShowerCenter2
+    - DuskSparksShowerCenter3
+    - DuskSparksShowerCenter4
+    - DuskSparksShowerCenter5
+  # End Dusk Change
 
 - type: entity
   id: PoweredLightPostSmallEmpty
