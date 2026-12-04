@@ -247,7 +247,7 @@
     - state: ai
   - type: ConditionalSpawner
     prototypes:
-    - MobPossumMortyOld
+    - MobPossumMorty # Dusk Change: starcup: used to be the old one (MobPossumMortyOld)
 
 - type: entity
   parent: MarkerBase
@@ -258,6 +258,10 @@
   - type: Sprite
     layers:
     - state: green
+    # Start Dusk Change: starcup sprite
+    - state: raccoon
+      sprite: _starcup/Mobs/Pets/morticia.rsi
+    # End Dusk Change
     - state: ai
   - type: ConditionalSpawner
     prototypes:
