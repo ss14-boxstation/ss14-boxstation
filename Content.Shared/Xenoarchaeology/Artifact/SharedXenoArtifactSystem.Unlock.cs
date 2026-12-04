@@ -52,10 +52,10 @@ public abstract partial class SharedXenoArtifactSystem
         if (artiComp.Suppressed)
             return false;
 
-        // imp edit start, only the current node can be unlocked (activated)
+        // Dusk Change Start - Imp - Xenoarch Unification - only the current node can be unlocked (activated)
         if (artiComp.Natural && artiComp.CurrentNode != null)
             return artiComp.CurrentNode.Value.Equals(ent!);
-        // imp edit end
+        // Dusk Change End
 
         if (!HasUnlockedPredecessor((artifact.Value, artiComp), ent)
             // unlocked final nodes should not listen for unlocking
@@ -88,10 +88,10 @@ public abstract partial class SharedXenoArtifactSystem
             // if (activated)
             soundEffect = artifactComponent.UnlockActivationSuccessfulSound; //imp edit, move activation sounds, allow artifacts to customize sounds
 
-            //Box Change - Imp - DuoXenoarch Unification imp edit start
+            // Dusk Change Start - Imp - DuoXenoarch Unification imp edit start
             if (artifactComponent.Natural && _net.IsServer)
                 GetNewCurrentNode((ent.Owner, ent.Comp2));
-            //Box Change - Imp - DuoXenoarch Unification imp edit end
+            // Dusk Change End
         }
         else
         {
@@ -101,11 +101,11 @@ public abstract partial class SharedXenoArtifactSystem
 
         if (_net.IsServer)
         {
-            //Box Change - Imp - DuoXenoarch Unification imp edit start
+            // Dusk Change Start - Imp - DuoXenoarch Unification imp edit start
             //_popup.PopupEntity(Loc.GetString(unlockAttemptResultMsg), ent);
             if (!artifactComponent.Natural)
                 _popup.PopupEntity(Loc.GetString(unlockAttemptResultMsg), ent);
-            //Box Change - Imp - DuoXenoarch Unification imp edit end
+            // Dusk Change End
 
             _audio.PlayPvs(soundEffect, ent.Owner);
         }
@@ -138,7 +138,7 @@ public abstract partial class SharedXenoArtifactSystem
             var artifactComponent = ent.Comp2;
             var curNode = GetNode((ent, artifactComponent), nodeIndex);
 
-            //Box Change - Imp - DuoXenoarch Unification imp edit start
+            // Dusk Change Start - Imp - DuoXenoarch Unification imp edit start
             if (artifactComponent.Natural)
             {
                 if (artifactComponent.CurrentNode != null && !artifactComponent.CurrentNode.Value.Equals(curNode))
@@ -172,7 +172,7 @@ public abstract partial class SharedXenoArtifactSystem
                 node = curNode;
                 return true; // exit early
             }
-            //Box Change - Imp - DuoXenoarch Unification imp edit end
+            // Dusk Change End
 
             if (!ent.Comp1.ArtifexiumApplied)
             {

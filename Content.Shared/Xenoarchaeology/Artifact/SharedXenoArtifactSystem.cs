@@ -51,6 +51,7 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
 
     private void OnSelfActivate(Entity<XenoArtifactComponent> ent, ref ArtifactSelfActivateEvent args)
     {
+        // Dusk Change Start - Imp - Xenoarch Unification
         if (ent.Comp.Natural)
         {
             var unlocking = EnsureComp<XenoArtifactUnlockingComponent>(ent);
@@ -58,6 +59,7 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
             args.Handled = true;
         }
         else
+        // Dusk Change End
             args.Handled = TryActivateXenoArtifact(ent, ent, null, Transform(ent).Coordinates, false);
     }
 

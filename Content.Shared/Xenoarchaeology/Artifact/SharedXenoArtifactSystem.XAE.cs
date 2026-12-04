@@ -25,10 +25,10 @@ public abstract partial class SharedXenoArtifactSystem
         if (args.Handled)
             return;
 
-        // imp edit start
+        // Dusk Change Start - Imp - Xenoarch Unification
         if (!ent.Comp.ActivateOnInteraction)
             return;
-        // imp edit end
+        // Dusk Change End
 
         args.Handled = TryActivateXenoArtifact(ent, args.User, args.User, Transform(args.User).Coordinates);
     }
@@ -38,10 +38,10 @@ public abstract partial class SharedXenoArtifactSystem
         if (args.Handled || !args.CanReach)
             return;
 
-        // imp edit start
+        // Dusk Change Start - Imp - Xenoarch Unification
         if (!ent.Comp.ActivateOnInteraction)
             return;
-        // imp edit end
+        // Dusk Change End
 
         args.Handled = TryActivateXenoArtifact(ent, args.User, args.Target, args.ClickLocation);
     }
@@ -51,10 +51,10 @@ public abstract partial class SharedXenoArtifactSystem
         if (args.Handled || !args.Complex)
             return;
 
-        // imp edit start
+        // Dusk Change Start - Imp - Xenoarch Unification
         if (!ent.Comp.ActivateOnInteraction)
             return;
-        // imp edit end
+        // Dusk Change End
 
         args.Handled = TryActivateXenoArtifact(ent, args.User, args.Target, Transform(args.Target).Coordinates);
     }

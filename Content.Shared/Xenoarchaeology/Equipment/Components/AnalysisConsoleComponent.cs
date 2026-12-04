@@ -40,11 +40,13 @@ public sealed partial class AnalysisConsoleComponent : Component
     [DataField]
     public ProtoId<SourcePortPrototype> LinkingPort = "ArtifactAnalyzerSender";
 
+    // Dusk Change Start - Imp - Xenoarch Unification
     /// <summary>
     /// Imp edit. The direction the bias is going.
     /// </summary>
     [ViewVariables(VVAccess.ReadWrite), AutoNetworkedField]
     public BiasDirection BiasDirection = BiasDirection.Up;
+    // Dusk Change End
 }
 
 [Serializable, NetSerializable]
@@ -56,7 +58,7 @@ public enum ArtifactAnalyzerUiKey : byte
 [Serializable, NetSerializable]
 public sealed class AnalysisConsoleExtractButtonPressedMessage : BoundUserInterfaceMessage;
 
-// imp edit start
+// Dusk Change Start - Imp - Xenoarch Unification
 [Serializable, NetSerializable]
 public sealed class AnalysisConsoleUpBiasButtonPressedMessage : BoundUserInterfaceMessage;
 
@@ -68,4 +70,4 @@ public enum BiasDirection : byte
     Up, //Towards depth 0
     Down, //Away from depth 0
 }
-// imp edit end
+// Dusk Change End
