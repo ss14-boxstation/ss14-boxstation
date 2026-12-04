@@ -12,6 +12,7 @@ using Content.Shared.Effects;
 using Content.Shared.FixedPoint;
 using Content.Shared.Fluids;
 using Content.Shared.Fluids.Components;
+using Content.Server.Gravity; // Dusk Change: Forky clothing stains
 using Content.Shared.IdentityManagement;
 using Content.Shared.Maps;
 using Content.Shared.Popups;
@@ -43,6 +44,7 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
     [Dependency] private readonly TurfSystem _turf = default!;
     [Dependency] private readonly InventorySystem _inventory = default!; // Dusk Change: Forky clothing stains
     [Dependency] private ReagentFireSystem _fireSystem = default!; // Dusk Change: Forky reagent fires
+    [Dependency] private GravitySystem _gravity = default!; // Dusk Change: Forky clothing stains
 
 
     private EntityQuery<PuddleComponent> _puddleQuery;
@@ -74,6 +76,10 @@ public sealed partial class PuddleSystem : SharedPuddleSystem
 
         if (args.OldPosition.GetGridUid(EntityManager) != gridUid ||
             _map.CoordinatesToTile(gridUid.Value, grid, args.OldPosition) == _map.CoordinatesToTile(gridUid.Value, grid, args.NewPosition))
+            return;
+
+        // Dusk - Skip early if weightless
+        if (_gravity.IsWeightless(ent.Owner))
             return;
 
         // Funky - skip early if they don't have shoes
