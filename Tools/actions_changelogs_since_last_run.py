@@ -15,7 +15,7 @@ import requests
 import yaml
 import time
 
-DEBUG = True
+DEBUG = False
 DEBUG_CHANGELOG_FILE_OLD = Path("Resources/Changelog/Box.yml")
 GITHUB_API_URL = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 
@@ -119,7 +119,7 @@ def get_last_changelog_by_sha(
     headers = {"Accept": "application/vnd.github.raw"}
 
     resp = sess.get(
-        f"{GITHUB_API_URL}/repos/{github_repository}/contents/{CHANGELOG_FILE}",
+        f"{GITHUB_API_URL}/repos/{github_repository}/contents/Resources/Changelog/Box.yml",
         headers=headers,
         params=params,
     )
