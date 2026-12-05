@@ -47,8 +47,6 @@
     entries:
     - chemical: Cryptobiolin
       amount: 15
-    - chemical: Ethylredoxrazine
-      amount: 45
 
 - type: entity
   id: XenoArtifactInjectDrunkHigh
@@ -66,8 +64,6 @@
     - chemical: Cryptobiolin
       amount: 10
     - chemical: SpaceDrugs
-      amount: 30
-    - chemical: Ethylredoxrazine
       amount: 30
 
 # Dusk Change Start - Comments out - Might need other Imp PRs, not parity with pre-unification. Also, seems to have broken with NuBody.
@@ -207,6 +203,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 3
+    maxNodeUnlocks: 6
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -238,10 +235,10 @@
 - type: entity
   id: XenoArtifactFoamVeryDangerous
   parent: BaseXenoArtifactEffect
-  description: Creates wave of foam
+  description: Biochemical disruption
   components:
   - type: XAEFoam
-    replaceDescription: true
+    replaceDescription: false
     reagents:
     - SpaceDrugs
     # Dusk Change Start - Parity with pre-unification - We don't have these
@@ -265,10 +262,10 @@
 # - type: entity
 #   id: XenoArtifactFoamRomerol
 #   parent: BaseXenoArtifactEffect
-#   description: Creates wave of foam
+#   description: Biochemical disruption
 #   components:
 #   - type: XAEFoam
-#     replaceDescription: true
+#     replaceDescription: false
 #     reagents:
 #     - Romerol
 #     - Pilk
@@ -295,7 +292,13 @@
 #   parent: BaseXenoArtifactEffect
 #   description: Matter creation
 #   components:
-#   - type: XAEApplyComponents
+#   - type: XenoArtifactNode
+  #   maxDurability: 6
+  #   maxDurabilityCanDecreaseBy:
+  #     min: 0
+  #     max: 3
+  #   maxNodeUnlocks: 6
+  # - type: XAEApplyComponents
 #     applyIfAlreadyHave: true
 #     refreshOnReactivate: true
 #     components:
@@ -316,6 +319,12 @@
   parent: BaseXenoArtifactEffect
   description: Matter creation
   components:
+  - type: XenoArtifactNode
+    maxDurability: 6
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 3
+    maxNodeUnlocks: 6
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -374,7 +383,13 @@
 #   parent: BaseXenoArtifactEffect
 #   description: Matter creation
 #   components:
-#   - type: XAEApplyComponents
+#   - type: XenoArtifactNode
+  #   maxDurability: 2
+  #   maxDurabilityCanDecreaseBy:
+  #     min: 0
+  #     max: 2
+  #   maxNodeUnlocks: 2
+  # - type: XAEApplyComponents
 #     applyIfAlreadyHave: true
 #     refreshOnReactivate: true
 #     components:
@@ -478,3 +493,31 @@
           Bloodloss: -0.3
           Poison: -0.3
           Radiation: -0.2
+
+# Dusk Change Start - We don't have "Mindless Clones"
+# - type: entity
+#   id: XenoArtifactMindlessClone
+#   parent: BaseXenoArtifactEffect
+#   description: Matter creation
+#   components:
+#   - type: XenoArtifactNode
+#     maxDurability: 6
+#     maxDurabilityCanDecreaseBy:
+#       min: 0
+#       max: 3
+#     maxNodeUnlocks: 0
+#   - type: XAEApplyComponents
+#     applyIfAlreadyHave: true
+#     refreshOnReactivate: true
+#     components:
+#     - type: EntityTableSpawner
+#       deleteSpawnerAfterSpawn: false
+#       table: !type:GroupSelector
+#         children:
+#         - id: MobMindlessClone # ~2 in 3, passive
+#           prob: 0.61
+#         - id: MobMindlessCloneHostile # ~1 in 3, hostile
+#           prob: 0.30
+#         - id: MobMindlessCloneMindswapHostile # ~1 in 20, mindswap + hostile
+#           prob: 0.05
+# Dusk Change End

@@ -145,7 +145,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         ExtractionSumLabel.SetMarkup(Loc.GetString("analysis-console-extract-sum", ("value", _extractionSum)));
 
-        _audio.PlayGlobal(_owner.Comp.ScanFinishedSound, _owner, AudioParams.Default.WithVolume(1f));
+        _audio.PlayGlobal(_owner.Comp.ScanFinishedSound, _owner, AudioParams.Default.WithVolume(0.5f)); //Dusk Change - Imp - 1f -> 0.5f
         OnExtractButtonPressed?.Invoke();
     }
 
@@ -274,8 +274,8 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
         // Dusk Change Start - Imp - Xenoarch Unification - natural artifacts' nodes should only show their information if they're unlocked or active
         if (artifact.Value.Comp.Natural)
         {
-            if (!node.Value.Comp.Locked || _xenoArtifact.IsNodeActive(artifact.Value, node.Value))
-                hasInfo = true;
+            hasInfo = !node.Value.Comp.Locked || _xenoArtifact.IsNodeActive(artifact.Value, node.Value);
+
         }
         // Dusk Change End
 
