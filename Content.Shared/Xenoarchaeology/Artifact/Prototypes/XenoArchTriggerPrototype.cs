@@ -30,6 +30,14 @@ public sealed partial class XenoArchTriggerPrototype : IPrototype
     /// </summary>
     [DataField]
     public ComponentRegistry Components = new();
+
+    // Dusk Change Start - Imp - Xenoarch Unification
+    /// <summary>
+    /// Imp edit. The depths at which a trigger can be selected.
+    /// </summary>
+    [DataField]
+    public List<int> TargetDepths = new();
+    // Dusk Change End
 }
 
 /// <summary>

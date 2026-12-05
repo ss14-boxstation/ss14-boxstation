@@ -1,80 +1,64 @@
-# Start Dusk Change: Too many damn comments, moved to _Dusk
-#- type: entity
-#  id: RandomOldArtifactSpawner # Dusk Change - Add "Old"
-#  name: random natural artifact spawner
-#  suffix: Imp
-#  parent: MarkerBase
-#  components:
-#    - type: Sprite
-#      layers:
-#        - state: red
-#        - sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
-#          state: ano01
-#    - type: RandomSpawner
-#      prototypes: # Dusk Change - Add "Old"
-#        - SimpleOldXenoArtifact
-#        - MediumOldXenoArtifact
-#        - MediumOldXenoArtifact
-#        - MediumOldXenoArtifact
-#        - MediumOldXenoArtifact
-#        - ComplexOldXenoArtifact
-#        - ComplexOldXenoArtifact
-#        - ComplexOldXenoArtifact
-#        - SimpleOldXenoArtifactItem
-#        - MediumOldXenoArtifactItem
-#        - ComplexOldXenoArtifactItem
-#      chance: 1
+- type: entityTable
+  id: RandomReticulatedArtifactTable
+  table: !type:GroupSelector
+    children:
+    - id: ReticulatedXenoArtifactStructure
+      weight: 2
+    - id: ReticulatedXenoArtifactItem
 
-#- type: entity
-#  id: RandomOldArtifactSpawner20 # Dusk Change - Add "Old"
-#  name: random natural artifact spawner [20]
-#  parent: RandomOldArtifactSpawner # Dusk Change - Add "Old"
-#  components:
-#    - type: RandomSpawner
-#      chance: 0.2
+- type: entityTable
+  id: RandomNaturalArtifactTable
+  table: !type:GroupSelector
+    children:
+    - id: NaturalXenoArtifactStructure
+      weight: 2
+    - id: NaturalXenoArtifactItem
 
-#- type: entity
-#  id: RandomArtifactSpawner # Dusk Change - RandomOldNewArtifactSpawner > RandomArtifactSpawner - easier for Mapping
-#  name: random artifact spawner # Dusk Change - Don't need the split name. This is easier to search for and map
-#  parent: MarkerBase
-#  components:
-#    - type: Sprite
-#      layers:
-#        - state: red
-#        - sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
-#          state: ano01
-#    - type: RandomSpawner
-#      prototypes:
-#      # Dusk Change Start - Refactors this spawner for a 50/50 chance for old or new arti
-#        #- SimpleOldXenoArtifact
-#        #- MediumOldXenoArtifact
-#        #- MediumOldXenoArtifact
-#        #- MediumOldXenoArtifact
-#        #- MediumOldXenoArtifact
-#        #- ComplexOldXenoArtifact
-#        #- ComplexOldXenoArtifact
-#        #- ComplexOldXenoArtifact
-#        #- SimpleOldXenoArtifactItem
-#        #- MediumOldXenoArtifactItem
-#        #- ComplexOldXenoArtifactItem
-#        #- ComplexXAEXenoArtifact
-#        #- ComplexXAEXenoArtifact
-#        #- ComplexXAEXenoArtifact
-#        #- ComplexXAEXenoArtifact
-#        #- ComplexXAEXenoArtifact
-#        #- ComplexXAEXenoArtifact
-#        #- ComplexXAEXenoArtifactItem
-#        #- ComplexXAEXenoArtifactItem
-#        #- ComplexXAEXenoArtifactItem
-#        - RandomOldArtifactSpawner
-#        - RandomXAEArtifactSpawner
-#      chance: 1
+- type: entity
+  id: RandomReticulatedArtifactSpawner
+  name: random reticulated artifact spawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
+      state: ano01
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: RandomReticulatedArtifactTable
 
-#- type: entity
-#  id: RandomArtifactSpawner20 # Dusk Change - RandomOldNewArtifactSpawner20 > RandomArtifactSpawner20 - easier for Mapping
-#  name: random artifact spawner [20] # Dusk Change - Don't need the split name. This is easier to search for and map
-#  parent: RandomArtifactSpawner # Dusk Change - OldNewArtifact > Artifact
-#  components:
-#    - type: RandomSpawner
-#      chance: 0.2
-# End Dusk Change
+- type: entity
+  id: RandomReticulatedArtifactSpawner20
+  name: random reticulated artifact spawner [20]
+  parent: RandomReticulatedArtifactSpawner
+  components:
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: RandomReticulatedArtifactTable
+      prob: 0.2
+
+
+- type: entity
+  id: RandomNaturalArtifactSpawner
+  name: random natural artifact spawner
+  parent: MarkerBase
+  components:
+  - type: Sprite
+    layers:
+    - state: red
+    - sprite: Objects/Specific/Xenoarchaeology/xeno_artifacts.rsi
+      state: ano01
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: RandomNaturalArtifactTable
+
+- type: entity
+  id: RandomNaturalArtifactSpawner20
+  name: random natural artifact spawner [20]
+  parent: RandomNaturalArtifactSpawner
+  components:
+  - type: EntityTableSpawner
+    table: !type:NestedSelector
+      tableId: RandomNaturalArtifactTable
+      prob: 0.2
