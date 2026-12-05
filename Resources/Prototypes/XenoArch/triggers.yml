@@ -29,7 +29,7 @@
     TriggerMagnet: 1
   # Dusk Change Start - Imp - Xenoarch Unification - Imp Triggers
     #TriggerResurrection: 1 # imp addition
-    TriggerExpression: 1
+    # TriggerExpression: 1 # Dusk Change - We don't have the code to support this
     TriggerStun: 1
     TriggerDrinkCaffeine: 0.05
     TriggerDrinkClassicMartini: 0.05

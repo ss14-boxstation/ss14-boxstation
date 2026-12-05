@@ -1,3 +1,5 @@
+// Dusk Change Start - We don't have the code to support this
+/*
 using Content.Server.Chat.Systems;
 using Content.Server.Xenoarchaeology.Artifact.XAT.Components;
 using Content.Shared.Xenoarchaeology.Artifact.Components;
@@ -50,3 +52,5 @@ public sealed class XATExpressionSystem : BaseQueryUpdateXATSystem<XATExpression
         }
     }
 }
+*/
+// Dusk Change Start

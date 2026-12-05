@@ -1,3 +1,5 @@
+// Dusk Change Start - We don't have the code to support this
+/*
 namespace Content.Server.Xenoarchaeology.Artifact.XAT.Components;
 
 /// <summary>
@@ -12,3 +14,5 @@ public sealed partial class XATExpressionComponent : Component
     [DataField]
     public float Range = 6f;
 }
+*/
+// Dusk Change End
