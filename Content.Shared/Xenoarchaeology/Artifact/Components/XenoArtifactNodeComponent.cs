@@ -78,8 +78,8 @@ public sealed partial class XenoArtifactNodeComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public int NumNodeUnlocks = 0;
-    #endregion
     // Dusk Change End
+    #endregion
 
     #region Research
     /// <summary>
