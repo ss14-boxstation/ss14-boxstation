@@ -16,7 +16,7 @@ import yaml
 import time
 
 DEBUG = False
-DEBUG_CHANGELOG_FILE_OLD = Path("Resources/Changelog/Old.yml")
+DEBUG_CHANGELOG_FILE_OLD = Path("Resources/Changelog/Box.yml")
 GITHUB_API_URL = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 
 # https://discord.com/developers/docs/resources/webhook
@@ -25,7 +25,6 @@ DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 DISCORD_ROLE_ID = os.environ.get("DISCORD_ROLE_ID") # Dusk Change - Ping in Changelog
 
 CHANGELOG_FILE = "Resources/Changelog/Dusk.yml"
-CHANGELOG_FILE_OLD = "Resources/Changelog/Box.yml"
 
 TYPES_TO_EMOJI = {"Fix": "🐛", "Add": "🆕", "Remove": "❌", "Tweak": "⚒️"}
 
@@ -120,7 +119,7 @@ def get_last_changelog_by_sha(
     headers = {"Accept": "application/vnd.github.raw"}
 
     resp = sess.get(
-        f"{GITHUB_API_URL}/repos/{github_repository}/contents/{CHANGELOG_FILE_OLD}",
+        f"{GITHUB_API_URL}/repos/{github_repository}/contents/Resources/Changelog/Box.yml",
         headers=headers,
         params=params,
     )
