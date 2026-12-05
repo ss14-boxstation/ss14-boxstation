@@ -833,6 +833,12 @@ FatExtractor: null
 CrateMindShieldImplants: CrateMedical
 
 # 2026-12-02 DuskStation: Imp Duo XenoArch Unification
+# legacy artifact migration
+SimpleXenoArtifact: ComplexXenoArtifact
+MediumXenoArtifact: ComplexXenoArtifact
+SimpleXenoArtifactItem: ComplexXenoArtifactItem
+MediumXenoArtifactItem: ComplexXenoArtifactItem
+VariedXenoArtifactItem: ComplexXenoArtifactItem
 # old xenoarch revert
 RandomOldNewArtifactSpawner: RandomArtifactSpawner
 RandomOldNewArtifactSpawner20: RandomArtifactSpawner20
