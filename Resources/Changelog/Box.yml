@@ -1,5 +1,4 @@
-﻿AdminOnly: true
-Entries:
+﻿Entries:
 - author: BlueMoon059
   changes:
   - message: Randomly generated Rodentia now have names instead of generating an error
