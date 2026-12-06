@@ -1,3 +1,5 @@
+## The ones starting with "artifact" are deprecated. Only use  those starting with "xenoarch"
+
 # you shouldn't be creating new hints for every effect/trigger
 # try and reuse them so that a hint isn't a dead giveaway. -emo
 
@@ -46,7 +48,8 @@ xenoarch-trigger-tip-music = Harmonical sound vibrations
 xenoarch-trigger-tip-heat = High temperature gas
 xenoarch-trigger-tip-cold = Low temperature gas
 xenoarch-trigger-tip-no-oxygen = Oxygen-free environment
-xenoarch-trigger-tip-water = Water
+# IMP: Changed water tip from "Water" to be more fun & fit beverage triggers
+xenoarch-trigger-tip-water = Dihydrogen monoxide
 xenoarch-trigger-tip-co2 = Carbon dioxide
 xenoarch-trigger-tip-plasma = Non-solid plasma
 xenoarch-trigger-tip-tritium = Tritium

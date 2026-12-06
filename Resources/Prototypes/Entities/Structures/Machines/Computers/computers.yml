@@ -612,7 +612,7 @@
     color: "#b53ca1"
   - type: GuideHelp
     guides:
-    - AnalysisConsole
+    - AnalysisConsoleImp # Dusk Change - Imp - Xenoarch Unification - pointed to Imp's version of the guidebook
 
 - type: entity
   parent: BaseComputerAiAccess

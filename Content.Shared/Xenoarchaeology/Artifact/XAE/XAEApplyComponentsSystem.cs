@@ -21,6 +21,16 @@ public sealed class XAEApplyComponentsSystem : BaseXAESystem<XAEApplyComponentsC
         foreach (var registry in ent.Comp.Components)
         {
             var componentType = registry.Value.Component.GetType();
+
+            // Dusk Change Start - Imp - Xenoarch Unification
+            //#IMP remove component when a natural artifact node is no longer current and EffectActiveOnlyWhileNodeIsCurrent = true on nodecomp
+            if (args.Deactivate && HasComp(artifact, componentType))
+            {
+                RemComp(artifact, componentType);
+                continue;
+            }
+            // Dusk Change End
+
             if (!ent.Comp.ApplyIfAlreadyHave && HasComp(artifact, componentType))
             {
                 continue;

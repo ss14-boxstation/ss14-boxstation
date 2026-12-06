@@ -23,13 +23,8 @@ public sealed class XATDamageThresholdReachedSystem : BaseXATSystem<XATDamageThr
 
     private void OnDamageChanged(Entity<XenoArtifactComponent> artifact, Entity<XATDamageThresholdReachedComponent, XenoArtifactNodeComponent> node, ref DamageChangedEvent args)
     {
-        if (!args.DamageIncreased || args.DamageDelta == null) // Dusk Change - #IMP moved args.Origin == artifact.Owner to own check to allow radiation to pass through - Dup XenoArch
+        if (!args.DamageIncreased || args.DamageDelta == null || args.Origin == artifact.Owner)
             return;
-
-        // Dusk Change Start
-        if (args.Origin == artifact.Owner && !args.DamageDelta.DamageDict.ContainsKey("Radiation")) //#IMP moved args.Origin == artifact.Owner to own check to allow radiation to pass through
-            return;
-        // Dusk Change End
 
         var damageTriggerComponent = node.Comp1;
         if (Timing.IsFirstTimePredicted)
