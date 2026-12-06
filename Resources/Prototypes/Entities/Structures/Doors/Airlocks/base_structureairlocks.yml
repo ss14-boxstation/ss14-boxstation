@@ -183,6 +183,14 @@
     - Airlocks
     - WirePanels
     - Networking
+  # Start Dusk Change: Machine hit sparks
+  - type: ParticleOnHit
+    effect: DuskSparks
+    minDamage: 4
+    chance: 75
+    sound:
+      collection: sparks
+  # End Dusk Change
   placement:
     mode: SnapgridCenter
 

@@ -1,0 +1,154 @@
+# Spark showers for broken lights  
+
+- type: particleEffect
+  parent: DuskSparks
+  id: DuskSparksShower
+  particleSize: 1.5
+  rotateWithEmitter: true
+  lifetime: 0.2
+  lifetimeVariance: 0
+  spawnOffset: 0, 0.35
+  spreadAngle: 45
+  emitAngle: 180
+  gravity: 0
+  duration: 1
+  maxCount: 10
+  burst: false
+  bursts:
+    - time: 0.0
+      count: 10
+    - time: 0.5
+      count: 7
+    - time: 0.6
+      count: 5
+    - time: 0.75
+      count: 2
+  emissionOverTime: 
+    - time: 0
+      value: 0
+    - time: 1
+      value: 0
+  shape:
+    type: CircleFill
+    radius: 0.1
+
+# Different timings for variations, chosen at random    
+
+- type: particleEffect
+  parent: DuskSparksShower
+  id: DuskSparksShower2
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.6
+      count: 7
+    - time: 0.7
+      count: 5
+    - time: 0.85
+      count: 2
+      
+- type: particleEffect
+  parent: DuskSparksShower
+  id: DuskSparksShower3
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.65
+      count: 7
+    - time: 0.75
+      count: 5
+    - time: 0.9
+      count: 2
+      
+- type: particleEffect
+  parent: DuskSparksShower
+  id: DuskSparksShower4
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.4
+      count: 7
+    - time: 0.5
+      count: 5
+    - time: 0.85
+      count: 2
+      
+- type: particleEffect
+  parent: DuskSparksShower
+  id: DuskSparksShower5
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.6
+      count: 7
+    - time: 0.7
+      count: 5
+    - time: 0.95
+      count: 2
+
+# Centered, upward-moving particles for floor lights
+
+- type: particleEffect
+  parent: DuskSparksShower
+  id: DuskSparksShowerCenter
+  rotateWithEmitter: false
+  gravity: 2
+  spawnOffset: 0, 0
+  spreadAngle: 45
+  emitAngle: 0
+  shape:
+    type: CircleFill
+    radius: 0.05
+  
+  
+- type: particleEffect
+  parent: DuskSparksShowerCenter
+  id: DuskSparksShowerCenter2
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.6
+      count: 7
+    - time: 0.7
+      count: 5
+    - time: 0.85
+      count: 2
+      
+- type: particleEffect
+  parent: DuskSparksShowerCenter
+  id: DuskSparksShowerCenter3
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.65
+      count: 7
+    - time: 0.75
+      count: 5
+    - time: 0.9
+      count: 2
+      
+- type: particleEffect
+  parent: DuskSparksShowerCenter
+  id: DuskSparksShowerCenter4
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.4
+      count: 7
+    - time: 0.5
+      count: 5
+    - time: 0.85
+      count: 2
+      
+- type: particleEffect
+  parent: DuskSparksShowerCenter
+  id: DuskSparksShowerCenter5
+  bursts:
+    - time: 0
+      count: 10
+    - time: 0.6
+      count: 7
+    - time: 0.7
+      count: 5
+    - time: 0.95
+      count: 2
