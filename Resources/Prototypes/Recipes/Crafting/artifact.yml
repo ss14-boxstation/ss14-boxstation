@@ -1,6 +1,6 @@
 ﻿- type: construction
-  id: XAEArtifact # Dusk Change - IMP - Duo XenoArch
-  graph: XAEArtifact # Dusk Change - Imp Duo XenoArch
+  id: Artifact
+  graph: Artifact
   startNode: start
   targetNode: done
   category: construction-category-misc

@@ -605,11 +605,11 @@ MailParentsNeedMoneySpam: MailSpamLetter
 
 # 2025-04-15
 # Dusk Change Start - XenoArtifact > XAE Xenoartifact - Duo XenoArch
-SimpleXenoArtifact: ComplexXAEXenoArtifact
-MediumXenoArtifact: ComplexXAEXenoArtifact
-SimpleXenoArtifactItem: ComplexXAEXenoArtifactItem
-MediumXenoArtifactItem: ComplexXAEXenoArtifactItem
-VariedXenoArtifactItem: ComplexXAEXenoArtifactItem
+# SimpleXenoArtifact: ComplexXAEXenoArtifact
+# MediumXenoArtifact: ComplexXAEXenoArtifact
+# SimpleXenoArtifactItem: ComplexXAEXenoArtifactItem
+# MediumXenoArtifactItem: ComplexXAEXenoArtifactItem
+# VariedXenoArtifactItem: ComplexXAEXenoArtifactItem
 # Dusk Change End
 
 # 2025-04-19
@@ -829,5 +829,21 @@ PosterHarmonyMoney: RandomPosterLegit
 FatExtractorMachineCircuitboard: null
 FatExtractor: null
 
-# 2026-11-30 Box Station: Kill Mindshields
+# 2026-11-30 DuskStation: Kill Mindshields
 CrateMindShieldImplants: CrateMedical
+
+# 2026-12-02 DuskStation: Imp Duo XenoArch Unification
+# legacy artifact migration
+SimpleXenoArtifact: ComplexXenoArtifact
+MediumXenoArtifact: ComplexXenoArtifact
+SimpleXenoArtifactItem: ComplexXenoArtifactItem
+MediumXenoArtifactItem: ComplexXenoArtifactItem
+VariedXenoArtifactItem: ComplexXenoArtifactItem
+# old xenoarch revert
+RandomOldNewArtifactSpawner: RandomArtifactSpawner
+RandomOldNewArtifactSpawner20: RandomArtifactSpawner20
+# xenoarch unification
+ComplexXenoArtifact: ReticulatedXenoArtifactStructure
+ComplexXenoArtifactItem: ReticulatedXenoArtifactItem
+RandomXAEArtifactSpawner: RandomArtifactSpawner
+RandomXAEArtifactSpawner20: RandomArtifactSpawner20

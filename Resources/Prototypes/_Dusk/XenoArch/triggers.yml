@@ -1,0 +1,21 @@
+# Adds some of the custom Harmony & Dusk drinks to compensate for the removed drink triggers
+
+# Uplink
+- type: xenoArchTrigger
+  id: TriggerDrinkThirstTrap
+  tip: artifact-trigger-hint-drink-uplink
+  targetDepths: [ 2, 3, 4 ]
+  components:
+  - type: XATReactive
+    reagents:
+    - Uplink
+
+# Thirst Trap - Tricky
+- type: xenoArchTrigger
+  id: TriggerDrinkUplink
+  tip: artifact-trigger-hint-drink-thirst-trap
+  targetDepths: [ 3, 4, 5 ]
+  components:
+  - type: XATReactive
+    reagents:
+    - ThirstTrap

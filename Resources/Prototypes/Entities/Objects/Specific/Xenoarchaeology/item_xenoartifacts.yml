@@ -1,10 +1,7 @@
 ﻿- type: entity
-  # Dusk Change Start - Imp Duo XenoArch
-  parent: [BaseItem, BaseXAEXenoArtifact] # XenoArtifact > XAEXenoartifact
-  id: BaseXAEXenoArtifactItem # XenoArtifact > XAEXenoartifact
-  name: reticulated artifact #IMP reticulated
-  suffix: Imp
-  # Dusk Change End
+  parent: [BaseItem, BaseXenoArtifact]
+  id: BaseXenoArtifactItem
+  name: artifact
   description: A strange artifact from time unknown. Looks like a good time. Fits in hand perfectly.
   abstract: true
   noSpawn: true
@@ -53,7 +50,7 @@
     sprite: Objects/Specific/Xenoarchaeology/item_artifacts.rsi
     heldPrefix: ano01
   - type: Construction
-    graph: XAEArtifact # Dusk Change - Artifact > XAEArtifact
+    graph: Artifact
     node: done
   - type: XenoArtifact
     effectsTable: !type:GroupSelector
@@ -66,11 +63,9 @@
         weight: 2
 
 - type: entity
-  # Dusk Change Start - Imp Duo XenoArch
-  parent: BaseXAEXenoArtifactItem # XenoArtifact > XAEXenoartifact
-  id: ComplexXAEXenoArtifactItem # XenoArtifact > XAEXenoartifact
-  suffix: Hand-Sized, Imp # Add Imp Suffix
-  # Dusk Change End
+  parent: BaseXenoArtifactItem
+  id: ComplexXenoArtifactItem
+  suffix: Hand-Sized
   components:
   - type: XenoArtifact
     nodeCount:
