@@ -402,7 +402,7 @@
         # - id: BookTEGtorial
         - id: BookTemple
         # - id: BookTenebraeConspiracy
-        - id: BookTreatise
+        # - id: BookTreatise
         - id: BookTruth
         - id: BookWatched
         - id: BookWorld
