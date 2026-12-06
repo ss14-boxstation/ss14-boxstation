@@ -34,7 +34,7 @@
     TriggerDrinkClassicMartini: 0.05
     TriggerDrinkBudgetInsuls: 0.05
     TriggerDrinkManlyDorf: 0.05
-    TriggerDrinkCottonBool: 0.05
+    # TriggerDrinkCottonBool: 0.05
     TriggerDrinkIceCream: 0.05
     TriggerDrinkLemonade: 0.05
     TriggerDrinkThavenBad: 0.05
@@ -149,7 +149,7 @@
     - Rewriter
     - SoyLatte
     - EspressoMartini
-    - PumpkinSpiceLatte
+    # - PumpkinSpiceLatte
 
 - type: xenoArchTrigger
   id: TriggerDrinkClassicMartini
@@ -178,14 +178,14 @@
     reagents:
     - ManlyDorf
 
-- type: xenoArchTrigger
-  id: TriggerDrinkCottonBool
-  tip: xenoarch-trigger-hint-drink-cotton-bool
-  targetDepths: [ 2, 3, 4 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - CottonBool
+# - type: xenoArchTrigger
+#   id: TriggerDrinkCottonBool
+#   tip: xenoarch-trigger-hint-drink-cotton-bool
+#   targetDepths: [ 2, 3, 4 ]
+#   components:
+#   - type: XATReactive
+#     reagents:
+#     - CottonBool
 
 - type: xenoArchTrigger
   id: TriggerDrinkIceCream
