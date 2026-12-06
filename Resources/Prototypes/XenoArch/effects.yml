@@ -529,22 +529,22 @@
     #   conditions:
     #   - !type:XenoArchDepthCondition # imp addition
     #     depths: [ 3, 4, 5 ]
-    - id: XenoArtifactAnimateSingle
-      weight: 7.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 2, 3, 4, 5 ]
-    - id: XenoArtifactAnimateTriple
-      weight: 6.0 # imp edit
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [ 4, 5 ]
+    # - id: XenoArtifactAnimateSingle
+    #   weight: 7.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 2, 3, 4, 5 ]
+    # - id: XenoArtifactAnimateTriple
+    #   weight: 6.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 4, 5 ]
+    # Dusk Change End
     - id: XenoArtifactCashSpawnMajor
       weight: 3.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 3, 4, 5]
-    # Dusk Change End
 # Dusk Change End
 
 - type: entityTable

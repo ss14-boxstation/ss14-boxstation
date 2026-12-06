@@ -1,3 +1,5 @@
+// Dusk Change Start - We don't have "RevenantAnimatedSystem"
+/*
 using Content.Server.Revenant.EntitySystems;
 using Content.Shared.Item;
 using System.Linq;
@@ -47,3 +49,5 @@ public sealed class XAEAnimateSystem : BaseXAESystem<XAEAnimateComponent>
         }
     }
 }
+*/
+// Dusk Change End

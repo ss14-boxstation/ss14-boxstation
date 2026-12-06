@@ -1,3 +1,5 @@
+// Dusk Change Start - We don't have "RevenantAnimatedSystem"
+/*
 namespace Content.Server.Xenoarchaeology.Artifact.XAE.Components;
 
 /// <summary>
@@ -24,3 +26,5 @@ public sealed partial class XAEAnimateComponent : Component
     [DataField("count"), ViewVariables(VVAccess.ReadWrite)]
     public int Count = 1;
 }
+*/
+// Dusk Change End
