@@ -2798,7 +2798,7 @@
   - message: BoxStation has been renamed to DuskStation!
     type: Tweak
   id: 297
-  time: '2026-12-03T07:26:00.0000000+00:00'
+  time: '2026-12-03T07:26:24.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/446
 - author: Dizzy-Eevee, AraiMaia
   changes:
@@ -2806,30 +2806,22 @@
       dirty shoes from flying over a puddle.
     type: Fix
   id: 298
-  time: '2026-12-04T23:26:00.0000000+00:00'
+  time: '2026-12-04T23:26:17.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/450
 - author: Dizzy-Eevee
   changes:
   - message: The festive spirit has arrived at all NanoTrasen stations!
     type: Add
   id: 299
-  time: '2026-12-04T23:31:00.0000000+00:00'
+  time: '2026-12-04T23:31:41.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/449
-- author: Dizzy-Eevee, AraiMaia
+- author: Dizzy-Eevee, Psymbiote
   changes:
-  - message: Players in zero gravity (including flying harpies) will no longer get
-      dirty shoes from flying over a puddle.
-    type: Fix
-  id: 300
-  time: '2026-12-04T23:26:17.0000000+00:00'
-  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/450
-- author: CollectionOfBones128, Dizzy-Eevee
-  changes:
-  - message: BoxStation has been renamed to DuskStation!
+  - message: Morty and Morticia have been given new sprites.
     type: Tweak
-  id: 301
-  time: '2026-12-03T07:26:24.0000000+00:00'
-  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/446
+  id: 300
+  time: '2026-12-07T16:58:00.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/443
 - author: Dizzy-Eevee
   changes:
   - message: Mobs will no longer turn to ash immediately upon reaching 1500 heat damage.
@@ -2846,14 +2838,7 @@
     type: Tweak
   - message: Vox will no longer turn into fried chicken instead of ash.
     type: Remove
-  id: 302
+  id: 301
   time: '2026-12-07T17:16:33.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/461
-- author: Dizzy-Eevee
-  changes:
-  - message: The festive spirit has arrived at all NanoTrasen stations!
-    type: Add
-  id: 303
-  time: '2026-12-04T23:31:41.0000000+00:00'
-  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/449
 Order: -1
