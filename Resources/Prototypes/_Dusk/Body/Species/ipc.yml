@@ -259,22 +259,23 @@
         behaviors:
         - !type:GibBehavior { }
       # makes IPCs able to have ashing like behavior
-      - trigger:
-          !type:DamageTypeTrigger
-          damageType: Heat
-          damage: 2000 # Metal is normally harder to melt than a person, so "ashing" threshold is higher
-        behaviors:
-        - !type:SpawnEntitiesBehavior
-          spawnInContainer: true
-          spawn:
-            MoltenIPCScrap:
-              min: 1
-              max: 1
-        - !type:BurnBodyBehavior
-          popupMessage: bodyburn-ipc-text-others
-        - !type:PlaySoundBehavior
-          sound:
-            collection: MeatLaserImpact # Either this sound doesn't appear, or it already works good enough
+      # Disabled in favor of ashing rework; kept for the sake of other forks.
+      #- trigger:
+      #    !type:DamageTypeTrigger
+      #    damageType: Heat
+      #    damage: 2000 # Metal is normally harder to melt than a person, so "ashing" threshold is higher
+      #  behaviors:
+      #  - !type:SpawnEntitiesBehavior
+      #    spawnInContainer: true
+      #    spawn:
+      #      MoltenIPCScrap:
+      #        min: 1
+      #        max: 1
+      #  - !type:BurnBodyBehavior
+      #    popupMessage: bodyburn-ipc-text-others
+      #  - !type:PlaySoundBehavior
+      #    sound:
+      #      collection: MeatLaserImpact # Either this sound doesn't appear, or it already works good enough
   - type: PowerCellSlot
     cellSlotId: cell_slot
     fitsInCharger: true
@@ -312,6 +313,20 @@
   - type: GuideHelp
     guides:
       - IPC
+  - type: Ashable
+    damageThreshold: 2000
+    behaviors:
+    - !type:SpawnEntitiesBehavior
+      spawnInContainer: true
+      spawn:
+        MoltenIPCScrap:
+          min: 1
+          max: 1
+    - !type:BurnBodyBehavior
+      popupMessage: bodyburn-ipc-text-others
+    - !type:PlaySoundBehavior
+      sound:
+        collection: MeatLaserImpact
 
 - type: entity
   parent: OrganBase

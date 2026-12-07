@@ -63,5 +63,5 @@ public sealed class ReagentFireCVars
     /// Fire stacks a standing mob is topped up to per point of effective puddle flammability
     /// </summary>
     public static readonly CVarDef<float> PuddleFireStackMultiplier =
-        CVarDef.Create("funkystation.reagent_fire.puddle_stack_multiplier", 3.0f, CVar.SERVERONLY);
+        CVarDef.Create("funkystation.reagent_fire.puddle_stack_multiplier", 2.0f, CVar.SERVERONLY); // Dusk Change: 3 -> 2
 }
