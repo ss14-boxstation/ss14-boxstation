@@ -443,7 +443,7 @@ namespace Content.Server._Funkystation.ReagentFires.Systems
                 if (tileMix != null)
                 {
                     // use effectiveFlammability for heat output
-                    var maxTemp = Atmospherics.T0C + 100f * MathF.Pow(effectiveFlammability, 1.5f);
+                    var maxTemp = Atmospherics.T0C + 80f * MathF.Pow(effectiveFlammability, 1.5f); // Dusk Change: 100f -> 80f, maxes out at 1167.6k to prevent reagent fires from raising atmos to ashing levels.
                     if (tileMix.Temperature < maxTemp)
                     {
                         var heatRate = 10f * effectiveFlammability;
