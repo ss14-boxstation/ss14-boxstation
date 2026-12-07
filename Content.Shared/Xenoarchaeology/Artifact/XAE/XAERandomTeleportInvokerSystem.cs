@@ -17,8 +17,7 @@ public sealed class XAERandomTeleportInvokerSystem : BaseXAESystem<XAERandomTele
     [Dependency] private readonly SharedJointSystem _jointSystem = default!;
 
     /// <inheritdoc />
-    protected override void OnActivated(Entity<XAERandomTeleportInvokerComponent> ent,
-        ref XenoArtifactNodeActivatedEvent args)
+    protected override void OnActivated(Entity<XAERandomTeleportInvokerComponent> ent, ref XenoArtifactNodeActivatedEvent args)
     {
         if (!_timing.IsFirstTimePredicted)
             return;
@@ -26,10 +25,7 @@ public sealed class XAERandomTeleportInvokerSystem : BaseXAESystem<XAERandomTele
         var component = ent.Comp;
 
         var xform = Transform(args.Artifact);
-        _popup.PopupPredictedCoordinates(Loc.GetString("blink-artifact-popup"),
-            xform.Coordinates,
-            args.User,
-            PopupType.Medium);
+        _popup.PopupPredictedCoordinates(Loc.GetString("blink-artifact-popup"), xform.Coordinates, args.User, PopupType.Medium);
 
         var offsetTo = _random.NextVector2(component.MinRange, component.MaxRange);
 

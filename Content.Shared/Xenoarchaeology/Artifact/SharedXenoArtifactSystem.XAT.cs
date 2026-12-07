@@ -70,9 +70,29 @@ public abstract partial class SharedXenoArtifactSystem
             unlockingComp.EndTime = _timing.CurTime + ent.Comp.UnlockStateDuration;
             Log.Debug($"{ToPrettyString(ent)} entered unlocking state");
 
-            if (_net.IsServer && !ent.Comp.Natural) // Dusk Change Start - Imp - Xenoarch Unification - Check for Natural component
+            if (_net.IsServer &&
+                !ent.Comp.Natural) // Dusk Change Start - Imp - Xenoarch Unification - Check for Natural component
                 _popup.PopupEntity(Loc.GetString("artifact-unlock-state-begin"), ent);
             Dirty(ent);
+        // Dusk Change Start - Imp - Xenoarch Unification
+        // }
+        // else if (node != null)
+        // {
+        //     var index = GetIndex(ent, node.Value);
+
+        //     var predecessorNodeIndices = GetPredecessorNodes((ent, ent), index);
+        //     var successorNodeIndices = GetSuccessorNodes((ent, ent), index);
+        //     if (unlockingComp.TriggeredNodeIndexes.Count == 0
+        //         || unlockingComp.TriggeredNodeIndexes.All(x =>
+        //             predecessorNodeIndices.Contains(x) || successorNodeIndices.Contains(x)
+        //         )
+        //        )
+        //         // we add time on each new trigger, if it is not going to fail us
+        //         unlockingComp.EndTime += ent.Comp.UnlockStateIncrementPerNode;
+        // }
+
+        // if (node != null && unlockingComp.TriggeredNodeIndexes.Add(GetIndex(ent, node.Value)))
+        // {
             //IMP: Begin imp edit - I'm upstreaming this change so if it's just the //IMP that gets removed in upmerge then feel free to let 'em go
             if (node != null && unlockingComp.TriggeredNodeIndexes.Add(GetIndex(ent, node.Value)))
             {
@@ -108,6 +128,7 @@ public abstract partial class SharedXenoArtifactSystem
                     }
                 }
             }// IMP: End Imp Edit
+            // Dusk Change End
             Dirty(ent, unlockingComp);
         }
     }
