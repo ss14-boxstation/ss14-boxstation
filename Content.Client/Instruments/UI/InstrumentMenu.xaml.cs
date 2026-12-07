@@ -201,9 +201,10 @@ namespace Content.Client.Instruments.UI
             if (localEntity == Entity)
                 return true;
 
-            // IMP: allow ghost playing
+            // Dusk Change Start - Imp - Field to allow ghost playing - XenoArch Piano Mimic
             if (instrument.AllowSpectatorPlaying)
                 return true;
+            // Dusk Change End
 
             var container = _entManager.System<SharedContainerSystem>();
             // If we're a handheld instrument, we might be in a container. Get it just in case.

@@ -28,9 +28,10 @@ public abstract partial class SharedInstrumentComponent : Component
     [DataField("respectMidiLimits"), ViewVariables(VVAccess.ReadWrite)]
     public bool RespectMidiLimits { get; set; } = true;
 
-    // imp ghosts :)
+    // Dusk Change Start - Imp - Field to allow ghost playing - XenoArch Piano Mimic
     [DataField("allowSpectatorPlaying"), ViewVariables(VVAccess.ReadWrite)]
     public bool AllowSpectatorPlaying { get; set; } = false;
+    // Dusk Change End
 
     [ViewVariables(VVAccess.ReadWrite)]
     public EntityUid? Master { get; set; } = null;
@@ -66,7 +67,7 @@ public sealed class InstrumentComponentState : ComponentState
 
     public bool RespectMidiLimits;
 
-    public bool AllowSpectatorPlaying; //imp
+    public bool AllowSpectatorPlaying; // Dusk Change - Imp - Field to allow ghost playing - XenoArch Piano Mimic
 
     public NetEntity? Master;
 

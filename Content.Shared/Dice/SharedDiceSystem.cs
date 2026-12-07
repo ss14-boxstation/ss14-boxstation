@@ -78,10 +78,10 @@ public abstract class SharedDiceSystem : EntitySystem
         var roll = rand.Next(1, entity.Comp.Sides + 1);
         SetCurrentSide(entity, roll);
 
-        //imp start
+        // Dusk Change Start - Imp - Nat20 Xenoarch Trigger
         var ev = new DiceRolledEvent(entity.Comp.Sides, roll, entity);
         RaiseLocalEvent(ref ev);
-        //imp end
+        // Dusk Change End
 
         var popupString = Loc.GetString("dice-component-on-roll-land",
             ("die", entity),
@@ -91,8 +91,10 @@ public abstract class SharedDiceSystem : EntitySystem
     }
 }
 
+// Dusk Change Start - Imp - Nat20 Xenoarch Trigger
 /// <summary>
 /// IMP: Event raised on dice roll
 /// </summary>
 [ByRefEvent]
 public record struct DiceRolledEvent(int Sides, int Roll, Entity<DiceComponent> Dice);
+// Dusk Change End

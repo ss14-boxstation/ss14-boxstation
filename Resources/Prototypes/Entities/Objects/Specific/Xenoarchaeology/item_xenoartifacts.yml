@@ -57,10 +57,10 @@
       children:
       - !type:NestedSelector
         tableId: XenoArtifactEffectsDefaultTable
-        weight: 760
+        weight: 760 # Dusk Change - Imp - Xenoarch Unification - 54 > 760
       - !type:NestedSelector
         tableId: XenoArtifactEffectsHandheldOnlyTable
-        weight: 20
+        weight: 20 # Dusk Change - Imp - Xenoarch Unification - 2 > 20
   # Dusk Change Start - Comment Out
   # - type: StealTarget #imp
   #   stealGroup: ArtifactFragment

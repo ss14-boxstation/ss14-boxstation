@@ -17,10 +17,12 @@
       - id: ContrabassInstrument
       - id: MinimoogInstrument
       - id: TomDrumsInstrument
-      - id: ThereminInstrument
-      - id: DrumKitInstrument
-      - id: HammondOrganInstrument
-      - id: DulcimerInstrument
+    # Dusk Change Start - Comment out - We do not have these
+      # - id: ThereminInstrument
+      # - id: DrumKitInstrument
+      # - id: HammondOrganInstrument
+      # - id: DulcimerInstrument
+    # Dusk Change End
     - !type:GroupSelector
       weight: 1
       children:
