@@ -85,6 +85,15 @@
           collection: GlassBreak
   - type: PlacementReplacement
     key: lights
+  # Start Dusk Change: Emit particles on light break
+  - type: ParticleOnLightBreak
+    effects:
+    - DuskSparksShower
+    - DuskSparksShower2
+    - DuskSparksShower3
+    - DuskSparksShower4
+    - DuskSparksShower5
+  # End Dusk Change
   placement:
     mode: SnapgridCenter
     snap:
