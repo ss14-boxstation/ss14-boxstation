@@ -98,7 +98,7 @@ public sealed partial class ResearchSystem
         if (!Resolve(uid, ref component, false))
             return;
 
-        Dirty(uid, component); //IMP
+        Dirty(uid, component); // Dusk Change - Imp - Xenoarch Unification
 
         TryGetClientServer(uid, out _, out var serverComponent, component);
 

@@ -205,7 +205,7 @@
     - UnstableMutagen
     - Phalanximine
     # - GrayBlood # Dusk Change - Imp Blood
-    # TODO: legendary microwave trigger
+  # TODO: legendary microwave trigger
   - type: XATMicrowave # Dusk Change - Imp - Add Microwave Trigger
   targetDepths: [ 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
@@ -276,7 +276,6 @@
     requiredTool: Screwing
   - type: XATExaminableText
     examineText: xenoarch-trigger-examine-screwing
-
   - type: XATReactive # Dusk Change - Imp - Add Screwdriver the drink to Screwdriver the tool node
     reagents:
     - ScrewdriverCocktail

@@ -89,6 +89,6 @@ public sealed partial class EdibleComponent : Component
     /// <summary>
     /// Verb, icon, and sound data for our edible.
     /// </summary>
-    [DataField, AutoNetworkedField] //#IMP Added autonetworkedfield to fix clientside 'food' verb
+    [DataField, AutoNetworkedField] // Dusk Change - Imp - Xenoarch Unification - Added autonetworkedfield to fix clientside 'food' verb
     public ProtoId<EdiblePrototype> Edible = IngestionSystem.Food;
 }
