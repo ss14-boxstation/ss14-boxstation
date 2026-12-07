@@ -66,8 +66,9 @@
       # Start Dusk Change: Ashing rework
       - !type:ModifyStatusEffect
         effectProto: StatusEffectAshable
-        type: Update
-        time: 1
+        scaling: false
+        type: Set
+        time: 10
         delay: 2
       # End Box Change
   metabolisms:
@@ -84,7 +85,8 @@
       # Start Dusk Change: Ashing rework
       - !type:ModifyStatusEffect
         effectProto: StatusEffectAshable
-        type: Update
+        scaling: false
+        type: Set
         time: 10
         delay: 2
       # End Box Change
@@ -119,7 +121,8 @@
       # Start Dusk Change: Ashing rework
       - !type:ModifyStatusEffect
         effectProto: StatusEffectAshable
-        type: Update
+        scaling: false
+        type: Set
         time: 10
         delay: 2
       # End Box Change
@@ -133,8 +136,9 @@
       # Start Dusk Change: Ashing rework
       - !type:ModifyStatusEffect
         effectProto: StatusEffectAshable
-        type: Update
-        time: 1
+        scaling: false
+        type: Set
+        time: 10
         delay: 2
       # End Box Change
 
@@ -170,7 +174,8 @@
       # Start Dusk Change: Ashing rework
       - !type:ModifyStatusEffect
         effectProto: StatusEffectAshable
-        type: Update
+        scaling: false
+        type: Set
         time: 10
         delay: 2
       # End Box Change
@@ -192,8 +197,9 @@
       # Start Dusk Change: Ashing rework
       - !type:ModifyStatusEffect
         effectProto: StatusEffectAshable
-        type: Update
-        time: 1
+        scaling: false
+        type: Set
+        time: 10
         delay: 2
       # End Box Change
 
