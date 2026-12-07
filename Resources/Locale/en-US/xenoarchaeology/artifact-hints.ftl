@@ -48,7 +48,7 @@ xenoarch-trigger-tip-music = Harmonical sound vibrations
 xenoarch-trigger-tip-heat = High temperature gas
 xenoarch-trigger-tip-cold = Low temperature gas
 xenoarch-trigger-tip-no-oxygen = Oxygen-free environment
-# IMP: Changed water tip from "Water" to be more fun & fit beverage triggers
+# Dusk Change - IMP: Changed water tip from "Water" to be more fun & fit beverage triggers
 xenoarch-trigger-tip-water = Dihydrogen monoxide
 xenoarch-trigger-tip-co2 = Carbon dioxide
 xenoarch-trigger-tip-plasma = Non-solid plasma

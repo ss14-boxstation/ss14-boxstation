@@ -34,11 +34,13 @@ public sealed partial class AnalysisConsoleComponent : Component
         }
     };
 
+    // Dusk Change Start - Imp - Xenoarch
     /// <summary>
     /// IMP: Sound to play when trying failing to extract due to research server missing power.
     /// </summary>
     [DataField]
     public SoundSpecifier? ExtractionFailedSound = new SoundPathSpecifier("/Audio/Machines/custom_deny.ogg");
+    // Dusk Change End
 
     /// <summary>
     /// The machine linking port for linking the console with the analyzer.
