@@ -70,8 +70,7 @@ public abstract partial class SharedXenoArtifactSystem
             unlockingComp.EndTime = _timing.CurTime + ent.Comp.UnlockStateDuration;
             Log.Debug($"{ToPrettyString(ent)} entered unlocking state");
 
-            if (_net.IsServer &&
-                !ent.Comp.Natural) // Dusk Change Start - Imp - Xenoarch Unification - Check for Natural component
+            if (_net.IsServer && !ent.Comp.Natural) // Dusk Change Start - Imp - Xenoarch Unification - Check for Natural component
                 _popup.PopupEntity(Loc.GetString("artifact-unlock-state-begin"), ent);
             Dirty(ent);
         // Dusk Change Start - Imp - Xenoarch Unification
