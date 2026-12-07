@@ -2815,6 +2815,13 @@
   id: 299
   time: '2026-12-04T23:31:41.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/449
+- author: Dizzy-Eevee, Psymbiote
+  changes:
+  - message: Morty and Morticia have been given new sprites.
+    type: Tweak
+  id: 300
+  time: '2026-12-07T16:58:00.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/443
 - author: Dizzy-Eevee
   changes:
   - message: Mobs will no longer turn to ash immediately upon reaching 1500 heat damage.
@@ -2831,7 +2838,7 @@
     type: Tweak
   - message: Vox will no longer turn into fried chicken instead of ash.
     type: Remove
-  id: 300
+  id: 301
   time: '2026-12-07T17:16:33.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/461
 Order: -1
