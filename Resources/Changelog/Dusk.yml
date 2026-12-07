@@ -1,4 +1,4 @@
-﻿Order: 0
+﻿Order: -1
 Entries:
 - author: BlueMoon059
   changes:
@@ -2794,3 +2794,25 @@ Entries:
   id: 296
   time: '2026-12-02T02:41:06.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/441
+- author: CollectionOfBones128, Dizzy-Eevee
+  changes:
+  - message: BoxStation has been renamed to DuskStation!
+    type: Tweak
+  id: 297
+  time: '2026-12-03T07:26:00.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/446
+- author: Dizzy-Eevee, AraiMaia
+  changes:
+  - message: Players in zero gravity (including flying harpies) will no longer 
+      get dirty shoes from flying over a puddle.
+    type: Fix
+  id: 298
+  time: '2026-12-04T23:26:00.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/450
+- author: Dizzy-Eevee
+  changes:
+  - message: The festive spirit has arrived at all NanoTrasen stations!
+    type: Add
+  id: 299
+  time: '2026-12-04T23:31:00.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/449

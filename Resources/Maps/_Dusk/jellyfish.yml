@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.7
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:12:44
-  entityCount: 16446
+  time: 12/04/2026 08:28:05
+  entityCount: 16450
 maps:
 - 1
 grids:
@@ -2760,11 +2760,6 @@ entities:
             id: SpaceStationSign7
           decals:
             346: 4,-8
-        - node:
-            color: '#FFFFFFFF'
-            id: StencilSymbolQuestion
-          decals:
-            1: -6,-20
         - node:
             color: '#52B4E996'
             id: ThreeQuarterTileOverlayGreyscale270
@@ -42039,6 +42034,13 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
+- proto: ClothingOuterHardsuitSanta
+  entities:
+  - uid: 15752
+    components:
+    - type: Transform
+      pos: 45.5,-49.5
+      parent: 2
 - proto: ClothingOuterHardsuitSecurity
   entities:
   - uid: 2147
@@ -48626,6 +48628,13 @@ entities:
     - type: Transform
       pos: 15.624017,17.831652
       parent: 2
+- proto: DrinkEggnog
+  entities:
+  - uid: 15540
+    components:
+    - type: Transform
+      pos: 4.4932847,-13.397251
+      parent: 2
 - proto: DrinkGildlagerBottleFull
   entities:
   - uid: 2030
@@ -52376,6 +52385,13 @@ entities:
     - type: Transform
       pos: -4.5253854,-2.4200518
       parent: 2
+- proto: FloraTreeChristmas02
+  entities:
+  - uid: 11401
+    components:
+    - type: Transform
+      pos: 8.5,-14.5
+      parent: 2
 - proto: FluteInstrument
   entities:
   - uid: 345
@@ -52623,6 +52639,13 @@ entities:
     - type: Transform
       pos: -34.520485,-46.617653
       parent: 2
+- proto: FoodMeatGlazedHam
+  entities:
+  - uid: 16449
+    components:
+    - type: Transform
+      pos: -5.436206,-19.448467
+      parent: 2
 - proto: FoodPieBananaCream
   entities:
   - uid: 8121
@@ -52639,6 +52662,13 @@ entities:
     - type: Physics
       canCollide: False
     - type: InsideEntityStorage
+- proto: FoodPlate
+  entities:
+  - uid: 16450
+    components:
+    - type: Transform
+      pos: -5.436206,-19.385923
+      parent: 2
 - proto: FoodPlatePlastic
   entities:
   - uid: 14255
@@ -83569,11 +83599,6 @@ entities:
     - type: Transform
       pos: 8.5,-18.5
       parent: 2
-  - uid: 12298
-    components:
-    - type: Transform
-      pos: 8.5,-14.5
-      parent: 2
   - uid: 12299
     components:
     - type: Transform
@@ -84372,22 +84397,6 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 11.5,10.5
       parent: 2
-  - uid: 11401
-    components:
-    - type: Transform
-      pos: -0.5,-10.5
-      parent: 2
-  - uid: 11402
-    components:
-    - type: Transform
-      pos: 7.5,-10.5
-      parent: 2
-  - uid: 11403
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 5.5,-18.5
-      parent: 2
   - uid: 11405
     components:
     - type: Transform
@@ -84864,12 +84873,6 @@ entities:
       rot: -1.5707963267948966 rad
       pos: -2.5,-10.5
       parent: 2
-  - uid: 15752
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: 1.5,-17.5
-      parent: 2
   - uid: 15754
     components:
     - type: Transform
@@ -84963,6 +84966,19 @@ entities:
       rot: 3.141592653589793 rad
       pos: -50.5,-18.5
       parent: 2
+- proto: PoweredlightGreen
+  entities:
+  - uid: 11402
+    components:
+    - type: Transform
+      pos: -0.5,-10.5
+      parent: 2
+  - uid: 12291
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 5.5,-18.5
+      parent: 2
 - proto: PoweredlightLED
   entities:
   - uid: 5080
@@ -84990,6 +85006,19 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: 12.5,41.5
+      parent: 2
+- proto: PoweredlightRed
+  entities:
+  - uid: 11403
+    components:
+    - type: Transform
+      pos: 7.5,-10.5
+      parent: 2
+  - uid: 12298
+    components:
+    - type: Transform
+      rot: -1.5707963267948966 rad
+      pos: 1.5,-17.5
       parent: 2
 - proto: PoweredSmallLight
   entities:
@@ -85532,6 +85561,13 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: -31.5,-32.5
+      parent: 2
+- proto: PresentRandom
+  entities:
+  - uid: 16448
+    components:
+    - type: Transform
+      pos: 29.549612,21.568619
       parent: 2
 - proto: Protolathe
   entities:
@@ -86117,11 +86153,6 @@ entities:
       parent: 2
 - proto: RandomDrinkGlass
   entities:
-  - uid: 12291
-    components:
-    - type: Transform
-      pos: 4.5,-13.5
-      parent: 2
   - uid: 12292
     components:
     - type: Transform
