@@ -1,29 +1,28 @@
-﻿# TODO: Expressiveness
-
-- type: weightedRandomXenoArchTrigger
+﻿- type: weightedRandomXenoArchTrigger
   id: NaturalTriggers
   weights:
+    # TriggerExpression: 1 # Dusk Change - We don't have the code to support this
     TriggerMusic: 1
     TriggerHeat: 1
     TriggerCold: 0.5
-    TriggerNoOxygen: 1
+    TriggerNoOxygen: 0.4
     TriggerWater: 1
-    TriggerCO2: 0.5
-    TriggerPlasma: 0.5
-    TriggerN2O: 0.5
-    TriggerTritium: 0.1
-    TriggerAmmonia: 0.1
-    TriggerFrezon: 0.1
+    TriggerCO2: 0.2
+    TriggerPlasma: 0.1
+    TriggerN2O: 0.1
+    # Nope, this one sucks TriggerTritium: 0.05
+    # Nope, this one sucks TriggerAmmonia: 0.05
+    # Nope, this one sucks TriggerFrezon: 0.05
     TriggerRadiation: 1
     TriggerPressureHigh: 0.5
     TriggerPressureLow: 1
     TriggerExamine: 1
     TriggerBruteDamage: 1
     TriggerInteraction: 1
-    TriggerWrenching: 0.5
-    TriggerPrying: 0.5
-    TriggerScrewing: 0.5
-    TriggerPulsing: 0.5
+    TriggerWrenching: 0.4
+    TriggerPrying: 0.4
+    TriggerScrewing: 0.4
+    TriggerPulsing: 0.4
     TriggerTimer: 0.25
     TriggerBlood: 1
     TriggerThrow: 1
@@ -35,7 +34,7 @@
     TriggerDrinkClassicMartini: 0.05
     TriggerDrinkBudgetInsuls: 0.05
     TriggerDrinkManlyDorf: 0.05
-    TriggerDrinkScrewdriver: 0.05
+    # TriggerDrinkCottonBool: 0.05
     TriggerDrinkIceCream: 0.05
     TriggerDrinkLemonade: 0.05
     TriggerDrinkThavenBad: 0.05
@@ -78,6 +77,15 @@
   - type: XATStun
   targetDepths: [ 0, 1, 2 ]
 
+# Dusk Change Start - We don't have the code to support this
+# - type: xenoArchTrigger
+#   id: TriggerExpression
+#   tip: xenoarch-trigger-hint-expression
+#   components:
+#   - type: XATExpression
+#   targetDepths: [ 2, 3, 4, 5]
+# Dusk Change End
+
 - type: xenoArchTrigger
   id: TriggerMedical
   tip: xenoarch-trigger-hint-medical
@@ -116,7 +124,6 @@
     - Tea
     - EnergyDrink
     - VodkaRedBool
-    - PwrGame
     - FourteenLoko
     - XenoBasher
     - IrishBool
@@ -142,6 +149,7 @@
     - Rewriter
     - SoyLatte
     - EspressoMartini
+    # - PumpkinSpiceLatte
 
 - type: xenoArchTrigger
   id: TriggerDrinkClassicMartini
@@ -170,14 +178,14 @@
     reagents:
     - ManlyDorf
 
-- type: xenoArchTrigger
-  id: TriggerDrinkScrewdriver
-  tip: xenoarch-trigger-hint-drink-screwdriver
-  targetDepths: [ 2, 3, 4 ]
-  components:
-  - type: XATReactive
-    reagents:
-    - ScrewdriverCocktail
+# - type: xenoArchTrigger
+#   id: TriggerDrinkCottonBool
+#   tip: xenoarch-trigger-hint-drink-cotton-bool
+#   targetDepths: [ 2, 3, 4 ]
+#   components:
+#   - type: XATReactive
+#     reagents:
+#     - CottonBool
 
 - type: xenoArchTrigger
   id: TriggerDrinkIceCream
@@ -196,6 +204,7 @@
   - type: XATReactive
     reagents:
     - Lemonade
+    - Milk # Don't make this weird with "freshly"?
 
 - type: xenoArchTrigger
   id: TriggerDrinkThavenBad
@@ -214,6 +223,7 @@
   - type: XATReactive
     reagents:
     - Starkist
+    - SolDry #Also fits maybe?
 
 # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
 # - type: xenoArchTrigger
@@ -224,6 +234,8 @@
 #   - type: XATReactive
 #     reagents:
 #     - ZombieSlushie
+#     - ZombieCocktail
+#     - Vampiro
 # Dusk Change End
 
 # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
@@ -254,6 +266,7 @@
   - type: XATReactive
     reagents:
     - SyndicateBomb
+    - AtomicBomb
 
 - type: xenoArchTrigger
   id: TriggerDrinkArnoldPalmer
@@ -281,6 +294,7 @@
   - type: XATReactive
     reagents:
     - LongIslandIcedTea
+    - ThreeMileIsland
 
 - type: xenoArchTrigger
   id: TriggerDrinkCogChamp

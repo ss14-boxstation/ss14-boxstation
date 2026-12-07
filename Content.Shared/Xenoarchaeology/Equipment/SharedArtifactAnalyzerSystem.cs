@@ -95,6 +95,15 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
 
         ent.Comp.Console = args.Source;
         Dirty(ent);
+
+        // Dusk Change Start - Imp - Xenoarch Unification
+        //#IMP add/refresh bias comp for artifact
+        if (ent.Comp.CurrentArtifact is {} artifact)
+        {
+            var bias = EnsureComp<XenoArtifactBiasedComponent>(artifact);
+            bias.Provider = args.Source;
+        }
+        // Dusk Change End
     }
 
     private void OnLinkAttemptConsole(Entity<AnalysisConsoleComponent> ent, ref LinkAttemptEvent args)
@@ -156,7 +165,14 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
             return false;
 
         artifact = (analyzer.Value.Comp.CurrentArtifact.Value, comp);
-        return true;
+
+        // Dusk Change Start - Imp - Xenoarch Unification
+        //#IMP doublecheck that artifact is actually ON the pad
+        if (Transform(artifact.Value.Owner).Coordinates.TryDistance(EntityManager, Transform(analyzer.Value.Owner).Coordinates, out var distance) && distance < 3)
+            return true; // IMP This line wasn't in the if originally
+        artifact = null;//IMP
+        return false;//IMP
+        // Dusk Change End
     }
 
     public bool TryGetAnalysisConsole(Entity<ArtifactAnalyzerComponent> ent, [NotNullWhen(true)] out Entity<AnalysisConsoleComponent>? analysisConsole)

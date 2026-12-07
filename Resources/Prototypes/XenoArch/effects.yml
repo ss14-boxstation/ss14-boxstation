@@ -20,7 +20,7 @@
         depths: [1, 2, 3]
       # Dusk Change End
     - id: XenoArtifactWandering
-      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      weight: 5.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 5.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
@@ -34,7 +34,7 @@
         depths: [0, 1, 2, 3]
       # Dusk Change End
     - id: XenoArtifactGhost
-      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
+      weight: 5.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 5.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
@@ -220,7 +220,7 @@
     #   weight: 10.0
     # Dusk Change End
     - id: XenoArtifactCashSpawn
-      weight: 10.0
+      weight: 7.0 # Dusk Change - Imp - 10.0 > 7.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
@@ -378,14 +378,14 @@
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [4, 5]
+        depths: [3, 4, 5]
       # Dusk Change End
     - id: XenoArtifactBoom
-      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 5.0 > 10.0
+      weight: 7.0 # Dusk Change - Imp - Xenoarch Unification - 5.0 > 7.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [3, 4, 5]
+        depths: [4, 5]
       # Dusk Change End
     - id: XenoArtifactEffectCreationGasPlasma
       weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 10.0
@@ -470,6 +470,18 @@
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 1, 2, 3 ]
+    # Dusk Change Start - No Presents
+    # - id: XenoArtifactPresentLesser
+    #   weight: 7.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 1, 2, 3 ]
+    # - id: XenoArtifactPresent
+    #   weight: 10.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 3, 4, 5 ]
+    # Dusk Change End
     - id: XenoArtifactMundaneBook
       weight: 10.0 # imp edit
       conditions:
@@ -477,13 +489,13 @@
         depths: [ 0, 1, 2 ]
     # Dusk Change Start - Comment out
     # - id: XenoArtifactMagicBook
-    #   weight: 10.0 # imp edit
+    #   weight: 3.0 # imp edit
     #   conditions:
     #   - !type:XenoArchDepthCondition # imp addition
-    #     depths: [ 2, 3, 4 ]
+    #     depths: [ 3, 4, 5 ]
     # Dusk Change End
     - id: XenoArtifactGridKnockdown
-      weight: 10.0 # imp edit
+      weight: 5.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
         depths: [ 2, 3, 4 ]
@@ -494,16 +506,45 @@
     #   - !type:XenoArchDepthCondition # imp addition
     #     depths: [ 4, 5 ]
     # Dusk Change End
+    # Dusk Change Start - Comment Out
+    # - id: XenoArtifactScrambleDNA
+    # weight: 1 # imp edit
+    # conditions:
+    # - !type:XenoArchDepthCondition # imp addition
+    #   depths: [ 2, 3, 4 ]
+    # Dusk Change End
     - id: XenoArtifactInjectCryptobiolin
-      weight: 10.0 # imp edit
+      weight: 4.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [ 0, 1, 2 ]
+        depths: [ 2, 3]
     - id: XenoArtifactInjectDrunkHigh
-      weight: 10.0 # imp edit
+      weight: 3.0 # imp edit
       conditions:
       - !type:XenoArchDepthCondition # imp addition
-        depths: [ 0, 1, 2 ]
+        depths: [ 3, 4 ]
+    # Dusk Change Start - Comment out - We don't have this I Think??
+    # - id: XenoArtifactMindlessClone
+    #   weight: 6.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 3, 4, 5 ]
+    # - id: XenoArtifactAnimateSingle
+    #   weight: 7.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 2, 3, 4, 5 ]
+    # - id: XenoArtifactAnimateTriple
+    #   weight: 6.0 # imp edit
+    #   conditions:
+    #   - !type:XenoArchDepthCondition # imp addition
+    #     depths: [ 4, 5 ]
+    # Dusk Change End
+    - id: XenoArtifactCashSpawnMajor
+      weight: 3.0 # imp edit
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [ 3, 4, 5]
 # Dusk Change End
 
 - type: entityTable
@@ -553,6 +594,7 @@
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 0
+    maxNodeUnlocks: 1 # Dusk Change - Imp - Xenoarch Unification
   - type: NameIdentifier
     group: XenoArtifactNode
 
@@ -625,6 +667,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Starts to move sporadically
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     components:
     - type: RandomWalk
@@ -674,6 +723,9 @@
     - type: HeldSpeedModifier
       walkModifier: 1.2
       sprintModifier: 1.3
+    - type: MovementSpeedModifier # Dusk Change - Imp - Xenoarch Unification - 6x its own movespeed
+      baseWalkSpeed: 3
+      baseSprintSpeed: 1.5
 
 - type: entity
   id: XenoArtifactDrill
@@ -690,6 +742,7 @@
       soundHit:
         path: /Audio/Weapons/bladeslice.ogg
     - type: Sharp
+    - type: CombatMode # Dusk Change - Imp - Xenoarch Unification - let the artifacts bite you
 
 - type: entity
   id: XenoArtifactGenerateEnergy
@@ -741,7 +794,7 @@
 - type: entity
   id: XenoArtifactGhost
   parent: BaseOneTimeXenoArtifactEffect
-  description: Becomes sentient
+  description: Neurological activity # Dusk Change - Imp - Xenoarch Unification - change desc to allow confusion with animate effect
   components:
   - type: XAEApplyComponents
     components:
@@ -753,7 +806,7 @@
       description: ghost-role-information-artifact-description
       rules: ghost-role-information-freeagent-rules
       raffle:
-        settings: default
+        settings: short # Dusk Change - Imp - Xenoarch Unification - default > short
       mindRoles:
       - MindRoleGhostRoleFreeAgent
     - type: GhostTakeoverAvailable
@@ -867,7 +920,7 @@
 - type: entity
   id: XenoArtifactEffectJunkSpawn
   parent: BaseXenoArtifactEffect
-  description: Create recyclable junk
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -923,7 +976,7 @@
 - type: entity
   id: XenoArtifactFloraSpawn
   parent: BaseXenoArtifactEffect
-  description: Produces flora
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -938,13 +991,13 @@
 - type: entity
   id: XenoArtifactChemicalPuddle
   parent: BaseXenoArtifactEffect
-  description: Produces puddle of chemical mixture # todo: make description say what exact chemical is produced, maybe add mixes into possible chemicals
+  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification - changed description
   components:
   - type: XAECreatePuddle
     chemAmount:
       min: 1
       max: 3
-    replaceDescription: true
+    replaceDescription: false # Dusk Change - Imp - Xenoarch Unification - true > false
     chemicalSolution:
       maxVol: 500
       canReact: false
@@ -1017,13 +1070,14 @@
 - type: entity
   id: XenoArtifactRandomInstrumentSpawn
   parent: BaseXenoArtifactEffect
-  description: Creates musical instrument
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 2
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 4 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1037,13 +1091,14 @@
 - type: entity
   id: XenoArtifactMonkeySpawn
   parent: BaseXenoArtifactEffect
-  description: Creates primate
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 3
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1062,6 +1117,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1093,6 +1155,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Create small gravity well
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1107,6 +1176,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Create small gravity well
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1121,6 +1197,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Create light interference
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     components:
     - type: Stealth
@@ -1132,7 +1215,7 @@
 - type: entity
   id: XenoArtifactRareMaterialSpawn
   parent: BaseXenoArtifactEffect # todo: splice into different well-named effects, amounts should reflect how rare material is
-  description: Create rare materials
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1162,13 +1245,14 @@
 - type: entity
   id: XenoArtifactRareMaterialSpawnSilver
   parent: BaseXenoArtifactEffect
-  description: Create rare materials
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 4
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 4 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1185,13 +1269,14 @@
 - type: entity
   id: XenoArtifactRareMaterialSpawnPlasma
   parent: BaseXenoArtifactEffect
-  description: Create plasma
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 4
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 4 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1208,13 +1293,14 @@
 - type: entity
   id: XenoArtifactRareMaterialSpawnGold
   parent: BaseXenoArtifactEffect
-  description: Create gold
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 3
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 4 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1231,13 +1317,14 @@
 - type: entity
   id: XenoArtifactRareMaterialSpawnUranium
   parent: BaseXenoArtifactEffect
-  description: Create uranium
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 4
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 4 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1254,13 +1341,14 @@
 - type: entity
   id: XenoArtifactAngryCarpSpawn
   parent: BaseXenoArtifactEffect
-  description: Create hostile fish
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 3
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 2
+    maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1277,13 +1365,14 @@
 - type: entity
   id: XenoArtifactFaunaSpawn
   parent: BaseXenoArtifactEffect
-  description: Create friendly fauna
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 4
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 3
+    maxNodeUnlocks: 6 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1324,7 +1413,7 @@
 - type: entity
   id: XenoArtifactHostileFaunaSpawn
   parent: BaseXenoArtifactEffect
-  description: Create hostile fauna
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 4
@@ -1351,13 +1440,14 @@
 - type: entity
   id: XenoArtifactCashSpawn
   parent: BaseXenoArtifactEffect
-  description: Create money
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 2
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1399,7 +1489,7 @@
 - type: entity
   id: XenoArtifactFoamGood
   parent: BaseXenoArtifactEffect
-  description: Creates wave of foam # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XenoArtifactNode
     maxDurability: 7
@@ -1407,7 +1497,7 @@
       min: 0
       max: 5
   - type: XAEFoam
-    replaceDescription: true
+    replaceDescription: false # Dusk Change - Imp - true > false
     reagents:
     - Dermaline
     - Arithrazine
@@ -1420,12 +1510,12 @@
 - type: entity
   id: XenoArtifactFoamDangerous
   parent: BaseXenoArtifactEffect
-  description: Creates wave of foam # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEFoam
     minFoamAmount: 20
     maxFoamAmount: 30
-    replaceDescription: true
+    replaceDescription: false # Dusk Change - Imp - true > false
     reagents:
     - Tritium
     - Plasma
@@ -1448,13 +1538,13 @@
 - type: entity
   id: XenoArtifactPuddleRare
   parent: BaseXenoArtifactEffect
-  description: Creates puddle of chemicals # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAECreatePuddle
     chemAmount:
       min: 1
       max: 3
-    replaceDescription: true
+    replaceDescription: false # Dusk Change - Imp - Xenoarch Unification - true > false
     chemicalSolution:
       maxVol: 500
       canReact: false
@@ -1556,6 +1646,13 @@
   parent: BaseOneTimeXenoArtifactEffect
   description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxDurability: 1
+    maxDurabilityCanDecreaseBy:
+      min: 0
+      max: 0
+    maxNodeUnlocks: 0 # Dusk Change - Imp - Xenoarch Unification
+    effectActiveOnlyWhileNodeIsCurrent: true # Dusk Change - Imp - Xenoarch Unification - natural artifact only
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1567,8 +1664,10 @@
 - type: entity
   id: XenoArtifactMaterialSpawnGlass
   parent: BaseXenoArtifactEffect
-  description: Create glass
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1582,8 +1681,10 @@
 - type: entity
   id: XenoArtifactMaterialSpawnSteel
   parent: BaseXenoArtifactEffect
-  description: Create steel
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1597,8 +1698,10 @@
 - type: entity
   id: XenoArtifactMaterialSpawnPlastic
   parent: BaseXenoArtifactEffect
-  description: Create plastic
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
+  - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
+    maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1619,13 +1722,14 @@
 - type: entity
   id: XenoArtifactArtifactSpawn
   parent: BaseXenoArtifactEffect
-  description: Create artifact
+  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 2
     maxDurabilityCanDecreaseBy:
       min: 0
       max: 1
+    maxNodeUnlocks: 1 # Dusk Change - Imp - Xenoarch Unification
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
     refreshOnReactivate: true
@@ -1643,7 +1747,7 @@
   components:
   - type: XAEShuffle
   - type: XAETelepathic
-    range: 7.5
+    range: 14 #IMP 7.5 -> 14, actually make this DO something...
     messages:
     - shuffle-artifact-popup
 
@@ -1666,7 +1770,7 @@
 - type: entity
   id: XenoArtifactSingularity # Dusk Change - Imp - XenoArtifactTesla > XenoArtifactSingularity - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
-  description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  description: Stationwide destruction # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1681,7 +1785,7 @@
 - type: entity
   id: XenoArtifactTesla # Dusk Change - Imp - XenoArtifactSingularity > XenoArtifactTesla - They were swapped for some reason
   parent: BaseOneTimeXenoArtifactEffect
-  description: Imminent doom # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  description: Stationwide destruction # Dusk Change - Imp - Xenoarch Unification -  Update Description
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true

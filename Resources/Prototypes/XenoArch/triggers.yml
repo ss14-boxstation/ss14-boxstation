@@ -29,12 +29,13 @@
     TriggerMagnet: 1
   # Dusk Change Start - Imp - Xenoarch Unification - Imp Triggers
     #TriggerResurrection: 1 # imp addition
+    # TriggerExpression: 1 # Dusk Change - We don't have the code to support this
     TriggerStun: 1
     TriggerDrinkCaffeine: 0.05
     TriggerDrinkClassicMartini: 0.05
     TriggerDrinkBudgetInsuls: 0.05
     TriggerDrinkManlyDorf: 0.05
-    TriggerDrinkScrewdriver: 0.05
+    # TriggerDrinkCottonBool: 0.05
     TriggerDrinkIceCream: 0.05
     TriggerDrinkLemonade: 0.05
     TriggerDrinkThavenBad: 0.05
@@ -203,7 +204,9 @@
     - Radium
     - UnstableMutagen
     - Phalanximine
+    # - GrayBlood # Dusk Change - Imp Blood
   # TODO: legendary microwave trigger
+  - type: XATMicrowave # Dusk Change - Imp - Add Microwave Trigger
   targetDepths: [ 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
@@ -220,14 +223,14 @@
   components:
   - type: XATPressure
     minPressureThreshold: 50
-  targetDepths: [ 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerExamine
   tip: xenoarch-trigger-tip-examine
   components:
   - type: XATExamine
-  targetDepths: [ 0, 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerBruteDamage
@@ -273,6 +276,9 @@
     requiredTool: Screwing
   - type: XATExaminableText
     examineText: xenoarch-trigger-examine-screwing
+  - type: XATReactive # Dusk Change - Imp - Add Screwdriver the drink to Screwdriver the tool node
+    reagents:
+    - ScrewdriverCocktail
   targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
