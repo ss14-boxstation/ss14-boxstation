@@ -119,6 +119,7 @@ public abstract partial class SharedXenoArtifactSystem
 
         RaiseUnlockingFinished(ent, node); // Dusk Change - Imp - switch position of this with RemComp
         RemComp(ent, unlockingComponent);
+        // RaiseUnlockingFinished(ent, node); // Dusk Change - Imp - switch position of this with RemComp
         artifactComponent.NextUnlockTime = _timing.CurTime + artifactComponent.UnlockStateRefractory;
     }
 
@@ -126,6 +127,7 @@ public abstract partial class SharedXenoArtifactSystem
     {
         RaiseUnlockingFinished(ent, null); // Dusk Change - Imp - switch position of this with RemComp
         RemComp(ent, ent.Comp1);
+        // RaiseUnlockingFinished(ent, null); // Dusk Change - Imp - switch position of this with RemComp
     }
 
     /// <summary>
