@@ -21,7 +21,7 @@
     activateOnInteraction: false
     oneStartNode: true
     natural: true
-    unlockStateDuration: 1
+    unlockStateDuration: 0 # Dusk Change - 1 > 0 - Feels better
     unlockStateIncrementPerNode: 0
 
 - type: entity
