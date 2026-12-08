@@ -61,10 +61,6 @@
       - !type:NestedSelector
         tableId: XenoArtifactEffectsHandheldOnlyTable
         weight: 20 # Dusk Change - Imp - Xenoarch Unification - 2 > 20
-  # Dusk Change Start - Comment Out
-  # - type: StealTarget #imp
-  #   stealGroup: ArtifactFragment
-  # Dusk Change End
 
 - type: entity
   parent: BaseXenoArtifactItem
