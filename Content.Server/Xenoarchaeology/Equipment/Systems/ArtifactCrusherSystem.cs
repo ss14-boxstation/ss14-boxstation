@@ -44,9 +44,8 @@ public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
                 }
             }
 
-            // Dusk Change Start - Imp Duo XenoArch
-            if (TryComp<XenoArtifactComponent>(contained, out var artifact) &&
-                artifact.Natural) //imp if statement and all code within
+            // Dusk Change Start - Imp - Xenoarch Unification
+            if (TryComp<XenoArtifactComponent>(contained, out var artifact)) //imp if statement and all code within
             {
                 var unlocking = EnsureComp<XenoArtifactUnlockingComponent>(contained);
                 _artifact.FinishUnlockingState((contained, unlocking, artifact));
