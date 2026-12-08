@@ -28,7 +28,7 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
     public event Action<Entity<XenoArtifactNodeComponent>>? OnNodeSelected;
 
     private float NodeRadius => 25 * UIScale;
-    private float LastTriggeredNodeCircleOutline => NodeRadius + (3 * UIScale); // imp edit
+    private float LastTriggeredNodeCircleOutline => NodeRadius + (3 * UIScale); // Dusk Change - Imp - Xenoarch Unification
     private float NodeDiameter => NodeRadius * 2;
     private float MinYSpacing => NodeDiameter * 0.75f;
     private float MaxYSpacing => NodeDiameter * 1.5f;
@@ -55,7 +55,7 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
     public Color UnlockedNodeColor { get; set; } = Color.White;
     public Color HoveredNodeColor { get; set; } = Color.DimGray;
     public Color UnlockableNodeColor { get; set; } = Color.LightSlateGray;
-    public Color LatestTriggeredNodeColor { get; set; } = Color.Gold; // imp edit
+    public Color LatestTriggeredNodeColor { get; set; } = Color.Gold; // Dusk Change - Imp - Xenoarch Unification: Advanced Node Scanner
 
     public void SetArtifact(Entity<XenoArtifactComponent>? artifact)
     {
@@ -114,12 +114,13 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
 
         var cursor = (UserInterfaceManager.MousePositionScaled.Position * UIScale) - GlobalPixelPosition;
 
-        //IMP: get latest unlock session
-        var latestUnlockSession = _artifactSystem.GetTriggeredNodesInLatestUnlockSession(artifact);
+        var latestUnlockSession = _artifactSystem.GetTriggeredNodesInLatestUnlockSession(artifact); //Dusk Change - Imp - get latest unlock session
 
+        // Dusk Change Start - Imp - Xenoarch Unification: Advanced Node Scanner
         // Imp: Artifexium use causes a dark purple rectangle around the nodes - subtle indicator (I can't make anything else look acceptable)
         if (latestUnlockSession.Count > 0 && latestUnlockSession.Contains((-1)))
             handle.DrawRect(UIBox2.FromDimensions(0, 0, Size.X * UIScale, Size.Y * UIScale), Color.FromHex("#221C35FF"), false);
+        // Dusk Change End
 
         foreach (var segment in segments)
         {
@@ -183,11 +184,11 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                         handle.DrawCircle(pos, NodeRadius, HoveredNodeColor);
                     }
 
-                    //IMP edit: Advanced node scanner draw 'latest unlock run' circle
+                    // Dusk Change Start - Imp - Advanced node scanner draw 'latest unlock run' circle
                     if (!artifact.Comp.Natural &&
                         latestUnlockSession.Contains(_artifactSystem.GetIndex(artifact, node)))
                         handle.DrawCircle(pos, LastTriggeredNodeCircleOutline, Color.ToSrgb(LatestTriggeredNodeColor), false);
-                    //IMP edit end: Advanced node scanner draw 'latest unlock run' circle
+                    // Dusk Change End
 
                     // render circle and text with node id inside
                     handle.DrawCircle(pos, NodeRadius, Color.ToSrgb(color), false);

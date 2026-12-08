@@ -31,12 +31,15 @@ public sealed partial class ArtifactAnalyzerComponent : Component
     [ViewVariables, AutoNetworkedField]
     public EntityUid? Console;
 
+// Dusk Change Start - Imp - Advanced Node Scanner
+
     /// <summary>
     /// #IMP The corresponding advanced node scanner entity.
     /// Can be null if not linked.
     /// </summary>
     [ViewVariables, AutoNetworkedField]
     public EntityUid? AdvancedNodeScanner;
+// Dusk Change End
 
     /// <summary>
     /// Marker, if artifact graph data is ready for printing.

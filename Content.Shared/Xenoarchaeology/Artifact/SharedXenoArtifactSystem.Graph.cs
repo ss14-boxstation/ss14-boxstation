@@ -1,10 +1,10 @@
-using System.Linq;
+using System.Linq; // Dusk Change - Imp - Xenoarch?
 using System.Diagnostics.CodeAnalysis;
 using Content.Shared.Xenoarchaeology.Artifact.Components;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
-using Content.Shared.Xenoarchaeology.Equipment.Components;
-using Robust.Shared.Toolshed.Commands.Math;
+using Content.Shared.Xenoarchaeology.Equipment.Components; // Dusk Change - Imp - Xenoarch?
+using Robust.Shared.Toolshed.Commands.Math; // Dusk Change - Imp - Xenoarch?
 
 namespace Content.Shared.Xenoarchaeology.Artifact;
 
@@ -559,6 +559,7 @@ public abstract partial class SharedXenoArtifactSystem
         return output;
     }
 
+// Dusk Change Start - Imp - Xenoarch Unification
     /// <summary>
     /// IMP A natural artifact node should be visible if it fits one of the following
     /// 1 Is depth 0
@@ -626,6 +627,7 @@ public abstract partial class SharedXenoArtifactSystem
         }
         return ancestors.Union(temp).ToHashSet();
     }
+// Dusk Change End
 
     /// <summary>
     /// Determines, if there is an edge (directed link) FROM one node TO other in passed artifact.

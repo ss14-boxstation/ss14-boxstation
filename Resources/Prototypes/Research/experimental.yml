@@ -93,7 +93,7 @@
   cost: 5000
   recipeUnlocks:
   - ArtifactCrusherMachineCircuitboard
-  - AdvancedNodeScannerMachineCircuitboard #imp
+  - AdvancedNodeScannerMachineCircuitboard # Dusk Change - Imp - Advanced Node Scanner
 
 - type: technology
   id: AdvancedAnomalyResearch

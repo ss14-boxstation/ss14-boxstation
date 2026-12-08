@@ -85,7 +85,7 @@
   - APECircuitboard
   - ArtifactAnalyzerMachineCircuitboard
   - ArtifactCrusherMachineCircuitboard
-  - AdvancedNodeScannerMachineCircuitboard # imp
+  - AdvancedNodeScannerMachineCircuitboard # Dusk Change - Imp - Advanced Node Scanner
 
 - type: latheRecipePack
   id: CameraBoards

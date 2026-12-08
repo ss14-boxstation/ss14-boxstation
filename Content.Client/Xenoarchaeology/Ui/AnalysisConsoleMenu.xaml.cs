@@ -32,7 +32,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
     private readonly ArtifactAnalyzerSystem _artifactAnalyzer;
     private readonly XenoArtifactSystem _xenoArtifact;
-    private readonly AdvancedNodeScannerSystem _advancedNodeScannerSystem; //imp: advanced node scanner system
+    private readonly AdvancedNodeScannerSystem _advancedNodeScannerSystem; // Dusk Change - Imp - advanced node scanner system
     private readonly AudioSystem _audio;
     private readonly MetaDataSystem _meta = default!;
 
@@ -42,8 +42,10 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
     private TimeSpan? _hideExtractInfoIn;
     private int _extractionSum;
 
+    // Dusk Change Start - Imp - Xenoarch Unification: Advanced Node Scanner
     private Entity<AdvancedNodeScannerComponent> _advancedNodeScanner; //imp: advanced node scanner
     private TimeSpan? _unlockEndTime; //imp: advanced node scanner (reticulated only) display remaining unlock session time
+    // Dusk Change End
 
     public event Action? OnServerSelectionButtonPressed;
     public event Action? OnExtractButtonPressed;
@@ -62,7 +64,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         _xenoArtifact = _ent.System<XenoArtifactSystem>();
         _artifactAnalyzer = _ent.System<ArtifactAnalyzerSystem>();
-        _advancedNodeScannerSystem = _ent.System<AdvancedNodeScannerSystem>(); //imp: advanced node scanner system
+        _advancedNodeScannerSystem = _ent.System<AdvancedNodeScannerSystem>(); // Dusk Change - Imp - advanced node scanner system
         _audio = _ent.System<AudioSystem>();
         _meta = _ent.System<MetaDataSystem>();
 
@@ -82,7 +84,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         ExtractButton.OnPressed += StartExtract;
 
-        // imp edit start
+        // Dusk Change Start - Imp - Xenoarch Unification
         ShallowBiasButton.OnPressed += _ =>
         {
             OnShallowBiasButtonPressed?.Invoke();
@@ -119,7 +121,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             DeepLeftBiasButton.Pressed = false;
             DeepRightBiasButton.Pressed = true;
         };
-        // imp edit end
+        // Dusk Change End
     }
 
     /// <summary>
@@ -184,6 +186,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
 
         if (count == 0)
             extractionMessage.AddMarkupOrThrow(Loc.GetString("analysis-console-extract-none"));
+        // Dusk Change Start - Imp - Xenoarch Unification: Advanced Node Scanner
         else if (artifact.Value.Comp.AdvancedNodeScanner is { } ansEntity && // imp edit start: advanced node scanner point bonus
             _ent.TryGetComponent<AdvancedNodeScannerComponent>(ansEntity, out var advancedNodeScanner)
             && (Math.Abs(advancedNodeScanner.PointMultiplier - 1) > 0.001 ))
@@ -195,10 +198,12 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
             _extractionSum = (int)Math.Round(_extractionSum * advancedNodeScanner.PointMultiplier);
         }
         // imp edit end
+        // Dusk Change End
 
         _hideExtractInfoIn = _timing.CurTime + ExtractInfoDisplayForDuration;
 
         ExtractionResearchLabel.SetMessage(extractionMessage);
+
         ExtractionSumLabel.SetMarkup(Loc.GetString("analysis-console-extract-sum", ("value", _extractionSum)));
 
         _audio.PlayGlobal(_owner.Comp.ScanFinishedSound, _owner, AudioParams.Default.WithVolume(0.5f)); //Dusk Change - Imp - 1f -> 0.5f
@@ -209,7 +214,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
     {
         base.FrameUpdate(args);
 
-        // imp edit: display remaining unlock time for reticulated artifacts if advanced node scanner is present
+        // Dusk Change Start - Imp - display remaining unlock time for reticulated artifacts if advanced node scanner is present
         _artifactAnalyzer.TryGetArtifactFromConsole(_owner, out var arti);
 
         if (arti is not null && arti.Value.Comp.AdvancedNodeScanner is not null)
@@ -245,7 +250,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
         }
         else
             Title = Loc.GetString("analysis-console-menu-title");
-        // imp edit end
+        // Dusk Change End
 
         if (_hideExtractInfoIn == null || _timing.CurTime + _meta.GetPauseTime(_owner) < _hideExtractInfoIn)
             return;
@@ -336,7 +341,7 @@ public sealed partial class AnalysisConsoleMenu : FancyWindow
                 ShallowBiasButton.Pressed = true;
             }
         }
-        // imp edit end
+        // Dusk Change End
 
         NoArtiLabel.Visible = true;
         if (!_artifactAnalyzer.TryGetAnalyzer(ent, out _))

@@ -19,19 +19,22 @@ public sealed partial class AnalysisConsoleComponent : Component
     [DataField, AutoNetworkedField]
     public EntityUid? AnalyzerEntity;
 
+// Dusk Change Start - Imp - Advanced Node Scanner
+
     /// <summary>
     /// #IMP The advanced node scanner entity the console is linked (via analyzer relay).
     /// Can be null if not linked.
     /// </summary>
     [DataField, AutoNetworkedField]
     public EntityUid? AdvancedNodeScanner;
+// Dusk Change End
 
     [DataField]
     public SoundSpecifier? ScanFinishedSound = new SoundPathSpecifier("/Audio/Machines/scan_finish.ogg");
 
     /// <summary>
     /// The sound played when an artifact has points extracted.
-    /// </summary>e
+    /// </summary>
     [DataField]
     public SoundSpecifier? ExtractSound = new SoundPathSpecifier("/Audio/Effects/radpulse11.ogg")
     {
@@ -41,13 +44,14 @@ public sealed partial class AnalysisConsoleComponent : Component
         }
     };
 
-    // Dusk Change Start - Imp - Xenoarch
+// Dusk Change Start - Imp - Xenoarch
+
     /// <summary>
     /// IMP: Sound to play when trying failing to extract due to research server missing power.
     /// </summary>
     [DataField]
     public SoundSpecifier? ExtractionFailedSound = new SoundPathSpecifier("/Audio/Machines/custom_deny.ogg");
-    // Dusk Change End
+// Dusk Change End
 
     /// <summary>
     /// The machine linking port for linking the console with the analyzer.
@@ -55,12 +59,14 @@ public sealed partial class AnalysisConsoleComponent : Component
     [DataField]
     public ProtoId<SourcePortPrototype> LinkingPort = "ArtifactAnalyzerSender";
 
-    // Dusk Change Start - Imp - Xenoarch Unification
+// Dusk Change Start - Imp - Xenoarch Unification
+
     /// <summary>
-    ///     Imp edit. The direction the up/down depth bias is going.
+    ///  Imp edit. The direction the up/down depth bias is going.
     /// </summary>
     [DataField, AutoNetworkedField]
     public BiasDirection BiasDirection = BiasDirection.Shallow;
+// Dusk Change End
 }
 
 [Serializable, NetSerializable]
@@ -72,7 +78,7 @@ public enum ArtifactAnalyzerUiKey : byte
 [Serializable, NetSerializable]
 public sealed class AnalysisConsoleExtractButtonPressedMessage : BoundUserInterfaceMessage;
 
-// imp edit start
+// Dusk Change Start - Imp - Xenoarch Unification
 [Serializable, NetSerializable]
 public sealed class AnalysisConsoleShallowBiasButtonPressedMessage : BoundUserInterfaceMessage;
 

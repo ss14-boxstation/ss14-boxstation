@@ -218,10 +218,13 @@
   id: ArtifactAnalyzerMachineCircuitboard
   result: ArtifactAnalyzerMachineCircuitboard
 
+# Dusk Change Start - Imp - Advanced Node Scanner
+# Imp decided to put this here and not in _ImpStation
 - type: latheRecipe #imp
   parent: [ BaseCircuitboardRecipe, BaseResearchMachineRecipeCategory ]
   id: AdvancedNodeScannerMachineCircuitboard
   result: AdvancedNodeScannerMachineCircuitboard
+# Dusk Change End
 
 - type: latheRecipe
   parent: [ BaseGoldCircuitboardRecipe, BaseResearchMachineRecipeCategory ]

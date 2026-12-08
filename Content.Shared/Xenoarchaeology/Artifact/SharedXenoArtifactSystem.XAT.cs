@@ -9,13 +9,13 @@ using Content.Shared.Throwing;
 using Content.Shared.Weapons.Melee.Events;
 using Content.Shared.Xenoarchaeology.Artifact.Components;
 using Content.Shared.Xenoarchaeology.Artifact.XAT.Components;
-using Content.Shared.Xenoarchaeology.Equipment; //IMP
+using Content.Shared.Xenoarchaeology.Equipment; // Dusk Change - Imp - Xenoarch Unification
 
 namespace Content.Shared.Xenoarchaeology.Artifact;
 
 public abstract partial class SharedXenoArtifactSystem
 {
-    [Dependency] private readonly SharedAdvancedNodeScannerSystem _advancedNodeScanner = default!;  //IMP
+    [Dependency] private readonly SharedAdvancedNodeScannerSystem _advancedNodeScanner = default!;  // Dusk Change - Imp - Xenoarch Unification
 
     private void InitializeXAT()
     {
@@ -134,9 +134,10 @@ public abstract partial class SharedXenoArtifactSystem
             Dirty(ent, unlockingComp);
         }
 
-        //IMP: Advanced node scanner
+        // Dusk Change Start - Imp - Xenoarch Unification: Advanced node scanner
         if (ent.Comp.AdvancedNodeScanner != null)
             _advancedNodeScanner.RegisterTriggeredNode(ent, node);
+        // Dusk Change End
     }
 
     public void SetArtifexiumApplied(Entity<XenoArtifactUnlockingComponent> ent, bool val)

@@ -551,7 +551,6 @@ public abstract partial class SharedXenoArtifactSystem
         SetCurrentNode(ent, newNode);
     }
 
-    // Dusk Change Start - Imp - Xenoarch Unification
     /// <summary>
     ///     Imp, return sorted nodes, sorting by Entity UID. This is because lower EUIDs are placed on the 'left' of the graph.
     ///     If I ever see a counter example I'll need to redo this or enforce that harder, but until then...

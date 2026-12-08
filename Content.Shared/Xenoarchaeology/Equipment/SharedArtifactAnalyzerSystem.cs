@@ -21,7 +21,7 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
     [Dependency] private readonly SharedPowerReceiverSystem _powerReceiver = default!;
     [Dependency] private readonly SharedDeviceLinkSystem _deviceLink = default!;
     [Dependency] private readonly SharedXenoArtifactSystem _artifact = default!;
-    [Dependency] private readonly SharedAdvancedNodeScannerSystem _advancedNodeScanner = default!;  //IMP
+    [Dependency] private readonly SharedAdvancedNodeScannerSystem _advancedNodeScanner = default!;  // Dusk Change - Imp - Advanced Node Scanner
 
     /// <inheritdoc/>
     public override void Initialize()
@@ -43,7 +43,7 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
     private void OnItemPlaced(Entity<ArtifactAnalyzerComponent> ent, ref ItemPlacedEvent args)
     {
         ent.Comp.CurrentArtifact = args.OtherEntity;
-        // Dusk hange Start - Imp - Xenoarch Unification
+        // Dusk Change Start - Imp - Xenoarch Unification
         // give whatever's on the pad the biased component
         var bias = EnsureComp<XenoArtifactBiasedComponent>(args.OtherEntity);
         if (ent.Comp.Console != null)
@@ -101,6 +101,15 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
 
         foreach (var sink in linkedEntities)
         {
+        // Dusk Change Start - Imp - Advanced Node Scanner
+            // if (!TryComp<ArtifactAnalyzerComponent>(sink, out var analyzer))
+            //     continue;
+
+            // ent.Comp.AnalyzerEntity = sink;
+            // analyzer.Console = ent.Owner;
+            // Dirty(ent);
+            // Dirty(sink, analyzer);
+            // break;
             if (TryComp<ArtifactAnalyzerComponent>(sink, out var analyzer))
             {
                 ent.Comp.AnalyzerEntity = sink;
@@ -110,15 +119,16 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
                 Dirty(ent);
                 Dirty(sink, analyzer);
             }
+        // Dusk Change End
         }
     }
 
     private void OnNewLinkConsole(Entity<AnalysisConsoleComponent> ent, ref NewLinkEvent args)
     {
-        if (args.SourcePort != ent.Comp.LinkingPort || !TryComp<ArtifactAnalyzerComponent>(args.Sink, out var analyzer)) //IMP HasComp to TryComp
+        if (args.SourcePort != ent.Comp.LinkingPort || !TryComp<ArtifactAnalyzerComponent>(args.Sink, out var analyzer)) // Dusk Change - Imp - HasComp > TryComp - Advanced Node Scanner
             return;
 
-        if (analyzer.AdvancedNodeScanner is { } advNodeScan) //IMP advanced node scanner
+        if (analyzer.AdvancedNodeScanner is { } advNodeScan) // Dusk Change - Imp - advanced node scanner
             ent.Comp.AdvancedNodeScanner = advNodeScan;
 
         ent.Comp.AnalyzerEntity = args.Sink;
@@ -128,15 +138,18 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
     // IMP edit this whole function to fit in advanced node scanner
     private void OnNewLinkAnalyzer(Entity<ArtifactAnalyzerComponent> ent, ref NewLinkEvent args)
     {
-        if (args.SinkPort != ent.Comp.LinkingPort)
+        if (args.SinkPort != ent.Comp.LinkingPort) // Dusk Change - Remove: || !HasComp<AnalysisConsoleComponent>(args.Source) - Imp
             return;
+
+    // Dusk Change Start - Imp - Xenoarch Unification: Advanced Node Scanner
+        // ent.Comp.Console = args.Source;
+        // Dirty(ent);
 
         if (HasComp<AnalysisConsoleComponent>(args.Source))
         {
             ent.Comp.Console = args.Source;
             Dirty(ent);
 
-            // Dusk Change Start - Imp - Xenoarch Unification
             //#IMP add/refresh bias comp for artifact
             if (ent.Comp.CurrentArtifact is {} artifact)
             {
@@ -144,6 +157,7 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
                 bias.Provider = args.Source;
             }
         }
+    // Dusk Change End
     }
 
     private void OnLinkAttemptConsole(Entity<AnalysisConsoleComponent> ent, ref LinkAttemptEvent args)
@@ -154,9 +168,10 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
 
     private void OnLinkAttemptAnalyzer(Entity<ArtifactAnalyzerComponent> ent, ref LinkAttemptEvent args)
     {
-        //IMP, bypass this cancel if linking to advanced node scanner
+        // Dusk Change Start - Imp - bypass this cancel if linking to advanced node scanner
         if (HasComp<AdvancedNodeScannerComponent>(args.Source))
             return;
+        // Dusk Change End
 
         if (ent.Comp.Console != null)
             args.Cancel(); // can only link to one console at a time
@@ -168,7 +183,7 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
             return;
 
         ent.Comp.AnalyzerEntity = null;
-        ent.Comp.AdvancedNodeScanner = null; //IMP advanced node scanner
+        ent.Comp.AdvancedNodeScanner = null; // Dusk Change - Imp - advanced node scanner
         Dirty(ent);
     }
 

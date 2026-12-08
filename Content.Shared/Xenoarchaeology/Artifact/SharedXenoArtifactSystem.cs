@@ -1,7 +1,7 @@
 using Content.Shared.Actions;
 using Content.Shared.Popups;
 using Content.Shared.Xenoarchaeology.Artifact.Components;
-using Content.Shared.Xenoarchaeology.Equipment.Components;
+using Content.Shared.Xenoarchaeology.Equipment.Components; // Dusk Change - Imp?
 using Robust.Shared.Containers;
 using Robust.Shared.Network;
 using Robust.Shared.Prototypes;
@@ -73,6 +73,7 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
         Dirty(ent);
     }
 
+// Dusk Change Start - Imp - Advanced Node Scanner
     /// <summary>
     /// IMP!! Updates an artifacts knowledge of what advanced node scanner is (or that there isn't) linked to the artifact's pad.
     /// </summary>
@@ -84,4 +85,5 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
         ent.Comp.AdvancedNodeScanner = advancedNodeScanner;
         Dirty(ent);
     }
+// Dusk Change End
 }
