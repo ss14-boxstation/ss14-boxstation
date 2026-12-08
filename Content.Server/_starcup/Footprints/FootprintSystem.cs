@@ -99,7 +99,7 @@ public sealed class FootprintSystem : EntitySystem
 
         footprintSolution = footprintSolution.Clone();
 
-        Del(footprint);
+        QueueDel(footprint); // Dusk Change: Del -> QueueDel
 
         _puddle.TrySpillAt(coordinates.Value, footprintSolution, out _, false);
     }

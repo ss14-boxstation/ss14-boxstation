@@ -63,6 +63,14 @@
       effects:
       - !type:Flammable
         multiplier: 0.4
+      # Start Dusk Change: Ashing rework
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectAshable
+        scaling: false
+        type: Set
+        time: 10
+        delay: 2
+      # End Box Change
   metabolisms:
     Bloodstream:
       effects:
@@ -74,6 +82,14 @@
             Caustic: 0.5 # based off napalm being an irritant
       - !type:Flammable
         multiplier: 0.4
+      # Start Dusk Change: Ashing rework
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectAshable
+        scaling: false
+        type: Set
+        time: 10
+        delay: 2
+      # End Box Change
 
 - type: reagent
   id: Phlogiston
@@ -102,6 +118,14 @@
       - !type:AdjustTemperature
         amount: 6000
       - !type:Ignite
+      # Start Dusk Change: Ashing rework
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectAshable
+        scaling: false
+        type: Set
+        time: 10
+        delay: 2
+      # End Box Change
   reactiveEffects:
     Flammable:
       methods: [ Touch ]
@@ -109,6 +133,14 @@
       - !type:Flammable
         multiplier: 0.2
       - !type:Ignite
+      # Start Dusk Change: Ashing rework
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectAshable
+        scaling: false
+        type: Set
+        time: 10
+        delay: 2
+      # End Box Change
 
 - type: reagent
   id: ChlorineTrifluoride
@@ -139,6 +171,14 @@
         multiplier: 0.2
       - !type:AdjustTemperature
         amount: 6000
+      # Start Dusk Change: Ashing rework
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectAshable
+        scaling: false
+        type: Set
+        time: 10
+        delay: 2
+      # End Box Change
   reactiveEffects:
     Flammable:
       methods: [ Touch ]
@@ -154,6 +194,14 @@
         visualType: MediumCaution
         probability: 0.3
         type: Local
+      # Start Dusk Change: Ashing rework
+      - !type:ModifyStatusEffect
+        effectProto: StatusEffectAshable
+        scaling: false
+        type: Set
+        time: 10
+        delay: 2
+      # End Box Change
 
 - type: reagent
   id: FoamingAgent

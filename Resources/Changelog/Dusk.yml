@@ -1,5 +1,4 @@
-﻿Order: -1
-Entries:
+﻿Entries:
 - author: BlueMoon059
   changes:
   - message: Randomly generated Rodentia now have names instead of generating an error
@@ -2794,3 +2793,52 @@ Entries:
   id: 296
   time: '2026-12-02T02:41:06.0000000+00:00'
   url: https://github.com/ss14-boxstation/ss14-boxstation/pull/441
+- author: CollectionOfBones128, Dizzy-Eevee
+  changes:
+  - message: BoxStation has been renamed to DuskStation!
+    type: Tweak
+  id: 297
+  time: '2026-12-03T07:26:24.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/446
+- author: Dizzy-Eevee, AraiMaia
+  changes:
+  - message: Players in zero gravity (including flying harpies) will no longer get
+      dirty shoes from flying over a puddle.
+    type: Fix
+  id: 298
+  time: '2026-12-04T23:26:17.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/450
+- author: Dizzy-Eevee
+  changes:
+  - message: The festive spirit has arrived at all NanoTrasen stations!
+    type: Add
+  id: 299
+  time: '2026-12-04T23:31:41.0000000+00:00'
+  url: https://github.com/ss14-boxstation/ss14-boxstation/pull/449
+- author: Dizzy-Eevee, Psymbiote
+  changes:
+  - message: Morty and Morticia have been given new sprites.
+    type: Tweak
+  id: 300
+  time: '2026-12-07T16:58:00.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/443
+- author: Dizzy-Eevee
+  changes:
+  - message: Mobs will no longer turn to ash immediately upon reaching 1500 heat damage.
+      Instead, they must now additionally reach an internal temperature of 1250k or
+      higher, or be affected by the "vulnerability to ashing" status effect (inflicted
+      for 10 seconds after contact with phlogiston, napalm, or chlorine trifluoride).
+    type: Tweak
+  - message: Being on fire will no longer increase internal temperature beyond 1000k.
+    type: Tweak
+  - message: All but the hottest reagent fires should now be somewhat less deadly.
+    type: Tweak
+  - message: The maximum possible heat output of reagent fires has been decreased
+      by about 15% to avoid raising atmosphere temperature above the ashing threshold.
+    type: Tweak
+  - message: Vox will no longer turn into fried chicken instead of ash.
+    type: Remove
+  id: 301
+  time: '2026-12-07T17:16:33.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/461
+Order: -1

@@ -451,7 +451,7 @@ namespace Content.Server.Atmos.EntitySystems
                     var source = EnsureComp<IgnitionSourceComponent>(uid);
                     _ignitionSourceSystem.SetIgnited((uid, source));
 
-                    if (TryComp(uid, out TemperatureComponent? temp))
+                    if (TryComp(uid, out TemperatureComponent? temp) && temp.CurrentTemperature < 1000f) // Dusk Change: Ashing Rework: Do not add heat if current temp exceeds 1000k (most mobs ash at 1200k)
                         _temperatureSystem.ChangeHeat(uid, 12500 * flammable.FireStacks, false, temp);
 
                     var ev = new GetFireProtectionEvent();

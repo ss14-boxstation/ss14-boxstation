@@ -1,0 +1,367 @@
+# Base
+
+- type: entity
+  abstract: true
+  parent: [ BaseItem, BaseMagicalContraband ]
+  id: DuskBaseSpellbook
+  name: spellbook
+  suffix: Dusk
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper_blood
+      - state: cover_strong
+        color: "#645a5a"
+      - state: decor_wingette_flat
+        color: "#4d0303"
+      - state: icon_pentagramm
+        color: "#f7e19f"
+    - type: UseDelay
+      delay: 1
+    - type: Tag
+      tags:
+      - Spellbook
+
+# On-use
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskKnockSpellbook
+  name: knock spellbook
+  suffix: On Use, Dusk
+  description: Casts the spell Knock, which opens all nearby doors. This does not disrupt the normal function of airlocks, so they will still close on their own after a few moments.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_strong
+        color: "#117045"
+      - state: decor_wingette_circle
+        color: gold
+      - state: icon_magic_knock
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: "#98c495"
+    - type: SpellOnUse
+      event: !type:KnockSpellEvent
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Magic/knock.ogg
+      sentence: action-speech-spell-knock
+      castTime: 0.5
+    - type: UseDelay
+      delay: 10
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: AutoRecharge
+      rechargeDuration: 90
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskForceWallSpellbook
+  name: force wall spellbook
+  suffix: On Use, Dusk
+  description: Summons a row of three magical barriers which are intangible to the the caster, but solid for anyone else. They are also solid to any projectiles, including your own, so be mindful that you don't blow yourself up.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_strong
+        color: "#366ed6"
+      - state: decor_vertical_middle
+        color: "#95ffff"
+      - state: decor_wingette_circle
+        color: "#95ffff"
+      - state: icon_magic_forcewall
+        shader: unshaded
+      - state: detail_rivets
+        color: gold
+    - type: SpellOnUse
+      event: !type:InstantSpawnSpellEvent
+        prototype: WallForce
+        posData: !type:TargetInFront
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Magic/forcewall.ogg
+      sentence: action-speech-spell-forcewall
+    - type: UseDelay
+      delay: 20
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: AutoRecharge
+      rechargeDuration: 90
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskCatPolymorphSpellbook
+  name: cat polymorph spellbook
+  description: Transforms you into a cat.
+  components:   
+    - type: SpellOnUse
+      event: !type:PolymorphActionEvent
+        protoId: LibrarianCat
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskCancerMousePolymorphSpellbook
+  name: cancer mouse polymorph spellbook
+  description: Transforms you into a cancerous mouse. While moving, you will leave a constant trail of glowing radium footprints.
+  components:   
+    - type: SpellOnUse
+      event: !type:PolymorphActionEvent
+        protoId: LibrarianMouseCancer
+      castTime: 1
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskSharkminnowPolymorphSpellbook
+  name: sharkminnow polymorph spellbook
+  description: Transforms you into a sharkminnow.
+  components:   
+    - type: SpellOnUse
+      event: !type:PolymorphActionEvent
+        protoId: LibrarianShark
+      castTime: 1
+
+# On-click
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskMundaneMissileSpellbook
+  name: mundane missile spellbook
+  suffix: Admeme, Dusk
+  description: The most powerful spell of all.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_old
+        color: "#ba5a14"
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: "#e89b3c"
+      - state: overlay_blood
+      - state: icon_magic_fireball
+        shader: unshaded
+    - type: SpellOnClick
+      event: !type:ProjectileSpellEvent
+        prototype: BulletRocket
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Weapons/Guns/Gunshots/rpgfire.ogg
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: AutoRecharge
+      rechargeDuration: 60
+    - type: UseDelay
+      delay: 10
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskBlinkSpellbook
+  name: blink spellbook
+  suffix: On Click, Dusk
+  description: Teleports the caster to the chosen location. Requires line of sight, but can go through transparent structures like windows.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_old
+        color: "#657e9c"
+      - state: icon_text3
+      - state: decor_wingette_circle
+        color: gold
+      - state: icon_magic
+      - state: detail_rivets
+        color: gold
+    - type: SpellOnClick
+      event: !type:TeleportSpellEvent
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Magic/blink.ogg
+      castTime: 0.5
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: AutoRecharge
+      rechargeDuration: 60
+    - type: UseDelay
+      delay: 5
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskFireballSpellbook
+  name: fireball spellbook
+  suffix: On Click, Dusk
+  description: Launches an explosive fireball at the chosen location. Remember that fire is incapable of distinguishing friend from foe.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_old
+        color: "#ba5a14"
+      - state: decor_wingette_circle
+        color: gold
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: "#e89b3c"
+      - state: overlay_blood
+      - state: icon_magic_fireball
+        shader: unshaded
+    - type: SpellOnClick
+      event: !type:ProjectileSpellEvent
+        prototype: ProjectileFireball
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Magic/fireball.ogg
+      sentence: action-speech-spell-fireball
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: AutoRecharge
+      rechargeDuration: 60
+    - type: UseDelay
+      delay: 30
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskSpawnSpellbook
+  name: summon magicarp spellbook
+  description: Summons a single magical carp at the chosen location, which will immediately begin to attack anything in the area. Has no cooldown between casts.
+  components:
+    - type: SpellOnClick
+      event: !type:WorldSpawnSpellEvent      
+        prototypes:
+        - id: MobCarpMagic
+          amount: 1
+        offset: 0, 0
+      sentence: action-speech-spell-fish
+    - type: LimitedCharges
+      maxCharges: 3
+    - type: UseDelay
+      delay: 0
+
+# Touch
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskSmiteSpellbook
+  name: smite spellbook
+  suffix: On Click, Dusk
+  description: Casts the spell Smite, which renders the target into a pile of blood and organs. Requires an extended period of physical contact between caster and target.
+  components:
+    - type: Sprite
+      sprite: Objects/Misc/books.rsi
+      layers:
+      - state: paper
+      - state: cover_old
+        color: "#c42b40"
+      - state: decor_wingette_circle
+        color: gold
+      - state: icon_magic
+      - state: detail_rivets
+        color: gold
+      - state: detail_bookmark
+        color: red
+      - state: overlay_blood
+    - type: SpellOnTouch
+      event: !type:SmiteSpellEvent
+      sentence: action-speech-spell-smite
+      canTargetSelf: false
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Magic/disintegrate.ogg
+      range: 1
+      whitelist:
+        components:
+        - MobState
+      castTime: 6
+      startCastPopupTarget: smite-popup-start-target
+      startCastPopupTargetOthers: smite-popup-start-target-others
+    - type: LimitedCharges
+      maxCharges: 1
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskCluwneSpellbook
+  name: cluwne curse spellbook
+  description: Curses the target with a fate worse than death. Has a fairly long range, but requires that the target remain within that range for its entire lengthy cast period.
+  components:
+    - type: SpellOnTouch
+      event: !type:ChangeComponentsSpellEvent
+        toAdd:
+        - type: Cluwne
+      sentence: action-speech-spell-cluwne
+      canTargetSelf: false
+      sound: !type:SoundPathSpecifier
+        path: /Audio/Items/brokenbikehorn.ogg
+      range: 10
+      whitelist:
+        components:
+        - MobState
+      blacklist:
+        components:
+        - Cluwne
+      castTime: 10
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskRGBSpellbook
+  name: rgb spellbook
+  description: Enchants a targeted light source to slowly cycle through the rainbow of colour. 
+  components:
+    - type: SpellOnTouch
+      event: !type:ChangeComponentsSpellEvent
+        toAdd:
+        - type: RgbLightController
+      sound: !type:SoundPathSpecifier
+          path: /Audio/Effects/stealthoff.ogg
+      canTargetSelf: false
+      whitelist:
+        components:
+        - PointLight
+      blacklist:
+        components:
+        - RgbLightController
+    - type: LimitedCharges
+      maxCharges: 25
+    - type: AutoRecharge
+      rechargeDuration: 30
+    - type: UseDelay
+      delay: 1    
+
+- type: entity
+  parent: DuskBaseSpellbook
+  id: DuskEntranceSpellbook
+  name: entrance spellbook
+  description: Transforms the targeted wall or airlock into a low-tech metal door. Very short range.
+  components:   
+    - type: SpellOnTouch
+      event: !type:ChangeComponentsSpellEvent
+        toAdd:
+        # Fucked up and evil yaml spaghetti
+        - type: PolymorphOnTrigger
+          polymorph: LibrarianWallDoorMetal
+        - type: RepeatingTrigger
+          delay: 0
+          nextTrigger: 999
+        - type: RemoveComponentsOnTrigger
+          components:           
+          - type: RepeatingTrigger 
+      canTargetSelf: false
+      whitelist:
+        components:
+        - Airlock
+        - Firelock
+        tags:
+        - Wall
+      castTime: 1
+    - type: TriggerOnInteractUsing
+      targetUsed: false
+    - type: LimitedCharges
+      maxCharges: 2
+    - type: UseDelay
+      delay: 5

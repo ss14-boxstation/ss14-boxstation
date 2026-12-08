@@ -1,0 +1,10 @@
+- type: entity
+  parent: MobStatusEffectBase
+  id: StatusEffectAshable
+  name: vulnerability to ashing
+  components:
+  - type: StatusEffect
+    whitelist:
+      components:
+      - Flammable
+  - type: AshableStatusEffect
