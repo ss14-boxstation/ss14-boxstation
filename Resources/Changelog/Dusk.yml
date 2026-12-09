@@ -2841,4 +2841,31 @@
   id: 301
   time: '2026-12-07T17:16:33.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/461
+- author: CollectionOfBones128, TheGrimBeeper, msTheowo, ATDoop, MattFright
+  changes:
+  - message: Natural Artifacts have been overhauled to use the standard artifact UI
+    type: Tweak
+  - message: Natural Artifacts and Reticulated Artifacts can now use the same nodes
+    type: Tweak
+  - message: Certain artifact nodes have had their effect obscured
+    type: Tweak
+  - message: New guidebook pages were added for the dual artifact system, courtesy
+      of ImpStation
+    type: Add
+  - message: Added the Advanced Node Scanner, which links into the artifact analyzer
+      pad for greater control, information, and points from all artifacts
+    type: Add
+  - message: There is now a Piano Mimic
+    type: Add
+  - message: Sentient Artifacts can now bite you
+    type: Tweak
+  - message: Reduced the ghostrole timer for Sentient Artifacts
+    type: Tweak
+  - message: A handful of new triggers and effects were added for all artifacts
+    type: Add
+  - message: Some artifact trigger and effects frequencies have been tweaked
+    type: Tweak
+  id: 302
+  time: '2026-12-09T05:08:39.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/451
 Order: -1
