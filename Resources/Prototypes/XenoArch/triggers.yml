@@ -27,6 +27,44 @@
     TriggerThrow: 1
     #TriggerDeath: 1 # Dusk Change - IMP This one is commented out because you have to kill so many things and time their deaths perfectly - Duo XenoArch
     TriggerMagnet: 1
+  # Dusk Change Start - Imp - Xenoarch Unification - Imp Triggers
+    #TriggerResurrection: 1 # imp addition
+    # TriggerExpression: 1 # Dusk Change - We don't have the code to support this
+    TriggerStun: 1
+    TriggerNat20: 0.05 #Low chance because it could be real annoying
+    TriggerDrinkCaffeine: 0.05
+    TriggerDrinkClassicMartini: 0.05
+    TriggerDrinkBudgetInsuls: 0.05
+    TriggerDrinkManlyDorf: 0.05
+    # TriggerDrinkCottonBool: 0.05
+    TriggerDrinkIceCream: 0.05
+    TriggerDrinkLemonade: 0.05
+    TriggerDrinkThavenBad: 0.05
+    TriggerDrinkStarkist: 0.05
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # TriggerDrinkZombieSlushie: 0.05
+    # TriggerDrinkVoxRocks: 0.05
+    # Dusk Change End
+    TriggerDrinkDoctorsDelight: 0.05
+    TriggerDrinkSyndicateBomb: 0.05
+    TriggerDrinkArnoldPalmer: 0.05
+    TriggerDrinkPilk: 0.05
+    TriggerDrinkLongIslandIcedTea: 0.05
+    TriggerDrinkCogChamp: 0.05
+    TriggerDrinkSuiDream: 0.05
+    # TriggerDrinkDrink: 0.05 # Dusk Change - Imp - Xenoarch Unification - We don't have this
+    # Dusk Change - Remove inappropriate trigger
+    TriggerDrinkThreeMileIsland: 0.01
+    TriggerDrinkHippiesDelight: 0.01
+    # Dusk Change Start - Imp - Xenoarch Unification - We don't have this
+    # TriggerDrinkSalvagersSoothe: 0.01
+    # TriggerDrinkUAP: 0.01
+    # Dusk Change End
+    # Dusk Change Start - Add new triggers
+    TriggerDrinkUplink: 0.05
+    TriggerDrinkThirstTrap: 0.01
+    # Dusk Change End
+  # Dusk Change End
 
 - type: xenoArchTrigger
   id: TriggerMusic
@@ -35,6 +73,7 @@
   - type: XATCompNearby
     requireComponentWithName: ActiveInstrument
     radius: 2
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerHeat
@@ -46,6 +85,7 @@
   - type: XATDamageThresholdReached
     typesNeeded:
       Heat: 20
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 # This kinda trivializes the difficulty.
 #  - type: XATToolUse
 #    requiredTool: Welding
@@ -62,6 +102,7 @@
   - type: XATDamageThresholdReached
     typesNeeded:
       Cold: 20
+  targetDepths: [ 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerNoOxygen
@@ -71,6 +112,7 @@
     targetGas: Oxygen
     moles: 10
     shouldBePresent: false
+  targetDepths: [ 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerWater
@@ -81,6 +123,7 @@
   - type: XATReactive
     reagents:
     - Water
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerCO2
@@ -91,6 +134,7 @@
   - type: XATReactive
     reagents:
     - CarbonDioxide
+  targetDepths: [ 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerPlasma
@@ -101,6 +145,7 @@
   - type: XATReactive
     reagents:
     - Plasma
+  targetDepths: [ 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerTritium
@@ -111,6 +156,7 @@
   - type: XATReactive
     reagents:
     - Tritium
+  targetDepths: [ 3, 4, 5 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerAmmonia
@@ -121,6 +167,7 @@
   - type: XATReactive
     reagents:
     - Ammonia
+  targetDepths: [ 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerN2O
@@ -131,6 +178,7 @@
   - type: XATReactive
     reagents:
     - NitrousOxide
+  targetDepths: [ 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerFrezon
@@ -141,6 +189,7 @@
   - type: XATReactive
     reagents:
     - Frezon
+  targetDepths: [ 3, 4, 5 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerRadiation
@@ -156,7 +205,10 @@
     - Radium
     - UnstableMutagen
     - Phalanximine
+    # - GrayBlood # Dusk Change - Imp Blood
   # TODO: legendary microwave trigger
+  - type: XATMicrowave # Dusk Change - Imp - Add Microwave Trigger
+  targetDepths: [ 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerPressureHigh
@@ -164,6 +216,7 @@
   components:
   - type: XATPressure
     maxPressureThreshold: 385
+  targetDepths: [ 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerPressureLow
@@ -171,12 +224,14 @@
   components:
   - type: XATPressure
     minPressureThreshold: 50
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerExamine
   tip: xenoarch-trigger-tip-examine
   components:
   - type: XATExamine
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerBruteDamage
@@ -185,12 +240,14 @@
   - type: XATDamageThresholdReached
     groupsNeeded:
       Brute: 20
+  targetDepths: [ 1, 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerInteraction
   tip: xenoarch-trigger-tip-interaction
   components:
   - type: XATInteraction
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerWrenching
@@ -200,6 +257,7 @@
     requiredTool: Anchoring
   - type: XATExaminableText
     examineText: xenoarch-trigger-examine-wrenching
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerPrying
@@ -209,6 +267,7 @@
     requiredTool: Prying
   - type: XATExaminableText
     examineText: xenoarch-trigger-examine-prying
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerScrewing
@@ -218,6 +277,10 @@
     requiredTool: Screwing
   - type: XATExaminableText
     examineText: xenoarch-trigger-examine-screwing
+  - type: XATReactive # Dusk Change - Imp - Add Screwdriver the drink to Screwdriver the tool node
+    reagents:
+    - ScrewdriverCocktail
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerPulsing
@@ -227,6 +290,7 @@
     requiredTool: Pulsing
   - type: XATExaminableText
     examineText: xenoarch-trigger-examine-pulsing
+  targetDepths: [ 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerTimer
@@ -236,6 +300,7 @@
     possibleDelayInSeconds:
       min: 80
       max: 120
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerBlood
@@ -250,10 +315,19 @@
     - AmmoniaBlood
     - ZombieBlood
     - Sap
-    - IPCOil #Dusk Change - IPC blood can be used for artifacts
-    - ShimmeringBlood #Dusk Change - imp - thaven blood compatibility
-    - BloodAllulalo # Dusk Change
-    - SynthBlood # Dusk Change
+    # Dusk Change Start - Imp Bloods
+    - ShimmeringBlood
+    # - BloodKodepiia
+    # - GrayBlood
+    - SynthBlood
+    # - AnomalocaridCopperBlood
+    - BloodAllulalo
+    # Dusk Change End
+  # Dusk Change Start - Dusk Bloods
+    - IPCOil
+    - AvaliBlood
+  # Dusk Change End
+  targetDepths: [ 1, 2, 3, 4 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerThrow
@@ -263,17 +337,18 @@
     - Item
   components:
   - type: XATItemLand
+  targetDepths: [ 0, 1, 2 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
-# Dusk Change Start - IMP: Comment out death trigger because it is exceedingly difficult to time things dying and if it fails you have to kill again - Duo XenoArch
-# - type: xenoArchTrigger
-#   id: TriggerDeath
-#   tip: xenoarch-trigger-tip-death
-#   components:
-#   - type: XATDeath
-# Dusk Change End
+- type: xenoArchTrigger
+  id: TriggerDeath
+  tip: xenoarch-trigger-tip-death
+  components:
+  - type: XATDeath
+  targetDepths: [ 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth
 
 - type: xenoArchTrigger
   id: TriggerMagnet
   tip: xenoarch-trigger-tip-magnet
   components:
   - type: XATMagnet
+  targetDepths: [ 1, 2, 3 ] # Dusk Change - Imp - Xenoarch Unification - Add Depth

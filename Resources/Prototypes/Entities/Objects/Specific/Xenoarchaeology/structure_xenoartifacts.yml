@@ -1,10 +1,7 @@
 ﻿- type: entity
-  # Dusk Change Start - Imp Duo XenoArch
-  parent: [BaseStructureDynamic, BaseXAEXenoArtifact] # XenoArtifact > XAEXenoartifact
-  id: BaseXAEXenoArtifactStructure # XenoArtifact > XAEXenoartifact
-  name: reticulated artifact # adds "reticulated" to the name
-  suffix: Imp # Add Imp Suffix
-  # Dusk Change End
+  parent: [BaseStructureDynamic, BaseXenoArtifact]
+  id: BaseXenoArtifactStructure
+  name: artifact
   abstract: true
   noSpawn: true
   components:
@@ -51,8 +48,8 @@
   #Dusk Change End -  Imp - Adds ghostonly tag to prevent wizard TP
 
 - type: entity
-  parent: BaseXAEXenoArtifactStructure # Dusk Change - XenoArtifact > XAEXenoartifact - Imp Duo XenoArch
-  id: ComplexXAEXenoArtifact # Dusk Change - XenoArtifact > XAEXenoartifact - Imp Duo XenoArch
+  parent: BaseXenoArtifactStructure
+  id: ComplexXenoArtifact
   components:
   - type: XenoArtifact
     nodeCount:

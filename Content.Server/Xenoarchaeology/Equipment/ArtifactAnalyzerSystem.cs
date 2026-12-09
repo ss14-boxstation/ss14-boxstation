@@ -21,6 +21,12 @@ public sealed class ArtifactAnalyzerSystem : SharedArtifactAnalyzerSystem
         base.Initialize();
 
         SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleExtractButtonPressedMessage>(OnExtractButtonPressed);
+        // Dusk Change Start - Imp - Xenoarch Unification
+        SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleShallowBiasButtonPressedMessage>(OnShallowBiasButtonPressed); // imp edit
+        SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleDeepRandomBiasButtonPressedMessage>(OnDeepRandomBiasButtonPressed); // imp edit
+        SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleDeepLeftBiasButtonPressedMessage>(OnDeepLeftBiasButtonPressed); // imp edit
+        SubscribeLocalEvent<AnalysisConsoleComponent, AnalysisConsoleDeepRightBiasButtonPressedMessage>(OnDeepRightBiasButtonPressed); // imp edit
+        // Dusk Change End
     }
 
     private void OnExtractButtonPressed(Entity<AnalysisConsoleComponent> ent, ref AnalysisConsoleExtractButtonPressedMessage args)
@@ -43,9 +49,46 @@ public sealed class ArtifactAnalyzerSystem : SharedArtifactAnalyzerSystem
         if (sumResearch <= 0)
             return;
 
+        // Dusk Change Start - Imp - advanced node scanner's point mult.
+        if (ent.Comp.AdvancedNodeScanner is { } advancedNodeScanner &&
+            TryComp<AdvancedNodeScannerComponent>(advancedNodeScanner, out var advancedNodeScannerComponent))
+            sumResearch = (int)Math.Round(sumResearch * advancedNodeScannerComponent.PointMultiplier);
+        // Dusk Change End
+
         _research.ModifyServerPoints(server.Value, sumResearch, serverComponent);
         _audio.PlayPvs(ent.Comp.ExtractSound, artifact.Value);
         _popup.PopupEntity(Loc.GetString("analyzer-artifact-extract-popup"), artifact.Value, PopupType.Large);
     }
+
+    // Dusk Change Start - Imp - Xenoarch Unifiaction: Advanced Node Scanner
+    private void OnShallowBiasButtonPressed(Entity<AnalysisConsoleComponent> ent,
+        ref AnalysisConsoleShallowBiasButtonPressedMessage args)
+    {
+        ent.Comp.BiasDirection = BiasDirection.Shallow;
+        Dirty(ent);
+    }
+
+    private void OnDeepRandomBiasButtonPressed(Entity<AnalysisConsoleComponent> ent,
+        ref AnalysisConsoleDeepRandomBiasButtonPressedMessage args)
+    {
+        ent.Comp.BiasDirection = BiasDirection.DeepRandom;
+        Dirty(ent);
+    }
+
+    private void OnDeepLeftBiasButtonPressed(Entity<AnalysisConsoleComponent> ent,
+        ref AnalysisConsoleDeepLeftBiasButtonPressedMessage args)
+    {
+        ent.Comp.BiasDirection = BiasDirection.DeepLeft;
+        Dirty(ent);
+    }
+
+    private void OnDeepRightBiasButtonPressed(Entity<AnalysisConsoleComponent> ent,
+        ref AnalysisConsoleDeepRightBiasButtonPressedMessage args)
+    {
+        ent.Comp.BiasDirection = BiasDirection.DeepRight;
+        Dirty(ent);
+    }
+
+    // Dusk Change End
 }
 

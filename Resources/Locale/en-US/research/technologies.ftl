@@ -48,7 +48,8 @@ research-technology-alternative-research = Alternative Research
 research-technology-magnets-tech = Localized Magnetism
 research-technology-advanced-parts = Advanced Parts
 research-technology-anomaly-harnessing = Anomaly Core Harnessing
-research-technology-abnormal-artifact-manipulation = Artifact Recycling
+# Dusk Change - Imp - Advanced Node Scanner - "Artifact Recycling" > "Advanced XenoArcheology"
+research-technology-abnormal-artifact-manipulation = Advanced XenoArcheology
 research-technology-gravity-manipulation = Gravity Manipulation
 research-technology-quantum-leaping = Quantum Leaping
 research-technology-bluespace-time-manipulation = Bluespace Time Manipulation

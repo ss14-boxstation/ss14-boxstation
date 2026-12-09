@@ -34,6 +34,14 @@ public sealed partial class XenoArtifactNodeComponent : Component
     [DataField, AutoNetworkedField]
     public EntityUid? Attached;
 
+    // Dusk Change Start - Imp - Xenoarch Unification
+    /// <summary>
+    /// #IMP (For natural artifacts only) If the effect should be applied at node entry and removed at node exit
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool EffectActiveOnlyWhileNodeIsCurrent = false;
+    // Dusk Change End
+
     #region Durability
     /// <summary>
     /// Marker, is durability of node degraded or not.
@@ -57,6 +65,20 @@ public sealed partial class XenoArtifactNodeComponent : Component
     /// </summary>
     [DataField]
     public MinMax MaxDurabilityCanDecreaseBy = new(0, 2);
+
+    // Dusk Change Start - Imp - Xenoarch Unification
+    /// <summary>
+    /// #IMP Max number of times this node can be unlocked (used for natural artifacts). Ignored if 0
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public int MaxNodeUnlocks = 0;
+
+    /// <summary>
+    /// #IMP number of times this node has been unlocked (used for natural artifacts)
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public int NumNodeUnlocks = 0;
+    // Dusk Change End
     #endregion
 
     #region Research

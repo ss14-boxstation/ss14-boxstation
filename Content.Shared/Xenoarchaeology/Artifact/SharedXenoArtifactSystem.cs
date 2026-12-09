@@ -1,6 +1,7 @@
 using Content.Shared.Actions;
 using Content.Shared.Popups;
 using Content.Shared.Xenoarchaeology.Artifact.Components;
+using Content.Shared.Xenoarchaeology.Equipment.Components; // Dusk Change - Imp?
 using Robust.Shared.Containers;
 using Robust.Shared.Network;
 using Robust.Shared.Prototypes;
@@ -26,7 +27,7 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<XenoArtifactComponent, ComponentStartup>(OnStartup);
-        SubscribeLocalEvent<XenoArtifactComponent, XAEArtifactSelfActivateEvent>(OnSelfActivate); // Dusk Change - #IMP: Renamed to "XAEArtifact..." from "Artifact..." - Duo XenoArch
+        SubscribeLocalEvent<XenoArtifactComponent, ArtifactSelfActivateEvent>(OnSelfActivate);
 
         InitializeNode();
         InitializeUnlock();
@@ -49,9 +50,18 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
         ent.Comp.NodeContainer = _container.EnsureContainer<Container>(ent, XenoArtifactComponent.NodeContainerId);
     }
 
-    private void OnSelfActivate(Entity<XenoArtifactComponent> ent, ref XAEArtifactSelfActivateEvent args) // Dusk Change - #IMP: Renamed to "XAEArtifact..." from "Artifact..." - Duo XenoArch
+    private void OnSelfActivate(Entity<XenoArtifactComponent> ent, ref ArtifactSelfActivateEvent args)
     {
-        args.Handled = TryActivateXenoArtifact(ent, ent, null, Transform(ent).Coordinates, false);
+        // Dusk Change Start - Imp - Xenoarch Unification
+        if (ent.Comp.Natural)
+        {
+            var unlocking = EnsureComp<XenoArtifactUnlockingComponent>(ent);
+            FinishUnlockingState((ent.Owner, unlocking, ent.Comp));
+            args.Handled = true;
+        }
+        else
+        // Dusk Change End
+            args.Handled = TryActivateXenoArtifact(ent, ent, null, Transform(ent).Coordinates, false);
     }
 
     public void SetSuppressed(Entity<XenoArtifactComponent> ent, bool val)
@@ -62,4 +72,18 @@ public abstract partial class SharedXenoArtifactSystem : EntitySystem
         ent.Comp.Suppressed = val;
         Dirty(ent);
     }
+
+// Dusk Change Start - Imp - Advanced Node Scanner
+    /// <summary>
+    /// IMP!! Updates an artifacts knowledge of what advanced node scanner is (or that there isn't) linked to the artifact's pad.
+    /// </summary>
+    /// <param name="ent"> The artifact </param>
+    /// <param name="advancedNodeScanner"> the advanced node scanner entity, can be null</param>
+    // IMP
+    public void SetAdvancedNodeScanner(Entity<XenoArtifactComponent> ent, EntityUid? advancedNodeScanner)
+    {
+        ent.Comp.AdvancedNodeScanner = advancedNodeScanner;
+        Dirty(ent);
+    }
+// Dusk Change End
 }

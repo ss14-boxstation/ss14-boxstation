@@ -19,6 +19,16 @@ public sealed partial class AnalysisConsoleComponent : Component
     [DataField, AutoNetworkedField]
     public EntityUid? AnalyzerEntity;
 
+// Dusk Change Start - Imp - Advanced Node Scanner
+
+    /// <summary>
+    /// #IMP The advanced node scanner entity the console is linked (via analyzer relay).
+    /// Can be null if not linked.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public EntityUid? AdvancedNodeScanner;
+// Dusk Change End
+
     [DataField]
     public SoundSpecifier? ScanFinishedSound = new SoundPathSpecifier("/Audio/Machines/scan_finish.ogg");
 
@@ -34,11 +44,29 @@ public sealed partial class AnalysisConsoleComponent : Component
         }
     };
 
+// Dusk Change Start - Imp - Xenoarch
+
+    /// <summary>
+    /// IMP: Sound to play when trying failing to extract due to research server missing power.
+    /// </summary>
+    [DataField]
+    public SoundSpecifier? ExtractionFailedSound = new SoundPathSpecifier("/Audio/Machines/custom_deny.ogg");
+// Dusk Change End
+
     /// <summary>
     /// The machine linking port for linking the console with the analyzer.
     /// </summary>
     [DataField]
     public ProtoId<SourcePortPrototype> LinkingPort = "ArtifactAnalyzerSender";
+
+// Dusk Change Start - Imp - Xenoarch Unification
+
+    /// <summary>
+    ///  Imp edit. The direction the up/down depth bias is going.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public BiasDirection BiasDirection = BiasDirection.Shallow;
+// Dusk Change End
 }
 
 [Serializable, NetSerializable]
@@ -50,3 +78,24 @@ public enum ArtifactAnalyzerUiKey : byte
 [Serializable, NetSerializable]
 public sealed class AnalysisConsoleExtractButtonPressedMessage : BoundUserInterfaceMessage;
 
+// Dusk Change Start - Imp - Xenoarch Unification
+[Serializable, NetSerializable]
+public sealed class AnalysisConsoleShallowBiasButtonPressedMessage : BoundUserInterfaceMessage;
+
+[Serializable, NetSerializable]
+public sealed class AnalysisConsoleDeepRandomBiasButtonPressedMessage : BoundUserInterfaceMessage;
+
+[Serializable, NetSerializable]
+public sealed class AnalysisConsoleDeepLeftBiasButtonPressedMessage : BoundUserInterfaceMessage;
+
+[Serializable, NetSerializable]
+public sealed class AnalysisConsoleDeepRightBiasButtonPressedMessage : BoundUserInterfaceMessage;
+
+public enum BiasDirection : byte
+{
+    Shallow, //Towards depth 0
+    DeepRandom, //Away from depth 0, random
+    DeepLeft, // Away from depth 0, prioritizing left on graph
+    DeepRight // Away from depht 0, prioritizing right on graph
+}
+// Dusk Change End

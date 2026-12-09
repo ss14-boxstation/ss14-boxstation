@@ -1,0 +1,7 @@
+## Science
+
+# Artifact
+- type: latheRecipe # Dusk Comment: Moved to here from Resources/Prototypes/Recipes/Lathes/machine_boards.yml
+  parent: [ BaseCircuitboardRecipe, BaseResearchMachineRecipeCategory ]
+  id: AdvancedNodeScannerMachineCircuitboard
+  result: AdvancedNodeScannerMachineCircuitboard

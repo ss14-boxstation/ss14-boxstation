@@ -28,6 +28,7 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
     public event Action<Entity<XenoArtifactNodeComponent>>? OnNodeSelected;
 
     private float NodeRadius => 25 * UIScale;
+    private float LastTriggeredNodeCircleOutline => NodeRadius + (3 * UIScale); // Dusk Change - Imp - Xenoarch Unification
     private float NodeDiameter => NodeRadius * 2;
     private float MinYSpacing => NodeDiameter * 0.75f;
     private float MaxYSpacing => NodeDiameter * 1.5f;
@@ -50,9 +51,11 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
 
     public Color LockedNodeColor { get; set; } = Color.FromHex("#777777");
     public Color ActiveNodeColor { get; set; } = Color.Plum;
+    public Color ActiveLockedNodeColor { get; set; } = Color.PaleVioletRed; // Dusk Change - Imp - Xenoarch Unification
     public Color UnlockedNodeColor { get; set; } = Color.White;
     public Color HoveredNodeColor { get; set; } = Color.DimGray;
     public Color UnlockableNodeColor { get; set; } = Color.LightSlateGray;
+    public Color LatestTriggeredNodeColor { get; set; } = Color.Gold; // Dusk Change - Imp - Xenoarch Unification: Advanced Node Scanner
 
     public void SetArtifact(Entity<XenoArtifactComponent>? artifact)
     {
@@ -111,21 +114,48 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
 
         var cursor = (UserInterfaceManager.MousePositionScaled.Position * UIScale) - GlobalPixelPosition;
 
+        var latestUnlockSession = _artifactSystem.GetTriggeredNodesInLatestUnlockSession(artifact); //Dusk Change - Imp - get latest unlock session
+
+        // Dusk Change Start - Imp - Xenoarch Unification: Advanced Node Scanner
+        // Imp: Artifexium use causes a dark purple rectangle around the nodes - subtle indicator (I can't make anything else look acceptable)
+        if (latestUnlockSession.Count > 0 && latestUnlockSession.Contains((-1)))
+            handle.DrawRect(UIBox2.FromDimensions(0, 0, Size.X * UIScale, Size.Y * UIScale), Color.FromHex("#221C35FF"), false);
+        // Dusk Change End
+
         foreach (var segment in segments)
         {
             // For each segment we draw nodes in order of depth. Method returns List of nodes for each depth level.
             var orderedNodes = _artifactSystem.GetDepthOrderedNodes(segment);
+
+            var hiddenNodes = new List<Entity<XenoArtifactNodeComponent>>(); // Dusk Change - Imp - Xenoarch Unification - list of hidden nodes (if we hide any)
+
             foreach (var (_, nodes) in orderedNodes)
             {
                 for (var i = 0; i < nodes.Count; i++)
                 {
                     // selecting color for node based on its state
                     var node = nodes[i];
+
+                    // Dusk Change Start - Imp - Xenoarch Unification
+                    // Imp edit: natural artifacts should have nodes hidden if you haven't at least seen their parent, or grandparent+ if you have advanced node scanner.
+                    if (artifact.Comp.Natural && !_artifactSystem.NaturalNodeVisible((artifact, artifact), node))
+                    {
+                        hiddenNodes.Add(node);
+                        continue;
+                    }
+                    // Dusk Change End
+
                     var color = LockedNodeColor;
-                    if (_artifactSystem.IsNodeActive(artifact, node))
+                    if (_artifactSystem.IsNodeActive(artifact, node) && !node.Comp.Locked) // Dusk Change - Imp - Xenoarch Unification - we want locked activate nodes to be a different color
                     {
                         color = ActiveNodeColor;
                     }
+                    // Dusk Change Start - Imp - Xenoarch Unification - special color for active nodes that are locked
+                    else if (_artifactSystem.IsNodeActive(artifact, node) && node.Comp.Locked)
+                    {
+                        color = ActiveLockedNodeColor;
+                    }
+                    // Dusk Change End
                     else if (!node.Comp.Locked)
                     {
                         color = UnlockedNodeColor;
@@ -137,9 +167,15 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                         {
                             color = UnlockableNodeColor;
                         }
+                        // Dusk Change Start - Imp - Xenoarch Unification - successor nodes of locked active nodes should also be the unlockable node color
+                        else if (directPredecessorNodes.All(x => _artifactSystem.IsNodeActive(artifact, x)))
+                        {
+                            color = UnlockableNodeColor;
+                        }
+                        // Dusk Change End
                     }
 
-                    var pos = GetNodePos(node, ySpacing, segments, ref bottomLeft);
+                    var pos = GetNodePos(node, ySpacing, segments, ref bottomLeft, artifact.Comp.Natural, controlHeight); // Dusk Change - Imp - include artifact.Comp.Natural & controlHeight in this call for natural artifacts to be top-down
                     var hovered = (cursor - pos).LengthSquared() <= NodeRadius * NodeRadius;
                     if (hovered)
                     {
@@ -147,6 +183,12 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
                         _hoveredNode = node;
                         handle.DrawCircle(pos, NodeRadius, HoveredNodeColor);
                     }
+
+                    // Dusk Change Start - Imp - Advanced node scanner draw 'latest unlock run' circle
+                    if (!artifact.Comp.Natural &&
+                        latestUnlockSession.Contains(_artifactSystem.GetIndex(artifact, node)))
+                        handle.DrawCircle(pos, LastTriggeredNodeCircleOutline, Color.ToSrgb(LatestTriggeredNodeColor), false);
+                    // Dusk Change End
 
                     // render circle and text with node id inside
                     handle.DrawCircle(pos, NodeRadius, Color.ToSrgb(color), false);
@@ -160,15 +202,22 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
             // draw edges for each segment and each node that have successors
             foreach (var node in segment)
             {
-                var fromNode = GetNodePos(node, ySpacing, segments, ref bottomLeft) + new Vector2(0, -NodeRadius);
+                var fromNode = GetNodePos(node, ySpacing, segments, ref bottomLeft, artifact.Comp.Natural, controlHeight)
+                + (artifact.Comp.Natural ? new Vector2(0, NodeRadius) : new Vector2(0, -NodeRadius)); // Dusk Change - Imp - Xenoarch Unification - Natural artifact should be top-down
                 var successorNodes = _artifactSystem.GetDirectSuccessorNodes((artifact, artifact), node);
                 foreach (var successorNode in successorNodes)
                 {
+                    // Dusk Change Start - Imp - Xenoarch Unification
+                    // Imp edit: Don't draw a line to hidden nodes
+                    if (hiddenNodes.Contains(successorNode))
+                        continue;
+                    // Dusk Change End
                     var color = node.Comp.Locked
                         ? LockedNodeColor
                         : UnlockedNodeColor;
 
-                    var toNode = GetNodePos(successorNode, ySpacing, segments, ref bottomLeft) + new Vector2(0, NodeRadius);
+                    var toNode = GetNodePos(successorNode, ySpacing, segments, ref bottomLeft, artifact.Comp.Natural, controlHeight)
+                    + (artifact.Comp.Natural ? new Vector2(0, -NodeRadius) : new Vector2(0, NodeRadius)); // Dusk Change - Imp - Xenoarch Unification - Natural artifact should be top-down;
                     handle.DrawLine(fromNode, toNode, color);
                 }
             }
@@ -177,9 +226,13 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
         }
     }
 
-    private Vector2 GetNodePos(Entity<XenoArtifactNodeComponent> node, float ySpacing, List<List<Entity<XenoArtifactNodeComponent>>> segments, ref Vector2 bottomLeft)
+    // Dusk Change - Imp - Xenoarch Unification - natural artifact trees should be top-down: include "natural" parameter
+    private Vector2 GetNodePos(Entity<XenoArtifactNodeComponent> node, float ySpacing, List<List<Entity<XenoArtifactNodeComponent>>> segments, ref Vector2 bottomLeft, bool natural, float controlHeight)
     {
         var yPos = -(NodeDiameter + ySpacing) * node.Comp.Depth;
+
+        if (natural) // Dusk Change - Imp - Xenoarch Unification - natural artifact trees should be top-down
+            yPos = -yPos;
 
         var segment = segments.First(s => s.Contains(node));
         var depthOrderedNodes = _artifactSystem.GetDepthOrderedNodes(segment);
@@ -195,7 +248,16 @@ public sealed partial class XenoArtifactGraphControl : BoxContainer
 
         var xPos = NodeDiameter * index + (xSpacing * index) + layerXOffset;
 
-        return bottomLeft + new Vector2(xPos, yPos);
+    // Dusk Change Start - Imp - Xenoarch Unification
+        // return bottomLeft + new Vector2(xPos, yPos);
+        //IMP: natural artifact trees should be top-down, move to top (y=0).
+        //IMP: without imp, this would be "return bottomLeft + new Vector2(xPos, yPos);"
+        var result = bottomLeft + new Vector2(xPos, yPos);
+        if (natural)
+            result += new Vector2(0, controlHeight - (2 * bottomLeft.Y) + NodeRadius);
+
+        return result;
+    // Dusk Change End
     }
 
     private float GetBiggestWidth(List<Entity<XenoArtifactNodeComponent>> nodes)

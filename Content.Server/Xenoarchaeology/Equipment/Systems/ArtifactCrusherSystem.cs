@@ -1,5 +1,4 @@
 using Content.Server.Stack;
-using Content.Server.Xenoarchaeology.XenoArtifacts; // Dusk Change - #IMP - Duo XenoArch
 using Content.Shared.Gibbing;
 using Content.Shared.Storage.Components;
 using Content.Shared.Whitelist;
@@ -7,6 +6,9 @@ using Content.Shared.Xenoarchaeology.Equipment;
 using Content.Shared.Xenoarchaeology.Equipment.Components;
 using Robust.Shared.Collections;
 using Robust.Shared.Random;
+using Content.Server.Storage.Components; // Dusk Change - Imp - DuoXenoarch Unification
+using Content.Shared.Xenoarchaeology.Artifact.Components; // Dusk Change - Imp - DuoXenoarch Unification
+using Content.Server.Xenoarchaeology.Artifact; // Dusk Change - Imp - DuoXenoarch Unification
 
 namespace Content.Server.Xenoarchaeology.Equipment.Systems;
 
@@ -17,7 +19,7 @@ public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
     [Dependency] private readonly GibbingSystem _gibbing = default!;
     [Dependency] private readonly StackSystem _stack = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
-    [Dependency] private readonly ArtifactSystem _artifact = default!; // Dusk Change - #IMP - Duo XenoArch
+    [Dependency] private readonly XenoArtifactSystem _artifact = default!; // Dusk Change - Imp - DuoXenoarch Unification
 
     // TODO: Move to shared once StackSystem spawning is in Shared and we have RandomPredicted
     public override void FinishCrushing(Entity<ArtifactCrusherComponent, EntityStorageComponent> ent)
@@ -42,9 +44,12 @@ public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
                 }
             }
 
-            // Dusk Change Start - Imp Duo XenoArch
-            if (HasComp<ArtifactComponent>(contained))
-                _artifact.ForceActivateArtifact(contained);
+            // Dusk Change Start - Imp - Xenoarch Unification
+            if (TryComp<XenoArtifactComponent>(contained, out var artifact)) //imp if statement and all code within
+            {
+                var unlocking = EnsureComp<XenoArtifactUnlockingComponent>(contained);
+                _artifact.FinishUnlockingState((contained, unlocking, artifact));
+            }
             // Dusk Change End
 
             var gibs = _gibbing.Gib(contained);

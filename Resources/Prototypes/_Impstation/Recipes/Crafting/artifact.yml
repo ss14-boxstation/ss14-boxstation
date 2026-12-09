@@ -1,6 +1,6 @@
 - type: construction
-  id: OldArtifact # Dusk Change - Artifact > OldArtifact
-  graph: OldArtifact # Dusk Change - Artifact > OldArtifact
+  id: NaturalArtifact
+  graph: NaturalArtifact
   startNode: start
   targetNode: done
   category: construction-category-misc
