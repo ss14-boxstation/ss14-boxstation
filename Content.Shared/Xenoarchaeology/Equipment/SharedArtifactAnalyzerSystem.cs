@@ -20,7 +20,7 @@ public abstract class SharedArtifactAnalyzerSystem : EntitySystem
 {
     [Dependency] private readonly SharedPowerReceiverSystem _powerReceiver = default!;
     [Dependency] private readonly SharedDeviceLinkSystem _deviceLink = default!;
-    [Dependency] private readonly SharedXenoArtifactSystem _artifact = default!;
+    [Dependency] private readonly SharedXenoArtifactSystem _artifact = default!; // Dusk Chang - Imp - Xenoarch Unification
     [Dependency] private readonly SharedAdvancedNodeScannerSystem _advancedNodeScanner = default!;  // Dusk Change - Imp - Advanced Node Scanner
 
     /// <inheritdoc/>

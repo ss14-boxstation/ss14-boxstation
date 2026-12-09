@@ -27,3 +27,6 @@ analysis-console-unlock-time-text = Unlocking ends in {$seconds ->
 analysis-console-advanced-node-scanner-multiplier-bonus = [font="Monospace" size=11][color=orange]A.N.S x{$multiplier} bonus (+{$bonus})[/color][/font]
 
 analyzer-artifact-extract-failed-popup = Cannot extract points: Research Server not connected or out of power.
+
+# Dusk Comment - This was originally in Resources/Locale/en-US/xenoarchaeology/artifact-analyzer.ftl
+analysis-console-menu-title-with-advanced-node-scanner = Broad-Spectrum Mark 4 Analysis Console
