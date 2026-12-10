@@ -1,5 +1,5 @@
 - type: entity
-  parent: ClothingShoesGaloshes
+  parent: [ ClothingShoesGaloshes, ClothingWaddleBase] # Dusk Change: Add ClothingWaddleBase
   id: ClothingShoesDuckyGaloshes
   name: ducky galoshes
   description: Rubber boots. Quack Quack!
@@ -8,6 +8,7 @@
     footstepSoundCollection:
       collection: FootstepDuck
       params:
+        volume: -10 # Dusk Change
         variation: 0.07
   - type: Sprite
     sprite: _Harmony/Clothing/Shoes/Misc/ducky-galoshes.rsi
@@ -20,4 +21,4 @@
     tags:
     - ClothingShoesDuckyGaloshes
     - WhitelistChameleon
-    - ClothMade
+    - ClothMade  

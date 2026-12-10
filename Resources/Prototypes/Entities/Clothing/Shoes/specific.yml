@@ -12,7 +12,7 @@
 # stuff common to all clown & jester shoes
 - type: entity
   abstract: true
-  parent: [ClothingShoesBaseButcherable, ClothingSlotBase]
+  parent: [ClothingShoesBaseButcherable, ClothingSlotBase, ClothingWaddleBase] # Dusk Change: Add ClothingWaddleBase
   id: ClothingShoesClownBase
   components:
   - type: ItemSlots
@@ -26,22 +26,6 @@
         blacklist:
           components:
           - Sharp
-  # Start Dusk Change: Waddle animation
-  - type: ItemToggle
-    activated: true
-    onUse: false
-    onActivate: false
-    soundActivate:
-      collection: BikeHorn
-    soundDeactivate:
-      collection: BikeHorn
-      params:
-        pitch: .8
-  - type: ToggleClothing
-    action: ActionToggleWaddling
-  - type: WaddleWhenWorn
-    waddlingAlert: Waddling
-  # End Dusk Change
 
 - type: entity
   parent: ClothingShoesClownBase

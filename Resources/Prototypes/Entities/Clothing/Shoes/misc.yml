@@ -36,7 +36,7 @@
     sprite: Clothing/Shoes/Misc/slippers.rsi
 
 - type: entity
-  parent: ClothingShoesClownBase # Dusk Change: ClothingShoesBaseButcherable -> ClothingShoesClownBase, waddle animation
+  parent: [ ClothingShoesBaseButcherable, ClothingWaddleBase] # Dusk Change: Add ClothingWaddleBase
   id: ClothingShoeSlippersDuck
   name: ducky slippers
   description: You wish these made quacking sounds as you walked. It's a good thing they don't, though.
@@ -47,8 +47,9 @@
     sprite: Clothing/Shoes/Misc/duck-slippers.rsi
   - type: FootstepModifier
     footstepSoundCollection:
-      collection: FootstepCarpet
+      collection: FootstepDuck # Dusk Change: FootstepCarpet -> FootstepDuck
       params:
+        volume: -10 # Dusk Change
         variation: 0.07
   - type: Construction
     graph: ClothingShoeSlippersDuck
@@ -62,7 +63,7 @@
   # End Dusk Change
 
 - type: entity
-  parent: ClothingShoesBaseButcherable
+  parent: [ ClothingShoesBaseButcherable, ClothingWaddleBase] # Dusk Change: Add ClothingWaddleBase
   id: ClothingShoeSlippersLizard
   name: lizard plushie slippers
   description: An adorable pair of slippers that resemble a lizardperson. Combine this with some other green clothing and you'll be the coolest crewmember on the station!
@@ -73,8 +74,9 @@
     sprite: Clothing/Shoes/Misc/lizard-slippers.rsi
   - type: FootstepModifier
     footstepSoundCollection:
-      collection: FootstepCarpet
+      collection: Weh # Dusk Change: FootstepCarpet -> Weh
       params:
+        volume: -10 # Dusk Change
         variation: 0.02
   - type: Construction
     graph: ClothingShoeSlippersLizard
@@ -99,6 +101,13 @@
           Quantity: 20
         - ReagentId: JuiceThatMakesYouWeh
           Quantity: 20
+  # Start Dusk Change: Waddle animation
+  - type: ItemToggle
+    soundActivate:
+      collection: Weh
+    soundDeactivate:
+      collection: Hew
+  # End Dusk Change
 
 - type: entity
   parent: ClothingShoesBaseButcherable
