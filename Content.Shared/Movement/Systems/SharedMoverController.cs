@@ -381,6 +381,7 @@ public abstract partial class SharedMoverController : VirtualController
                 }
             }
 
+        // Start Dusk Change: NPC waddling animations
             var duringMovementEvent = new DuringMovementEvent(true); //IMP
             RaiseLocalEvent(uid, ref duringMovementEvent); //IMP
         }
@@ -388,6 +389,7 @@ public abstract partial class SharedMoverController : VirtualController
         {
             var duringMovementEvent = new DuringMovementEvent(false); //IMP
             RaiseLocalEvent(uid, ref duringMovementEvent); //IMP
+        // End Dusk Change
         }
     }
 
