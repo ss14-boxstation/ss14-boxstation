@@ -39,7 +39,10 @@
   parent: [ ClothingShoesBaseButcherable, ClothingWaddleBase] # Dusk Change: Add ClothingWaddleBase
   id: ClothingShoeSlippersDuck
   name: ducky slippers
-  description: You wish these made quacking sounds as you walked. It's a good thing they don't, though.
+  # Start Dusk Change: Revert description change
+  #description: You wish these made quacking sounds as you walked. It's a good thing they don't, though.
+  description: Comfy, yet haunted by the ghosts of ducks you fed bread to as a child.
+  # End Dusk Change
   components:
   - type: Sprite
     sprite: Clothing/Shoes/Misc/duck-slippers.rsi
