@@ -62,7 +62,7 @@
     thresholds:
       0: Alive
       140: Dead
-  # - type: WaddleAnimation # Dusk Change - We don't have Waddles
+  - type: WaddleAnimation
   - type: AnimationPlayer
   - type: HarpySinger
     midiActionId: ActionPianoPlayMidi
