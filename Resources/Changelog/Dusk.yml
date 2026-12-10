@@ -2868,4 +2868,11 @@
   id: 302
   time: '2026-12-09T05:08:39.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/451
+- author: Dizzy-Eevee
+  changes:
+  - message: Added a recipe for Bad.
+    type: Fix
+  id: 303
+  time: '2026-12-10T03:42:20.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/466
 Order: -1
