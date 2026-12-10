@@ -2875,4 +2875,12 @@
   id: 303
   time: '2026-12-10T03:42:20.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/466
+- author: Dizzy-Eevee, Nesoryo, Nikovnik, kotobdev, nkokic
+  changes:
+  - message: Added unique typing indicators for whispering, emoting, speaking on radio,
+      speaking in OOC/LOOC, and writing on paper.
+    type: Add
+  id: 304
+  time: '2026-12-10T04:02:23.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/467
 Order: -1
