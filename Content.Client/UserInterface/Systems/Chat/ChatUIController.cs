@@ -701,12 +701,12 @@ public sealed partial class ChatUIController : UIController
         else
             box.ChatInput.ChannelSelector.UpdateChannelSelectButton(prefixChannel, radioChannel);
 
-        // DeltaV begin - refresh indicator change
+        // Start Dusk Change: DeltaV - refresh indicator change
         if (CurrentChannel != prefixChannel)
             _typingIndicator?.ClientSubmittedChatText();
 
         CurrentChannel = prefixChannel;
-        // DeltaV end
+        // End Dusk Change
     }
 
     public (ChatSelectChannel chatChannel, string text, RadioChannelPrototype? radioChannel) SplitInputContents(string text)

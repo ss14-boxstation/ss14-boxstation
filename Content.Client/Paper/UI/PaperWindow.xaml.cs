@@ -40,8 +40,10 @@ namespace Content.Client.Paper.UI
         private DragMode _allowedResizeModes = ~DragMode.None;
 
         public event Action<string>? OnSaved;
+        // Start Dusk Change: DV typing indicators
         public event Action? Typing; // DeltaV
         public event Action? SubmitPressed; // DeltaV
+        // End Dusk Change
 
         private int _MaxInputLength = -1;
         public int MaxInputLength
@@ -70,14 +72,14 @@ namespace Content.Client.Paper.UI
 
             Input.OnKeyBindDown += args => // Solution while TextEdit don't have events
             {
-                Typing?.Invoke(); // DeltaV
+                Typing?.Invoke(); // Dusk Change: DeltaV typing indicators
                 if (args.Function == EngineKeyFunctions.MultilineTextSubmit)
                 {
                     // SaveButton is disabled when we hit the max input limit. Just check
                     // that flag instead of trying to calculate the input length again
                     if (!SaveButton.Disabled)
                     {
-                        SubmitPressed?.Invoke(); // DeltaV
+                        SubmitPressed?.Invoke(); // Dusk Change: DeltaV typing indicators
                         RunOnSaved();
                         args.Handle();
                     }

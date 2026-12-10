@@ -8,7 +8,7 @@ using static Content.Shared.Paper.PaperComponent;
 namespace Content.Client.Paper.UI;
 
 [UsedImplicitly]
-public sealed partial class PaperBoundUserInterface : BoundUserInterface // DeltaV - made partial
+public sealed partial class PaperBoundUserInterface : BoundUserInterface // Dusk Change: DeltaV - made partial
 {
     [ViewVariables]
     private PaperWindow? _window;
@@ -23,9 +23,11 @@ public sealed partial class PaperBoundUserInterface : BoundUserInterface // Delt
 
         _window = this.CreateWindow<PaperWindow>();
         _window.OnSaved += InputOnTextEntered;
+        // Start Dusk Change: DV typing indicators
         _window.Typing += OnTyping; // DeltaV
         _window.SubmitPressed += OnSubmit; // DeltaV
         _window.OnClose += OnSubmit; // DeltaV
+        // End Dusk Change
 
         if (EntMan.TryGetComponent<PaperComponent>(Owner, out var paper))
         {
