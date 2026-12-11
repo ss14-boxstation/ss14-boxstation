@@ -14,8 +14,8 @@
   id: Atlas
   mapName: Atlas
   mapPath: /Maps/_Dusk/atlas.yml
-  minPlayers: 5
-  maxPlayers: 20
+  minPlayers: 0
+  maxPlayers: 15
   stations:
     Atlas:
       stationProto: StandardNanotrasenStation

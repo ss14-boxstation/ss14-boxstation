@@ -38,7 +38,7 @@ public sealed class StationPowerTests : GameTest
         // "Exo",
         "Amber",
         "Aspid",
-        // "Altas",
+        "Altas",
         "Barratray",
         "Elkridge",
         "Jellyfish",
