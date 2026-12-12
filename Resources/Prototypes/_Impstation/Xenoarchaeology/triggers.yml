@@ -10,9 +10,11 @@
     TriggerCO2: 0.2
     TriggerPlasma: 0.1
     TriggerN2O: 0.1
-    # Nope, this one sucks TriggerTritium: 0.05
-    # Nope, this one sucks TriggerAmmonia: 0.05
-    # Nope, this one sucks TriggerFrezon: 0.05
+  # Dusk Change Start- Re-enable - Just use artifexium...
+    TriggerTritium: 0.05 # Nope, this one sucks
+    TriggerAmmonia: 0.05 # Nope, this one sucks
+    TriggerFrezon: 0.05 # Nope, this one sucks
+  # Dusk Change End
     TriggerRadiation: 1
     TriggerPressureHigh: 0.5
     TriggerPressureLow: 1
@@ -23,7 +25,7 @@
     TriggerPrying: 0.4
     TriggerScrewing: 0.4
     TriggerPulsing: 0.4
-    TriggerTimer: 0.25
+    # TriggerTimer: 0.25 # Dusk Change - This just sucks to roll on Nat Artis.
     TriggerBlood: 1
     TriggerThrow: 1
     TriggerDeath: 1
@@ -60,8 +62,7 @@
     # TriggerDrinkUAP: 0.01
     # Dusk Change End
     # Dusk Change Start - Add new triggers
-    TriggerDrinkUplink: 0.05
-    TriggerDrinkThirstTrap: 0.01
+    TriggerDrinkThirstTrap: 0.05
     # Dusk Change End
 
 - type: xenoArchTrigger
@@ -281,6 +282,7 @@
     reagents:
     - SyndicateBomb
     - AtomicBomb
+    - Uplink # Dusk Change - Contra Drink!
 
 - type: xenoArchTrigger
   id: TriggerDrinkArnoldPalmer
