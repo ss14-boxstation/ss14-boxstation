@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.7
+  engineVersion: 276.0.6
   forkId: ""
   forkVersion: ""
-  time: 12/04/2026 08:33:42
-  entityCount: 14368
+  time: 11/30/2026 00:07:24
+  entityCount: 14337
 maps:
 - 1
 grids:
@@ -4857,8 +4857,7 @@ entities:
           -2,-10:
             0: 62719
           -2,-13:
-            0: 65279
-            2: 256
+            0: 65535
           -1,-12:
             0: 44583
           -1,-10:
@@ -5029,7 +5028,7 @@ entities:
             0: 64783
           -5,-16:
             0: 34824
-            3: 3
+            2: 3
             1: 12848
           -4,-15:
             0: 65535
@@ -5079,7 +5078,7 @@ entities:
           -5,-17:
             0: 51211
             1: 768
-            3: 12288
+            2: 12288
           -3,-20:
             0: 47887
           -3,-19:
@@ -5151,13 +5150,13 @@ entities:
             0: 16304
           4,-18:
             0: 45875
-            4: 2184
+            3: 2184
           5,-20:
             0: 65520
           5,-19:
             0: 36792
           5,-18:
-            4: 819
+            3: 819
             0: 35016
           6,-20:
             0: 65528
@@ -5222,7 +5221,7 @@ entities:
             0: 65021
           11,-8:
             1: 803
-            3: 2184
+            2: 2184
           12,-12:
             0: 64399
           12,-11:
@@ -5417,10 +5416,10 @@ entities:
             0: 4080
           10,-15:
             1: 15
-            3: 26112
+            2: 26112
           10,-14:
             1: 3840
-            3: 6
+            2: 6
           10,-17:
             0: 65535
           11,-16:
@@ -5451,10 +5450,10 @@ entities:
             1: 15
           -8,-17:
             1: 7967
-            3: 57344
+            2: 57344
           -8,-16:
             1: 7953
-            3: 230
+            2: 230
           -8,-19:
             0: 3822
             1: 16384
@@ -5467,9 +5466,9 @@ entities:
             1: 17479
           -7,-17:
             1: 3911
-            3: 61440
+            2: 61440
           -7,-16:
-            3: 63
+            2: 63
             1: 51136
           -7,-21:
             1: 11790
@@ -5480,7 +5479,7 @@ entities:
             1: 4096
           -6,-17:
             1: 3857
-            3: 61440
+            2: 61440
             0: 12
           -6,-19:
             1: 4369
@@ -5489,7 +5488,7 @@ entities:
             1: 4369
             0: 51404
           -6,-16:
-            3: 15
+            2: 15
             1: 61680
           -6,-21:
             0: 36044
@@ -5539,7 +5538,7 @@ entities:
           11,-7:
             1: 61583
           12,-8:
-            3: 819
+            2: 819
             1: 34952
           12,-7:
             1: 61503
@@ -5719,24 +5718,24 @@ entities:
           16,-10:
             1: 240
           12,-15:
-            5: 8736
-            6: 34944
+            4: 8736
+            5: 34944
           13,-14:
             1: 240
             0: 61440
           13,-15:
-            3: 43680
+            2: 43680
           14,-14:
             1: 240
             0: 61440
           14,-15:
-            7: 8736
-            3: 34944
+            6: 8736
+            2: 34944
           15,-14:
             1: 48
             0: 63680
           15,-15:
-            3: 8736
+            2: 8736
             1: 34952
           16,-16:
             0: 26231
@@ -5860,11 +5859,6 @@ entities:
         - volume: 2500
           immutable: True
           moles: {}
-        - volume: 2500
-          temperature: 293.14975
-          moles:
-            Oxygen: 20.078888
-            Nitrogen: 75.53487
         - volume: 2500
           temperature: 293.15
           moles: {}
@@ -7005,7 +6999,7 @@ entities:
       pos: 12.5,-9.5
       parent: 3
     - type: Door
-      secondsUntilStateChange: -801701.75
+      secondsUntilStateChange: -801399.7
       state: Opening
     - type: DeviceLinkSource
       lastSignals:
@@ -27844,60 +27838,6 @@ entities:
     - type: Transform
       pos: 21.5,-29.5
       parent: 3
-  - uid: 11872
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,-69.5
-      parent: 3
-  - uid: 11874
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,-68.5
-      parent: 3
-  - uid: 11875
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,-67.5
-      parent: 3
-  - uid: 11876
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 7.5,-69.5
-      parent: 3
-  - uid: 11880
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 7.5,-68.5
-      parent: 3
-  - uid: 11881
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 7.5,-67.5
-      parent: 3
-  - uid: 11882
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 8.5,-68.5
-      parent: 3
-  - uid: 11883
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 8.5,-67.5
-      parent: 3
-  - uid: 11884
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 8.5,-69.5
-      parent: 3
   - uid: 13175
     components:
     - type: Transform
@@ -35202,13 +35142,6 @@ entities:
     - type: Transform
       pos: -16.547636,-40.338306
       parent: 3
-- proto: ClothingOuterHardsuitSanta
-  entities:
-  - uid: 11885
-    components:
-    - type: Transform
-      pos: 7.5,-87.5
-      parent: 3
 - proto: ClothingOuterSkub
   entities:
   - uid: 9795
@@ -36478,50 +36411,6 @@ entities:
     - type: Transform
       pos: -1.5,-5.5
       parent: 3
-- proto: CratePlastic
-  entities:
-  - uid: 11890
-    components:
-    - type: MetaData
-      desc: Contains 16 presents. For spreading joy through the station, not for hoarding in Cargo.
-      name: present crate
-    - type: Transform
-      pos: -7.5,-49.5
-      parent: 3
-    - type: EntityStorage
-      air:
-        volume: 200
-        immutable: False
-        temperature: 293.14673
-        moles:
-          Oxygen: 1.7459903
-          Nitrogen: 6.568249
-    - type: ContainerContainer
-      containers:
-        entity_storage: !type:Container
-          showEnts: False
-          occludes: True
-          ents:
-          - 11891
-          - 11892
-          - 11894
-          - 11895
-          - 11896
-          - 11899
-          - 11900
-          - 11901
-          - 11903
-          - 11906
-          - 11907
-          - 11911
-          - 11912
-          - 11913
-          - 11923
-          - 11932
-        paper_label: !type:ContainerSlot
-          showEnts: False
-          occludes: True
-          ent: null
 - proto: CrateSecurityTrackingMindshieldImplants
   entities:
   - uid: 3987
@@ -44027,14 +43916,6 @@ entities:
     components:
     - type: Transform
       pos: 20.273855,-102.49022
-      parent: 3
-- proto: FloraTreeChristmas02
-  entities:
-  - uid: 11869
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 8.5,-68.5
       parent: 3
 - proto: FolderSpawner
   entities:
@@ -68739,14 +68620,6 @@ entities:
     - type: Transform
       pos: -20.5,-5.5
       parent: 3
-- proto: PoweredFloorLightGreen
-  entities:
-  - uid: 11888
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 7.5,-73.5
-      parent: 3
 - proto: Poweredlight
   entities:
   - uid: 211
@@ -69109,6 +68982,12 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 21.5,-29.5
       parent: 3
+  - uid: 5953
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: 0.5,-69.5
+      parent: 3
   - uid: 6083
     components:
     - type: Transform
@@ -69291,6 +69170,12 @@ entities:
       rot: 3.141592653589793 rad
       pos: 6.5,-11.5
       parent: 3
+  - uid: 7719
+    components:
+    - type: Transform
+      rot: 1.5707963267948966 rad
+      pos: 4.5,-66.5
+      parent: 3
   - uid: 7720
     components:
     - type: Transform
@@ -69387,6 +69272,12 @@ entities:
     components:
     - type: Transform
       pos: 10.5,-24.5
+      parent: 3
+  - uid: 9796
+    components:
+    - type: Transform
+      rot: 3.141592653589793 rad
+      pos: 6.5,-74.5
       parent: 3
   - uid: 9819
     components:
@@ -69742,22 +69633,11 @@ entities:
       parent: 3
 - proto: PoweredlightGreen
   entities:
-  - uid: 5953
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 0.5,-69.5
-      parent: 3
   - uid: 8305
     components:
     - type: Transform
       rot: 1.5707963267948966 rad
       pos: 25.5,-27.5
-      parent: 3
-  - uid: 11886
-    components:
-    - type: Transform
-      pos: 8.5,-65.5
       parent: 3
 - proto: PoweredlightLED
   entities:
@@ -69772,20 +69652,6 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: 27.5,-57.5
-      parent: 3
-- proto: PoweredlightRed
-  entities:
-  - uid: 7719
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 4.5,-66.5
-      parent: 3
-  - uid: 9796
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 6.5,-74.5
       parent: 3
 - proto: PoweredSmallLight
   entities:
@@ -70326,145 +70192,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: -21.5,-97.5
       parent: 3
-- proto: PresentRandom
-  entities:
-  - uid: 11889
-    components:
-    - type: Transform
-      pos: 29.5,-14.5
-      parent: 3
-  - uid: 11891
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11906
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11907
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11911
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11912
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11913
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11923
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11932
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-- proto: PresentRandomCash
-  entities:
-  - uid: 11892
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11894
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11895
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11896
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-- proto: PresentRandomCoal
-  entities:
-  - uid: 11899
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11900
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11901
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
-  - uid: 11903
-    components:
-    - type: Transform
-      parent: 11890
-    - type: Physics
-      canCollide: False
-    - type: InsideEntityStorage
-      storage: 11890
 - proto: Protolathe
   entities:
   - uid: 8011
