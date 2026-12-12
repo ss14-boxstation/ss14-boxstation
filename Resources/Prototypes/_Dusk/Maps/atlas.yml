@@ -31,7 +31,7 @@
             Captain: [ 1, 1 ]
             HeadOfPersonnel: [ 1, 1 ]
             Bartender: [ 1, 1 ]
-            Botanist: [ 2, 2 ]
+            Botanist: [ 1, 1 ]
             Chef: [ 1, 1 ]
             Janitor: [ 1, 1 ]
             Chaplain: [ 1, 1 ]
@@ -41,28 +41,28 @@
             ChiefEngineer: [ 1, 1 ]
             AtmosphericTechnician: [ 2, 2 ]
             StationEngineer: [ 2, 2 ]
-            TechnicalAssistant: [ 1, 3 ] # Intern Role
+            TechnicalAssistant: [ 1, 1 ] # Intern Role
           #medical ()
             ChiefMedicalOfficer: [ 1, 1 ]
             Chemist: [ 1, 1 ]
             MedicalDoctor: [ 2, 2 ]
             Paramedic: [ 1, 1 ]
-            MedicalIntern: [ 1, 3 ] # Intern Role
+            MedicalIntern: [ 1, 1 ] # Intern Role
           #science ()
             ResearchDirector: [ 1, 1 ]
             Scientist: [ 2, 2 ]
-            ResearchAssistant: [ 1, 3 ] # Intern Role
+            ResearchAssistant: [ 1, 1 ] # Intern Role
           #security ()
             HeadOfSecurity: [ 1, 1 ]
             Warden: [ 1, 1 ]
-            SecurityOfficer: [ 3, 3 ]
-            SecurityCadet: [ 1, 3 ] # Intern Role
+            SecurityOfficer: [ 2, 2 ]
+            SecurityCadet: [ 1, 1 ] # Intern Role
             Detective: [ 1, 1 ]
           #supply ()
             Quartermaster: [ 1, 1 ]
             SalvageSpecialist: [ 2, 2 ]
             CargoTechnician: [ 2, 2 ]
-            # SupplyAssistant: [ 1, 3 ] # Intern Role
+            SupplyAssistant: [ 1, 1 ] # Intern Role
           #civillian ()
             Passenger: [ -1, -1 ]
             Clown: [ 1, 1 ]
