@@ -83,7 +83,7 @@
 - type: entity
   id: XenoArtifactPolyClownSpider
   parent: [BaseXenoArtifactEffect, NFXenoArtifactHintPolymorph] # Dusk Change - Add Artifact Hint Parent
-  description: Temporarily reshape flesh into laughter
+  description: Temporarily reshape flesh into laughter # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactClownSpider
@@ -101,7 +101,7 @@
 - type: entity
   id: XenoArtifactPolyBee
   parent: [BaseXenoArtifactEffect, NFXenoArtifactHintPolymorph] # Dusk Change - Add Artifact Hint Parent
-  description: Temporarily reshape flesh into buzzing
+  description: Temporarily reshape flesh into buzzing # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactBee
