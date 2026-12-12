@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 276.0.6
+  engineVersion: 276.0.7
   forkId: ""
   forkVersion: ""
-  time: 11/30/2026 00:12:18
-  entityCount: 18837
+  time: 12/12/2026 04:28:05
+  entityCount: 18836
 maps:
 - 1
 grids:
@@ -10803,6 +10803,7 @@ entities:
     - type: ExplosionAirtightGrid
     - type: TileHistory
       chunkHistory: {}
+    - type: NavMap
 - proto: AcousticGuitarInstrument
   entities:
   - uid: 15053
@@ -55084,11 +55085,6 @@ entities:
       parent: 2
 - proto: DefaultStationBeaconSecurityCheckpoint
   entities:
-  - uid: 8640
-    components:
-    - type: Transform
-      pos: 16.5,-7.5
-      parent: 2
   - uid: 14603
     components:
     - type: Transform
