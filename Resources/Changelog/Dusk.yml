@@ -2890,4 +2890,12 @@
   id: 305
   time: '2026-12-10T23:12:27.0000000+00:00'
   url: https://github.com/ss14-duskstation/ss14-duskstation/pull/469
+- author: CollectionOfBones128, Arimah, JojyAsmir
+  changes:
+  - message: All xenoartifact effects are now obscured by default. Activating a node
+      unobscures its effect.
+    type: Tweak
+  id: 306
+  time: '2026-12-12T03:41:12.0000000+00:00'
+  url: https://github.com/ss14-duskstation/ss14-duskstation/pull/471
 Order: -1
