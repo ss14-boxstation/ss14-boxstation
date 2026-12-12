@@ -1,0 +1,13 @@
+- type: entity
+  id: ArtiHintImminentDoom
+  abstract: true
+  components:
+  - type: NFXenoArtifactHint
+    hint: artifact-effect-hint-imminent-doom
+
+- type: entity
+  id: ArtiHintStationDisruption
+  abstract: true
+  components:
+  - type: NFXenoArtifactHint
+    hint: artifact-effect-hint-station-disruption

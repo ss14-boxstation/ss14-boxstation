@@ -608,7 +608,7 @@
 
 - type: entity
   id: XenoArtifactEffectUniversalIntercom
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintCommunication] # Dusk Change - Add Artifact Hint Parent
   description: Obtains ability of long-distance communication device
   components:
   - type: XAEApplyComponents
@@ -638,7 +638,7 @@
 
 - type: entity
   id: XenoArtifactBecomeRandomInstrument
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintUtility] # Dusk Change - Add Artifact Hint Parent
   description: Obtains ability of musical instrument
   components:
   - type: XAEApplyComponents
@@ -651,7 +651,7 @@
 
 - type: entity
   id: XenoArtifactStorage
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintStorage] # Dusk Change - Add Artifact Hint Parent
   description: Obtains ability of hidden storage
   components:
   - type: XAEApplyComponents
@@ -665,14 +665,14 @@
 
 - type: entity
   id: XenoArtifactPhasing
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintDisplacement] # Dusk Change - Add Artifact Hint Parent
   description: Becomes phased
   components:
   - type: XAERemoveCollision
 
 - type: entity
   id: XenoArtifactWandering
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintDisplacement] # Dusk Change - Add Artifact Hint Parent
   description: Starts to move sporadically
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
@@ -692,7 +692,7 @@
 
 - type: entity
   id: XenoArtifactSolutionStorage
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintStorage] # Dusk Change - Add Artifact Hint Parent
   description: Obtains ability of container for chemical solutions
   components:
   - type: XAEApplyComponents
@@ -723,7 +723,7 @@
 
 - type: entity
   id: XenoArtifactSpeedUp
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintDisplacement] # Dusk Change - Add Artifact Hint Parent
   description: Improves holder movement speed
   components:
   - type: XAEApplyComponents
@@ -737,7 +737,7 @@
 
 - type: entity
   id: XenoArtifactDrill
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintUtility] # Dusk Change - Add Artifact Hint Parent
   description: Obtains ability of drill
   components:
   - type: XAEApplyComponents
@@ -754,7 +754,7 @@
 
 - type: entity
   id: XenoArtifactGenerateEnergy
-  parent: BaseOneTimeXenoArtifactEffect # todo - increment power, but only once per node
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent # todo - increment power, but only once per node
   description: Produces power
   components:
   - type: XAEApplyComponents
@@ -770,7 +770,7 @@
 
 - type: entity
   id: XenoArtifactGun
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintUtility] # Dusk Change - Add Artifact Hint Parent
   description: Obtains ability of firearm
   components:
   - type: XAEApplyComponents
@@ -801,8 +801,8 @@
 
 - type: entity
   id: XenoArtifactGhost
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Neurological activity # Dusk Change - Imp - Xenoarch Unification - change desc to allow confusion with animate effect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintSentience] # Dusk Change - Add Artifact Hint Parent
+  description: Becomes sentient
   components:
   - type: XAEApplyComponents
     components:
@@ -821,7 +821,7 @@
 
 - type: entity
   id: XenoArtifactOmnitool
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintUtility] # Dusk Change - Add Artifact Hint Parent
   description: Obtains ability of omnitool
   components:
   - type: XAEApplyComponents
@@ -868,8 +868,8 @@
 
 - type: entity
   id: XenoArtifactEffectBadFeeling
-  parent: BaseXenoArtifactEffect
-  description: Broadcasts sublime message
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintCerebral] # Dusk Change - Add Artifact Hint Parent
+  description: Broadcasts foreboding message # Dusk Change - sublime > foreboding
   components:
   - type: XAETelepathic
     messages:
@@ -898,7 +898,7 @@
 
 - type: entity
   id: XenoArtifactEffectGoodFeeling
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintCerebral] # Dusk Change - Add Artifact Hint Parent
   description: Broadcasts sublime message
   components:
   - type: XAETelepathic
@@ -927,8 +927,8 @@
 
 - type: entity
   id: XenoArtifactEffectJunkSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create recyclable junk
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -949,14 +949,14 @@
 
 - type: entity
   id: XenoArtifactEffectLightFlicker
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintElectricalInterference] # Dusk Change - Add Artifact Hint Parent
   description: Minor electromagnetic interference
   components:
   - type: XAELightFlicker
 
 - type: entity
   id: XenoArtifactPotassiumWave
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
   description: Produces potassium
   components:
   - type: XAEApplyComponents
@@ -983,8 +983,8 @@
 
 - type: entity
   id: XenoArtifactFloraSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Produces flora
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -998,14 +998,14 @@
 
 - type: entity
   id: XenoArtifactChemicalPuddle
-  parent: BaseXenoArtifactEffect
-  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification - changed description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Produces puddle of chemical mixture # todo: make description say what exact chemical is produced, maybe add mixes into possible chemicals
   components:
   - type: XAECreatePuddle
     chemAmount:
       min: 1
       max: 3
-    replaceDescription: false # Dusk Change - Imp - Xenoarch Unification - true > false
+    replaceDescription: true
     chemicalSolution:
       maxVol: 500
       canReact: false
@@ -1034,14 +1034,14 @@
 
 - type: entity
   id: XenoArtifactThrowThingsAround
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
   description: Minor implosion
   components:
   - type: XAEThrowThingsAround
 
 - type: entity
   id: XenoArtifactColdWave
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent
   description: Cools down surrounding gas
   components:
   - type: XAETemperature
@@ -1049,15 +1049,15 @@
 
 - type: entity
   id: XenoArtifactHeatWave
-  parent: BaseXenoArtifactEffect
-  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent
+  description: Heats up surrounding gas greatly
   components:
   - type: XAETemperature
     targetTemp: 500
 
 - type: entity
   id: XenoArtifactFoamMild
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
   description: Produces chemical foam # todo: separate in 1 for each chemical for description? actually sounds like a very good idea
   components:
   - type: XAEFoam
@@ -1077,8 +1077,8 @@
 
 - type: entity
   id: XenoArtifactRandomInstrumentSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Creates musical instrument
   components:
   - type: XenoArtifactNode
     maxDurability: 2
@@ -1113,8 +1113,8 @@
 
 - type: entity
   id: XenoArtifactMonkeySpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Creates primate
   components:
   - type: XenoArtifactNode
     maxDurability: 3
@@ -1137,8 +1137,8 @@
 
 - type: entity
   id: XenoArtifactRadioactive
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent
+  description: Becomes mildly radioactive
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
     maxDurability: 1
@@ -1157,7 +1157,7 @@
 
 - type: entity
   id: XenoArtifactChargeBattery
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent
   description: Charges up batteries
   components:
   - type: XAEChargeBattery
@@ -1167,7 +1167,7 @@
 
 - type: entity
   id: XenoArtifactKnock
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintElectricalInterference] # Dusk Change - Add Artifact Hint Parent
   description: Mild electromagnetic interference
   components:
   - type: XAEKnock
@@ -1175,7 +1175,7 @@
 
 - type: entity
   id: XenoArtifactMagnet
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintMagnet] # Dusk Change - Add Artifact Hint Parent
   description: Create small gravity well
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
@@ -1196,7 +1196,7 @@
 
 - type: entity
   id: XenoArtifactMagnetNegative
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintMagnet] # Dusk Change - Add Artifact Hint Parent
   description: Create small gravity well
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
@@ -1217,7 +1217,7 @@
 
 - type: entity
   id: XenoArtifactStealth
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintVisual] # Dusk Change - Add Artifact Hint Parent
   description: Create light interference
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
@@ -1237,8 +1237,8 @@
 
 - type: entity
   id: XenoArtifactRareMaterialSpawn
-  parent: BaseXenoArtifactEffect # todo: splice into different well-named effects, amounts should reflect how rare material is
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent # todo: splice into different well-named effects, amounts should reflect how rare material is
+  description: Create rare materials
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1267,8 +1267,8 @@
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnSilver
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create rare materials
   components:
   - type: XenoArtifactNode
     maxDurability: 4
@@ -1291,8 +1291,8 @@
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnPlasma
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create plasma
   components:
   - type: XenoArtifactNode
     maxDurability: 4
@@ -1315,8 +1315,8 @@
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnGold
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create gold
   components:
   - type: XenoArtifactNode
     maxDurability: 3
@@ -1339,8 +1339,8 @@
 
 - type: entity
   id: XenoArtifactRareMaterialSpawnUranium
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create uranium
   components:
   - type: XenoArtifactNode
     maxDurability: 4
@@ -1363,8 +1363,8 @@
 
 - type: entity
   id: XenoArtifactAngryCarpSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create hostile fish
   components:
   - type: XenoArtifactNode
     maxDurability: 3
@@ -1387,8 +1387,8 @@
 
 - type: entity
   id: XenoArtifactFaunaSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create friendly fauna
   components:
   - type: XenoArtifactNode
     maxDurability: 4
@@ -1435,8 +1435,8 @@
 
 - type: entity
   id: XenoArtifactHostileFaunaSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create hostile fauna
   components:
   - type: XenoArtifactNode
     maxDurability: 4
@@ -1454,7 +1454,7 @@
         - id: MobAdultSlimesYellowAngry
         - id: MobAngryBee
         - id: MobBearSpace
-        - id: MobXenoRavager
+        - id: MobXenoRavagerWeak # Dusk Change - MobXenoRavager > MobXenoRavagerWeak
         - id: MobTick
         - id: MobSpiderSpace
         - id: MobPurpleSnake
@@ -1462,8 +1462,8 @@
 
 - type: entity
   id: XenoArtifactCashSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create money
   components:
   - type: XenoArtifactNode
     maxDurability: 2
@@ -1492,7 +1492,7 @@
 
 - type: entity
   id: XenoArtifactShatterWindows
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
   description: Break windows
   components:
   - type: XenoArtifactNode
@@ -1511,8 +1511,8 @@
 
 - type: entity
   id: XenoArtifactFoamGood
-  parent: BaseXenoArtifactEffect
-  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Creates wave of helpful foam
   components:
   - type: XenoArtifactNode
     maxDurability: 7
@@ -1520,7 +1520,7 @@
       min: 0
       max: 5
   - type: XAEFoam
-    replaceDescription: false # Dusk Change - Imp - true > false
+    replaceDescription: true
     reagents:
     - Dermaline
     - Arithrazine
@@ -1532,13 +1532,13 @@
 
 - type: entity
   id: XenoArtifactFoamDangerous
-  parent: BaseXenoArtifactEffect
-  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Creates wave of harmful foam
   components:
   - type: XAEFoam
     minFoamAmount: 20
     maxFoamAmount: 30
-    replaceDescription: false # Dusk Change - Imp - true > false
+    replaceDescription: true
     reagents:
     - Tritium
     - Plasma
@@ -1560,14 +1560,14 @@
 
 - type: entity
   id: XenoArtifactPuddleRare
-  parent: BaseXenoArtifactEffect
-  description: Biochemical disruption # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Creates puddle of helpful chemicals
   components:
   - type: XAECreatePuddle
     chemAmount:
       min: 1
       max: 3
-    replaceDescription: false # Dusk Change - Imp - Xenoarch Unification - true > false
+    replaceDescription: true
     chemicalSolution:
       maxVol: 500
       canReact: false
@@ -1598,7 +1598,7 @@
 
 - type: entity
   id: XenoArtifactAnomalySpawn
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
   description: Creates anomaly
   components:
   - type: XAEApplyComponents
@@ -1613,8 +1613,8 @@
 
 - type: entity
   id: XenoArtifactIgnite
-  parent: BaseXenoArtifactEffect
-  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent
+  description: Pyrokinesis
   components:
   - type: XAEIgnite
     range: 7
@@ -1624,15 +1624,15 @@
 
 - type: entity
   id: XenoArtifactTeleport
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintDisplacement] # Dusk Change - Add Artifact Hint Parent
   description: Teleportation
   components:
   - type: XAERandomTeleportInvoker
 
 - type: entity
   id: XenoArtifactEmp
-  parent: BaseXenoArtifactEffect
-  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintElectricalInterference] # Dusk Change - Add Artifact Hint Parent
+  description: Dangerous electromagnetic interference
   components:
   - type: XenoArtifactNode
     maxDurability: 5
@@ -1643,31 +1643,31 @@
 
 - type: entity
   id: XenoArtifactPolyMonkey
-  parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintPolymorph] # Dusk Change - Add Artifact Hint Parent
+  description: Temporarily reshape flesh to fur
   components:
   - type: XAEPolymorph
 
 - type: entity
   id: XenoArtifactPolyLizard
-  parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintPolymorph] # Dusk Change - Add Artifact Hint Parent
+  description: Temporarily reshape flesh to scale
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactLizard
 
 - type: entity
   id: XenoArtifactPolyLuminous
-  parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintPolymorph] # Dusk Change - Add Artifact Hint Parent
+  description: Temporarily reshape flesh to light
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactLuminous
 
 - type: entity
   id: XenoArtifactRadioactiveStrong
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Energy release # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent
+  description: Becomes highly radioactive
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
     maxDurability: 1
@@ -1686,8 +1686,8 @@
 
 - type: entity
   id: XenoArtifactMaterialSpawnGlass
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create glass
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
     maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
@@ -1703,8 +1703,8 @@
 
 - type: entity
   id: XenoArtifactMaterialSpawnSteel
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create steel
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
     maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
@@ -1720,8 +1720,8 @@
 
 - type: entity
   id: XenoArtifactMaterialSpawnPlastic
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create plastic
   components:
   - type: XenoArtifactNode # Dusk Change - Imp - Xenoarch Unification
     maxNodeUnlocks: 5 # Dusk Change - Imp - Xenoarch Unification
@@ -1737,15 +1737,15 @@
 
 - type: entity
   id: XenoArtifactPortal
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintDisplacement] # Dusk Change - Add Artifact Hint Parent
   description: Create short-living bluespace portal
   components:
   - type: XAEPortal
 
 - type: entity
   id: XenoArtifactArtifactSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation # Dusk Change - Imp - Xenoarch Unification - effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create artifact
   components:
   - type: XenoArtifactNode
     maxDurability: 2
@@ -1765,7 +1765,7 @@
 
 - type: entity
   id: XenoArtifactShuffle
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintDisplacement] # Dusk Change - Add Artifact Hint Parent
   description: Switch places of sentient beings #not ALL beings, but oh well...
   components:
   - type: XAEShuffle
@@ -1776,7 +1776,7 @@
 
 - type: entity
   id: XenoArtifactHealAll
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
   description: Miraclous healing
   components:
   - type: XAEDamageInArea
@@ -1792,8 +1792,8 @@
 
 - type: entity
   id: XenoArtifactSingularity # Dusk Change - Imp - XenoArtifactTesla > XenoArtifactSingularity - They were swapped for some reason
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Stationwide destruction # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseOneTimeXenoArtifactEffect, ArtiHintImminentDoom] # Dusk Change - Add Artifact Hint Parent
+  description: Manifest Singularity # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1807,8 +1807,8 @@
 
 - type: entity
   id: XenoArtifactTesla # Dusk Change - Imp - XenoArtifactSingularity > XenoArtifactTesla - They were swapped for some reason
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Stationwide destruction # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseOneTimeXenoArtifactEffect, ArtiHintImminentDoom] # Dusk Change - Add Artifact Hint Parent
+  description: Manifest Tesla # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -1822,7 +1822,7 @@
 
 - type: entity
   id: XenoArtifactExplosionScary
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
   description: Small scale high-speed nuclear reaction
   components:
   - type: XAETriggerExplosives
@@ -1837,7 +1837,7 @@
 
 - type: entity
   id: XenoArtifactBoom
-  parent: BaseOneTimeXenoArtifactEffect
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
   description: Explosion
   components:
   - type: XAETriggerExplosives
@@ -1851,8 +1851,8 @@
 
 - type: entity
   id: XenoArtifactEffectCreationGasPlasma
-  parent: BaseXenoArtifactEffect
-  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Expels plasma
   components:
   - type: XAECreateGas
     gases:
@@ -1860,8 +1860,8 @@
 
 - type: entity
   id: XenoArtifactEffectCreationGasTritium
-  parent: BaseXenoArtifactEffect
-  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Expels tritium
   components:
   - type: XAECreateGas
     gases:
@@ -1869,8 +1869,8 @@
 
 - type: entity
   id: XenoArtifactEffectCreationGasAmmonia
-  parent: BaseXenoArtifactEffect
-  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Expels ammonia
   components:
   - type: XAECreateGas
     gases:
@@ -1878,8 +1878,8 @@
 
 - type: entity
   id: XenoArtifactEffectCreationGasFrezon
-  parent: BaseXenoArtifactEffect
-  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Expels frezon
   components:
   - type: XAECreateGas
     gases:
@@ -1887,8 +1887,8 @@
 
 - type: entity
   id: XenoArtifactEffectCreationGasNitrousOxide
-  parent: BaseXenoArtifactEffect
-  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Expels nitrous oxide
   components:
   - type: XAECreateGas
     gases:
@@ -1896,8 +1896,8 @@
 
 - type: entity
   id: XenoArtifactEffectCreationGasCarbonDioxide
-  parent: BaseXenoArtifactEffect
-  description: Expels gas # Dusk Change - Imp - Xenoarch Unification -  Update Description
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Expels carbon dioxide
   components:
   - type: XAECreateGas
     gases:

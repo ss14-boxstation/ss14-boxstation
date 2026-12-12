@@ -29,8 +29,8 @@
 
 - type: entity
   id: XenoArtifactInjectCryptobiolin
-  parent: BaseXenoArtifactEffect
-  description: Biochemical disruption
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Inject cryptobiolin # Dusk Change - Biochemical disruption > Inject cryptobiolin
   components:
   - type: XAEInjection
     chemicalSolution:
@@ -45,8 +45,8 @@
 
 - type: entity
   id: XenoArtifactInjectDrunkHigh
-  parent: BaseXenoArtifactEffect
-  description: Biochemical disruption
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
+  description: Inject cryptobiolin and space mirage # Dusk Change - Biochemical disruption > Inject cryptobiolin and space mirage
   components:
   - type: XAEInjection
     chemicalSolution:
@@ -82,8 +82,8 @@
 
 - type: entity
   id: XenoArtifactPolyClownSpider
-  parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintPolymorph] # Dusk Change - Add Artifact Hint Parent
+  description: Temporarily reshape flesh into laughter # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactClownSpider
@@ -100,15 +100,15 @@
 
 - type: entity
   id: XenoArtifactPolyBee
-  parent: BaseXenoArtifactEffect
-  description: Temporarily reshape flesh
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintPolymorph] # Dusk Change - Add Artifact Hint Parent
+  description: Temporarily reshape flesh into buzzing # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEPolymorph
     polymorphPrototypeName: ArtifactBee
 
 - type: entity
   id: XenoArtifactPointLight
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnergyRelease] # Dusk Change - Add Artifact Hint Parent
   description: Continuous photon release
   components:
   - type: XAEApplyComponents
@@ -142,8 +142,8 @@
 
 - type: entity
   id: XenoArtifactVeryLocalKnockdown
-  parent: BaseXenoArtifactEffect
-  description: Environmental disruption
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
+  description: Very Local Knockdown # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -175,8 +175,8 @@
 
 - type: entity
   id: XenoArtifactLocalKnockdown
-  parent: BaseXenoArtifactEffect
-  description: Environmental disruption
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
+  description: Local knockdown # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -190,8 +190,8 @@
 
 - type: entity
   id: XenoArtifactDangerousFaunaSpawn
-  parent: BaseXenoArtifactEffect
-  description: Matter creation #imp effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create dangerous fauna # Dusk Change - Frontier effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 4
@@ -229,11 +229,11 @@
 
 - type: entity
   id: XenoArtifactFoamVeryDangerous
-  parent: BaseXenoArtifactEffect
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintBiochemical] # Dusk Change - Add Artifact Hint Parent
   description: Biochemical disruption
   components:
   - type: XAEFoam
-    replaceDescription: false
+    replaceDescription: true # Dusk Change - false > true
     reagents:
     - SpaceDrugs
     # Dusk Change Start - Parity with pre-unification - We don't have these
@@ -268,8 +268,8 @@
 
 - type: entity
   id: XenoArtifactShatterStructure
-  parent: BaseXenoArtifactEffect
-  description: Environmental disruption
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintEnvironment] # Dusk Change - Add Artifact Hint Parent
+  description: Shatter walls # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEDamageInArea
     damageChance: 0.85
@@ -338,8 +338,8 @@
 
 - type: entity
   id: XenoArtifactMundaneBook
-  parent: BaseXenoArtifactEffect
-  description: Matter creation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create books # Dusk Change - Frontier effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 6
@@ -435,8 +435,8 @@
 
 - type: entity
   id: XenoArtifactCashSpawnMajor
-  parent: BaseXenoArtifactEffect
-  description: Matter creation #imp effect obfuscation
+  parent: [BaseXenoArtifactEffect, NFXenoArtifactHintMatterCreation] # Dusk Change - Add Artifact Hint Parent
+  description: Create major cash # Dusk Change - Frontier effect obfuscation
   components:
   - type: XenoArtifactNode
     maxDurability: 2
@@ -483,8 +483,8 @@
 
 - type: entity
   id: XenoArtifactGridKnockdown
-  parent: BaseXenoArtifactEffect
-  description: Stationwide disruption
+  parent: [BaseXenoArtifactEffect, ArtiHintStationDisruption] # Dusk Change - Add Artifact Hint Parent
+  description: Stationwide knockdown # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEApplyComponents
     applyIfAlreadyHave: true
@@ -517,8 +517,8 @@
 
 - type: entity
   id: XenoArtifactAltar
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Long-distance communication
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintCommunication] # Dusk Change - Add Artifact Hint Parent
+  description: Obtains ability of deific communication device # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEApplyComponents
     components:
@@ -526,8 +526,8 @@
 
 - type: entity
   id: XenoArtifactBed
-  parent: BaseOneTimeXenoArtifactEffect
-  description: Internal chamber
+  parent: [BaseOneTimeXenoArtifactEffect, NFXenoArtifactHintUtility] # Dusk Change - Add Artifact Hint Parent
+  description: Become bed # Dusk Change - Frontier effect obfuscation
   components:
   - type: XAEApplyComponents
     components:

@@ -1,4 +1,6 @@
 ## The ones starting with "artifact" are deprecated. Only use  those starting with "xenoarch"
+## Dusk Comment - Frontier: artifact-effect-hint-* messages are used by us, but not upstream code.
+## Dusk Comment: If they're ever deleted, Namespace them
 
 # you shouldn't be creating new hints for every effect/trigger
 # try and reuse them so that a hint isn't a dead giveaway. -emo
