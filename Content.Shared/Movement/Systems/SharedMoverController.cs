@@ -380,6 +380,16 @@ public abstract partial class SharedMoverController : VirtualController
                     _audio.PlayPredicted(sound, uid, uid, audioParams);
                 }
             }
+
+        // Start Dusk Change: NPC waddling animations
+            var duringMovementEvent = new DuringMovementEvent(true); //IMP
+            RaiseLocalEvent(uid, ref duringMovementEvent); //IMP
+        }
+        else
+        {
+            var duringMovementEvent = new DuringMovementEvent(false); //IMP
+            RaiseLocalEvent(uid, ref duringMovementEvent); //IMP
+        // End Dusk Change
         }
     }
 

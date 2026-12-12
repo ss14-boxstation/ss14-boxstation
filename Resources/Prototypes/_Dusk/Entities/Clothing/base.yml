@@ -1,0 +1,18 @@
+- type: entity
+  abstract: true
+  id: ClothingWaddleBase
+  components:
+  - type: ItemToggle
+    activated: true
+    onUse: false
+    onActivate: false
+    soundActivate:
+      collection: BikeHorn
+    soundDeactivate:
+      collection: BikeHorn
+      params:
+        pitch: .8
+  - type: ToggleClothing
+    action: ActionToggleWaddling
+  - type: WaddleWhenWorn
+    waddlingAlert: Waddling

@@ -12,7 +12,7 @@
 # stuff common to all clown & jester shoes
 - type: entity
   abstract: true
-  parent: [ClothingShoesBaseButcherable, ClothingSlotBase]
+  parent: [ClothingShoesBaseButcherable, ClothingSlotBase, ClothingWaddleBase] # Dusk Change: Add ClothingWaddleBase
   id: ClothingShoesClownBase
   components:
   - type: ItemSlots
@@ -229,6 +229,13 @@
         collection: FootstepJester
         params:
           variation: 0.07
+    # Start Dusk Change: Waddle animation
+    - type: ItemToggle
+      soundActivate:
+        path: /Audio/_Impstation/Effects/Footsteps/jesterstep_on.ogg
+      soundDeactivate:
+        path: /Audio/_Impstation/Effects/Footsteps/jesterstep_off.ogg
+    # End Dusk Change
 
 - type: entity
   parent: ClothingShoesClown
