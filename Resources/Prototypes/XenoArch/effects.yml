@@ -26,13 +26,10 @@
       - !type:XenoArchDepthCondition # imp addition
         depths: [0, 1, 2]
       # Dusk Change End
-    - id: XenoArtifactSpeedUp
-      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
-      # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
-      conditions:
-      - !type:XenoArchDepthCondition # imp addition
-        depths: [0, 1, 2, 3]
-      # Dusk Change End
+    # Dusk Change Start - Move to Item Only table
+    # - id: XenoArtifactSpeedUp
+    #   weight: 4.0
+    # Dusk Change End
     - id: XenoArtifactGhost
       weight: 5.0 # Dusk Change - Imp - Xenoarch Unification - 2.0 > 5.0
       # Dusk Change Start - Imp - Xenoarch Unification - Add Depth
@@ -577,6 +574,13 @@
       - !type:XenoArchDepthCondition # imp addition
         depths: [1, 2, 3]
       # Dusk Change End
+    # Dusk Change Start - Extra Effects
+    - id: XenoArtifactSpeedUp
+      weight: 10.0 # Dusk Change - Imp - Xenoarch Unification - 4.0 > 10.0
+      conditions:
+      - !type:XenoArchDepthCondition # imp addition
+        depths: [0, 1, 2, 3]
+    # Dusk Change End
 
 - type: entity
   id: BaseXenoArtifactEffect
